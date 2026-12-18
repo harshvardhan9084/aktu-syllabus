@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S0883",
+    "subject_id": "digital-system-design-using-vhdl",
+    "subject": "DIGITAL SYSTEM DESIGN USING VHDL",
+    "subject_name_print": "DIGITAL SYSTEM DESIGN USING VHDL | detailed-doc print: NEC 042 DIGITAL SYSTEM DESIGN USING VHDL | detailed-doc print: EEC-032 DIGITAL SYSTEM DESIGN USING VHDL | detailed-doc print: DIGITAL SYSTEM DESIGN USING VHDL | detailed-doc print: DIGITAL SYSTEM",
+    "primary_code": "EEC 032",
+    "all_codes": [
+      "EEC 032",
+      "NEC 042",
+      "EEC-048",
+      "NEC042/NIC-044"
+    ],
+    "code_history_all": "EEC 032 (2011-12, sem-8) -> NEC 042 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> EEC-048 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf -> NEC042/NIC-044 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to VHDL, reserve words, structures, modeling, objects, data \ntype and operators, sequential statements and processes, sequential \nmodeling and attributes, conditional assignment, concatenation and case, \narray loops and assert statements, subprograms."
+      },
+      {
+        "no": 2,
+        "text": "Digital System Design Automation– Abstraction Levels, System level \ndesign flow, RTL design flow, VHDL. \nRTL Design with VHDL – Basic structures of VHDL, Combinational \ncircuits, Sequential circuits, Writing Test benches, Synthesis issues, VHDL \nEssential Terminologies  \nVHDL Constructs for Structures and Hierarchy Descriptions – Basic \nComponents, Component Instantiations, Iterative networks, Binding \nAlternatives, \nAssociation \nmethods, \ngeneric \nParameters, \nDesign \nConfiguration"
+      },
+      {
+        "no": 3,
+        "text": "Concurrent Constructs for RT level Descriptions – Concurrent Signal \nAssignments, Guarded signal assignment \nSequential Constructs for RT level Descriptions – Process  Statement, \nSequential WAIT statement, VHDL Subprograms, VHDL library Structure, \nPackaging Utilities and Components, Sequential Statements. \nVHDL language Utilities -  Type Declarations and Usage, VHDL \nOperators, Operator and Subprogram overloading, Other TYPES and TYPE \n– related issues, Predefined Attributes"
+      },
+      {
+        "no": 4,
+        "text": "VHDL Signal Model – Characterizing hardware languages, Signal \nAssignments, Concurrent and Sequential Assignments, Multiple Concurrent \nDrivers Standard Resolution."
+      },
+      {
+        "no": 5,
+        "text": "Hardware Cores and Models -  Synthesis rules and styles, Memory and \nQueue Structures, Arithmetic Cores, Components with Separate Control \nand Data parts. \nCore Design Test and Testability - Issues Related to Design Test, Simple \nTest benches."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Z. Navabi, “VHDL-Modular Design and Synthesis of cores and Systems”, TMH – 3rd Edition."
+      },
+      {
+        "no": 2,
+        "book": "R.D.M. Hunter, T. T. Johnson, “Introduction to VHDL” Spriger Publication, 2010."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "C. H. Roth, “Digital System Design using VHDL”, PWS Publishing"
+      },
+      {
+        "no": 2,
+        "book": "Douglas Perry, “VHDL- Programming by examples”, MGH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (DIGITAL SYSTEM DESIGN USING VHDL)",
+    "source_history": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (first ingestion 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (detailed syllabus ingested 2011-12); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ece_y4_syllabus_2011-12.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (unit3, unit4, unit5, P, textbooks, name_print, codes+NEC 042); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-048); 2011-12: detailed syllabus ingested/verified from btech_ic_y4_syllabus_2011-12.pdf (unit2, unit3, unit4, unit5, textbooks, refbooks, name_print); : detailed syllabus ingested/verified from  (codes+NEC042/NIC-044); : scheme-line corroboration from  (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, refbooks, name_print); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17_2.pdf (unit1, unit2, unit3, unit4, unit5, name_print); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, session=2016-17, name_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '2. EEC 03* Departmental Elective-III 3 1 0 30 20 50 100 150 4' (p.2) via the 'Elective – III' list (p.3) | subject_type from printed 'Elective – III' list (p.3) | per-unit LECTURES column prints 8 for every unit | reference-book list numbering printed as 3,4 (continues from text-book numbering) — kept verbatim | printed typo 'Spriger Publication' kept verbatim; p.3 list prints name as 'Digital System Design using VHDL' | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-IV option 2 (elective list p.3: 'Digital System Design using VHDL'). | Marks/credit from pool scheme row 'NEC 04* Departmental Elective-IV' p.2 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | Reference Books numbering printed as '3.' and '4.' (continues the Text Books numbering) — recorded with printed numbers. | Printed typo kept verbatim: 'Spriger Publication' (likely Springer). | Print quirks (btech_en_syllabus_2009-10.pdf): Print typos kept: ‘ARITHMATIC’, ‘Xinx’ (for Xilinx), ‘Jhon F Wakerly’, ‘over loading’, ‘compliance and simulation of VHDL, codes’. | Reference books numbered 2-4 continuing from text book 1; reference book 4 printed as ‘4, Volnei A. Pedroni’ (comma after the number) — kept verbatim. | Text books list has a single entry. | Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Member of Elective-III pool (p.3), printed there as '5. EEC-032 Digital System Design using VHDL'; semester 8 and marks inherited from the Departmental Elective-III scheme row EIC-03* (p.2). | TEXT BOOKS / REFERENCE BOOKS blocks printed BELOW the unit table (p.18 bottom), unlike all other subjects in this PDF. | Table header prints 'Unit / Topic / Lectures' (singular, unlike other tables). | Printed typos kept verbatim: 'Spriger Publication' (textbook 2); reference 2 opens with a close curly quote '”Introduction to Digital Systems”' and prints 'Wiley,2000' without a space; reference 4 prints 'Enoch O. Hwang ,' with a space before the comma; unit 1 prints 'reserve words' (sic). | This is the second printed code shared with the Elective-III list page order ('5. EEC-032'); no code collision within this PDF. | Print quirks (): Unit II contains single-word wrapped lines: 'Association', 'methods', 'generic', 'Parameters', 'Design', 'Configuration' | Unit II: 'generic Parameters' printed with lowercase 'g' mid-sentence | Unit III: 'Other TYPES and TYPE' — 'TYPES' printed in all caps | Unit III: 'Process  Statement' has double space | Unit III: 'Utilities -  Type' has double space after hyphen | Unit V: 'Models -  Synthesis' has double space after hyphen | Textbook 2: 'Spriger' is a printed misspelling of Springer | Unit II: 'Essential Terminologies' has two trailing spaces | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | paired-cell code print 'NEC 042/NIC-044' (Elective-III list p.3 + detail header p.20); initial extraction wrongly returned scheme_row_only despite the printed pp.20-21 detail (units I-V + textbooks) — re-extracted (b40_fix_d06) | Print quirks (): Subject name printed as 'DIGITAL' (missing second 'I'); canonical spelling 'DIGITAL' | Textbook 2 author 'Spriger' likely typo for 'Springer' | Unit II has odd line wrapping: 'Association methods, generic Parameters, Design Configuration' broken across multiple lines | Unit III: 'TYPES' printed in all caps | Unit III: double space in 'Process  Statement' and 'Utilities -  Type' | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); ke",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

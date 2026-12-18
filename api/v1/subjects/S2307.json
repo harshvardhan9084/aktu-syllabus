@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2307",
+    "subject_id": "plant-design-project-engineering",
+    "subject": "Plant Design & Project Engineering",
+    "subject_name_print": "Plant Design & Project Engineering",
+    "primary_code": "NCH-802",
+    "all_codes": [
+      "NCH-802"
+    ],
+    "code_history_all": "NCH-802 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Project identification, preliminary techno-economic feasibility, laboratory development and research, pilot plant level studies, scale-up methods. Process selection, alternative processes. Flow sheet preparation, different components of PFD, equipment numbering, stream designation, battery limit and off sites"
+      },
+      {
+        "no": 2,
+        "text": "Selection of process equipments, standard versus special equipments, selection Criteria, specification sheet of equipment, Process auxiliaries - piping design, layout, process control and instrumentation, Process utilities- process water, boiler-feed water, waste treatment & disposal, oil heating system, chilling plant. compressed air, instrumentation air."
+      },
+      {
+        "no": 3,
+        "text": "Interest-types & calculations, Cost estimation-factors involved in project cost estimation, total capital investment, fixed capital and working capital, process equipment cost estimation. Cost index and scaling for equipment cost. Estimation of total product cost-factors involved"
+      },
+      {
+        "no": 4,
+        "text": "Depreciation-types & methods of determination, Profitability – criteria of profitability, payout period, return on investment, present value, cash flow analysis, alternative investment and replacement methods, factors in alternative & replacement investment, project profitability analysis"
+      },
+      {
+        "no": 5,
+        "text": "Project management, scheduling a project using CPM/PERT, Inventory control methods, Optimum conditions- production schedule, optimum production rates in plant operations, optimum conditions in batch and cyclic operations, Design reports, Plant location and layout principles- factors involved, case studies for specific plants"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Peters, M. S. and Timmerhaus, K. D., “Plant Design & Economics for Chemical Engineers”, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Vilbrandt and Dryden, “Chemical Engineering Plant Design”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Ulrich, G. D., “A Guide to Chemical Engineering Process Design & Economics”, John Wiley and Sons"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted",
+    "source_scheme_line": "btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted (Plant Design & Project Engineering)",
+    "source_history": "btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_che_y4_syllabus.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: detail_page,unit_ocr_recovered_no_text_layer,units_complete_on_page | Print quirks (btech_che_y4_syllabus.pdf): p.1 Sem VIII row 3 values: L=3 T=1 P=0, CT=30 TA=20 Total=50, ESE=100, Subject Total=150, Credits=4 | no detail sheet on pages 1-4 | header printed as 'NCH-802: PLANT DESIGN & PROJECT ENGINEERING (3:1:0)' with LTP inline; no separate Reference Books under this subject | semester/credit/marks not printed on detail page (code prefix 8 consistent with Sem VIII per doc identity) | printed 'chilling plant., compressed air' (period+comma) and 'Process utilities- process water' kept verbatim | p.9 top carries leftover Reference Books of NCH-801 (see non_subject_rows) | subject content transcribed from page-image render p.1 (CamScanner scan; text layer empty; RULES §6 visible print authoritative; 3-subagent page-image transcription with per-page evidence)",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

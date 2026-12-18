@@ -1,0 +1,166 @@
+{
+  "data": {
+    "rr_id": "S0428",
+    "subject_id": "cad-for-electronics-lab",
+    "subject": "CAD for Electronics Lab",
+    "subject_name_print": "CAD FOR ELECTRONICS LAB",
+    "primary_code": "KEC-653B",
+    "all_codes": [
+      "KEC-653B"
+    ],
+    "code_history_all": "KEC-653B (2020-21, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design and analyze the performance of different type of inverters."
+      },
+      {
+        "no": 2,
+        "text": "Design and analyze the performance of the basic logic gates using CMOS inverter circuit."
+      },
+      {
+        "no": 3,
+        "text": "Design and analyze the performance of the memory based digital circuits using CMOS inverter circuit."
+      },
+      {
+        "no": 4,
+        "text": "Analyze the performance of the different configuration of MOS amplifier circuits."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Part A PSPICE Experiments: 1. (a) Transient Analysis of BJT inverter using step input. (b)DC Analysis (VTC) of BJT inverter"
+      },
+      {
+        "no": 2,
+        "exp": "2. (a) Transient Analysis of NMOS inverter using step input. (b) Transient Analysis of NMOS inverter using pulse input. (c) DC Analysis (VTC) of NMOS inverter."
+      },
+      {
+        "no": 3,
+        "exp": "3. (a) Analysis of CMOS inverter using step input. (b) Transient Analysis of CMOS inverter using step input with parameters. (c) Transient Analysis of CMOS inverter using pulse input. (d) Transient Analysis of CMOS inverter using pulse input with parameters. (e) DC Analysis (VTC) of CMOS inverter with and without parameters."
+      },
+      {
+        "no": 4,
+        "exp": "Transient & DC Analysis of NAND Gate using CMOS inverter."
+      },
+      {
+        "no": 5,
+        "exp": "Transient Analysis of NOR Gate inverter and implementation of XOR gate using NOR gate"
+      },
+      {
+        "no": 6,
+        "exp": "To design and perform transient analysis of D latch using CMOS inverter."
+      },
+      {
+        "no": 7,
+        "exp": "To design and perform the transient analysis of SR latch circuit using CMOS inverter."
+      },
+      {
+        "no": 8,
+        "exp": "To design and perform the transient analysis of CMOS transmission gate."
+      },
+      {
+        "no": 9,
+        "exp": "Analysis of frequency response of Common Source amplifiers."
+      },
+      {
+        "no": 10,
+        "exp": "Analysis of frequency response of Source Follower amplifiers"
+      },
+      {
+        "no": 11,
+        "exp": "Part B : HDL (using VHDL program module & verilog Module) VHDL PROGRAMS: Design and Simulation of Full Adder using VHDL program module"
+      },
+      {
+        "no": 12,
+        "exp": "Design and Simulation of 4x1 MUX using VHDL program module"
+      },
+      {
+        "no": 13,
+        "exp": "Design and Simulation of BCD to Excess-3 code using VHDL program module"
+      },
+      {
+        "no": 14,
+        "exp": "Design and Simulation of 3 to 8 decoder using VHDL program module"
+      },
+      {
+        "no": 15,
+        "exp": "Design and Simulation of JK Flip-flop using VHDL program module"
+      },
+      {
+        "no": 16,
+        "exp": "Design and Simulation of CMOS Inverter using verilog Module"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (CAD FOR ELECTRONICS LAB)",
+    "source_history": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ece_syllabus_2020-21.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_syllabus_2020-21.pdf): No unit-wise theory is printed; only 'SUGGESTIVE LIST OF EXPERIMENTS' in two printed parts: 'Part A PSPICE Experiments:' and 'Part B : HDL (using VHDL program module & verilog Module)' with sub-heading 'VHDL PROGRAMS'. | Lab marks cells print '25 25 50' with CT/TA blank; recorded PS 25 + PE 25 = Total 50 (see doc-level quirk). | Part A item 3(a) prints 'Analysis of CMOS inverter using step input' without 'Transient' (as printed); item 1(b) prints '(b)DC Analysis' without a space. | Only four COs are printed for this lab (1-4). | Verbatim kept: 'verilog Module' lowercase v, 'Part B :' space before colon, experiment 10 ends without a full stop. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_BOOK_NUMART;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

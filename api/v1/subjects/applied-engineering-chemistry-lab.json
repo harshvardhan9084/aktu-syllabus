@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0214",
+    "subject_id": "applied-engineering-chemistry-lab",
+    "subject": "APPLIED ENGINEERING CHEMISTRY LAB",
+    "subject_name_print": "APPLIED ENGINEERING CHEMISTRY LAB | detailed-doc print: ECY 351: APPLIED ENGINEERING CHEMISTRY LAB",
+    "primary_code": "ECY351",
+    "all_codes": [
+      "ECY351"
+    ],
+    "code_history_all": "ECY351 (2009-10, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Identification of Organic Compounds in the mixture."
+      },
+      {
+        "no": 2,
+        "exp": "Estimation of Glucose, phenol,aniline."
+      },
+      {
+        "no": 3,
+        "exp": "Applications of TLC in the organic chemistry."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of percentage composition of mixture with the help of viscosity measurements."
+      },
+      {
+        "no": 5,
+        "exp": "Freundlich adsorption isotherm verification."
+      },
+      {
+        "no": 6,
+        "exp": "Distribution of solute between two immiscible solvents ( I2 / water + organic solvent). Distribution law."
+      },
+      {
+        "no": 7,
+        "exp": "Conductivity: (i) Conductivity titration strength of strong acid vs. strong base, (ii) Dissociation constant of a weak acid (CH3COOH)."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of molecular weight of a non volatile substance by (i) elevation in boiling point (ii) depression in freezing point."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of Iron by Specrophotometric method."
+      },
+      {
+        "no": 10,
+        "exp": "Potentiometric titration."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (APPLIED ENGINEERING CHEMISTRY LAB)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10); btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_ft_syllabus-rev_2009-10.pdf (L, T, name_print)",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Scheme (p.2) prints lab name 'Applied Chemistry Lab' while syllabus heading (p.12) prints 'APPLIED ENGINEERING CHEMISTRY LAB' | Printed typos kept verbatim: 'Specrophotometric' (Spectrophotometric), 'phenol,aniline' | Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Heading prints 'L : T: P 0 : 0 : 3' (LTP printed inline after the experiment-list region in the text layer; visible print places it with the heading). | Printed typo kept verbatim: 'Specrophotometric'. | Scheme row (p.2): '8 ECY 351  Applied Chemistry Lab 0 0 3 10 10 20 30 50 1'. Scheme prints 'Applied Chemistry Lab' where detail heading prints 'APPLIED ENGINEERING CHEMISTRY LAB'. | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (APPLIED ENGINEERING CHEMISTRY LAB) (btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 p.12) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "3",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

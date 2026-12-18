@@ -1,0 +1,86 @@
+{
+  "data": {
+    "rr_id": "S2090",
+    "subject_id": "object-oriented-techniques-lab",
+    "subject": "Object Oriented Techniques Lab",
+    "subject_name_print": "RIT-554  Object Oriented Techniques Lab",
+    "primary_code": "RIT-554",
+    "all_codes": [
+      "RIT-554",
+      "ECS553"
+    ],
+    "code_history_all": "RIT-554 (2018-19, sem-5) -> ECS553 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"It is expected that student should analyze, design and develop application based on object oriented techniques. The some case studies are as follows (Subject Teacher may add more):\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "The Library System : This application will support the operations of a technical library for a university department. This includes the searching for and lending of technical library materials, including books, videos, and technical journals. All library items have registration code (research area code + running number). Each borrower can borrow up to 10 items. Each type of library item can be borrowed for a different period of time (books 6 weeks, journals 3 days, videos 1 week). If returned after their due date, the employee will be charged a fine, based on the type of item (books 5:-/day, journals and videos 20:- /day). Materials will be lent to employees only if they have (1) no overdue lendables, (2) fewer than 10 articles out, and (3) total fines less than 100. For this case, develop the following: 1.) Use case Diagram 2.) Conceptual/Domain Diagram – You will define your own fields as they are not specifically mentioned on the story."
+      },
+      {
+        "no": 2,
+        "exp": "The Downtown Rental System: DownTown Videos is a chain of 11 video stores scattered throughout a major metropolitan area in the MidWest. The chain started with a single store several years ago and has grown to its present size. Paul Lowes, the owner of the chain, knows that competing with the national chains will require a state-of-the-art movie rental system. You have been asked to develop the system requirements for the new system. Each store has a stock of movies and video games for rent. For the first iteration, just focus on the movies. It is important to keep track of each movie title: to know and to identify its category (classical, drama, comedy, etc), its rental type (new release, standard), movie rating, and other general information such as movie producer, release date, and cost. In addition to tracking each title, the business must track individual copies to note their purchase their purchase date, condition, type (VHS or DVD), and their rental status. Use functions must be provided to maintain this inventory information. Customers, the lifeblood of the business, are also tracked. DownTown considers each household to be a customer, so special mailings and promotions are offered to each household. For any given customer, several people may be authorized to rent videos and games. The primary contact for each customer can also establish several parameters for other members of the household. For example, the parent wants to limit a child’s rental authorization to only PG and PG-13 movies, the system will track that. Each time a movie is rented, the system must keep track of which copies of which movies are rented, the rental date & time, and the household & person renting the movie. Each rental is considered to be open until all of the movies and games have been returned. Customers pay for rentals when checking out videos at the store. For this case, develop the following diagrams: 1.) A use-case diagram. Analyze user functions. 2.) A conceptual model"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (RIT-554  Object Oriented Techniques Lab)",
+    "source_history": "btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (first ingestion 2018-19); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_it_structure-syllabus_2018-19.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS553)",
+    "notes": "Print quirks (btech_it_structure-syllabus_2018-19.pdf): no numbered experiment list; two printed case studies recorded as experiments (pp.12-13) | case study 2 spans pp.12-13 (page-break join at 'other members of the household') | printed typos kept verbatim: 'The some case studies', 'the employee will be charged a fine' (exp 1), 'to note their purchase their purchase date' duplicated words and 'Use functions must be provided' (exp 2) | Print quirks (btech_y3-4_syllabus_2010-11.pdf): patch-b39: scheme-row name anchored to the printed scheme table (p.2/p.3) after the consolidated scheme-batch call returned an empty name",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

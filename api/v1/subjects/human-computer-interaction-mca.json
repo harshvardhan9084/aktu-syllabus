@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1508",
+    "subject_id": "human-computer-interaction-mca",
+    "subject": "Human Computer Interaction",
+    "subject_name_print": "Human Computer Interaction",
+    "primary_code": "RCA-E23",
+    "all_codes": [
+      "RCA-E23"
+    ],
+    "code_history_all": "RCA-E23 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Importance of user Interface – definition, importance of 8 good designs. Benefits of good design. A brief history of Screen design. The graphical user interface – popularity of graphics, the concept of direct manipulation, graphical system, Characteristics, Web user – Interface popularity, characteristics- Principles of user interface"
+      },
+      {
+        "no": 2,
+        "text": "Design process – Human interaction with computers, importance of 8 human characteristics human consideration, Human interaction speeds, understanding business junctions."
+      },
+      {
+        "no": 3,
+        "text": "Screen Designing : Design goals – Screen planning and purpose, 8 organizing screen elements, ordering of screen data and content – screen navigation and flow – Visually pleasing composition – amount of information – focus and emphasis – presentation information simply and meaningfully – information retrieval on web – statistical graphics – Technological consideration in interface design."
+      },
+      {
+        "no": 4,
+        "text": "Windows: New and Navigation schemes selection of window, 8 selection of devices based and screen based controls. Components – text and messages, Icons and increases – Multimedia, colors, uses problems, choosing colors."
+      },
+      {
+        "no": 5,
+        "text": "Software tools: Specification methods, interface – Building Tools. 8 Interaction Devices – Keyboard and function keys – pointing devices – speech recognition digitization and generation – image and video displays – drivers."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Alan Dix, Janet Finlay, Gregory Abowd, Russell Beale Human Computer Interaction, 3rd Edition Prentice Hall, 2004."
+      },
+      {
+        "no": 2,
+        "book": "Jonathan Lazar Jinjuan Heidi Feng, Harry Hochheiser, Research Methods in Human Computer Interaction, Wiley, 2010."
+      },
+      {
+        "no": 3,
+        "book": "Ben Shneiderman and Catherine Plaisant Designing the User Interface: Strategies for Effective Human-Computer Interaction (5th Edition, pp. 672, ISBN 0- 321-53735-1, March 2009), Reading, MA: Addison-Wesley Publishing Co."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (Human Computer Interaction)",
+    "source_history": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from mca_y3_syllabus_2018-19.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y3_syllabus_2018-19.pdf): Heading 'REFRENCES' misspelled (should be 'REFERENCES') | Stray '8' glyphs appear within unit text (e.g., 'importance of 8 good designs', '8 organizing screen elements', '8 selection of devices', '8 Interaction Devices') | First unit labeled 'UNIT-1' while subsequent units use 'UNIT-II', 'UNIT-III', etc. | Reference 3 contains unusual formatting: ISBN printed as '0- 321-53735-1' with a space after '0-' | Semicolon used after 'REFRENCES' instead of colon | subject_id 'human-computer-interaction' is owned by another course's row; id suffixed to 'human-computer-interaction-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:human-computer-interaction — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

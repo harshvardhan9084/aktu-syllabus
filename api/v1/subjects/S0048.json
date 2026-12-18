@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0048",
+    "subject_id": "advanced-dbms-mca",
+    "subject": "Advanced DBMS",
+    "subject_name_print": "Advanced DBMS",
+    "primary_code": "NBC-8052",
+    "all_codes": [
+      "NBC-8052"
+    ],
+    "code_history_all": "NBC-8052 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Transaction and schedules, Concurrent Execution of transaction, Conflict and View Serializability, Testing for \nSerializability, Concepts in Recoverable and Cascadeless schedules."
+      },
+      {
+        "no": 2,
+        "text": "Lock based protocols, time stamp based protocols, Multiple Granularity and Multiversion Techniques, Enforcing \nserializability by Locks, Locking system with multiple lock modes, architecture for Locking scheduler"
+      },
+      {
+        "no": 3,
+        "text": "Distributed Transactions Management, Data Distribution, fragmentation and Replication \nTechniques,Distributed Commit, Distributed Locking schemes, Long duration transactions,Moss Concurrency protocol."
+      },
+      {
+        "no": 4,
+        "text": "Issues of Recovery and atomicity in Distributed Databases, Traditional recovery techniques, Log based \nrecovery, Recovery with Concurrent Transactions, Recovery in Message passing systems, Checkpoints, Algorithms for \nrecovery line, Concepts in Orphan and Inconsistent Messages."
+      },
+      {
+        "no": 5,
+        "text": "Distributed Query Processing, Multiway Joins, Semi joins, Cost based query optimization for distributed \ndatabase, Updating replicated data, protocols for Distributed Deadlock Detection, Eager and Lazy Replication Techniques"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz, Korth and Sudershan, Database System Concept’, Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna and Gehrke,’ Database Management System, Mc Graw Hill"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Garcia-Molina, Ullman,Widom,’ Database System Implementation’ Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Ceei and \nPelagatti,'Distributed Database’, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Singhal and Shivratri, ’Advance Concepts in Operating Systems’ MC Graw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (Advanced DBMS)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Reference 2 author name 'Ceei' appears to be a typo for 'Ceri'. | subject_id 'advanced-dbms' is owned by another course's row; id suffixed to 'advanced-dbms-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:advanced-dbms — kept separate; course boundaries are real. | W12a (owner directive D2 2026-11-13): noted typo(s) serializablity FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

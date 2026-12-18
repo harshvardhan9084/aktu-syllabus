@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S1624",
+    "subject_id": "integrated-circuit-technology",
+    "subject": "Integrated Circuit Technology",
+    "subject_name_print": "NEC 603 Integrated Circuit Technology | detailed-doc print: Integrated Circuit Technology",
+    "primary_code": "NEC 603",
+    "all_codes": [
+      "NEC 603",
+      "EEC 034"
+    ],
+    "code_history_all": "NEC 603 (2016-17, sem-6) -> EEC 034 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction To IC Technology: SSI, MSI, LSI, VLSI Integrated Circuits Crystal Growth and Wafer Preparation: Electronic Grade Silicon, Czochralski Crystal Growth, Silicon Shaping, Processing Considerations. Epitaxy: Vapor -Phase Epitaxy, Molecular Beam Epitaxy, Silicon on Insulators, Epitaxial Evaluation."
+      },
+      {
+        "no": 2,
+        "text": "Oxidation: Growth Kinetics, Thin Oxides, Oxidation Techniques and Systems, Oxides Properties. Lithography: Optical Lithography. Photo masks, Wet Chemical Etching. Dielectric and Polysilicon Film Deposition: Deposition Processes, Polysilicon, Silicon Dioxide, Silicon Nitride."
+      },
+      {
+        "no": 3,
+        "text": "Diffusion: Diffusion of Impurities in Silicon and Silicon Dioxide, Diffusion Equations, Diffusion Profiles, Diffusion Furnace, Solid, Liquid and Gaseous Sources, Sheet Resistance and its Measurement. Ion-Implantation: Ion-Implantation Technique, Range Theory, Implantation Equipment."
+      },
+      {
+        "no": 4,
+        "text": "Metallization: Metallization Application, Metallization Choices, Physical Vapor Deposition, Vacuum Deposition, Sputtering Apparatus. Packaging of VLSI devices: Package Types, Packaging Design Consideration, VLSI Assembly Technologies, Package Fabrication Technologies."
+      },
+      {
+        "no": 5,
+        "text": "VLSI Process Integration: Fundamental Considerations For IC Processing, NMOS IC Technology, CMOS IC Technology, Bipolar IC Technology, Monolithic and Hybrid Integrated Circuits, IC Fabrication"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S. M. Sze, \"VLSI Technology\", McGraw Hill Publication."
+      },
+      {
+        "no": 2,
+        "book": "S.K. Ghandhi, \"VLSI Fabrication Principles\", Willy-India Pvt. Ltd."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J. D. Plummer, M. D. Deal and Peter B. Griffin, “Silicon VLSI Technology: Fundamentals, Practice and Modelling\", Pearson Education Publication."
+      },
+      {
+        "no": 2,
+        "book": "Stephen A. Campbell, \"Fabrication Engineering at the Micro and Nano scale\", Oxford University Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (NEC 603 Integrated Circuit Technology)",
+    "source_history": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (first ingestion 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ece_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (P, lpu, name_print); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 034)",
+    "notes": "Print quirks (btech_ece_syllabus_2016-17.pdf): Text book 2 prints 'Willy-India Pvt. Ltd.' (printed typo for Wiley, kept verbatim); Unit I 'Vapor -Phase' spacing as printed; Unit V ends 'IC Fabrication' without period (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): Print artifacts kept: 'Vapor -Phase Epitaxy' (space before -Phase), 'Photo masks' (space). | Text book 2 print typo 'Willy-India Pvt. Ltd.' (likely Wiley-India) kept verbatim. | Unit 5 ends without a period in print ('IC Fabrication'). | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '2. EEC 03* Departmental Elective-III 3 1 0 30 20 50 100 150 4' (p.2) via the 'Elective – III' list (p.3) | subject_type from printed 'Elective – III' list (p.3) | per-unit LECTURES column prints 8 for every unit | printed typos kept verbatim: 'Metallization: :Metallization' (double colon, Unit IV), '2nd Edition,. Willy-India Pvt. Ltd.' (reference book 1), 'McGraw –Hill'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S2910",
+    "subject_id": "thermodynamics-lab",
+    "subject": "Thermodynamics Lab",
+    "subject_name_print": "THERMODYNAMICS LAB",
+    "primary_code": "KAE451",
+    "all_codes": [
+      "KAE451",
+      "EME353",
+      "RME352"
+    ],
+    "code_history_all": "KAE451 (2019-20, sem-4) -> EME353 (2009-10) - codes printed with detailed syllabus in btech_au_syllabus_2009-10.pdf -> RME352 (2017-18) - codes printed with detailed syllabus in btech_me_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the basic laws of thermodynamics.\", \"To understand the principles and performance of various heat engines and pump.\"]",
+    "co_count": 1,
+    "co": [
+      {
+        "no": 1,
+        "text": "The student who have undergone the course will be able to identify various properties of system."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Joule’s experiment to validate first law of thermodynamics."
+      },
+      {
+        "no": 2,
+        "exp": "Study of determination of Calorific Value of Fuels by using different calorimeters."
+      },
+      {
+        "no": 3,
+        "exp": "Determinations of exhaust gas analysis by using Orsat Apparatus."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of Dryness fraction by using different Calorimeters Study of Fire Tube boiler."
+      },
+      {
+        "no": 5,
+        "exp": "Study of Water Tube boiler."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of viscosity of a given fluid."
+      },
+      {
+        "no": 7,
+        "exp": "COP test on a vapour compression refrigeration test rig."
+      },
+      {
+        "no": 8,
+        "exp": "To examine the relation between temperature and pressure for saturated steam."
+      },
+      {
+        "no": 9,
+        "exp": "Study of Joule-Thomson coefficient and inverse curve."
+      },
+      {
+        "no": 10,
+        "exp": "Study of Steam Engine Model and Rankine cycle."
+      },
+      {
+        "no": 11,
+        "exp": "Study of Boiler Mountings and Accessories."
+      },
+      {
+        "no": 12,
+        "exp": "Determine the work done and efficiency of heat engine."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y2_model-curriculum_2019-20.pdf#bb44652f18f23570 pp.as-drafted; btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted; btech_me_y2_scheme-syllabus_2017-18.pdf#15ccfbe9a0ef83e4 pp.as-drafted",
+    "source_scheme_line": "btech_ae_y2_model-curriculum_2019-20.pdf#bb44652f18f23570 pp.as-drafted (6. KAE451 Thermodynamics Lab 0 0 2 25 25 50 1)",
+    "source_history": "btech_ae_y2_model-curriculum_2019-20.pdf#bb44652f18f23570 pp.as-drafted (first ingestion 2019-20); btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (detailed syllabus ingested 2009-10); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10); btech_me_y2_scheme-syllabus_2017-18.pdf#15ccfbe9a0ef83e4 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y2_model-curriculum_2019-20.pdf; 2009-10: detailed syllabus ingested/verified from btech_au_syllabus_2009-10.pdf (codes+EME353); 2009-10: scheme-line corroboration from btech_me-pe_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2017-18: detailed syllabus ingested/verified from btech_me_y2_scheme-syllabus_2017-18.pdf (codes+RME352); W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "flags: experiments_only_no_units | Print quirks (btech_ae_y2_model-curriculum_2019-20.pdf): Experiment 4 prints two statements on one printed line ('...Calorimeters Study of Fire Tube boiler.') with item 5 continuing 'Study of Water Tube boiler.' — kept verbatim as printed; the printed item count is 12. | Experiment 9 prints 'inverse curve' (standard term 'inversion curve', as printed in KAE301 Unit-IV) — verbatim typo kept. | CO prints 'The student who have undergone...' (singular 'student' where sibling labs print 'students') — verbatim. | Objective 2 prints 'heat engines and pump' (singular 'pump') — verbatim. | No unit-level theory printed for this lab (lab subject by print design); no books printed. | Print quirks (btech_au_syllabus_2009-10.pdf): Lab note printed: 'Experiments : Minimum 10 experiments out of following;' | Print quirks (btech_me-pe_syllabus_2009-10.pdf): Printed instruction line: 'Experiments : Minimum 10 experiments out of following;'. | Print quirks (btech_me_y2_scheme-syllabus_2017-18.pdf): Intro line printed above the list: 'Minimum 10 experiments out of following;' (semicolon) — kept verbatim. | Experiment numbering prints inconsistent trailing periods (e.g. 9 and 13 end with '.', others do not) — kept verbatim. | No book list printed for this lab. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

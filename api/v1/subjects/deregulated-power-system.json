@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S0795",
+    "subject_id": "deregulated-power-system",
+    "subject": "Deregulated Power System",
+    "subject_name_print": "DEREGULATED POWER SYSTEM",
+    "primary_code": "KEE078",
+    "all_codes": [
+      "KEE078"
+    ],
+    "code_history_all": "KEE078 (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I & II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the deregulation, unbundling of electric utilities and its benefits."
+      },
+      {
+        "no": 2,
+        "text": "Explain the operational planning activities of independent system operator in pool & bilateral markets and describe competitive bidding."
+      },
+      {
+        "no": 3,
+        "text": "Explain the open access of transmission line and management of security & congestion in deregulation."
+      },
+      {
+        "no": 4,
+        "text": "Describe the different types of Electric traction, system of track electrification and its related mechanics"
+      },
+      {
+        "no": 5,
+        "text": "Illustrate the Reliability Analysis of Generation, transmission and distribution and the regulation of the market."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I: Deregulation, Reconfiguring Power systems, unbundling of electric utilities, Background to deregulation and the current situation around the world, benefits from a competitive electricity market after effects of deregulation"
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II: Role of the independent system operator, Operational planning activities of ISO: ISO in Pool markets, ISO in Bilateral markets, Operational planning activities of a GENCO: Genco in Pool and Bilateral markets, market participation issues, competitive bidding."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III: Power wheeling, Transmission open access, pricing of power transactions, security management in deregulated environment, and congestion management in deregulation"
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV: General description of some ancillary services, ancillary services management in various countries, and reactive power management in some deregulated electricity markets."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V: Reliability Analysis: Interruption criterion, stochastic components, component models, Calculation methods, Network model: stochastic networks, series and parallel connections, minimum cut sets, reliability cost. Generation, transmission and distribution reliability, Reliability and deregulation: conflict, reliability analysis, effects on the actual reliability, regulation of the market."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. Bhattacharya, MHT Bollen and J.C Doolder, “Operation of Restructured Power Systems”, Kluwer Academic Publishers, USA, 2001."
+      },
+      {
+        "no": 2,
+        "book": "Lei Lee Lai, “Power System restructuring and deregulation”, John Wiley and Sons, UK. 2001."
+      },
+      {
+        "no": 3,
+        "book": "Fred I Denny and David E. Dismukes, “Power System Operations and Electricity Markets”, CRC Press, LLC, 2002."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (DEREGULATED POWER SYSTEM)",
+    "source_history": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (first ingestion 2021-22); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ee_y4_syllabus_2021-22.pdf; 2021-22: detailed syllabus ingested/verified from btech_en_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, T, P, ese_te_pe); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - V' pool list (p.2); the detail page (p.18) does not print its own code | CO4 statement ('Describe the different types of Electric traction, system of track electrification and its related mechanics') is out of topic for this subject and duplicates the Utilization of Electrical Energy & Electric Traction CO4 — printed as such in the source; kept verbatim | No 'Reference Books' section printed for this subject (only 'Text Books:' with 3 items) | Unit headings printed 'UNIT-II:Role', 'UNIT-III:Power' (no space after colon); Unit-III and Unit-V texts end without a period | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEE078 printed only in the Department Elective - V pool list (p.2), not on the subject page. | CO4 is printed word-for-word identical to CO4 of 'UTILIZATION OF ELECTRICAL ENERGY & ELECTRIC TRACTION' (about Electric traction) — printed copy-paste artifact kept verbatim; it does not match this subject's Unit-I..V content (deregulation). | CO1 and CO4 printed without trailing periods. | Text Books items printed with the item number on its own line ('1.' / '2.' / '3.') — verbatim. | Printed spellings kept verbatim: 'MHT Bollen', 'J.C Doolder', 'Lei Lee Lai'. | No 'Reference Books' section printed; only 'Text Books:' (3 items).",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

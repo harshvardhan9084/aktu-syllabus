@@ -1,0 +1,191 @@
+{
+  "data": {
+    "rr_id": "S1933",
+    "subject_id": "microprocessor",
+    "subject": "Microprocessor",
+    "subject_name_print": "Microprocessor | detailed-doc print: KCS 403 MICROPROCESSOR | detailed-doc print: MICROPROCESSOR | detailed-doc print: BEE602: MICROPROCESSOR | detailed-doc print: BEE602: MICROPROCESSOR | detailed-doc print: BEE602: MICROPROCESSOR",
+    "primary_code": "KCS403",
+    "all_codes": [
+      "KCS403",
+      "NEC-503",
+      "KCS403H",
+      "EEC- 503",
+      "EEC 503",
+      "EEE-404",
+      "BEE602",
+      "REE602"
+    ],
+    "code_history_all": "KCS403 (2021-22, sem-4) -> NEC-503 (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> KCS403H (2022-23) - codes printed with detailed syllabus in btech_cse_y2_syllabus-hindi-rev_2022-23.pdf -> EEC- 503 + EEC 503 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf -> EEE-404 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> BEE602 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> REE602 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Digital Electronics, Computer Basics",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the general architecture of 8085 & explain its operations, the basic programming instructions of 8085 microprocessor"
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the internal architecture of 8085, explain the instruction sets of 8085"
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the general architecture of 8086, explain the instruction sets of 8086."
+      },
+      {
+        "no": 4,
+        "text": "Explain the basic programming instructions of 8085 microprocessor and write assembly level programs."
+      },
+      {
+        "no": 5,
+        "text": "Interface different external peripheral devices the 8085 microprocessor."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I: Introduction to Microprocessor: Introduction to Microprocessor and its applications, Microprocessor Evolution Tree, Microprocessor Architecture (Harward & Princeton), General Architecture of the Microprocessor and its operations, Component of Microprocessor system: Processor, Buses, Memory, Inputs-outputs (I/Os) and other Interfacing devices."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II: 8-bit Microprocessor: Intel 8085 microprocessor: Pin Diagram, Internal architecture: ALU, Registers, Timing and control unit, interrupt. Instruction Set of 8085: Instruction format, op-codes, mnemonics, no. of bytes, computation of the instruction, Machine cycles and T- states and Execution time computation of an instruction. Classification of instruction with their examples. Writing of assembly Language programs."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III: 16-bit Microprocessor: Architecture of Intel 8086: Pin Diagram, Bus Interface Unit, Execution unit, Register organization, Memory addressing, Memory Segmentation, Pipelining, Min & Max operating Modes. 8086 Instruction set: Format, Addressing Modes, Instruction Set Groups: Data transfer, Arithmetic, Logic, String, Branch control transfer and Processor control. Interrupts: Hardware and software interrupts."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV: Fundamental of Programming: Program structure for microprocessors, Flowcharts of series, parallel, and control structures. Assembler Level Programming: Memory space allocation for monitor and user program. Assembly language program using Debug or MASM assembler."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V: Peripheral Interfacing: Programmed I/O, Memory Mapped I/O, Interrupt Driven I/O, DMA I/O interface, Serial and Parallel communications. Peripheral Devices: DMA controller (Intel 8237), Programmable peripheral interface (Intel 8255), Programmable timer/counter (Intel 8253/8254), Programmable Interrupt Controller (Intel 8259)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Gaonkar, Ramesh S, “Microprocessor Architecture, programming and applications with the 8085” Pen ram International Publishing 5th Ed."
+      },
+      {
+        "no": 2,
+        "book": "Avtar Singh& Walter A. Triebel “8088 & 8086 Microprocessor” Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Ray, A.K. & Burchandi, K.M., “Advanced Microprocessors and Peripherals: Architecture, Programaming and Interfacing” Tata Mc. Graw Hill."
+      },
+      {
+        "no": 4,
+        "book": "AK Gautam, “Advanced Microprocessors”, Khanna Publishers."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Brey, Barry B. “INTEL Microprocessors” Prentice Hall ( India)"
+      },
+      {
+        "no": 2,
+        "book": "Aditya P Mathur, “Introduction to Microprocessor” Tata McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "M. Rafiquzzaman, “Microprocessors- Theory & applications”, Pearson India."
+      },
+      {
+        "no": 4,
+        "book": "B. Ram, “Advanced Microprocessor & Interfacing” Tata McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Renu Singh & B.P. Singh, “Microprocessor and Interfacing and applications” New Age International"
+      },
+      {
+        "no": 6,
+        "book": "Liu and Gibson G.A., “Microcomputer Systems: The 8086/8088 Family Architecture Programming & Design” Pearson India."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (5 KCS403 Microprocessor 3 1 0 30 20 50 100 150 4)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (first ingestion 2021-22); B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (detailed syllabus ingested 2021-22); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted (detailed syllabus ingested 2022-23); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf; 2021-22: detailed syllabus ingested/verified from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf (P); 2022-23: detailed syllabus ingested/verified from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (co3, textbooks, type, name_print); 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NEC-503); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_cse_y2_syllabus-hindi-rev_2022-23.pdf (name_print, codes+KCS403H); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC- 503,EEC 503); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-404); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (codes+REE602); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, refbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit2, unit3, unit4, unit5, co1, co2, co3, co4...); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Text books: printed numbers 1-2 are ONE book — Gaonkar's title wraps and the continuation ('8085”, Penram International Publishing.') carries its own printed number '2.'; joined as no=1, printed numbers 3-9 retained as printed (no no=2 entry). | Printed item 8 merges TWO titles with unbalanced quotes: 'Aditya P Mathur Sigh, “Microprocessor, Interfacing and Applications M Rafiqzzaman, “Microprocessors, Theory and Applications' + wrapped 'and Applications' — kept verbatim as one entry. | Print typos/artifacts kept verbatim: 'Hall D V ,”Microprocessor Interfacing’' (mismatched quote marks), 'Liu and,' (author line), 'Renu Sigh & B.P. Gibson G A' ('Sigh'), 'family’' doubled close-quote, ',PHI' spacing, '8253/8254programmable' glued in Unit-V, 'intel' lowercase in Unit-IV. | CO-2 prints 'K2,K4' without a space; CO-3 prints 'with   Microprocessor' (multi-space) — flattened to single space here. No separate reference-books list is printed. | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): Textbook list print anomalies (p.12): printed items 1-2 are ONE book — the list number '2.' is glued mid-title ('...Applications with 2. 8085', Penram International Publishing); recorded as entry no.1 with the glued '2.' kept verbatim, no entry no.2. | Printed item 8 merges two titles ('Aditya P Mathur Sigh, “Microprocessor, Interfacing and Applications' + 'M Rafiqzzaman, “Microprocessors, Theory and Applications') with unbalanced quotes and no closing punctuation — verbatim. | Typos kept verbatim: 'Liu and,', 'Renu Sigh', '8253/8254programmable', CO3 prints 'with    Microprocessor' (multiple spaces preserved). | CO2 prints 'K2,K4' (no space after comma) — verbatim. | Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Unit rows are numbered '1.', '2.', '3.', '4.', '5.' with trailing periods in print (unlike Roman numerals used for NEC-501R). | Reference book 1 prints typo 'Programing' (for Programming). | Print quirks (btech_cse_y2_syllabus-hindi-rev_2022-23.pdf): Detailed syllabus page prints code with a space: \"KCS 403H\" (scheme row prints \"KCS403H\"). | Detailed page prints L-T-P \"3-1-0\" (matches scheme row 3-1-0 credit 4). | Book list numbering SHIFT: printed item \"2.\" carries the wrap tail of book 1 (\"...with 2. 8085”, Penram International Publishing.\"); the real book list prints as items 1,3,4,...,9 (no true item 2). Item numbers kept verbatim as printed. | Typos kept verbatim: \"Renu Sigh\", \"Aditya P Mathur Sigh\", \"Liu and\", mismatched quotes in item 4 (\"”Microprocessor Interfacing’\"), unclosed quote in item 8. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Book list prints 9 numbered lines; line 1 ends '...Programming and Applications with' and line 2 is '2. 8085”, Penram International Publishing.' — the item number '2.' appears mid-title (lines 1-2 together form the single Gaonkar book); transcribed as printed lines 1-9 with printed numbers. | Book 4 quotes mismatched: ',”Microprocessor Interfacing', TMH' — kept verbatim. | Book 5 'Liu and, “ Introduction to Microprocessor”, TMH' — kept verbatim. | Book 7 'Renu Sigh & B.P. Gibson G A' (sic) and 'family’'' mismatched quotes — kept verbatim. | Book 8 merges two books in one item: 'Aditya P Mathur Sigh, “Microprocessor, Interfacing and Applications M Rafiqzzaman, “Microprocessors, Theory and Applications' — kept verbatim. | Unit V prints '8253/8254programmable timer/counter' — missing space kept verbatim. | CO 2 prints 'K2,K4' without space; CO 3 'interfaced with Microprocessor' (wide spacing in print) and CO 4 'Microprocessors(8085/8086)' without space — kept verbatim (whitespace normalized). | Unit IV 'based on intel 8085/8086' lowercase 'intel' kept verbatim. | Print quirks (btech_ece_syllabus_2009-10.pdf): Detail header prints 'EEC- 503' (dash-space before number); scheme row (p.4) prints 'EEC 503'. | Unit-V chapter refs '2.11*, 2.12*' carry asterisks pointing to Text ",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 4
+  }
+}

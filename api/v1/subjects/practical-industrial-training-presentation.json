@@ -1,0 +1,89 @@
+{
+  "data": {
+    "rr_id": "S2384",
+    "subject_id": "practical-industrial-training-presentation",
+    "subject": "Practical & Industrial Training Presentation",
+    "subject_name_print": "PRACTICAL & INDUSTRIAL TRAINING PRESENTATION",
+    "primary_code": "EEE-754",
+    "all_codes": [
+      "EEE-754"
+    ],
+    "code_history_all": "EEE-754 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 1,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Students will go practical & Industrial training of four weeks in any industry or reputed organization after the VIth semester examination in summer. They will also prepare an exhaustive technical report of the training which will be duly signed by the officer under whom training was taken in the industry/organization. They will have to present about the training before a committee consisting of faculty members constituted by the concerned Head of the Department."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (PRACTICAL & INDUSTRIAL TRAINING PRESENTATION)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Name collision in print: scheme row (p6) prints 'Industrial Training Viva voice'; detailed header (p36) prints 'EEE – 754 PRACTICAL & INDUSTRIAL TRAINING PRESENTATION' — both recorded. | Scheme-row-style subject: no unit syllabus printed; the printed paragraph (training guidelines) is recorded verbatim as unit 1 for provenance. | Scheme row cells after L-T-P '0 0 2' print '- - 50 - 50 1': CT '-', TA '-', sessional TOTAL 50, ESE '-', SUBJECT TOTAL 50, CREDIT 1 (EXAM column blank in print).",
+    "quality_flags": "corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

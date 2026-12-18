@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2461",
+    "subject_id": "product-data-management",
+    "subject": "Product Data Management",
+    "subject_name_print": "PRODUCT DATA MANAGEMENT",
+    "primary_code": "RME065",
+    "all_codes": [
+      "RME065"
+    ],
+    "code_history_all": "RME065 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Introduction to PDM-present market constraints need for collaboration- Internet and developments in server-client computing, Collabrative product commerce."
+      },
+      {
+        "no": 2,
+        "text": "Components of PDM: Components of a typical PDM set-up hardware and software- document management creation and viewing of documents -creating parts-version control of parts and documents –case studies."
+      },
+      {
+        "no": 3,
+        "text": "Configuration Management: Base lines-product structure configuration management -case studies. Projects and Roles: Creation of projects and roles -life cycle of a product- life cycle management – automating information flow -work flows-Creation of work flow templates -life cycle -work flow integration -case studies."
+      },
+      {
+        "no": 4,
+        "text": "Change Management: Change issue -change request-change investigation- change proposal-change activity-case studies."
+      },
+      {
+        "no": 5,
+        "text": "Generic Products and Variants: Products configuration comparison between sales configuration mild products generic-generic product modeling in configuration mode1er-use of order generator for variant creation –registering ofvarian1s in product register-case studies."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Computer Integrated Design and Manufacturing - David Bed worth. Mark Henderson &. Philips Wolfe - McGraw Hill Inc. - 1991."
+      },
+      {
+        "no": 2,
+        "book": "Visual Modeling with Rational Rose and UML - Terry Quatrain - Addison Wesley - 1998."
+      },
+      {
+        "no": 3,
+        "book": "Wind-chill - RS.O Reference manuals - 2000."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted; btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (PRODUCT DATA MANAGEMENT)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19); btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_pe-ipe_y3_syllabus_2018-19.pdf (unit1, unit3, unit4, P, refbooks); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): only 'REFERENCE BOOKS' printed; no Text Books section | printed garble kept verbatim: 'Collabrative' (Collaborative), 'mode1er' (modeler), 'ofvarian1s' (of variants - '1' for 't'), 'mild products' (likely mixed products) | books printed under 'REFERENCE BOOKS:' header | Print quirks (btech_pe-ipe_y3_syllabus_2018-19.pdf): heading prints 'REFERENCE BOOKS:' (only a references list; no Text Books section printed) | Unit I prints 'Collabrative' (as printed); Unit V prints 'mode1er' and 'ofvarian1s' (as printed) | reference 1 prints 'David Bed worth. Mark Henderson &. Philips Wolfe' (spacing as printed) | no COs/K-levels printed for this subject",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

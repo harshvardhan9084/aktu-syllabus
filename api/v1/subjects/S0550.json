@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S0550",
+    "subject_id": "compiler-design",
+    "subject": "Compiler Design",
+    "subject_name_print": "COMPILER DESIGN | detailed-doc print: Compiler Design (BCS602) | detailed-doc print: COMPILER DESIGN | detailed-doc print: Compiler Design (BCS602H) | detailed-doc print: Compiler Design (BIT052)",
+    "primary_code": "KCS502",
+    "all_codes": [
+      "KCS502",
+      "BCS602",
+      "NCS603",
+      "BCS602H",
+      "RCS-602",
+      "BIT052",
+      "KIT052",
+      "ECS603"
+    ],
+    "code_history_all": "KCS502 'Compiler Design' (2022-23 CSE-AI, sem-5 Dept. Elective-II member, 3-0-0 slot, 3 cr) - first print in registry -> BCS602 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> NCS603 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS602H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-602 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> BIT052 (2024-25) - codes printed with detailed syllabus in btech_csit-ce-it_y3_syllabus_2024-25.pdf -> KIT052 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf -> ECS603 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2022-23 scheme (elective slot): sessional CT 30 + TA 20 (=50), ESE 100, total 150. (detailed-syllabus header also prints 3-0-0 - both prints agree)",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Acquire knowledge of different phases and passes of the compiler and also able to use the compiler tools like LEX, YACC, etc. Students will also be able to design different types of compiler tools to meet the requirements of the realistic constraints of compilers."
+      },
+      {
+        "no": 2,
+        "text": "Understand the parser and its types i.e. Top-Down and Bottom-up parsers and construction of LL, SLR, CLR, and LALR parsing table."
+      },
+      {
+        "no": 3,
+        "text": "Implement the compiler using syntax-directed translation method and get knowledge about the synthesized and inherited attributes."
+      },
+      {
+        "no": 4,
+        "text": "Acquire knowledge about run time data structure like symbol table organization and different techniques used in that."
+      },
+      {
+        "no": 5,
+        "text": "Understand the target machine’s run time environment, its instruction set for code generation and techniques used for code optimization."
+      }
+    ],
+    "co_kls": "[\"K3/K6\", \"K2/K6\", \"K4/K5\", \"K2/K3\", \"K2/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Compiler: Phases and passes, Bootstrapping, Finite state machines and regular expressions and their applications to lexical analysis, Optimization of DFA-Based Pattern Matchers implementation of lexical analyzers, lexical-analyzer generator, LEX compiler, Formal grammars and their application to syntax analysis, BNF notation, ambiguity, YACC. The syntactic specification of programming languages: Context free grammars, derivation and parse trees, capabilities of CFG."
+      },
+      {
+        "no": 2,
+        "text": "Basic Parsing Techniques: Parsers, Shift reduce parsing, operator precedence parsing, top down parsing, predictive parsers Automatic Construction of efficient Parsers: LR parsers, the canonical Collection of LR(0) items, constructing SLR parsing tables, constructing Canonical LR parsing tables, Constructing LALR parsing tables, using ambiguous grammars, an automatic parser generator, implementation of LR parsing tables."
+      },
+      {
+        "no": 3,
+        "text": "Syntax-directed Translation: Syntax-directed Translation schemes, Implementation of Syntax- directed Translators, Intermediate code, postfix notation, Parse trees & syntax trees, three address code, quadruple & triples, translation of assignment statements, Boolean expressions, statements that alter the flow of control, postfix translation, translation with a top down parser. More about translation: Array references in arithmetic expressions, procedures call, declarations and case statements."
+      },
+      {
+        "no": 4,
+        "text": "Symbol Tables: Data structure for symbols  tables, representing scope information.  Run-Time Administration: Implementation of simple stack allocation scheme, storage allocation in block structured language. Error Detection & Recovery: Lexical Phase errors, syntactic phase errors semantic errors."
+      },
+      {
+        "no": 5,
+        "text": "Code Generation: Design Issues, the Target Language. Addresses in the Target Code, Basic Blocks and Flow Graphs, Optimization of Basic Blocks, Code Generator. Code optimization: Machine-Independent Optimizations, Loop optimization, DAG representation of basic blocks, value numbers and algebraic laws, Global Data-Flow analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. Muneeswaran,Compiler Design,First Edition,Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "J.P. Bennet, “Introduction to Compiler Techniques”, Second Edition, Tata McGraw-Hill,2003."
+      },
+      {
+        "no": 3,
+        "book": "Henk Alblas and Albert Nymeyer, “Practice and Principles of Compiler Building with C”, PHI, 2001."
+      },
+      {
+        "no": 4,
+        "book": "Aho, Sethi & Ullman, \"Compilers: Principles, Techniques and Tools”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "V Raghvan, “ Principles of Compiler Design”, TMH"
+      },
+      {
+        "no": 6,
+        "book": "Kenneth Louden,” Compiler Construction”, Cengage Learning."
+      },
+      {
+        "no": 7,
+        "book": "Charles Fischer and Ricard LeBlanc,” Crafting a Compiler with C”, Pearson Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE2-CSEAI-3Y",
+    "choice_group_policy": "Departmental Elective-II (Sem-V): the five printed members (KML051, KAI052, KCS056, KAI053, KCS502) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.17-18; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-5 (Dept. Elective-II slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-II list, member 5)",
+    "source_history": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-II member) with full detailed syllabus (5 COs, 5 units, 7 textbooks).; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (unit3, co5, lpu, textbooks, kls); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit5, T, credit, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); 2022-23: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (unit3, unit5, co1, T, credit, sessional_ct, sessional_ta, sessional_total...); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS603); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit3, unit5, co1, T, credit, sessional_ct, sessional_ta, sessional_total...); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-602); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (unit4, unit5, T, credit, textbooks, name_print, codes+BIT052); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT052); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS603)",
+    "notes": "This print gives KCS502 as 3-0-0 / 3 cr (the scheme slot and the detailed header agree). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 5 under the printed 'Departmental Elective-II' pool on p.3; this is a KCS-5xx code printed inside the Semester-V Departmental Elective-II pool. | Subject spans pp.17-18: Unit-III topic begins on p.17 and continues on p.18 ('three address / code, quadruple & triples...'). | Printed typos kept verbatim: 'J.P. Bennet', 'V Raghvan'. | Book 4 mixes straight and curly quote glyphs ('Compilers: ... Tools”); kept verbatim. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): L-T-P print conflict inside document: DETAILED SYLLABUS header prints '3-0-0' (page 24) while SEMESTER- VI curriculum table prints L-T-P 3-1-0 with credit 4 (page 3, image-verified); both prints recorded, ltp field holds the scheme-table row. | Text book list prints item numbers with stray spaces ('3 .J.P. Bennet', '7 .Charles Fischer') and 'Ricard LeBlanc' (Richard); book 5 ends with trailing comma - kept verbatim (numbering normalized to plain integers in this draft). | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Text books print 'Muneeswaran,CompilerDesign,FirstEdition,Oxford' without spaces (item 1), 'Bennet' (for Bennett, item 2), 'HenkAlblas' without space (item 3), 'Sethi& Ullman' without space (item 4), 'Raghvan' (for Raghavan, item 5) — kept verbatim | Departmental Elective-II list (p.3) prints this subject as '5. KCS502 Compiler Design' — code KCS502 is a 5th-semester-style code listed under Semester-VI elective pool | Print quirks (btech_cse_syllabus_2015-16.pdf): Reference heading printed 'Refrences:' (typo). | Printed typos kept verbatim: 'J.P. Bennet', 'V Raghvan', 'Data structure for symbols tables' (unit IV). | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Scheme table (p.4) prints L-T-P 3-1-0 for BCS602H but the detailed syllabus header (p.25) prints “DETAILED SYLLABUS 3-0-0”; ltp taken from the semester scheme table. | Book list prints stray spaces after item numbers (“3 .J.P. Bennet”, “7 .Charles Fischer”) and “Ricard LeBlanc”; book 5 ends with a comma — all kept verbatim. | Print quirks (btech_cse_y3_syllabus_2018-19.pdf): References heading prints 'REFRENCES:' (typo) — verbatim | Reference 2 prints 'J.P. Bennet'; Reference 5 prints 'V Raghvan'; Reference 7 prints 'Ricard LeBlanc' — verbatim | Unit IV 'Run-Time Administration' was broken across a line as 'Run-|Time' in the text layer; joined for transcription | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.5 detailed syllabus prints L-T-P '3-0-0' while scheme table p.2 prints 3-1-0; scheme values kept in ltp, both prints recorded | p.5 title prints 'Compiler Design  (KCS-502)' with double space; textbook 5 ends with trailing comma after 'McGraw-Hill,' — kept verbatim | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Textbook item 2 printed with comma as its list number ('2, J.P. Bennet...') | Typos kept verbatim: 'Bennet' (book 2), 'V Raghvan' (book 5), 'Ricard LeBlanc' (book 7) | Unit-IV prints 'symbols  tables' (double space) as extracted from print | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Marks/credit from the 'Departmental Elective' slot row of the SEMESTER-V scheme table (p.2): 3-0-0, CT 30, TA 20, Total 50, End Sem 100, Total 150, Credit 3 (elective pages do not print their own marks). | Printed list-numbering anomaly kept verbatim: item 2 is numbered '2,' (comma instead of period) in the print. | Unit-V begins with a leading space before 'Code Generation' as printed. | Printed typo kept verbatim: 'Bennet' (book 2), 'Raghvan' (book 5), 'Ricard LeBlanc' (book 7). | Print quirks (btech_it_structure-syllabus_2018-19.pdf): references heading printed 'REFRENCES:' (typo) kept verbatim | printed typos kept verbatim: 'V Raghvan' (ref 2), 'Ricard LeBlanc' (ref 4), '.K. Muneeswaran' leading dot (ref 5), 'J.P. Bennet' (ref 6) | Print quirks (btech_it_syllabus_2015-16.pdf): pri | W10d probe: 1/1 spans verified (unit2_text@7d6a8a1f4b44410b pp.17) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard)",
+    "quality_flags": "TOKEN_N_LOWER;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w10d_token_n_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S1073",
+    "subject_id": "engineering-math-i",
+    "subject": "ENGINEERING MATH-I",
+    "subject_name_print": "ENGINEERING MATH-I",
+    "primary_code": "RAG101",
+    "all_codes": [
+      "RAG101"
+    ],
+    "code_history_all": "RAG101 (2016-17, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Statistical Technique:\nIntroduction.\nMeasures of central tendency: mean, median & mode.\nMean deviation.\nStandard deviation.\nSkewness.\nKarl Pearson’s coefficient of skewness.\nPrinciple of Least square.\nMethod of Least square: fitting of straight line, parabola, and change of scale."
+      },
+      {
+        "no": 2,
+        "text": "Elementary Differentiation:\nDefinition.\nLimit and continuity.\nDerivatives of some standard functions.\nDerivatives of sum and difference.\nDerivatives of product and quotient of functions.\nDerivatives of composite functions and chain rule.\nLogarithmic differentiation.\nParametric differentiation."
+      },
+      {
+        "no": 3,
+        "text": "Taylor’s and Maclaurin’s series for one variable (without proof).\nIndeterminate forms\nCurvature: Cartesian formula for radius of curvature.\nAsymptotes for Cartesian coordinates only.\nFunctions of two or more independent variables:\nPartial differentiation.\nHomogeneous functions and Euler’s theorem.\nTotal differentiation and Change of variables.\nJacobians.\nMaxima and minima (simple problems only) ."
+      },
+      {
+        "no": 4,
+        "text": "Elementary Integration:\nIntegration as inverse process of differentiation.\nIntegration of some standard functions.\nIntegration by substitution.\nIntegration by parts.\nIntegration by partial fraction."
+      },
+      {
+        "no": 5,
+        "text": "Ordinary differential equations of first order and first degree:\nExact differential equations.\nEquations reducible to exact form by integrating factors.\nLinear differential equation\nBernoulli’s differential equations. Linear differential equations of higher orders with constant coefficients.\nComplementary functions\nParticular integrals.\nMethod of variation of parameters (second order only)\nSimultaneous linear differential equations with constant coefficients"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mathematics part-I, text book for class XII, NCERT publications 2012."
+      },
+      {
+        "no": 2,
+        "book": "Mathematics part-II, text book for class XII, NCERT publications 2012."
+      },
+      {
+        "no": 3,
+        "book": "H.K. Dass and Rama Verma, Introduction to engineering mathematics-I S Chand Publication, 2012."
+      },
+      {
+        "no": 4,
+        "book": "B.V. Ramana, Higher Engineering Mathematics. Tata McGraw-Hill Publishing Company Ltd. 2009"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "E.Kreyszig, Advance Engineering Mathematics. John Wiley & Sons, 2005."
+      },
+      {
+        "no": 2,
+        "book": "B.S. Grewal, Higher Engineering Mathematics. Khanna Publisher, 2005."
+      },
+      {
+        "no": 3,
+        "book": "Peter V. O’Neil, Advance Engineering Mathematics. Thomson (Cengage) Learning, 2007."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (ENGINEERING MATH-I)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf",
+    "notes": "Print quirks (btech_ag_syllabus_2016-17.pdf): Unit-3 printed with no topic title (starts directly with bullet items); bullets decode as private-use glyphs in text layer (transcribed as plain lines).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

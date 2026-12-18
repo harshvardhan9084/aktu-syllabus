@@ -1,0 +1,249 @@
+{
+  "data": {
+    "rr_id": "S2109",
+    "subject_id": "operating-systems",
+    "subject": "Operating System",
+    "subject_name_print": "Operating System | detailed-doc print: BCS401 Operating system | detailed-doc print: BCS401 Operating system | detailed-doc print: Operating system | detailed-doc print: Operating system | detailed-doc print: BEEZ051: Operating System",
+    "primary_code": "BCS401",
+    "all_codes": [
+      "BCS401",
+      "KCS401",
+      "KCS401H",
+      "RCS401",
+      "BEEZ051",
+      "NCS401",
+      "ECS-501"
+    ],
+    "code_history_all": "KCS401 'Operating Systems' (2021-22, sem-4) -> BCS401 'Operating System' (2023-24, sem-4) -> KCS401H (2022-23) - codes printed with detailed syllabus in btech_cse_y2_syllabus-hindi-rev_2022-23.pdf -> RCS401 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf -> BEEZ051 (2024-25) - codes printed with detailed syllabus in btech_electrical-computer_y3_syllabus_2024-25.pdf -> NCS401 (2014-15) - codes printed with detailed syllabus in btech_it_y2_syllabus-rev_2014-15.pdf -> ECS-501 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE). K-era was 3-0-0 / 3 cr / 150 marks.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the structure and functions of OS"
+      },
+      {
+        "no": 2,
+        "text": "Learn about Processes, Threads and Scheduling algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Understand the principles of concurrency and Deadlocks"
+      },
+      {
+        "no": 4,
+        "text": "Learn various memory management schemes."
+      },
+      {
+        "no": 5,
+        "text": "Study I/O management and File systems."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Operating system and functions, Classification of Operating systems- Batch, Interactive, Time sharing, Real-Time System, Multiprocessor Systems, Multiuser Systems, Multiprocess Systems, Multithreaded Systems, Operating System Structure- Layered structure, System Components, Operating System services, Reentrant Kernels, Monolithic and Microkernel Systems."
+      },
+      {
+        "no": 2,
+        "text": "Concurrent Processes: Process Concept, Principle of Concurrency, Producer / Consumer Problem, Mutual Exclusion, Critical Section Problem, Dekker’s solution, Peterson’s solution, Semaphores, Test and Set operation; Classical Problem in Concurrency- Dining Philosopher Problem, Sleeping Barber Problem; Inter Process Communication models and Schemes, Process generation."
+      },
+      {
+        "no": 3,
+        "text": "CPU Scheduling: Scheduling Concepts, Performance Criteria, Process States, Process Transition Diagram, Schedulers, Process Control Block (PCB), Process address space, Process identification information, Threads and their management, Scheduling Algorithms, Multiprocessor Scheduling. Deadlock: System model, Deadlock characterization, Prevention, Avoidance and detection, Recovery from deadlock."
+      },
+      {
+        "no": 4,
+        "text": "Memory Management: Basic bare machine, Resident monitor, Multiprogramming with fixed partitions, Multiprogramming with variable partitions, Protection schemes, Paging, Segmentation, Paged segmentation, Virtual memory concepts, Demand paging, Performance of demand paging, Page replacement algorithms, Thrashing, Cache memory organization, Locality of reference."
+      },
+      {
+        "no": 5,
+        "text": "I/O Management and Disk Scheduling: I/O devices, and I/O subsystems, I/O buffering, Disk storage and disk scheduling, RAID. File System: File concept, File organization and access mechanism, File directories, and File sharing, File system implementation issues, File system protection and security."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz, Galvin and Gagne, “Operating Systems Concepts”, Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Sibsankar Halder and Alex A Aravind, “Operating Systems”, Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "Harvey M Dietel, “ An Introduction to Operating System”, Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "D M Dhamdhere, “Operating Systems : A Concept based Approach”, 2nd Edition, TMH"
+      },
+      {
+        "no": 5,
+        "book": "William Stallings, “Operating Systems: Internals and Design Principles”, 6th Edition, Pearson Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.13; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted; btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted; btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.3 SN-3 (3-1-0 / 4 cr)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#e502b74f4c4b p.10 (identical units/COs), p.3 SN-3 (3-0-0 / 3 cr); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.12 (identical units/COs/books), p.2 SN-3 (3-0-0 / 3 cr / 150); B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (detailed syllabus ingested 2021-22); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted (detailed syllabus ingested 2020-21); B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (detailed syllabus ingested 2025-26); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18); btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted (detailed syllabus ingested 2014-15); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "Override 2021-22 -> 2023-24: units, COs and book list unchanged; L-T-P/credit RAISED 3-0-0 / 3 cr -> 3-1-0 / 4 cr (a tutorial period added); evaluation 150 -> 100 pattern; name 'Operating Systems' -> 'Operating System'. Lab unchanged: KCS451 -> BCS451 (same 12 experiments).; 2021-22: scheme-line corroboration from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (no field changes; provenance/history extended); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (unit1, unit2, lpu, textbooks, kls, name_print); 2026-10-28 repair (RULES §1b, owner directive): BCA 2024-25/2025-26 draft content merged into this BTech row by the 18:30 run was REVERTED to the last clean verified state (commit 613ad63) - course boundaries are real; the BCA subjects are (re-)ingested as separate BCA rows.; course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2022-23: scheme-line corroboration from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_cse_y2_syllabus-hindi-rev_2022-23.pdf (codes+KCS401H); 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (codes+RCS401); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2026-27: detailed syllabus ingested/verified from btech_cyber-security_y2_syllabus_2026-27.pdf (unit1, unit2, unit3, co1, co2, co3, co4, co5...); 2025-26: detailed syllabus ingested/verified from btech_ds_y2_syllabus_2025-26.pdf (unit3, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit1, unit2, co1, co2, co3, co4, co5, credit...); 2019-20: scheme-line corroboration from btech_it_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from btech_it_y2_scheme-syllabus_2017-18.pdf (no field changes; provenance/history extended); 2014-15: detailed syllabus ingested/verified from btech_it_y2_syllabus-rev_2014-15.pdf (codes+NCS401); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-501); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W9b(W9b/SCHEME_LATEST_PRINT): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Printed book list glues 'TMH' to entry 4 and numbers entry 5 as 'TMH 5.' - real list is 5 books as structured. | Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Detailed-syllabus heading prints 'Operating systems (KCS401)' (lowercase 's' in 'systems') while the scheme row prints 'Operating Systems'. | Text books: publisher 'TMH' of book 4 (Dhamdhere) wraps onto the next line BEHIND a duplicated '5.' marker — the printed line reads '5. TMH 5. William Stallings, ...' (two '5.' markers on one line); 'TMH' joined into book 4 and the Stallings entry kept as printed no=5. Also item 5's print keeps a space before the closing quote: 'Design Principles ”'. | CO-5 prints 'K2,K4' without a space (as printed). No separate reference-books list is printed. | Print quirks (B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf): Detail page (p.12) prints title 'Operating systems' (lowercase s); p.2 scheme row prints 'Operating Systems'. | Textbook list print anomaly (p.12): '5.' printed alone on its own line and publisher 'TMH' displaced onto the next line — printed line reads 'TMH 5. William Stallings, “Operating Systems: Internals and Design Principles ”, 6th Edition, Pearson Education'; the 'TMH' belongs to the preceding Dhamdhere entry. Kept verbatim. | CO table has no K-levels. | Text layer interleaves unit marker 'V' mid-line in the Unit-V row (text-layer artifact); unit text unaffected. | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Scheme row prints L=3 T=1 (Cr 4) but the syllabus 'DETAILED SYLLABUS' header prints '3-0-0' — both captured verbatim; discrepancy flagged. | Syllabus heading prints lowercase 'Operating system' (scheme prints 'Operating System') — as printed. | Text books item 5 line prints 'TMH 5. William Stallings, ...' — the 'TMH' (publisher of item 4) appears stranded before the item-5 number on the same printed line; item 4 line ends '...2nd Edition,' without its publisher — as printed, kept verbatim. | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): Textbook list print anomaly (p.10): book 4's line ends '...2nd Edition,' and the next printed line reads '5. TMH 5. William Stallings, ...' — a duplicate list number '5.' and the publisher token 'TMH' (tail of Dhamdhere's book 4) printed at the start of book 5's line. All tokens kept verbatim in entries 4-5. | CO5 prints 'K2,K4' (no space after comma) — verbatim. | Scheme table (p.3 row 3) prints subject name 'Operating Systems' (plural) while the detail header prints 'OPERATING SYSTEM'; both L-T-P 3-0-0, Credit 3. | Print quirks (btech_cse_y2_syllabus-hindi-rev_2022-23.pdf): Detailed syllabus page prints code with a space: \"KCS 401H\" (scheme row prints \"KCS401H\"). | Detailed page prints L-T-P \"3-0-0\" (matches scheme row 3-0-0 credit 3). | Scheme row name prints \"Operating Systems\"; detailed page header prints \"OPERATING SYSTEM\" (both verbatim). | Book list print quirk: item 4's publisher \"TMH\" wraps onto item 5's line — the print literally reads \"5. TMH 5. William Stallings, ...\"; split recorded here, verbatim sequence preserved in this note. | B19 evidence: book 4 publisher 'TMH' wraps to the next text-layer line and visually merges with reference 5's numbering ('TMH 5. William Stallings') — line-wrap/split print class (B01 Mowbray / B02 Dhamdhere); the draft string is the visible print. | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): Printed typos kept verbatim: ref 6 'A Concept basedApproach'; ref 7 stray closing quote 'Education”.'; ref 8 'Stuart E. Madnick& John J. Donovan.Operating Systems.McGraw Hill.'; ref 10 'Atul kahate ,'. | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Detail header prints 'Operating systems (KCS401)' (lowercase 's' in 'systems'); scheme table prints 'Operating Systems' — both kept. | Book item 4 line ends '2nd  Edition,' and its publisher 'TMH' bleeds onto it | W9b scheme adjudication (latest print wins / print-proved extraction error)",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch;corrected_W9b/SCHEME_LATEST_PRINT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

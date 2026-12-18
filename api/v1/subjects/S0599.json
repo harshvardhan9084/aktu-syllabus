@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S0599",
+    "subject_id": "computer-architecture-microprocessor",
+    "subject": "COMPUTER ARCHITECTURE & MICROPROCESSOR",
+    "subject_name_print": "COMPUTER ARCHITECTURE & MICROPROCESSOR",
+    "primary_code": "MCA206",
+    "all_codes": [
+      "MCA206"
+    ],
+    "code_history_all": "MCA206 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I \nIntroduction to Parallel computing; Parallelism in Uniprocessor Systems, Parallel computer structures, \nArchitectural Classification schemes, parallel processing applications. Pipelining Processing: An \noverlapped parallelism, Instruction and Arithmetic pipelines,"
+      },
+      {
+        "no": 2,
+        "text": "Unit-II \nPrinciples of designing pipelined processors, Internal forwarding and register tagging, Hazard detection and \nresolution, Job sequencing and collision prevention, Characteristics of Vector processing, Multiple vector \ntask dispatching, SIMD array processors, Masking and Data routing"
+      },
+      {
+        "no": 3,
+        "text": "Unit-III \nSIMD Interconnection network: Static, Dynamic networks, Cube interconnection network, Shuffle \nexchange and Omega Network, SIMD matrix multiplication. Multiprocessor Architecture: Tightly and \nloosely coupled multiprocessors."
+      },
+      {
+        "no": 4,
+        "text": "Unit -IV \nMultiprocessor scheduling strategies and deterministic scheduling models, Introduction to Data Flow \ncomputing and data flow Graph. Introduction to 8 Bit and 16 Bit Intel Microprocessor Architecture and \nRegister set."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V \nAssembly language programming based on Intel 8085; Instructions: Data Transfer, Arithmetic, Logic, \nBranch operations, Looping Counting, Indexing, Programming Techniques, Counters and Time Delays, \nStacks and Subroutines, Conditional call and Return Instructions, Advanced Subroutine Instructions."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Hwang and Briggs, “Computer Architecture and parallel processing”, McGraw  Hill  "
+      },
+      {
+        "no": 2,
+        "book": "R.S Goankar, “Microprocessor architecture, programming and application with the  8085”, Pen \nRam International. "
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (COMPUTER ARCHITECTURE & MICROPROCESSOR)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Unit heading 'Unit -IV' contains a space before '-IV'. | Double spaces in references: 'McGraw  Hill' and 'with the  8085'. | Second reference is split across two lines. | L T P line has extra spacing. | W10c probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.9 | W10c2 probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.None | W10f probe: code_found_no_header at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.9",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

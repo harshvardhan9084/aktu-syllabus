@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S2466",
+    "subject_id": "production-of-gears-and-screws",
+    "subject": "Production of Gears and Screws",
+    "subject_name_print": "PRODUCTION OF GEARS AND SCREWS",
+    "primary_code": "EMT-031",
+    "all_codes": [
+      "EMT-031",
+      "EMT 031"
+    ],
+    "code_history_all": "EMT-031 (2010-11, sem-7) / EMT 031 (2010-11, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO GEARS \n\nTypes of gears, classification, gear drawings, gearboxes, application of gears, gear production methods, an overview. \nGEAR MATERIALS  \nNon-metallic, ferrous and non-ferrous gears. Properties of gear materials, selection of material for typical gears and applications – blank preparation methods for different gears, size, type and material."
+      },
+      {
+        "no": 2,
+        "text": "PRODUCTION OF GEARS & SCREW THREADS \n\nGear milling different gears, cut quality obtainable. Gear hobbing, description and operation of machine, types of gears cut, hobbing cutters, work holding methods gear shaping, disc type and rack type gear shapers, Production of straight bevel gears and spiral gears, milling, generation by straight bevel gear generator. Duplex cutter, straight bevel gear generator, Spiral bevel gear generator. \nPRODUCTION OF SCREW THREADS:  Screw thread terminology, Types of screw thread, Methods of producing screw threads, Effect of pitch errors, measurement of various elements of screw threads. Thread rolling, Thread Grinding, Mass Production of Screws."
+      },
+      {
+        "no": 3,
+        "text": "HEAT TREATMENT OF GEARS \n\nThrough hardening, case hardening, flames hardening, induction hardening of gears, Nitriding of gears. Tuft riding of gears. Inspection of gears for hardening defects \n\nGEAR FINISHING \n\nGear finishing advantages, finishing of gears by grinding, shaving, lapping, honing methods and cold rolling of gears. Description of machines, process and process parameters"
+      },
+      {
+        "no": 4,
+        "text": "GEAR INSPECTION \n\nTypes of gear errors, gear quality standards tooth thickness and base tangent length measurement, pitch errors, radial run out errors, profile errors, pitch error measurement. Composite error measurement. Computerized gear inspection centers. Reasons and remedies for gear errors"
+      },
+      {
+        "no": 5,
+        "text": "MODERN GEAR PRODUCTION METHODS \n\nGear production by stamping, die casting, power metal process, injection and compression Moulding in plastics. Die casting, cold and hot rolling, mass production methods shear speed shaping. Gear broaching – Gleason. G-Trac Gear generation method"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "HMT, “Production Technology “TMH, INDIA 1992"
+      },
+      {
+        "no": 2,
+        "book": "Week, M “Handbook Tools” Vol 1, Jhon Wiley and Sons 1984"
+      },
+      {
+        "no": 3,
+        "book": "Society of Manufacturing engineers, Gear Priocessing and Manufacturing”, 2nd Edition 1984"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (PRODUCTION OF GEARS AND SCREWS)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.19 title block prints 'PRODUCTION OF GEARS AND SCREWS / L / T / P / EMT 031 / 3 / 1 / 0' — code printed inside L-T-P block; p.4 elective list prints 'EMT-031 Production of gears & Screws' | p.19-20 unit hour figures (7,12,7,6,8) printed detached after each unit body | p.19-20 printed-typos kept verbatim: 'Tuft riding of gears', 'power metal process', 'Gear Priocessing', 'Jhon Wiley and Sons', 'Handbook Tools' | patch-b30: the per-unit lecture-hour digits (U1: 7, U2: 12, U3: 7, U4: 6, U5: 8) print as separate column values between unit headings and bodies in this E-era print (doc-wide layout; p.6/p.20 page-image attested, visible print authoritative RULES §6) — moved to this quirk, unit texts kept verbatim-only (B28 doc-04 marker-hygiene class).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

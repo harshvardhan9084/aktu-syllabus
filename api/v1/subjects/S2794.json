@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2794",
+    "subject_id": "sustainable-agriculture-building-and-sanitation",
+    "subject": "Sustainable Agriculture, Building and Sanitation",
+    "subject_name_print": "EEV-051 Sustainable Agriculture, Building and Sanitation | detailed-doc print: NEN 041 SUSTAINABLE AGRICULTURE, BUILDING AND SANITATION",
+    "primary_code": "EEV-051",
+    "all_codes": [
+      "EEV-051",
+      "NEN041"
+    ],
+    "code_history_all": "EEV-051 (2009-10, sem-8) -> NEN041 (2016-17) - codes printed with detailed syllabus in btech_env_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Meaning and Scope of Sustainable Development Sustainable agriculture, irrigation techniques, water resources management, watershed management, ground water management, waste water management – recycle and reuse."
+      },
+      {
+        "no": 2,
+        "text": "Agro produce processing, organic farming systems – sustainability organic manure, biofertilizr. Post harvest technologies."
+      },
+      {
+        "no": 3,
+        "text": "Health, Sanitation and community psychology Psychological aspects of community health, family planning, infant mortality rates information on communicable diseases and prevention, drinking water quality parameters, WHO standards, Water contamination, prevention methods of water treatment, sanitation practices for common facilities such as community toilets, sewage system to pit latrines for waterlogged areas."
+      },
+      {
+        "no": 4,
+        "text": "Building of cost effective and energy efficient houses, materials used in rural housing selection based on local availability, cost, strength and durability, thermal comfort, direction of sunlight, passive solar heating, bonding schemes, site selection based on wind direction and solar rays, ventilation and natural lighting, government policies, habitat management pre-fabrication of building components, new materials,protection against rain ."
+      },
+      {
+        "no": 5,
+        "text": "Water harvesting system and Techniques, design, development and advantages. Development in India."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Buckman, H.O, and Brady, N.C.(1969): The nature and properties of soils, Euvasia Publishing House (Pvt.) Ltd."
+      },
+      {
+        "no": 2,
+        "book": "Ray Chaudhar; S.P (1996): Land and soil, National Book Trust, New Delhi"
+      },
+      {
+        "no": 3,
+        "book": "Thomson, L.M.(1957) Soil and soil fertility, McGraw Hill Book Company."
+      },
+      {
+        "no": 4,
+        "book": "Rural Water Supply in Developing Countries-IDRC-167e"
+      },
+      {
+        "no": 5,
+        "book": "Sanitation in Developing countries –IDRC 168e"
+      },
+      {
+        "no": 6,
+        "book": "Waste Management “Asian and Pacific Center for Transfer of Technology (N.D.) India”, September 1993."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted; btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (EEV-051 Sustainable Agriculture, Building and Sanitation)",
+    "source_history": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (first ingestion 2009-10); btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_env_syllabus_2009-10.pdf; 2016-17: detailed syllabus ingested/verified from btech_env_y4_syllabus_2016-17.pdf (unit1, unit5, P, lpu, name_print, codes+NEN041); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_env_syllabus_2009-10.pdf): Unit-5 prints only 'Water harvesting techniques'; the numbered book list that follows has NO 'References' heading (printed right after Unit-5) — recorded as references. | Printed typo 'biofertilizr' (Unit-2), 'Ray Chaudhar;' (ref 2) — verbatim. | Elective group header prints 'EEV051-053' and page prints 'Paper Name:  EEV-051'. | Print quirks (btech_env_y4_syllabus_2016-17.pdf): DE-4 list (p2) prints code as 'NEN -041' (space before dash). | Printed typos kept verbatim: Unit-2 'biofertilizr'; Ref 1 'Euvasia Publishing House', 'Buckman, H.O,'; Ref 2 'Ray Chaudhar; S.P'. | Units 1-5 and References 1-5 on p12; Reference 6 on p13.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010144",
+        "branch": "Environmental Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

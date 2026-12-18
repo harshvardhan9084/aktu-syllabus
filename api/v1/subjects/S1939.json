@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S1939",
+    "subject_id": "microprocessor-laboratory",
+    "subject": "Microprocessor Laboratory",
+    "subject_name_print": "MICROPROCESSOR LABORATORY",
+    "primary_code": "REE662",
+    "all_codes": [
+      "REE662"
+    ],
+    "code_history_all": "EEE-454 (2009-10, sem-4) -> REE662 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf; EEE454 re-assigned by AKTU to Microprocessor Lab per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 50,
+      "sessional_total": 60,
+      "ese_te_pe": 50,
+      "total_marks": 110
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study 8085 based microprocessor system"
+      },
+      {
+        "no": 2,
+        "exp": "To study 8086 and 8086A based microprocessor system"
+      },
+      {
+        "no": 3,
+        "exp": "To study Pentium Processor"
+      },
+      {
+        "no": 4,
+        "exp": "To develop and run a program for finding out the largest/smallest number from a given set of numbers."
+      },
+      {
+        "no": 5,
+        "exp": "To develop and run a program for arranging in ascending/descending order of a set of Numbers"
+      },
+      {
+        "no": 6,
+        "exp": "To perform multiplication/division of given numbers"
+      },
+      {
+        "no": 7,
+        "exp": "To perform conversion of temperature from 0F to 0C and vice-versa"
+      },
+      {
+        "no": 8,
+        "exp": "To perform computation of square root of a given number"
+      },
+      {
+        "no": 9,
+        "exp": "To perform floating point mathematical operations (addition, subtraction, multiplication and division)"
+      },
+      {
+        "no": 10,
+        "exp": "To obtain interfacing of RAM chip to 8085/8086 based system"
+      },
+      {
+        "no": 11,
+        "exp": "To obtain interfacing of keyboard controller"
+      },
+      {
+        "no": 12,
+        "exp": "To obtain interfacing of DMA controller"
+      },
+      {
+        "no": 13,
+        "exp": "To obtain interfacing of PPI"
+      },
+      {
+        "no": 14,
+        "exp": "To obtain interfacing of UART/USART"
+      },
+      {
+        "no": 15,
+        "exp": "To perform microprocessor based stepper motor operation through 8085 kit"
+      },
+      {
+        "no": 16,
+        "exp": "To perform microprocessor based traffic light control"
+      },
+      {
+        "no": 17,
+        "exp": "To perform microprocessor based temperature control of hot water"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (MICROPROCESSOR LABORATORY)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (L, T, sessional_ta, ese_te_pe, total_marks, experiments, codes+REE662); EEE454 ownership transferred to microprocessor-lab per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed section structure: 'A. Study Experiments' (1-3); 'B. Programming based Experiments (any four)' (4-9); 'C. Interfacing based Experiments (any four)' (10-17). | Print quirks (btech_eee-ece-ee_y3_syllabus_2018-19.pdf): Printed section headings: 'A. Study Experiments (any two):' (experiments 1-3), 'B. Programming based Experiments (any four):' (experiments 4-9), 'C. Interfacing based Experiments (any four):' (experiments 10-17); experiment numbering runs continuously 1-17 as printed. | Printed typo kept verbatim: 'from 0F to 0C' (exp 7; degree symbols printed as digit 0). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896, btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

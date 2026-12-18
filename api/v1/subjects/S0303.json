@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S0303",
+    "subject_id": "basic-system-analysis",
+    "subject": "Basic System Analysis",
+    "subject_name_print": "BASIC SYSTEM ANALYSIS",
+    "primary_code": "NEE-303",
+    "all_codes": [
+      "NEE-303",
+      "EEE-301"
+    ],
+    "code_history_all": "NEE-303 (2014-15, sem-3) -> EEE-301 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Continuous Time Signals and Systems- Basic continuous time signals, Unit step, Unit ramp, Unit impulse and periodic signals with their mathematical representation and characteristics. Inversion, Shifting and Scaling of signals, Introduction to various types of systems, Causal, Stable, Linear and Time invariant systems. Analogous  System- Linear  mechanical  elements,  Force-voltage  and  force-current  analogy, Modeling of mechanical and electro-mechanical systems. (9)"
+      },
+      {
+        "no": 2,
+        "text": "Fourier Transform Analysis- Exponential form and compact trigonometric form of Fourier series, Fourier symmetry, Fourier Transform: Properties, Applications to network analysis. (8)"
+      },
+      {
+        "no": 3,
+        "text": "Laplace Transform- Review of Laplace Transform, Initial and Final Value theorems, Inverse Laplace Transform, Convolution theorem, Application of Laplace Transform to analysis of networks, Waveform synthesis and Laplace Transform of complex waveforms. (8)"
+      },
+      {
+        "no": 4,
+        "text": "State – Variable Analysis- Introduction, State Space representation of linear systems, Transfer Function and State Variables, State Transition Matrix, Solution of State Equations for homogeneous and non-homogeneous systems, Applications of State-Variable technique to the analysis of linear systems. (8)"
+      },
+      {
+        "no": 5,
+        "text": "Z-Transform Analysis- Concept of Z-Transform, Z-Transform of common functions, Inverse Z Transform, Initial and Final Value theorems, Applications to solution of difference equations, Pulse Transfer Function. (7)"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Oppenhiem, Wilsky, Nawab, “Signals & Systems”, PHI"
+      },
+      {
+        "no": 2,
+        "book": "M E Van-Valkenberg; “ Network Analysis”, Prentice Hall of India"
+      },
+      {
+        "no": 3,
+        "book": "A. Anand Kumar, “ Signals & Systems”, PHI"
+      },
+      {
+        "no": 4,
+        "book": "Choudhary D. Roy, “Network & Systems”, Wiley Eastern Ltd."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 5,
+        "book": "David K. Cheng; “Analysis of Linear System”, Narosa Publishing Co"
+      },
+      {
+        "no": 6,
+        "book": "Donald E. Scott, “Introduction to circuit Analysis” Mc. Graw Hill"
+      },
+      {
+        "no": 7,
+        "book": "B. P. Lathi, “Linear Systems & Signals” Oxford University Press, 2008."
+      },
+      {
+        "no": 8,
+        "book": "I. J. Nagrath, S.N. Saran, R. Ranjan and S. Kumar, “Singnals and Systems”, Tata Mc. Graw Hill, 2001."
+      },
+      {
+        "no": 9,
+        "book": "Taan S. Elali & Mohd. A. Karim, “Continuous Signals and Systems with MATLAB” 2nd Edition, CRC Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (BASIC SYSTEM ANALYSIS)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-301); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): detail page prints 'L T P 3 1 0' but the Sem-III scheme row prints L=2 T=1 P=0 — print discrepancy recorded; detail-page L-T-P kept in ltp | the fifth unit is printed with the header 'UNIT IV' (duplicate of the fourth unit's printed label; 'Z-Transform Analysis') — kept verbatim, keyed here as unit 5 | header prints 'NEE-303- BASIC SYSTEM ANALYSIS' (hyphen separator, not colon) | 'Oppenhiem' and 'Singnals' printed as-is (typos) — kept verbatim | parenthesised lecture-hour counts printed at unit ends (9)(8)(8)(8)(7) — kept verbatim inside unit texts | Print quirks (btech_ee_syllabus_2009-10.pdf): Per-unit lecture-hour figures printed in parentheses at unit ends ((9),(8),(8),(8),(7)) — kept verbatim. | Text Books numbered 1-4, Reference Books continue 5-9. | Reference book 8 prints 'Singnals and Systems' (typo) — kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Printed per-unit lecture counts kept in unit text: (9), (8), (8), (8), (7). | Print typos kept: 'Singnals and Systems, \"Tata Mc. Graw Hill' (misplaced quote), 'ME Van-Valkenberg', 'Mc. Graw Hill'. | Reference books numbered 5-9 continuing from text books 1-4, as printed. | W9a2 probe: print_garbled @ reference_books_structured[0] at btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d p.7 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S0321",
+    "subject_id": "bio-medical-image-processing-lab",
+    "subject": "BIO MEDICAL IMAGE PROCESSING LAB",
+    "subject_name_print": "EBM 751 BIO MEDICAL IMAGE PROCESSING LAB",
+    "primary_code": "EBM-751",
+    "all_codes": [
+      "EBM-751"
+    ],
+    "code_history_all": "EBM-751 (2011-12, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Pathology & Micro Biology Laboratory Manual"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of MRI Images."
+      },
+      {
+        "no": 2,
+        "exp": "Study of CT Scan."
+      },
+      {
+        "no": 3,
+        "exp": "Study of Mammograms."
+      },
+      {
+        "no": 4,
+        "exp": "Reconstruction of Images."
+      },
+      {
+        "no": 5,
+        "exp": "Image analysis."
+      },
+      {
+        "no": 6,
+        "exp": "MATLAB implementation."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 751 BIO MEDICAL IMAGE PROCESSING LAB)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Page 39 is a scanned-image page with no text layer; content transcribed by OCR (tesseract 300dpi) - visible print is authoritative; stray box/pipe glyphs around items 5-6 dropped. | Scheme row (p.6) prints sessional CT as '--' (dash) - omitted as printed blank; scheme name prints 'Biomedical Image Processing Lab' vs page title 'BIO MEDICAL IMAGE PROCESSING LAB'. | Reference Books heading prints a single unnumbered-style entry '1. Pathology & Micro Biology Laboratory Manual'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

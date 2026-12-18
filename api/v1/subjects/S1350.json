@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S1350",
+    "subject_id": "fundamentals-of-biomedical-engineering",
+    "subject": "Fundamentals of Biomedical Engineering",
+    "subject_name_print": "EME-066 : FUNDAMENTALS OF BIOMEDICAL ENGINEERING (detail heading p.74) | scheme p.9 Department Elective-VI pool: '6. EME-066 | Fundamentals of Bio Medical Engineering'",
+    "primary_code": "EME-066",
+    "all_codes": [
+      "EME-066"
+    ],
+    "code_history_all": "EME-066 (2009-10, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I :  Biomechanics Statics and dynamics of the musculoskeletal system, forces and moments. Acting in the skeletal system and the various techniques used to describe them. Forces and moments with in the body such as forces acting at hip and knee joint and in the extremities. Analysis of pathological situations of human joints. 9"
+      },
+      {
+        "no": 2,
+        "text": "UNIT II: Biomaterials Stress strain behaviour of bone. The mechanical properties including elasticity, hardness, viscoelasticity, surface and fatigue properties of skin; soft tissues; bone; metals; polymers and ceramics. Biocompatible materials and its applications. The effects of degradation and corrosion. 8"
+      },
+      {
+        "no": 3,
+        "text": "UNIT III : Bio Fluid Flow Fluids-laminar and turbulent flow, boundary layer, non-newtonian and pulsatile models, blood rheology, circulatory system, blood-flow in arteries, veins and heart, synovial fluid, joint friction. 6"
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV : Bioinstrumentation Fundamentals of producing a medical image, image collection techniques, image reconstruction algorithms, detailed examination of the four main areas of medical imaging : Nuclear Medicine and positron Emission Tomography, Ultrasound, Diagnostic Radiology, Magnetic Resonance and its clinical applications. Physiological signals, noise, and available sensors and transducers and their characteristics. 9"
+      },
+      {
+        "no": 5,
+        "text": "UNIT V Computing for Biomedical Engineers Health care information and communications, Including telemedicine, medical informatics, networks and privacy. Data Collection, Medical coding and classification. Standards for medical data interchange. Aspects of database design, client/server topologies. 6"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Basic orthopedic biomechanics, Editors-VC Mow & Wc Hayes, Lippincott Raven Publishers."
+      },
+      {
+        "no": 2,
+        "book": "Biomaterials Science- An Introduction to Materials in Medicine. Buddy D.Rattner, Allan S.Hoffman, Frederick J.Schoen, Jack E.Lemmons, Editors, Academic Press."
+      },
+      {
+        "no": 3,
+        "book": "Biomaterials:  An Introduction(second edition) Joon B.Park & Roderic S.Lakes, Plenum Press, 1992."
+      },
+      {
+        "no": 4,
+        "book": "Biofluid Mechanics, Jagan N.Mezumdar; World Scientific Pub.Co.NJ 1992"
+      },
+      {
+        "no": 5,
+        "book": "Handbook of Biomedical Instrumentation, RS Khandpur."
+      },
+      {
+        "no": 6,
+        "book": "Mthematical models in biology and medicine- J.N.Kapur, Affliated East West Press Pvt. Ltd. NewDelhi-India"
+      },
+      {
+        "no": 7,
+        "book": "Bone Mechanism – W.C.Heys, CRC Press"
+      },
+      {
+        "no": 8,
+        "book": "Computers in Medicine- Lele."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (p.9 scheme row: 'EME-061- EME-066 | Departmental Elective – VI | L:3 T:1 P:0 | CT:30 TA:20 CT+TA:50 ESE:100 | Subject To)",
+    "source_history": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_me-pe_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_me-pe_syllabus_2009-10.pdf): Detail heading prints 'BIOMEDICAL ENGINEERING' (one word) while the pool list prints 'Bio Medical Engineering' (two words) — both kept verbatim. | Unit heading styles vary as printed: 'UNIT I :', 'UNIT II:', 'UNIT III :', 'UNIT IV :', 'UNIT V'. | Books printed under heading 'Reference:' — kept in reference_books. | Printed typos kept verbatim: 'Jagan N.Mezumdar', 'Mthematical', 'Affliated', 'NewDelhi-India', 'W.C.Heys'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

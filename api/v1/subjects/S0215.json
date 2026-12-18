@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S0215",
+    "subject_id": "applied-fuzzy-electronic-systems",
+    "subject": "Applied Fuzzy Electronic Systems",
+    "subject_name_print": "REC077 APPLIED FUZZY ELECTRONIC SYSTEMS | detailed-doc print: Applied Fuzzy Electronic Systems | detailed-doc print: APPLIED FUZZY ELECTRONIC SYSTEMS | detailed-doc print: Applied Fuzzy Electronic Systems | detailed-doc print: Applied Fuzzy Electroni",
+    "primary_code": "REC077",
+    "all_codes": [
+      "REC077",
+      "NEC 035",
+      "KIC073",
+      "NEC035/NIC-035",
+      "BIC071"
+    ],
+    "code_history_all": "REC077 (2019-20, sem-7) -> NEC 035 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> KIC073 (2021-22) - codes printed with detailed syllabus in btech_ei_syllabus_2021-22.pdf -> NEC035/NIC-035 () - codes printed with detailed syllabus in  -> BIC071 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"COURSE OBJECTIVE : Students undergoing this course are expected to:\", \"1. Understand Fuzzy Sets, Possibility Distributions.\", \"2. Analyse Fuzzy Rule.\", \"3. Be aware of uncertainty in information.\", \"4. To learn Approximate method of Extension.\", \"5. Analysis Fuzzy Logic in Control Engineering.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the Operations of Fuzzy Sets, Properties of Fuzzy Sets, Geometric Interpretations of Fuzzy Sets, \nPossibility Theory."
+      },
+      {
+        "no": 2,
+        "text": "Design Fuzzy Mapping Rule, Fuzzy Implication Rule, Fuzzy Rule Based Models for Function \nApproximations, Theoretical Foundation of Fuzzy Mapping Rules, Types of Fuzzy Rule Based Models."
+      },
+      {
+        "no": 3,
+        "text": "Realize Fuzzy Sets and their properties; Cardinality of Classical Relations and their properties."
+      },
+      {
+        "no": 4,
+        "text": "Interpret the Principle of Vertex Method, DSW Algorithm, and Restricted DSW Algorithm and their \ncomparison, Classical Predicate Logic; Fuzzy Logic."
+      },
+      {
+        "no": 5,
+        "text": "Describe the fundamental Issues in Control Engineering, Control Design Process, Semiformal Aspects of \nDesign Process, Mamdani Architecture of Fuzzy Control, The Sugeno-Takagi Architecture."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "History of Fuzzy Logic: Fuzzy Sets, Possibility Distributions, Fuzzy Rules, Fuzzy Sets, \nOperations of Fuzzy Sets, Properties of Fuzzy Sets, Geometric Interpretations of Fuzzy Sets, \nPossibility Theory, Fuzzy Relations and their Compositions, Fuzzy Graphs, Fuzzy Numbers, \nFunctions with Fuzzy, Arguments, Arithmetic Operations of Fuzzy Numbers."
+      },
+      {
+        "no": 2,
+        "text": "Fuzzy Rules: Fuzzy Mapping Rule, Fuzzy Implication Rule, Fuzzy Rule Based Models for \nFunction Approximations, Theoretical Foundation of Fuzzy Mapping \nRules, Types of Fuzzy Rule Based Models: Mamdani Model, TSK Model, Standard Additive \nModel, Fuzzy Implications and Approximate Reasoning: Propositional Logic, First Order \nPredicate Calculus, Fuzzy Implications Approximate Reasoning, Criteria and Family of \nFuzzy Implications, Possibility vs. \nProbability, Probability of Fuzzy Event, Probabilistic Interpretations of Fuzzy Sets, Fuzzy \nMeasure."
+      },
+      {
+        "no": 3,
+        "text": "Uncertainty in information; Classical Sets, Fuzzy Sets and their properties; Cardinality of \nClassical Relations and their properties, The a- Level Set, Cardinality of Fuzzy Relations and their \nproperties; Composition; Tolerance and Equivalence relationship; Membership Functions; \nFuzzification and Defuzzification process; Fuzzy to Crisp Conversions; Lambda cuts; \nExtension Principle, Crisp functions and its mapping, Fuzzy functions and its \nmapping; Fuzzy Numbers; Internal Analysis in Arithmetic."
+      },
+      {
+        "no": 4,
+        "text": "Approximate method of Extension, Vertex Method, DSW Algorithm, and Restricted DSW \nAlgorithm and their comparison, Classical Predicate Logic; Fuzzy Logic; Approximate \nReasoning; Fuzzy Tautologies, Contradictions, Equivalence, and Logical Proof; Fuzzy Rule \nBased Systems, Models of Fuzzy AND, OR, and Inverter; Fuzzy Algebra; Truth Tables; \nFuzzy Functions; Concept of Fuzzy Logic Circuits; Fuzzy Flip- Flop; Fuzzy Logic Circuits in \nCurrent Mode, Furry Numbers."
+      },
+      {
+        "no": 5,
+        "text": "Fuzzy Logic in Control Engineering: Fundamental Issues in Control Engineering, Control \nDesign Process, Semiformal Aspects of Design Process, Mamdani Architecture of Fuzzy \nControl, The Sugeno-Takagi Architecture. Fuzzy Logic in Hierarchical Control Architecture, \nHistorical Overview and Reflections on Mamdani`s Approach, Analysis of Fuzzy Control \nSystem via Lyapunov`s Direct Method, Linguistic Approach to the analysis of Fuzzy Control \nSystem, Parameter Plane Theory of Stability, Takagi-Sugeno-Kang Model Of Stability \nAnalysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John Yen, Reza Langari, “Fuzzy Logic: Intellegent Control and Information”, Pearson Publication."
+      },
+      {
+        "no": 2,
+        "book": "Ahmad M. Ibrahim, “Introduction to Applied Fuzzy Electronics”, Prentice Hall Publication."
+      },
+      {
+        "no": 3,
+        "book": "Ahmad M. Ibrahim, “Fuzzy Logic for Embedded Systems Applications”, Newnes Publications."
+      },
+      {
+        "no": 4,
+        "book": "Witold Pedrycz, Fernando Gomide, “Fuzzy Systems Engineering: Toward Human Centric Computing”, John \nWiley Publications."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; #5f58df14a6a5bcf9 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted; btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (REC077 APPLIED FUZZY ELECTRONIC SYSTEMS)",
+    "source_history": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (first ingestion 2019-20); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (detailed syllabus ingested 2021-22); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); #5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ece_y4_syllabus-rev_2019-20.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 035); 2021-22: detailed syllabus ingested/verified from btech_ei_syllabus_2021-22.pdf (unit1, unit2, unit3, co1, co2, co3, co4, co5...); 2019-20: detailed syllabus ingested/verified from btech_ei_y4_syllabus-cbcs_2019-20.pdf (unit1, co1, co4, co5, T, credit, sessional_ct, sessional_ta...); : detailed syllabus ingested/verified from  (codes+NEC035/NIC-035); : scheme-line corroboration from  (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+BIC071); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co4...); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (session=2025-26, name_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): unit IV prints 'Furry Numbers' (sic) | textbook 1 prints 'Intellegent Control' and 'PearsonPublication' (sic); textbook 3 prints 'NewnesPublications'; textbook 4 prints 'Human-CentricComputing' (sic) | unit III continues across page break pp.19-20 ('Lambda cuts; Extension' / 'Principle, Crisp functions and its mapping...') | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-III option 5 (elective list p.3). | Marks/credit from pool scheme row 'NEC 03* Departmental Elective-III' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | Unit labels printed with trailing dots 'I.' 'II.' etc. | No Reference Books section printed (label 'Text Book:' with 4 entries). | Printed typos kept verbatim: 'Intellegent', 'Furry Numbers', 'Fuzzy Flip- Flop', backticks in `Mamdani`s`/`Lyapunov`s`. | Print quirks (btech_ei_syllabus_2021-22.pdf): Book 1 prints 'Intellegent Control and Information' — 'Intellegent' verbatim. | Unit-IV ends 'Furry Numbers.' — 'Furry' as printed (elsewhere the document prints 'Fuzzy Numbers'). | Backtick apostrophes print as '`' in 'Mamdani`s Approach' and 'Lyapunov`s Direct Method' (unit-V) — verbatim. | Unit-I repeats 'Fuzzy Rules, Fuzzy Sets' within the same sentence — as printed. | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Unit-IV ends 'Furry Numbers' (typo for Fuzzy, verbatim). | Textbook 1 'Intellegent' (typo, verbatim); textbook 4 'HumanCentric' spacing (verbatim). | Unit-V uses backtick apostrophes ('Mamdani`s', 'Lyapunov`s') as printed. | No reference books printed for this subject. | Departmental Elective-IV pool subject (p.2 list). | Print quirks (): The text contains interleaved content from another subject (filter design) within the same block; units III, IV, V from the first block are about filters and are not part of this subject. | There is a stray line \"Approximate Reasoning, Criteria and Family of Fuzzy Implications,\" appearing before unit III in the second block, likely a continuation of unit II or a misplaced line. | Unit numbering is duplicated: III, IV, V appear twice in the text; the ones from the second block are used for this subject. | The code is printed as \"NEC 035/NIC-035\" with a space instead of a hyphen. | Print quirks (): Units III, IV, V printed on page 13 under the Applied Fuzzy Electronic Systems heading actually belong to the preceding Filter Design (NEC 034/NIC-034) syllabus; the fuzzy syllabus continues on page 14. | “Furry Numbers” appears in Unit IV (likely a typo for “Fuzzy Numbers”). | “Intellegent” appears in textbook 1 (likely a typo for “Intelligent”). | Print quirks (): Unit IV ends with 'Furry Numbers' - appears to be a typo for 'Fuzzy Numbers' | Textbook 1 has 'Intellegent' - appears to be a typo for 'Intelligent' | Unit V uses 'Mamdani`s' and 'Lyapunov`s' with backtick instead of apostrophe | Unit IV contains 'Fuzzy Flip- Flop' with unusual spacing | Print quirks (btech_y4_syllabus_2016-17.pdf): The text contains interleaved content from another subject (filter design) within the same block; units III, IV, V from the first block are about filters and are not part of this subject. | There is a stray line \"Approximate Reasoning, Criteria and Family of Fuzzy Implications,\" appearing before unit III in the second block, likely a continuation of unit II or a misplaced line. | Unit numbering is duplicated: III, IV, V appear twice in the text; the ones from the second block are used for this subject. | The code is printed as \"NEC 035/NIC-035\" with a space instead of a hyphen. | Print quirks (btech_y4_syllabus_2016-17_2.pdf): Units III, IV, V printed on page 13 under the Applied Fuzzy Electronic Systems heading actually belong to the preceding Filter Design (NEC 034/NIC-034) syllabus; the fuzzy syllabus continues on page 14. | “Furry Numbers” appears in Unit IV (likely a typo for “Fuzzy Numbers”). | “Intellegent” appears in textbook 1 (likely a typo | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28, btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d, btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb) — no printed scheme row recoverable",
+    "quality_flags": "kls_not_printed;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

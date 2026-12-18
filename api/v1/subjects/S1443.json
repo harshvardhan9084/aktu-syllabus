@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1443",
+    "subject_id": "hazardous-waste-management",
+    "subject": "HAZARDOUS WASTE MANAGEMENT",
+    "subject_name_print": "HAZARDOUS WASTE MANAGEMENT",
+    "primary_code": "ECH034",
+    "all_codes": [
+      "ECH034"
+    ],
+    "code_history_all": "ECH034 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Characterization: Introduction to Hazardous wastes, Definition of Hazardous waste, The magnitude of the problem. Characterization of industrial wastes-hazardous and non-hazardous wastes. Waste disposal and management laws and guidelines.[8]"
+      },
+      {
+        "no": 2,
+        "text": "Unit2 Non-hazardous Waste Management: Non-hazardous industrial wastes-treatment, disposal, utilization and management. Thermal gasification, combustion and landfill..[8]"
+      },
+      {
+        "no": 3,
+        "text": "Unit3 Hazardous Waste Management: Hazardous wastes – handling, storage. Treatment and disposal methods: Physico-chemical and biological, stabilization and solidification, thermal methods, land disposal, Waste site remediation and clean-up technologies. Wastes from electroplating, lead batteries/cells, soldering and electro winning operations, wastes from refineries and petrochemical units. [8]"
+      },
+      {
+        "no": 4,
+        "text": "Unit4 Risk assessment, Environmental legislation, Dose-response assessment, exposure assement, Waste minimisation and Value-extraction from the wastes. Medical/biomedical and infectious waste management; Transportation of hazardous waste; Ground water contamination, [8]"
+      },
+      {
+        "no": 5,
+        "text": "Unit5 Case Studies: Case studies of a few real scenarios of hazardous waste management in industries. [8]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tedder D. W. & Pohland F. G. (Editors), “Emerging Technologies in Hazardous Waste Management”, ACS.1990"
+      },
+      {
+        "no": 2,
+        "book": "Conway R. A. & Ross R. D., “Handbook of Industrial Waste Disposal”, Van-Nostrand Reinhold.1980"
+      },
+      {
+        "no": 3,
+        "book": "Shah K. L., “Basics of Solid and Hazardous Waste Management Techniques”,Prentice Hall.1999"
+      },
+      {
+        "no": 4,
+        "book": "Side G. W., “Hazardous Materials and Hazardous Waste Management”, John Wiley.1993"
+      },
+      {
+        "no": 5,
+        "book": "Pichtel J., “Waste Management Practices: Municipal, Hazardous and Industrial”, CRC.2005"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (HAZARDOUS WASTE MANAGEMENT)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Unit labels printed without space: 'Unit1'..'Unit5' (unlike 'Unit I' style elsewhere) | Scheme Dept Elective-III row prints 'EOE031- EOE034' but elective list gives 'ECH 034' (print error in scheme row, see ECH031 quirk) | Printed typos kept verbatim: 'assement', 'landfill..' double stop, 'electro winning' | Books list header printed 'Suggested Books:'",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

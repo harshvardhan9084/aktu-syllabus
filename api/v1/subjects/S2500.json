@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S2500",
+    "subject_id": "project",
+    "subject": "Project",
+    "subject_name_print": "Project",
+    "primary_code": "BBC652",
+    "all_codes": [
+      "BBC652"
+    ],
+    "code_history_all": "BBC652 (2026-27, sem-6) -> NAG852 (2016-17) - codes printed with detailed syllabus in btech_ag_y4_syllabus_2016-17.pdf -> KCS753 + KCS851 (2024-25) - codes printed with detailed syllabus in btech_ai-ds_y4_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 0,
+    "T": 0,
+    "P": 14,
+    "credit": 7,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 100,
+      "sessional_total": 100,
+      "ese_te_pe": 200,
+      "total_marks": 300
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Project)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (L, T); 2016-17: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2016-17.pdf (codes+NAG852); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y4_syllabus_2024-25.pdf (codes+KCS753,KCS851, has_det=TRUE); B09 course-boundary repair (repair_bca_project_b09.py, RULES §1b owner directive 2026-10-28): the BTech/AG codes NAG852;KCS753;KCS851 and the BTech-docs detailed content parked on this BCA row by the B08 cross-draft convergence overrides (their subject_id match lacked a course filter and hit this B04-created BCA 'project' row instead of the BTech AG-slot row) are REMOVED — the same printed name in two courses is TWO subjects; the codes move to the BTech project-btech slot row; row restored to its pre-B08 scheme-row-only state (BCA 2026-27 print is scheme-only).; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: scheme-only-row: no detailed syllabus in PDF,marks-cells-printed-blank: CT blank in scheme row | Print quirks (bca_y3_syllabus_2026-27.pdf): Scheme-only row (p.2, Semester-VI table, S.No.5): no detailed syllabus/CO pages printed in this PDF. | p.2: scheme row cells: L=0 T=0 P=14; CT cell printed blank; TA=100; Sessional Total=100; ESE=200; Total=300; Credit=7 (column mapping verified by text-layer coordinates). | Marks dict omits sessional_ct because that cell is printed blank; printed semester totals (700 marks, 16 credits) corroborate Total=300. | Print quirks (btech_ag_y4_syllabus_2016-17.pdf): Scheme-row-only subject: no detailed syllabus, units, COs or book list printed anywhere in the document. | Print marks are internally inconsistent as printed: TA=100 with sessional Total=150 (CA blank), ESE=150, Subject Total=250, Credit 7 — transcribed verbatim. | L and T cells print blank; only P=12 is printed. | Draft marks omit printed-blank CA key. | Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.22 block prints no marks table; marks/credit taken from Sem-VII scheme row 7 p.2 (KCS753); the KCS851 (Sem-VIII) variant prints 0-0-18 PS100 PE300 Total400 Credit9 on p.2. | p.22 code line printed 'KCS 753/ KCS851' (space inside 'KCS 753'). | PATCH-B08: printed CO table transcribed (CO texts containment-verified) but no unit theory is printed for this project/assessment course — the printed design; zero-guess forbids inventing units.",
+    "quality_flags": "corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

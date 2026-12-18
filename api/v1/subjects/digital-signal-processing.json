@@ -1,0 +1,162 @@
+{
+  "data": {
+    "rr_id": "S0878",
+    "subject_id": "digital-signal-processing",
+    "subject": "Digital Signal Processing",
+    "subject_name_print": "DIGITAL SIGNAL PROCESSING",
+    "primary_code": "BEC503",
+    "all_codes": [
+      "BEC503",
+      "BEC-503",
+      "NEC-011",
+      "EEC 602",
+      "KEC-503",
+      "REC503",
+      "KEE057",
+      "BEE057",
+      "KECZ-502",
+      "BECZ601",
+      "BIC-052"
+    ],
+    "code_history_all": "BEC503 (2025-26, sem-5) / BEC-503 (2025-26, sem-5) -> NEC-011 (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> EEC 602 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf -> KEC-503 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC503 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KEE057 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEE057 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> KECZ-502 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ601 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf -> BIC-052 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design and describe different types of realizations of digital systems (IIR and FIR) and their utilities."
+      },
+      {
+        "no": 2,
+        "text": "Select design parameters of analog IIR digital filters (Butterworth and Chebyshev filters) and implement various methods such as impulse invariant transformation and bilinear transformation of conversion of analog to digital filters."
+      },
+      {
+        "no": 3,
+        "text": "Design FIR filter using various types of window functions."
+      },
+      {
+        "no": 4,
+        "text": "Define the principle of discrete Fourier transform & its various properties and concept of circular and linear convolution. Also, students will be able to define and implement FFT i.e. a fast computation method of DFT."
+      },
+      {
+        "no": 5,
+        "text": "Define the concept of decimation and interpolation. Also, they will be able to implement it in various practical applications."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Digital Signal Processing: Basic elements of digital signal processing, advantages and disadvantages of digital signal processing, Technology used for DSP. Realization of Digital Systems: Introduction- basic building blocks to represent a digital system, recursive and non-recursive systems, basic structures of a digital system: Canonic and Non-Canonic structures. IIR Filter Realization: Direct form, cascade realization, parallel form realization, Ladder structures- continued fraction expansion of H (z), example of continued fraction, realization of a ladder structure, design examples. FIR Filter Realization: Direct, Cascade, FIR Linear Phase Realization and design examples."
+      },
+      {
+        "no": 2,
+        "text": "Infinite Impulse Response Digital (IIR) Filter Design: Introduction to Filters, Impulse Invariant Transformation, Bi-Linear Transformation, All- Pole Analog Filters: Butterworth and Chebyshev, Design of Digital Butterworth and Chebyshev Filters, Frequency Transformations."
+      },
+      {
+        "no": 3,
+        "text": "Finite Impulse Response Filter (FIR) Design: Windowing and the Rectangular Window, Gibb’s phenomenon, Other Commonly Used Windows (Hamming, Hanning, Bartlett, Blackmann, Kaiser), Examples of Filter Designs Using Windows. Finite Word length effects in digital filters: Coefficient quantization error, Quantization noise – truncation and rounding, Limit cycle oscillations-dead band effects."
+      },
+      {
+        "no": 4,
+        "text": "DFT & FFT: Definitions, Properties of the DFT, Circular Convolution, Linear Convolution using Circular Convolution, Decimation in Time (DIT) Algorithm, Decimation in Frequency (DIF) Algorithm."
+      },
+      {
+        "no": 5,
+        "text": "Multirate Digital Signal Processing (MDSP): Introduction, Decimation, Interpolation, Sampling rate conversion: Single and Multistage, applications of MDSP- Sub-band Coding of Speech signals, Quadrature mirror filters, Advantages of MDSP."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John G Prokias, Dimitris G Manolakis, Digital Signal Processing. Pearson, 4th Edition, 2007"
+      },
+      {
+        "no": 2,
+        "book": "Johnny R. Johnson, Digital Signal Processing, PHI Learning Pvt Ltd., 2009."
+      },
+      {
+        "no": 3,
+        "book": "S. Salivahanan, A. Vallavaraj, Digital Signal Processing, TMH, 4th Edition 2017."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Oppenheim & Schafer, Digital Signal Processing. Pearson Education 2015"
+      },
+      {
+        "no": 2,
+        "book": "S.K. Mitra, ‘Digital Signal Processing–A Computer Based Approach, TMH, 4th Edition."
+      },
+      {
+        "no": 3,
+        "book": "Digital Signal Processing-a computer-based approach by S. K. Mitra, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Digital Signal Processing by A. Anand kumar, PHI learning PVT. ltd."
+      },
+      {
+        "no": 5,
+        "book": "Digital Signal Processing - a modern introduction by Ashok Ambardar, Cengage learning."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (DIGITAL SIGNAL PROCESSING)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NEC-011); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC 602); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-503); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (codes+REC503); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (codes+KEE057); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (codes+BEE057); 2020-21: scheme-line corroboration from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_eee-ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2018-19: scheme-line corroboration from btech_ei_y3_scheme-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-502); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (codes+BECZ601); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (codes+BIC-052); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Textbook 1 prints 'Prokias' (for Proakis) — verbatim | Unit-III prints 'Blackmann'; Unit-II prints 'All- Pole' (stray space after hyphen) — verbatim | Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Print typo 'Designof' (unit 3, p.17). | Elective-I scheme list on p.3 prints codes with spaced en-dash form 'NEC – 011'. | Print quirks (btech_ece_syllabus_2009-10.pdf): Reference book prints 'John G Prokias' (usually Proakis) — verbatim. | No course outcomes/K-levels printed (2009-10 format). | Print quirks (btech_ece_syllabus_2016-17.pdf): Departmental Elective –I list (p.3) prints code as 'NEC011' (no space); detail header prints 'NEC 011'. Both variants recorded. | Reference book 1 prints 'Prokias' (printed typo for Proakis, kept verbatim); Unit II 'All- Pole' spacing as printed. | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.3 lists 'NEC011 Digital Signal Processing' (code printed without space) under 'Departmental Elective –I'. | Print artifacts kept: 'All- Pole' (space after hyphen, unit 2), 'Decimation -In Time' (unit 5). | Ref book 1 print typo 'Prokias' (Proakis) kept; ref book 2 no comma before publisher. | Print quirks (btech_ece_syllabus_2020-21.pdf): No Reference Books section is printed for this subject (only Text Books 1-5). | Verbatim typos kept: 'John G Prokias' (Book 1), 'Blackmann' and 'Gibb's phenomenon' (Unit III), 'All- Pole' (Unit II). | Text Book 5 prints unbalanced opening quote: 'S.K. Mitra, 'Digital Signal Processing–A Computer Based Approach, TMH, 4th Edition.' | Reference Books section absent — reference_books is an empty list, not an omission. | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Book titles print with quote glyphs that the text layer decodes as periods ('.Digital Signal Processing.') — transcribed as decoded. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.7) prints code as 'BEC- 503' (hyphen split across lines). | Textbook 1 prints 'Prokias' (sic, Proakis). | Reference 2 has an unclosed leading single quote: '‘Digital Signal Processing–A Computer Based Approach, TMH, 4th Edition.' — as printed. | Unit III prints 'Blackmann' (sic, Blackman). | Reference list prints two S.K. Mitra entries (items 2 and 3) — printed duplicate kept verbatim. | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Printed typos kept verbatim: 'Drive linear phase systems' (CO3), 'Prokias' (ref 1), '&Willsky' missing space (ref 3), textbook 3 unclosed quote '‘Digital Signal Processing–A Computer Based Approach, McGraw Hill, 4th Edition'. | Unit-I/II/III text contains large blank gaps in the text layer (multi-column layout artifacts; joined across breaks, visible print authoritative). | Unit-IV text ends with a trailing comma 'FIR filters,' as printed. | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Header prints 'BEE057 : DIGITAL SIGNAL PROCESSING' with space before colon — kept verbatim. | CO3 prints 'Drive linear phase systems' (print artifact for 'Derive') — kept verbatim. | Printed typos kept verbatim: 'Prokias' (RB1), unbalanced quote in TB3, 'Kaiser Window method, optimum approximations of FIR filters,' trailing comma in Unit-IV. | Member subject of elective pool row 'BEE055- BEE058 Departmental Elective-II' (p.2). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Units I-III print fragmented text-layer lines with blank gaps under the unit headers (text-layer artifact); joined, visible print authoritative. | Unit-IV ends with a trailing comma in print; kept verbatim. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 5). | Subject code not printed in the detail section; code KEE057 taken from the p.2 DEPARTMENT ELECTIVE - II pool list. | Printed typos kept verbatim: 'Drive linear phase systems', 'John G Prokias', '&Willsky', textbook 3",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S1954",
+    "subject_id": "mine-environmental-engineering-lab",
+    "subject": "Mine Environmental Engineering Lab",
+    "subject_name_print": "MINE ENVIRONMENTAL ENGINEERING LAB",
+    "primary_code": "BMN-551",
+    "all_codes": [
+      "BMN-551"
+    ],
+    "code_history_all": "BMN-551 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and Analyze Environmental Parameters: Water Quality, Air Quality, Thermal Environment, Noise and Vibration"
+      },
+      {
+        "no": 2,
+        "text": "Apply Principles of Environmental Control: Ventilation, Pollution Control, Waste Management"
+      },
+      {
+        "no": 3,
+        "text": "Operate and Calibrate Laboratory Equipment"
+      },
+      {
+        "no": 4,
+        "text": "Interpret Data and Report Findings"
+      },
+      {
+        "no": 5,
+        "text": "Develop Problem-Solving Skills"
+      },
+      {
+        "no": 6,
+        "text": "Understand Safety and Ethical Considerations"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of Hardness (Total, Calcium, and Magnesium Hardness): Measuring the concentration of dissolved mineral ions (primarily calcium and magnesium) that cause water hardness, usually by EDTA titration."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of Dissolved Oxygen (DO): Measuring the amount of oxygen available in water, crucial for aquatic life and indicating organic pollution (e.g. using Winkler method or DO meter)."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of Biochemical Oxygen Demand (BOD): Measuring the amount of oxygen consumed by microorganisms while decomposing organic matter in water, indicating organic pollution load."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of Chemical Oxygen Demand (COD): Measuring the amount of oxygen required to chemically oxidize organic and inorganic matter in water, providing a faster estimate of pollution than BOD."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of Heavy Metals (e.g. Iron, Copper, etc.): Using methods like spectrophotometry or atomic absorption spectroscopy to quantify specific heavy metal contaminants."
+      },
+      {
+        "no": 6,
+        "exp": "Detection of Mine Gases (Methane, Carbon Monoxide, Carbon Dioxide, Hydrogen Sulfide, Oxygen deficiency): Using multi-gas detectors. Using Flame Safety Lamp for methane detection (accumulation and percentage tests). Demonstration of CO-detectors and Methanometers. Analysis of gas samples using an Orsat apparatus (for CO2, O2, CO)."
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of Relative Humidity using a Whirling Hygrometer (Sling Psychrometer): Understanding psychrometric principles and calculating humidity."
+      },
+      {
+        "no": 8,
+        "exp": "Measurement of Air Velocity and Quantity (Anemometer and Velometer): Using various instruments to measure airflow in mine roadways and calculate air quantity."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of SPM (Suspended Particulate Matter) and PM10 (Particulate Matter <10 micrometers) with High Volume Sampler: Assessing airborne dust levels."
+      },
+      {
+        "no": 10,
+        "exp": "Field Visit to Water/Sewage Treatment Plant or Mine Site: Observing real-world environmental control measures."
+      },
+      {
+        "no": 11,
+        "exp": "Study of Mine Air-Conditioning Plants: Understanding methods for controlling temperature and humidity in deep mines."
+      },
+      {
+        "no": 12,
+        "exp": "Layout of Lamp Rooms: Understanding safety equipment and their maintenance."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (MINE ENVIRONMENTAL ENGINEERING LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. | Experiments print grouped under three subheadings: 'Water Quality Analysis:' (1-5), 'Air Quality and Mine Environment Monitoring:' (6-9), 'Environmental Management and Impact Assessment (Demonstrations/Case Studies):' (10-12); group labels recorded here, experiment texts verbatim. | Experiment 6 prints 'o'-bulleted sub-methods; reflowed into the experiment text. | Course outcomes print AFTER the experiment list (pp.24-25) with preamble 'Course outcomes: Upon successful completion of this course, students will be able to:'. | L-T-P, credit and marks from the Vth-semester course-structure row (p.2): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1; CT/TA/CT+TA cells print blank (text layer collapses blank cells). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

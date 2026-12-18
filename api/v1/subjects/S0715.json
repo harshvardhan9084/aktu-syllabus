@@ -1,0 +1,77 @@
+{
+  "data": {
+    "rr_id": "S0715",
+    "subject_id": "cyber-security-mba",
+    "subject": "Cyber Security",
+    "subject_name_print": "Cyber Security",
+    "primary_code": "RCA405",
+    "all_codes": [
+      "RCA405",
+      "RHU001"
+    ],
+    "code_history_all": "RCA405 (2017-18, sem-4) -> RHU001 (2017-18) - codes printed with detailed syllabus in mba_tourism-mgmt_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted; mba_tourism-mgmt_syllabus_2017-18.pdf#05191e71a9af1e27 pp.as-drafted",
+    "source_scheme_line": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted (Cyber Security)",
+    "source_history": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted (first ingestion 2017-18); mba_tourism-mgmt_syllabus_2017-18.pdf#05191e71a9af1e27 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mba_syllabus_2017-18.pdf; 2017-18: detailed syllabus ingested/verified from mba_tourism-mgmt_syllabus_2017-18.pdf (T, P, codes+RHU001)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mba_syllabus_2017-18.pdf): scheme table row only (p.4); detailed syllabus not printed in this document | subject_id 'cyber-security' is owned by another course's row; id suffixed to 'cyber-security-mba' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:cyber-security, BCA:cyber-security-bca, BPharm:cyber-security-bpharm — kept separate; course boundaries are real. | Print quirks (mba_tourism-mgmt_syllabus_2017-18.pdf): scheme table row only (p.3); detailed syllabus not printed in this document | W10c probe: no_header_above at mba_syllabus_2017-18.pdf#f08a94f197845778 p.4 | W10c2 probe: no_header_above at mba_syllabus_2017-18.pdf#f08a94f197845778 p.None | W10f probe: code_found_no_header at mba_syllabus_2017-18.pdf#f08a94f197845778 p.4",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

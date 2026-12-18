@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1686",
+    "subject_id": "introduction-to-machine-learning",
+    "subject": "INTRODUCTION TO MACHINE LEARNING",
+    "subject_name_print": "INTRODUCTION TO MACHINE LEARNING",
+    "primary_code": "RCAI043",
+    "all_codes": [
+      "RCAI043"
+    ],
+    "code_history_all": "RCAI043 (2021-22, sem-9)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I\nOverview and Introduction to Machine Learning: Data Science, AI & ML, Introduction  of Machine\nintelligence and its applications, Machine learning concepts, Components of a learning problem, supervised,\nunsupervised and reinforcement learning, inductive learning, deductive learning."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II\nFoundations of Machine Learning: Hypothesis Space and Inductive Bias, feature selection. Classification,\nregression linear and polynomial, logistic regression, decision tree, random forest, naïve bayes, SVM."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III:\nClustering and Dimensionality Reduction: Adaptive hierarchical clustering, SVD PCA, K-means, Association\nanalysis, Hidden Markov model."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV:\nReinforcement Learning: Elements of Reinforcement Learning, Characteristics of reinforcement learning,\nvarious techniques used in reinforcement, Model-Based Learning, Temporal Difference Learning, Markov\ndecision process, Deep Learning."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V:\nLearning with Neural Networks:  Introduction to Artificial Neuron, Architectures, Learning Methods,\nTaxonomy of NN Systems, Single-Layer NN System, Applications. Back Propagation Network- Background,\nBack-Propagation Learning, Back-Propagation Algorithm."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Alpaydin E., “Introduction to Machine Learning”, Prentice Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "Mitchell T.M., “Machine Learning”, McGraw-Hill Education (India) Private Limited."
+      },
+      {
+        "no": 3,
+        "book": "Marsland S., “Machine Learning - An Algorithmic Perspective”, CRC Press."
+      },
+      {
+        "no": 4,
+        "book": "Bishop C., “Pattern Recognition and Machine Learning”, Berlin: Springer-Verlag."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (INTRODUCTION TO MACHINE LEARNING)",
+    "source_history": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y5_syllabus_2021-22.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y5_syllabus_2021-22.pdf): UNIT-III, UNIT-IV, UNIT-V headings include a trailing colon (e.g., 'UNIT-III:'). | Double space after 'Introduction' in Unit-I: 'Introduction  of Machine'. | Use of special character in 'naïve bayes'. | Hyphen in 'Back Propagation Network-' and 'Back-Propagation'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

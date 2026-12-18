@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0323",
+    "subject_id": "bio-medical-instrumentation-practices",
+    "subject": "BIO-MEDICAL INSTRUMENTATION PRACTICES",
+    "subject_name_print": "BEN051: BIO-MEDICAL INSTRUMENTATION PRACTICES",
+    "primary_code": "BEN051",
+    "all_codes": [
+      "BEN051"
+    ],
+    "code_history_all": "BEN051 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electronics &Transducers",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the physiological system of the body and also an understanding on the generation of various bioelectric signals like ECG, EEG and EMG, their characteristic features and concepts of transduction."
+      },
+      {
+        "no": 2,
+        "text": "Remember the various techniques and clinical instruments available for the measurement of various physiological parameters."
+      },
+      {
+        "no": 3,
+        "text": "Apply the various techniques and clinical instruments available for the measurement of various Nervous system parameters"
+      },
+      {
+        "no": 4,
+        "text": "Evaluate fundamentals of medical instrumentation along with their working principle."
+      },
+      {
+        "no": 5,
+        "text": "Differentiate patient monitoring system, theretypes and safety hazards"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I: Introduction to Biomedical Instrumentation: Problems encountered in measurements of living systems, Block diagram of Biomedical Instrumentation System & its components and Biomaterials for medical instrument applications. Transducers use for biomedical applications. Bio electric potential: Genesis, Propagation and Distribution (ECG, EEG and EMG)."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II: Bio-potential Electrodes: Basic types: Micro, Skin surface and needle electrodes and Biochemical transducers: Blood gas, PH and specific ions electrodes. The cardiovascular system and measurements: Heart and cardiovascular system and its block diagram, Blood pressure, Blood flow &Heart sound characteristics and their measurements. Electrocardiography, ECG leads configurations and recordings of ECG."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III: The Nervous System: The anatomy of nervous system, Neuronal communication, EPSP & IPSP. Electroencephalogram characteristic features, Measurement scheme for EEG and 10-20 electrode configuration system. Human Body & Skin Temperature Measurement: Temperature measurements using infrared sensors and other sensors, Ultrasonic measurements and its applications in Blood flow measurement and soft tissue imaging."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV: Automation of biochemical tests, Instrumentation for X-Ray Machine, CAT, Interfacing of computer with medical instrument, MRI imaging and its applications in biomedical engineering."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V: Patient care monitoring: Elements of intensive care unit, Organization of the Hospital for patient-care monitoring, Pace-maker systems, their types and modes, Defibrillators and their types. Shock hazards from electrical equipment and safety measures. Bio-telemetry and its applications in patient care and sports"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T. Cromwell, F.J. Weibell & E.A. Pfeiffer, “Biomedical Instrumentation & Measurements” 2nd Edition, Prentice-Hall of India Pvt.Ltd."
+      },
+      {
+        "no": 2,
+        "book": "R.S. Khanpur, “Handbook of Biomedical Instrumentation” McGraw Hill"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "H.E. Thomas, “Handbook of Biomedical Instrumentation and Measurement” Restone Publishing Company"
+      },
+      {
+        "no": 2,
+        "book": "J.G. Webester, “Medical Instrumentation”, Houghton Mifflin."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (BEN051: BIO-MEDICAL INSTRUMENTATION PRACTICES)",
+    "source_history": "btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_eee-ece_y3_syllabus_2024-25.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): N-series elective code BEN051 printed for this DE-I member (pool token prints BE*051- BE*054). | Prerequisite prints 'Basic Electronics &Transducers' (missing space after '&') - kept verbatim. | CO5 prints 'theretypes' (missing space, sic) and no full stop - kept verbatim. | CO3 printed in justified layout with wide inter-word gaps; multi-space runs normalized to single spaces. | Unit-V text ends without full stop ('...patient care and sports') - kept verbatim. | Printed headings 'Text Book:' and 'Reference Book:' (singular) for the book lists. | Reference book 2 prints 'J.G. Webester' (sic for Webster) - kept verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

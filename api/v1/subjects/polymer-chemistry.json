@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rr_id": "S2338",
+    "subject_id": "polymer-chemistry",
+    "subject": "Polymer Chemistry",
+    "subject_name_print": "Polymer Chemistry",
+    "primary_code": "ECF303",
+    "all_codes": [
+      "ECF303",
+      "RTC554"
+    ],
+    "code_history_all": "ECF303 () -> RTC554 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Scope of Polymer Chemistry, (a) definition of monomers, homo-polymers and \ncopolymers (b) Chemistry of important monomers  (c) Thermo sets (d) Thermoplastic (e) \nElastomers (f) Tg, Tm, and solution properties of polymers. Total Lectures Required = 9"
+      },
+      {
+        "no": 2,
+        "text": "Condensation polymerization  (b) Mechanism, kinetic and molecular weight build up, (c) \nBulk, Solution, Emulsion and suspension polymerization  (d) comparison of condensation and \naddition polymerization. Total Lectures Required = 8"
+      },
+      {
+        "no": 3,
+        "text": "Addition polymerization, (b) Type of addition polymerization, (c) Radical, cationic \nand anionic polymerization (d) Mechanism and kinetics of polymerization  (e) Copolymerization, \nStereo-Regular polymerization, Block and Graft polymerization. Total Lectures Required = 9"
+      },
+      {
+        "no": 4,
+        "text": "Characterization of molecular weight of polymers, End-Group analysis method, \nViscosity of measurement method, gel permeable chromatography. Techniques for measurement \nPolydispersity Total Lectures Required = 8"
+      },
+      {
+        "no": 5,
+        "text": "Application of polymer to textiles, Fiber forming synthetic polymer,  Properties of fiber \nforming synthetic polymer. Total Lectures Required = 8"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Text Book of Polymer science by F.W. Bill Meyer"
+      },
+      {
+        "no": 2,
+        "book": "Text bookof Polymer,Vol.I, II, III by M.S.Bhatnagar"
+      },
+      {
+        "no": 3,
+        "book": "Polymer science by Gawaskar, Vishwanathan, sreedhar and Jaydev"
+      },
+      {
+        "no": 4,
+        "book": "Polymer chemistry by B.K.Sharma"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted; #0fad0dfc23287c88 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Polymer Chemistry)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #0fad0dfc23287c88 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, unit5, L, T, P...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): Lecture counts vary per unit: 06, 08, 08, 04, 07; grand total 33 | Textbook 2 has a double space in 'by  M.S. Bhatnagar' | Unit labels use parentheses: Unit (1), Unit (2), etc. | Unit texts include parenthetical item labels (a), (b), etc. and lecture counts in parentheses | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Unit numbering style inconsistent: Unit (1), Unit (2), Unit (3):, Unit (4):, Unit (5): | Label printed as 'Text Books & Reference Books:' — combined list, placed in textbooks | Typo in book 2: 'Text bookof Polymer' | Subject header: '6. Departmental Elective 1 (L T P 3-1-0 = 4) Polymer Chemistry/ Industrial Chemistry' — two subjects share the elective slot; only Polymer Chemistry extracted",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S2425",
+    "subject_id": "probability-methods-in-civil-engineering",
+    "subject": "Probability Methods in Civil Engineering",
+    "subject_name_print": "Probability Methods in Civil Engineering",
+    "primary_code": "RCE087",
+    "all_codes": [
+      "RCE087",
+      "KCE072"
+    ],
+    "code_history_all": "RCE087 (2019-20, sem-8) -> KCE072 (2021-22) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply probabilistic techniques for the analysis of complex Civil Engineering structures using advanced techniques."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate mathematical and statistical knowledge and skills to be applied in various civil engineering structures."
+      },
+      {
+        "no": 3,
+        "text": "Apply the laws of logic to mathematical statements."
+      },
+      {
+        "no": 4,
+        "text": "Develop mathematical thinking in the conduct of different experiments and presentation of results precisely."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Role of Probability in Civil Engineering Problems, Random Events: Definition of basic random events; Application of set theory in definition of composite event operations; Probability of events and definition of probability axioms; Solution of real life examples from Civil Engineering."
+      },
+      {
+        "no": 2,
+        "text": "Random Variables: Definition of random variables – discrete and continuous; Probability definitions – PMF, PDF, CDF; Moments and expectations. Functions of Random Variables: Definition of probability distributions of functions of single random variables – exact methods and approximate methods; Moments and expectations of functions – direct and indirect methods."
+      },
+      {
+        "no": 3,
+        "text": "Multiple Random Variables: Definition of joint, marginal, and conditional probability distributions; Definitions of moments and expectations, including the definition of correlation coefficient; Functions of multiple random variables."
+      },
+      {
+        "no": 4,
+        "text": "Common Probability Models: Discrete random variables – binomial distribution, Poisson’s distribution; Continuous random variables – exponential distribution, gamma distribution; Central limit theorem; Normal and lognormal distributions."
+      },
+      {
+        "no": 5,
+        "text": "Statistics and sampling: Goodness of fit tests; regression and correlation analyses; estimation of distribution parameters from statistics; hypothesis testing and significance; Bayesian updating of distributions."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Papoulis, A, and S. U. Pillai (2002), Probability, Random Variables and Stochastic Processes,McGraw-Hill, New York."
+      },
+      {
+        "no": 2,
+        "book": "Richard A. Jonson and C. B. Gupta (2005), Miller and Freund's Probability and Statistics forEngineers, Pearson Education, Inc. United States."
+      },
+      {
+        "no": 3,
+        "book": "West M. and J. Harrison (1997), Bayesian Forecasting and Dynamic Models, Springer-Verlag,New York."
+      },
+      {
+        "no": 4,
+        "book": "Ang, A. H-S. and Tang, W., H. “Probability concepts in engineering: Emphasis on applications incivil and environmental engineering.” Wiley."
+      },
+      {
+        "no": 5,
+        "book": "Kottegoda, N. T., and Rosso, R. “Applied Statistics for Civil and Environmental Engineers.”Wiley."
+      },
+      {
+        "no": 6,
+        "book": "Ross, S. “A first course on probability.” Prentice Hall."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted; btech_ce_y4_syllabus_2021-22.pdf#e8a9f24c9ca8616e pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (Probability Methods in Civil Engineering)",
+    "source_history": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (first ingestion 2019-20); btech_ce_y4_syllabus_2021-22.pdf#e8a9f24c9ca8616e pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ce_y4_syllabus-cbcs_2019-20.pdf; 2021-22: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.15 row: Elective -6 pool member | RCE087 | Probability Methods in Civil Engineering | Core Deptt. | 3---0---0 | 70 | 20 | 10 | 100 | 3 | NPTEL (p.15 note): 'Departmental Elective 6 — RCE087 Probability Methods in Civil Engineering' is the elective identified/distributed through NPTEL | only a single book list printed under heading 'References:'; recorded under reference_books; no Text Books section | print typos kept verbatim: 'Richard A. Jonson', printed item number '6.Ross' (no space), unit-4 ends without period before [8] | Print quirks (btech_ce_y4_syllabus_2021-22.pdf): Only 4 course outcomes printed (no CO5) — not invented | No 'Text Books' section printed; only 'References' (6 items) | Reference 1 prints 'Processes,McGraw-Hill' (missing space) — kept verbatim | Reference 2 prints 'Jonson' and 'forEngineers' — kept verbatim | Reference 3 prints 'Springer-Verlag,New York' (missing space) — kept verbatim | Reference 4 prints 'incivil' (missing space) — kept verbatim | Reference 5 prints 'Engineers.”Wiley.' (missing space) — kept verbatim | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

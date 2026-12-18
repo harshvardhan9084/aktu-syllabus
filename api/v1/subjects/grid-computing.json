@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1429",
+    "subject_id": "grid-computing",
+    "subject": "Grid Computing",
+    "subject_name_print": "GRID COMPUTING",
+    "primary_code": "NCS-084",
+    "all_codes": [
+      "NCS-084"
+    ],
+    "code_history_all": "NCS-084 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 10, '2': 10, '3': 10, '4': 10, '5': 5}",
+    "units": [
+      {
+        "no": 1,
+        "text": "CONCEPTS AND ARCHITECTURE        10 Introduction-Parallel and Distributed Computing-Cluster Computing-Grid Computing- Anatomy and Physiology of Grid-Review of Web Services-OGSA-WSRF."
+      },
+      {
+        "no": 2,
+        "text": "GRID MONITORING 10 Grid Monitoring Architecture (GMA) - An Overview of Grid Monitoring Systems- GridICE – JAMM -MDS-Network Weather Service-R-GMA-Other Monitoring Systems- Ganglia and GridMon"
+      },
+      {
+        "no": 3,
+        "text": "GRID SECURITY AND RESOURCE MANAGEMENT                                             10 Grid Security-A Brief Security Primer-PKI-X509 Certificates-Grid Security-Grid Scheduling and Resource Management-Scheduling Paradigms- Working principles of Scheduling -A Review of Condor, SGE, PBS and LSF-Grid Scheduling with QoS."
+      },
+      {
+        "no": 4,
+        "text": "DATA MANAGEMENT AND GRID PORTALS                                                          10 Data Management-Categories and Origins of Structured Data-Data Management Challenges-Architectural Approaches-Collective, Data Management Services-Federation Services-Grid Portals-First-Generation Grid Portals-Second-Generation Grid Portals."
+      },
+      {
+        "no": 5,
+        "text": "GRID MIDDLEWARE                                                                                                   5 List of globally available Middlewares - Case Studies-Recent version of Globus Toolkit and gLite - Architecture, Components and Features"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "JoshyJoseph, CraigFellenstein—Grid Computing, Pearson Education, 2004."
+      },
+      {
+        "no": 2,
+        "book": "Vladimir Silva—Grid Computing for Developers,DreamtechPress, 2006."
+      },
+      {
+        "no": 3,
+        "book": "Fran Berman, Geoffrey C. Fox, Anthony J.G Hey   Grid Computing making the global infrastructure a Reality"
+      },
+      {
+        "no": 4,
+        "book": "AhmarAbbas--Grid Computing —A Practical Guide to Technology and Applications, Firewall Media, 2006."
+      },
+      {
+        "no": 5,
+        "book": "Joshy Joseph, Craig Fellenstein, Grid Computing, Pearson Education."
+      },
+      {
+        "no": 6,
+        "book": "Grid Computing Security, Anirban Chakrabarti, Springer, 2007."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "JoshyJoseph, CraigFellenstein—Grid Computing, Pearson Education, 2004."
+      },
+      {
+        "no": 2,
+        "book": "Vladimir Silva—Grid Computing for Developers,DreamtechPress, 2006."
+      },
+      {
+        "no": 3,
+        "book": "Fran Berman, Geoffrey C. Fox, Anthony J.G Hey Grid Computing making the global infrastructure a Reality, Wiley"
+      },
+      {
+        "no": 4,
+        "book": "AhmarAbbas--Grid Computing —A Practical Guide to Technology and Applications, Firewall Media, 2006."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (GRID COMPUTING)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective V' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 45 PERIODS'. | All-caps topic lines inside each unit carry the printed hour number; kept verbatim in body; also recorded in lectures_per_unit. | Printed run-together words kept: 'JoshyJoseph', 'CraigFellenstein—', 'Vladimir Silva—', 'Developers,DreamtechPress', 'AhmarAbbas--'. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   45 PERIODS'. | Hour counts: I=10, II=10, III=10, IV=10, V=5. | Unit titles print as ALL-CAPS lines with trailing hour count. | Typos verbatim: 'JoshyJoseph, CraigFellenstein—Grid Computing', 'DreamtechPress', 'AhmarAbbas--Grid Computing'; books 1 and 5 duplicate Joseph & Fellenstein entry. | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective V' (p.2).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

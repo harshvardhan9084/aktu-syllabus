@@ -1,0 +1,167 @@
+{
+  "data": {
+    "rr_id": "S2149",
+    "subject_id": "pdc-lab",
+    "subject": "PDC Lab",
+    "subject_name_print": "PDC Lab",
+    "primary_code": "BCH552",
+    "all_codes": [
+      "BCH552"
+    ],
+    "code_history_all": "BCH552 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"To provide knowledge to apply fundamental principles of chemical process dynamics and control.\", \"To teach dynamics of typical chemical engineering processes and experiments involving control loop design.\", \"To inculcate the hands on practice attitude in students to operate different types of controllers and valves when they work in these fields.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "On completion of this course, the students will be able to:"
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate fundamental understanding of process control."
+      },
+      {
+        "no": 3,
+        "text": "Develop transfer function (input-output) and models for linear dynamic processes."
+      },
+      {
+        "no": 4,
+        "text": "Characterize the dynamics and stability of processes based on mathematical analysis."
+      },
+      {
+        "no": 5,
+        "text": "Develop the mathematical model of various chemical processes."
+      },
+      {
+        "no": 6,
+        "text": "Understand different control modes and their application in controlling various processes and the working of different controllers and valves."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Coughnaowr, D. R., “Process Systems Analysis and Control”, McGraw- Hill, Inc 2017."
+      },
+      {
+        "no": 2,
+        "book": "Stephanopolous, G., “Chemical Process Control”, Prentice-Hall, 2008."
+      },
+      {
+        "no": 3,
+        "book": "Seborg, D. E., Edgar, T., and Mellichamp, D. A., “Process Dynamics and Control”, John Wiley and Sons, 2016."
+      },
+      {
+        "no": 4,
+        "book": "Bequette, B. W., “Process Control: Modeling, Design, and Simulation”, Prentice-Hall, Inc, 2003."
+      },
+      {
+        "no": 5,
+        "book": "Chidambaram, M., “Computer Control of Processes” Narosa Publishing House Pvt. Ltd., Ind, 1994."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Transient response to single tank system with storage & Flow to (a) step change (b) Impulse change input."
+      },
+      {
+        "no": 2,
+        "exp": "Transient response of non-interacting system in series."
+      },
+      {
+        "no": 3,
+        "exp": "Transient response of interacting system in series."
+      },
+      {
+        "no": 4,
+        "exp": "Study the operation of ON-OFF electronic temperature controller & determination of its performance to control the temperature of a system having capacity to store thermal energy."
+      },
+      {
+        "no": 5,
+        "exp": "Study the principle of operation & working of pneumatic servo system with various input functions."
+      },
+      {
+        "no": 6,
+        "exp": "Transient response of a CSTR System to step change."
+      },
+      {
+        "no": 7,
+        "exp": "Controlling a batch reactor using digital PID controller."
+      },
+      {
+        "no": 8,
+        "exp": "Study the dynamics of parallel & counter flow shell & tube heat exchanger."
+      },
+      {
+        "no": 9,
+        "exp": "Controlling of Parallel Flow & counter flow STHE using digital PI controller to have desired output."
+      },
+      {
+        "no": 10,
+        "exp": "Dynamics characteristics of mercury & water manometers."
+      },
+      {
+        "no": 11,
+        "exp": "Study of control value characteristics"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted",
+    "source_scheme_line": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (7 BCH552 PDC Lab 0 0 2 (CT/TA/Total blank) 50 50 100 1)",
+    "source_history": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_che_s5-6_syllabus_2024-25.pdf",
+    "notes": "Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): Course Outcomes list prints the preamble as numbered item 1; five outcome statements printed as items 2-6 (CO-PO table lists CO-1..CO-6). | CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | Experiment 11 prints 'Study of control value characteristics' (likely 'valve'; kept verbatim). | Lab subject: no unit theory printed; experiments list is the complete course detail. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S2001",
+    "subject_id": "molecular-biology-lab",
+    "subject": "Molecular Biology Lab",
+    "subject_name_print": "MOLECULAR BIOLOGY LAB",
+    "primary_code": "EBT-452",
+    "all_codes": [
+      "EBT-452"
+    ],
+    "code_history_all": "EBT-452 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Estimation of DNA content in the given sample by diphenylamine method. (Nitrogen cylinders, -200C fridge, grinders, cooling centrifuges, etc.)"
+      },
+      {
+        "no": 2,
+        "exp": "Estimation of RNA content by the Orcinol method."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of Tm of DNA and RNA."
+      },
+      {
+        "no": 4,
+        "exp": "Isolation of Plasmid DAN."
+      },
+      {
+        "no": 5,
+        "exp": "Isolation of bacterial/fungal genomic DAN."
+      },
+      {
+        "no": 6,
+        "exp": "Isolation of plant DNA."
+      },
+      {
+        "no": 7,
+        "exp": "Purification of DNA through columns. (Sorval, Cyclomixer, Electrophoresis units both vertical & horizontal, transillulminator, U.V. Torch, Gel documentation system, Thermal cycler etc.)"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (MOLECULAR BIOLOGY LAB)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'EBT :  452 MOLECULAR BIOLOGY LAB'. Typos kept verbatim: 'Plasmid DAN', 'genomic DAN' (DNA), '-200C fridge', 'Orcinol', 'transillulminator'. Equipment parentheticals are printed parts of the experiment lines.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

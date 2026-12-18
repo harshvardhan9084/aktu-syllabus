@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S2977",
+    "subject_id": "unix-and-shell-programming",
+    "subject": "UNIX AND SHELL PROGRAMMING",
+    "subject_name_print": "UNIX AND SHELL PROGRAMMING",
+    "primary_code": "MCA-203",
+    "all_codes": [
+      "MCA-203"
+    ],
+    "code_history_all": "MCA-203 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Unix, Unix system organization (the  kernel and the shell), Files and directories, \nLibrary  functions and system calls, Editors (vi and ed)."
+      },
+      {
+        "no": 2,
+        "text": "Types of Shells, Shell Metacharacters, Shell variables, Shell  scripts, Shell commands, the \nenvironment, Integer  arithmetic and string Manipulation, Special command line characters, \nDecision making and Loop control, controlling  terminal input,  trapping signals, arrays."
+      },
+      {
+        "no": 3,
+        "text": "Command line Argument, Background processes, process synchronization, Sharing of data, user-\nid, group-id, pipes, fifos, message queues, semaphores, shared variables, Introduction to socket \nprogramming."
+      },
+      {
+        "no": 4,
+        "text": "File System, mounting and unmounting file system, System booting, shutting down, handling user \naccount, backup, recovery, security, creating files, storage of   Files, Disk related commands."
+      },
+      {
+        "no": 5,
+        "text": "System development tools: lint, make, SCCS (source code control system), Language \ndevelopment tools: YACC, LEX, M4, Text formatting tools: nroff, troff, tbl, eqn, pic, Debugger \ntools: Dbx, Adb, Sdb, Strip and Ctrace."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Parata, “Advanced Unix programming guide”, BPB"
+      },
+      {
+        "no": 2,
+        "book": "Yashwant Kanitkar, “Unix Shell Programming”,  BPB"
+      },
+      {
+        "no": 3,
+        "book": "Meeta Gandhi, Tilak Shetty, Rajiv Shah, “The ‘C’ Odyssey Unix – the open boundless C”,  BPB"
+      },
+      {
+        "no": 4,
+        "book": "Sumitabh Das, “Unix Concepts and applications”, TMH"
+      },
+      {
+        "no": 5,
+        "book": "Mike Joy, Stephen Jarvis, Michael Luck, “Introducing Unix and Linux”, Palgrave Macmillan."
+      },
+      {
+        "no": 6,
+        "book": "Rachel Morgan, Henry McGilton, “Introducing Unix System V”, TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (UNIX AND SHELL PROGRAMMING)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): Title printed as 'UNIX AND SHELL PROGRAMMING' (double M in PROGRAMMING) | No L T P row printed for this subject | Double spaces present in several phrases (e.g., 'the  kernel', 'Library  functions', 'Shell  scripts', 'Integer  arithmetic', 'controlling  terminal input', '  trapping signals') | 'storage of   Files' contains three consecutive spaces | Unit headings have inconsistent formatting ('Unit-1 Introduction', 'Unit-2 Unix Shell programming', 'Unit-3 Portability With C', 'Unit-4 Unix System Administration', 'Unit-5 Different tools and Debugger') | Word 'user-id' split across lines as 'user-\nid' | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

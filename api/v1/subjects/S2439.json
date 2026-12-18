@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S2439",
+    "subject_id": "process-dynamics-and-control",
+    "subject": "Process Dynamics and Control",
+    "subject_name_print": "Process Dynamics & Control",
+    "primary_code": "BCH503",
+    "all_codes": [
+      "BCH503",
+      "NCH603",
+      "RCH602",
+      "ECH602",
+      "KCH503"
+    ],
+    "code_history_all": "BCH503 (2024-25, sem-5) -> NCH603 (2015-16) - codes printed with detailed syllabus in btech_che_syllabus_2015-16.pdf -> RCH602 (2018-19) - codes printed with detailed syllabus in btech_che_syllabus_2018-19.pdf -> ECH602 (2009-10) - codes printed with detailed syllabus in btech_che_y2-4_syllabus_2009-10.pdf -> KCH503 (2020-21) - codes printed with detailed syllabus in btech_che_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Engg. Maths",
+    "objectives_print": "[\"To impart knowledge about basic ideas, challenges, techniques, and applications of process control for controlling various processes.\", \"To teach the fundamental aspects of process dynamics and control, which includes developing dynamic models of processes, control strategies for linear time-invariant systems and instrumentation aspects.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "On completion of this course, the students will be able to:"
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate fundamental understanding of process control."
+      },
+      {
+        "no": 3,
+        "text": "Develop transfer function (input-output) and models for linear dynamic processes."
+      },
+      {
+        "no": 4,
+        "text": "Characterize the dynamics and stability of processes based on mathematical analysis."
+      },
+      {
+        "no": 5,
+        "text": "Develop the mathematical model of various chemical processes."
+      },
+      {
+        "no": 6,
+        "text": "Understand different control modes and their application in controlling various processes and the working of different controllers and valves."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to process control: Needs & control aspects of a chemical plant: stirred tank heater, flow in tank, control of heat exchanger, distillation column and reactor, SISO and MIMO control. Introduction to mathematical modeling: State variables and state equations, deviation variables, Measurement Techniques and Instruments for level, flow, temperature and pressure measurements; dead time, modeling with dead time, multivariable system, linearization of nonlinear systems."
+      },
+      {
+        "no": 2,
+        "text": "Laplace transform/ Inverse Transform: Laplace transform of step, impulse, pulse,ramp, trigonometric functions, derivative and integral functions, initial value theorem, Final value theorem, Dirac delta functions, Inverse Laplace transform, Inversion by partial fraction, solution of linear differential equation using Laplace transform, transfer function and input–output model, Poles & zeros of system."
+      },
+      {
+        "no": 3,
+        "text": "First Order System, physical examples of first order systems, Dynamic behavior of first order system: Time constant, steady state gain, response of the system, first order system in series Dynamic behaviors of second order system: study of interacting & non-interacting responses, inverse response, multi-capacity process, over-damped, critically damped, under-damped responses and their characteristics, overshoot, decay ratio, period of oscillation, rise time, ultimate period, delay time, transportaion lag."
+      },
+      {
+        "no": 4,
+        "text": "Components of a Control System (Sensors, Controllers, Actuators), Types of Control Systems: Open Loop vs. Closed Loop,  Basic Control System Configuration. Block diagram and Development of block diagram. Feedback control system: Basics of feedback control system, Types (Negative and Positive Feedback systems), Types of controllers: On-Off, P, PI, PID controllers (Principle, Transfer function, Mathematical Representation, Characteristics and example). Block diagram reduction to solve feedback loop, Transmission lines, final control elements, Control valves and their characteristics."
+      },
+      {
+        "no": 5,
+        "text": "Stability and Performance Analysis: Stability Criteria (Definition of Stability in Control Systems, Characteristic Equation and Stability Analysis), Servo and regulatory problems. Routh-Hurwitz Stability Criterion (Bode Plot: Magnitude and Phase Response, Bode Stability Criteria: Gain Margin and Phase Margin), Nyquist Stability Criterion, Gain Margin and Phase Margin (Definition, Calculation, and Interpretation. Design of controllers: Simple performance criteria, Time Integral performance criteria, Ziegler Nichols tuning technique, Cohen –coon tuning technique.  Introduction to advance control strategies: ratio, cascade, feed forward, override and valve"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Coughnaowr, D. R., “Process Systems Analysis and Control”, McGraw-Hill, Inc 2017."
+      },
+      {
+        "no": 2,
+        "book": "Stephanopolous, G., “Chemical Process Control”, Prentice-Hall, 2008."
+      },
+      {
+        "no": 3,
+        "book": "Seborg, D. E., Edgar, T., and Mellichamp, D. A., “Process Dynamics and Control”, John Wiley and Sons, 2016."
+      },
+      {
+        "no": 4,
+        "book": "Bequette, B. W., “Process Control: Modeling, Design, and Simulation”, Prentice-Hall, Inc, LE."
+      },
+      {
+        "no": 5,
+        "book": "Chidambaram, M., “Computer Control of Processes” Narosa Publishing House Pvt. Ltd., Ind, (LE) latest Edition."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted; btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted; btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted; btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted",
+    "source_scheme_line": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (3 BCH503 Process Dynamics and Control 3 1 0 20 10 30 70 100 4)",
+    "source_history": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (first ingestion 2024-25); btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (detailed syllabus ingested 2015-16); btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (detailed syllabus ingested 2018-19); btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (detailed syllabus ingested 2009-10); btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_che_s5-6_syllabus_2024-25.pdf; 2015-16: detailed syllabus ingested/verified from btech_che_syllabus_2015-16.pdf (codes+NCH603); 2018-19: detailed syllabus ingested/verified from btech_che_syllabus_2018-19.pdf (codes+RCH602); 2009-10: detailed syllabus ingested/verified from btech_che_y2-4_syllabus_2009-10.pdf (codes+ECH602); 2020-21: detailed syllabus ingested/verified from btech_che_y3_syllabus_2020-21.pdf (codes+KCH503); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): Course Outcomes list prints the preamble 'On completion of this course, the students will be able to:' as numbered item 1; the five outcome statements are printed as items 2-6; CO-PO table lists CO-1..CO-6. | CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | Unit-V text ends without stop: '...feed forward, override and valve' (print truncated). | Reference book 4 prints 'Prentice-Hall, Inc, LE.' and book 5 'Ind, (LE) latest Edition.' (printing artifacts kept verbatim). | Unit-III prints 'transportaion lag' (typo). | Print quirks (btech_che_syllabus_2015-16.pdf): Authors printed “Coughnaowr” and “Stephanopolous” (sic) — kept verbatim | Unit-4 prints “Controller tuning and design:,” stray comma after colon | Printed heading “Text Book:” (singular) but two books listed | Print quirks (btech_che_syllabus_2018-19.pdf): textbook heading prints 'Text Book:' (singular) though 2 items follow | 'Coughnaowr' (Coughanowr) and 'Stephanopolous' (Stephanopoulos) typos printed — kept verbatim | Unit 4 prints 'Controller tuning and design:,' (colon+comma) — kept verbatim | reference book 4 prints leading space inside quote '\" Instrumentation and Process Control\"' — kept verbatim | Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): No per-unit lecture markers printed for this subject; Unit I label printed 'Unit  I :' with extra spacing | Books header printed 'Test Books :' (typo for Text Books) | Printed typos kept verbatim: 'Transformation is study' (likely 'in study'), 'Coughanoowr', 'Harriot', 'Staphno polies' (Stefanopoulos), 'Prentic Hall' | Print quirks (btech_che_y3_syllabus_2020-21.pdf): Unit IV prints 'Controller tuning and design:, Online tuning-' (stray comma, sic; kept verbatim). | Unit lecture hours printed per unit: I=8, II=7, III=7, IV=8, V=10 (printed table total 40). | Scheme table prints 'Process Dynamics and Control'; header prints 'PROCESS DYNAMICS & CONTROL'. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

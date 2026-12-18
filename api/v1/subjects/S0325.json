@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S0325",
+    "subject_id": "bio-medical-signal-processing",
+    "subject": "BIO-MEDICAL SIGNAL PROCESSING",
+    "subject_name_print": "BIO-MEDICAL SIGNAL PROCESSING | detailed-doc print: EBM 603 BIOMEDICAL SIGNAL PROCESSING | detailed-doc print: BIOMEDICAL SIGNAL PROCESSING | detailed-doc print: BIO-MEDICAL SIGNAL PROCESSING | detailed-doc print: BIOMEDICAL SIGNAL PROCESSING | detai",
+    "primary_code": "EBM-603",
+    "all_codes": [
+      "EBM-603",
+      "RBM602",
+      "RBM-602",
+      "BEC-056",
+      "RIC080",
+      "EIC-032",
+      "BIC-062",
+      "NIC041",
+      "KOE082",
+      "BOE083"
+    ],
+    "code_history_all": "EBM-603 (2010-11, sem-6) -> RBM602 + RBM-602 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf -> BEC-056 (2024-25) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2024-25.pdf -> RIC080 (2019-20) - codes printed with detailed syllabus in btech_ei_y4_syllabus-cbcs_2019-20.pdf -> EIC-032 (2011-12) - codes printed with detailed syllabus in btech_ic_y4_syllabus_2011-12.pdf -> BIC-062 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf -> NIC041 () - codes printed with detailed syllabus in  -> KOE082 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE083 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"COURSE OBJECTIVE:\", \"1. To understand the basic Physiology of - Nervous system, Circulatory system, Respiratory system and Urinary system.\", \"2. To understand the concept of action potential, electrode theory and different biopotential characteristics and recording methods.\", \"3. To study various computer aided devices for biomedical applications.\", \"4. To study and understand basics of biotelemetry systems.\", \"5. To study the use of physiological assist devices\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the basics of biomedical signals."
+      },
+      {
+        "no": 2,
+        "text": "Analyses of ECG signals."
+      },
+      {
+        "no": 3,
+        "text": "To Analyze the data reduction techniques."
+      },
+      {
+        "no": 4,
+        "text": "Analyses of EEG signals."
+      },
+      {
+        "no": 5,
+        "text": "To understand the advance techniques of signal processing"
+      },
+      {
+        "no": 6,
+        "text": "Differentiate between the various techniques for measurement of parameters."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Bio-Medical Signals: Classification, \nAcquisition and Difficulties during Acquisition. Basics of \nElectrocardiography, \nElectroencephalography, \nElectromyography \n& \nelectro-retinography \nRole \nof \nComputers in the Analysis, Processing, Monitoring & \nControl and image reconstruction in bio-medical field."
+      },
+      {
+        "no": 2,
+        "text": "ECG: Measurement of Amplitude and Time Intervals, \nQRS Detection (Different Methods), ST Segment Analysis, \nRemoval \nof \nBaseline \nWander \nand \nPower \nline \nInterferences, Arrhythmia Analysis, Portable Arrhythmia \nMonitors."
+      },
+      {
+        "no": 3,
+        "text": "Data Reduction: Turning  Point algorithm, AZTEC \nAlgorithm, Fan Algorithm, Huffman and Modified \nHuffman Coding,  Run Length. Coding."
+      },
+      {
+        "no": 4,
+        "text": "EEG: Neurological Signal Processing, EEG characteristic, \nlinear prediction theory, Sleep EEG, Dynamics of \nSleep/Wake transition. Study of pattern of brain waves, \nEpilepsy-Transition, detection and  \nEstimation. EEG Analysis By Spectral Estimation: The Bt \nMethod, Periodogram, Maximum Entropy Method & AR \nMethod, Moving Average Method. The ARMA Methods, \nMaximum Likelihood Method."
+      },
+      {
+        "no": 5,
+        "text": "EP Estimation: by Signal Averaging, Adaptive Filtering:- \nGeneral Structures of Adaptive filters, LMS Adaptive \nFilter, Adaptive Noise Cancelling, Wavelet Detection:- \nIntroduction, Detection By Structural features,  Matched  \nFiltering, Adaptive Wavelet  Detection, Detection of \nOverlapping Wavelets."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Willis J. Tomkin, “Biomedical Digital Signal Processing”, PHI."
+      },
+      {
+        "no": 2,
+        "book": "D. C. Reddy, “Biomedical Signal Processing”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Cromwell Weibel and Pfeifer, “Biomedical Instrumentation and Measurement”, PHI"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Arnon Cohen, “Biomedical Signal Processing (volume-I)”, Licrc Press\\"
+      },
+      {
+        "no": 2,
+        "book": "Rangaraj M. Rangayyan, “Biomedical Signal Analysis A Case Study Approach”, John Wiley and Sons Inc."
+      },
+      {
+        "no": 3,
+        "book": "John G. Webster, “Medical instrumentation Application and Design”, John Wiley & Sons Inc"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (BIO-MEDICAL SIGNAL PROCESSING)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (detailed syllabus ingested 2011-12); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (unit1, unit2, unit3, unit4, unit5, P, name_print, units_count=5); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (unit3, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, name_print, codes+RBM602,RBM-602); 2024-25: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: detailed syllabus ingested/verified from btech_ei_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit4, unit5, co1, co2, co3, co4...); 2011-12: detailed syllabus ingested/verified from btech_ic_y4_syllabus_2011-12.pdf (unit1, unit4, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks...); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (unit1, unit2, unit4, unit5, co1, co2, co3, co4...); : detailed syllabus ingested/verified from  (codes+NIC041); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, textbooks, refbooks...); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17.pdf (session=2016-17, name_print); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, refbooks, session=2021-22...); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, refbooks, session=2025-26...)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Six units printed (Unit 1..Unit 6); no per-unit lecture counts printed. | 'Transformation. and reduction' (Unit 1), 'cross correlation ,' (Unit 6), 'Mat lab' spacing - kept verbatim. | Printed pp.16-17. | Print quirks (btech_bme_syllabus_2011-12.pdf): Printed punctuation quirks kept verbatim: 'Transformation. and reduction', 'cross correlation ,', 'bio - signals' spacing, 'Spiro Gram'. | Book list headings printed as 'TEXT' and 'References'. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Code prints 'RBM-602' (with dash) in the Sem VI scheme table and 'RBM602' on the syllabus page; both printed forms recorded. | Unit 5 prints 'Transformation. and reduction' (stray period) as printed. | Unit 3 prints 'ADC’s and DAC’s' as printed. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.13) prints code as 'BEC- 056' (hyphen split across lines). | Textbook 3 prints 'Crommwell, Weibel and Pfeifer' (sic); Reference 1 prints 'Licrc Press' (sic, CRC Press). | CO intro printed as 'Course Outcomes: At the end of this course students will able to' (sic, missing 'be'). | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Six COs printed (CO1-CO6) — not the usual five. | Reference book 1 ends with a trailing backslash after 'Licrc Press' (verbatim print). | Printed typos kept verbatim: textbook 1 author 'Willis J. Tomkin', textbook 3 'Crommwell Weibel and Pfeifer', ref 1 'Licrc Press'. | Scheme list prints NPTEL link '(NPTEL : https://nptel.ac.in/courses/108105101/3 )' alongside the subject name. | Departmental Elective-V pool subject (p.3 list). | Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Member of Elective-III pool (p.3), printed there as '2. EIC-032 Bio-medical Signal Processing'; semester 8 and marks inherited from the Departmental Elective-III scheme row EIC-03* (p.2). | Text Books / Reference Books blocks printed above the heading (p.15 top); textbook 3 author printed 'Crommwell,Weibel and Pfeifer' (sic, missing space after comma); textbook 2 printed without a trailing period. | Unit-1 and Unit-4 each print multiple sub-rows with lecture counts 2; 4; 2 and 2; 6; unit-2 Text No./Chapter printed '1/12 & 13, 2/ 7' (stray space, sic); unit-5 prints 'Adaptive Filtering:-' and 'Wavelet Detection:-' (sic). | Print quirks (): Typo in textbook 3: 'Crommwell' printed for 'Cromwell' | Typo in reference book 1: 'Licrc Press' printed for 'CRC Press' | 'The Bt Method' in Unit IV - possibly 'BT Method' | Course outcomes intro line: 'At the end of this course students will able to' (missing 'be') | Print quirks (btech_y3_syllabus_2024-25.pdf): Code printed as 'BIC-062' with hyphen. | Unit IV contains 'Epilepsy- Transition' with hyphen and space. | Unit IV contains 'The Bt Method' (likely typo for 'BT Method'). | Textbook 3 author 'Crommwell' is misspelled. | Course outcomes list has inconsistent punctuation (some end with period, last does not). | Print quirks (): Printed code appears as 'NIC 041' (space) rather than 'NIC-041'. | Textbook author 'Crommwell' likely typo for 'Cromwell'. | Reference book publisher 'Licrc Press' likely typo for 'CRC Press'. | Trailing backslashes after reference book entries. | Unit IV contains 'The Bt Method' possibly 'BT Method'. | Elective heading uses en dash. | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y4_syllabus_2016-17.pdf): Printed code appears as 'NIC 041' (space) rather than 'NIC-041'. | Text | W3: no K-levels in any cited doc's text layer — cited doc has image-only pages; page-image read needed | W8b: OCR page-image probe (14 pages, tesseract, 2026-11-09): no recoverable printed CO/K sequence — K-levels not recoverable from print evidence | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (BIO-MEDICAL SIGNAL PROCESSING) (btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb p.3) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab, btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb, btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5) — no printed scheme row recoverable | W12a (owner directive D2 2026-11-13): noted typo(s) Crommwell FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "kls_raster_candidate;w5_scheme_mismatch;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

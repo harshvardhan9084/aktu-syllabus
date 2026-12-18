@@ -1,0 +1,100 @@
+{
+  "data": {
+    "rr_id": "S1763",
+    "subject_id": "m-s-excel-1",
+    "subject": "M S EXCEL -1",
+    "subject_name_print": "M S EXCEL -1",
+    "primary_code": "KMBI506",
+    "all_codes": [
+      "KMBI506",
+      "RMBI506"
+    ],
+    "code_history_all": "KMBI506 (2020-21) -> RMBI506 (2019-20) - codes printed with detailed syllabus in mba-integrated_y3_syllabus_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration (Integrated)",
+    "course_rr_id": "C0112",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"This course is to be conducted in a computer lab under the trained and qualified trainer.\", \"All computers should have licensed MS Office on which students will learn and practice.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Spread Sheet terminologies and basic concept"
+      },
+      {
+        "no": 2,
+        "exp": "Entering various data type in MS Excel worksheet like date, strings, decimal etc"
+      },
+      {
+        "no": 3,
+        "exp": "Working with small functions like sum, sum if, average, mini, max count"
+      },
+      {
+        "no": 4,
+        "exp": "Creating simple chart in MS Excel"
+      },
+      {
+        "no": 5,
+        "exp": "Simple sorting and filtering data"
+      },
+      {
+        "no": 6,
+        "exp": "Becoming familiar with power point presentation"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 pp.as-drafted; mba-integrated_y3_syllabus_2019-20.pdf#f3b81ebda2e73e90 pp.as-drafted",
+    "source_scheme_line": "mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 pp.as-drafted (M S EXCEL -1)",
+    "source_history": "mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 pp.as-drafted (first ingestion 2020-21); mba-integrated_y3_syllabus_2019-20.pdf#f3b81ebda2e73e90 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mba-integrated_y3_model-curriculum_2020-21.pdf; 2019-20: detailed syllabus ingested/verified from mba-integrated_y3_syllabus_2019-20.pdf (codes+RMBI506)",
+    "notes": "flags: lab_course_no_units_numbered_topic_list | Print quirks (mba-integrated_y3_model-curriculum_2020-21.pdf): Course content is presented as a numbered topic list (1-6) rather than formal units: 1. Spread Sheet terminologies and basic concept; 2. Entering various data type in MS Excel worksheet like date, strings, decimal etc; 3. Working with small functions like sum, sum if, average, mini, max count; 4. Creating simple chart in MS Excel; 5. Simple sorting and filtering data; 6. Becoming familiar with power point presentation. | no unit structure printed: the course is a computer-lab practicum (print: 'This course is to be conducted in a computer lab under the trained and qualified trainer. All computers should have licensed MS Office...'); the printed numbered topic list (1-6) is the entire content, recorded verbatim in experiments (RULES §6 visible-print-authoritative) | Print quirks (mba-integrated_y3_syllabus_2019-20.pdf): Course description includes a list of topics instead of formal units. | Printed name has spaces between letters: 'M S EXCEL -1'. | Topic 3 has 'mini, max count' possibly typo for 'min, max, count'. | Topic 6 has 'power point' two words. | Leading spaces on first description line preserved verbatim. | no unit structure printed: the course is a computer-lab practicum (print: 'This course is to be conducted in a computer lab under the trained and qualified trainer. All computers should have licensed MS Office...'); the printed numbered topic list (1-6) is the entire content, recorded verbatim in experiments (RULES §6 visible-print-authoritative) | W10c probe: no_header_above at mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 p.2 | W10c2 probe: no_header_above at mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 p.None | W10f probe: code_found_no_header at mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 p.2; mba-integrated_y3_model-curriculum_2020-21.pdf#5f66b41dedb475d9 p.8",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0112",
+        "course": "Master of Business Administration (Integrated)",
+        "branch_rr_id": "B011201",
+        "branch": "Master of Business Administration (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

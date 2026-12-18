@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1092",
+    "subject_id": "english-language-technical-writing",
+    "subject": "English Language & Technical Writing",
+    "subject_name_print": "English Language & Technical Writing",
+    "primary_code": "EAG-106",
+    "all_codes": [
+      "EAG-106"
+    ],
+    "code_history_all": "EAG-106 (2008-09, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2008-09",
+    "first_introduced_session": "2008-09",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Technical Communication Nature; Origin and Scope; Feature and General Writing; Significance; Style: Objective Style as Contrary to Literary Composition. Forms of Technical Communication: Reports: Types, Significance, Structure & Style of Report; Writing of Reports: Project, Thesis, Dissertation Writing; Technical Paper & Scientific Article Writing: Elements, Methods & Technical Objectives;"
+      },
+      {
+        "no": 2,
+        "text": "Pre-Requisites of Technical Written Communication Vocabulary Building : Homophones (Words Similar in sound but different in Meanings); Word-formation; One-Word substitute; New & Select Vocabulary Building (about 500 words) Functional Grammar : Patterns and Correct usage (Parts of speech); Syntax Concord; Prepositions; Articles. Requisites of Good Sentence and Paragraph Writing: Requisites of Good Sentence Writing; Paragraph Writing; Unity, Coherence and Emphasis; Development of Paragraph: Inductive Order, Deductive Order,"
+      },
+      {
+        "no": 3,
+        "text": "Business Correspondence: Principles; Features; Sales and Credit Letters: Letters of Enquiry, Quotation, Order, Claim, Complaint and Adjustment letters, Bio-Data Making, Resumes/Job Application Processing."
+      },
+      {
+        "no": 4,
+        "text": "Dimensions of Spoken English: Using English Language Laboratory : Stress, Intonation, Rhythm, Phonemes, Allophones, Phonetic Transcription, Listening, Reading & Comprehension of Speech and Reproduction of Response."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "English Grammar& Composition by P.C. Wren & Martin, S.Chand & Co. Ltd., New Delhi,2007"
+      },
+      {
+        "no": 2,
+        "book": "Current English Grammar and Usage with Composition by R.P.Sinha, Oxford Univ.Press, New Delhi"
+      },
+      {
+        "no": 3,
+        "book": "Improve Your Writing by V.N.Arora and Laxmi Chandra, Oxford Univ, New Delhi,2006"
+      },
+      {
+        "no": 4,
+        "book": "Technical Communication –Principles and Practices by Meenakshi Raman & Sangeeta Sharma, Oxford Univ, Press 2007, New Delhi"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted; btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted",
+    "source_scheme_line": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (English Language & Technical Writing)",
+    "source_history": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (first ingestion 2008-09); btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from btech_ag_evaluation-scheme_2008-09.pdf; 2008-09: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2008-09.pdf (unit1, unit2, unit3, unit4, P, textbooks, units_count=4, has_det=TRUE)",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_y4_syllabus_2008-09.pdf): Detail page (p.10) header prints 'EAG-106 ENGLISH LANGUAGE & TECHNICAL WRITING'. | Only four units printed (Unit-I..IV); no Unit-V. | Unit headers printed inconsistently: 'Unit – I :', 'Unit-II :', 'Unit : III :', 'Unit-IV :'. | Books printed under a single combined header 'Texts Books/ References' — all four listed as textbooks (no separate reference list printed).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

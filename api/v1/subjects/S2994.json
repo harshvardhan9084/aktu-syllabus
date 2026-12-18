@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S2994",
+    "subject_id": "vlsi-circuit-testing-and-testability",
+    "subject": "VLSI CIRCUIT TESTING AND TESTABILITY",
+    "subject_name_print": "VLSI CIRCUIT TESTING AND TESTABILITY",
+    "primary_code": "BVL603",
+    "all_codes": [
+      "BVL603"
+    ],
+    "code_history_all": "BVL603 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concepts of digital testing and Fault models."
+      },
+      {
+        "no": 2,
+        "text": "Apply fault equivalence and dominance collapsing."
+      },
+      {
+        "no": 3,
+        "text": "Apply fault simulation algorithms on digital circuits."
+      },
+      {
+        "no": 4,
+        "text": "Understand and analyze combinational ATPG algorithms."
+      },
+      {
+        "no": 5,
+        "text": "Design testable combinational & sequential circuits."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Faults in Digital Circuits: Fault modelling, fault detection, redundancy, equivalence, fault location, fault dominance. Stuck at faults, bridging faults, stuck open faults, Transient faults, Permanent faults."
+      },
+      {
+        "no": 2,
+        "text": "Testing and Testability of Combinational Circuits  \nTest generation basics, test generation algorithms, path sensitization, Boolean difference, D-algorithm, PODEM, Testable combinational logic circuit design."
+      },
+      {
+        "no": 3,
+        "text": "Testing and Testability of Sequential Circuits  \nTesting of sequential circuits as iterative combinational circuits, State table verification, Test generation based on circuit structure, Design of testable sequential circuits, Ad Hoc design rules, Scan path technique (scan design), Partial scan, Boundary scan"
+      },
+      {
+        "no": 4,
+        "text": "Memory, Delay, Fault AND IDDQ Testing  \nTestable memory design, RAM fault models, test algorithms for RAMs, Delay faults, Delay test, IDDQ testing, limitations of IDDQ Testing"
+      },
+      {
+        "no": 5,
+        "text": "Design for testability: controllability and observability, Random test generation, transition count testing, signature analysis, syndrome testable design, RMC, Level sensitive scans design, BIST: LSSD on-chip self-test, BILBO, BIDCO."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "P. K. Lala, “Digital Circuit Testing and Testability”, Academic Press."
+      },
+      {
+        "no": 2,
+        "book": "M.L. Bushnell and V.D. Agrawal, “Essentials of Electronic Testing for Digital, Memory and Mixed-Signal VLSI Circuits”, Kluwar Academic Publishers."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "N.K. Jha and S.G. Gupta, “Testing of Digital Systems”, Cambridge University Press."
+      },
+      {
+        "no": 2,
+        "book": "Zainalabe Navabi, “Digital System Test and Testable Design: Using HDL Models and Architectures”, Springer."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (VLSI CIRCUIT TESTING AND TESTABILITY)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: cross_page_section -> departmental-elective at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.3 (section continues from p.2) | W10c2 probe: no_header_above at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.None | W10f probe: code_found_no_header at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.3; btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.24",
+    "quality_flags": "kls_not_printed;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

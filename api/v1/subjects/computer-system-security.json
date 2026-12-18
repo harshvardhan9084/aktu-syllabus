@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S0647",
+    "subject_id": "computer-system-security",
+    "subject": "Computer System Security",
+    "subject_name_print": "Computer System Security",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "KNC401 (2019-20) - codes printed with detailed syllabus in btech_eee-ece_y2_model-curriculum_2019-20.pdf; KNC401 re-assigned by AKTU to Python Programming/Computer System Security per the  scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Computer System Security Introduction: Introduction, What is computer security and what to l\nearn?, Sample Attacks, The Marketplace for vulnerabilities, Error 404 Hacking digital India part 1\nchase. \nHijacking & Defense: Control Hijacking,More Control Hijacking attacks integer overflow,More\nControl Hijacking attacks format string vulnerabilities, Defense against Control Hijacking - \nPlatform Defenses, Defense against Control Hijacking - Run-time Defenses, Advanced Control\nHijacking attacks."
+      },
+      {
+        "no": 2,
+        "text": "Confidentiality Policies: Confinement Principle,Detour Unix user IDs process IDs and privileges\n, More on confinement techniques,System call interposition,Error 404 digital Hacking in India\npart 2 chase, VM based isolation,Confinement principle,Software fault isolation, Rootkits\n,Intrusion Detection Systems"
+      },
+      {
+        "no": 3,
+        "text": "Secure architecture principles isolation and leas: Access Control Concepts, Unix and windows\naccess control summary,Other issues in access control,Introduction to browser isolation . \nWeb security landscape : Web security definitions goals and threat models, HTTP content\nrendering .Browser isolation .Security interface, Cookies frames and frame busting, Major web\nserver threats,Cross site request forgery,Cross site scripting,Defenses and protections against XSS\n, Finding vulnerabilities,Secure development."
+      },
+      {
+        "no": 4,
+        "text": "Basic cryptography: Public key cryptography,RSA public key crypto,Digital signature Hash\nfunctions,Public key distribution,Real world protocols,Basic terminologies,Email security\ncertificates,Transport Layer security TLS,IP security, DNS security."
+      },
+      {
+        "no": 5,
+        "text": "Internet Infrastructure: Basic security problems, Routing security,DNS revisited,Summary of\nweaknesses of internet security,.Link layer connectivity and TCP IP connectivity, Packet filtering\nfirewall,Intrusion detection."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted; btech_y2_non-credit-courses_2018-19.pdf#7d60f5adaf7304ba pp.as-drafted",
+    "source_scheme_line": "btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (Computer System Security)",
+    "source_history": "btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (first ingestion 2019-20); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_non-credit-courses_2018-19.pdf#7d60f5adaf7304ba pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_eee-ece_y2_model-curriculum_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (T, P, credit, codes+KNC401); KNC401 ownership recorded per the 2019-20 print (code-reassigned KNC401: owned by cyber-security; name identity -> computer-system-security); KNC401 ownership transferred to python-programming-computer-system-security per newest printed scheme/syllabus evidence (recorded B3 remedy); 2018-19: detailed syllabus ingested/verified from btech_y2_non-credit-courses_2018-19.pdf (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, backfill-unit5, units_count=5, has_det=TRUE); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): scheme-row-only; detailed syllabus not printed in this document. | Member of the OR-slot pair print (p.2, SEMESTER- III scheme table, Sl. No. 10): 'KNC301/KNC302 Computer System Security/Python Programming' — this entry records the KNC301 member; the slot print is preserved verbatim in non_subject_rows. | Audit KNC row prints Credit as offset spacing ('      0'); its row-Total cell is printed blank (sessional 25 and TE 50 not summed in print) and it is excluded from the printed semester total (950). | L-T-P, marks and credit are the shared printed values of the OR-slot row. | Code KNC301 prints on this subject in the 2019-20 scheme, but the code is owned by cyber-security from its 2023-24 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.63 < 0.84 = different subject, not a print variant) | Print quirks (btech_y2_non-credit-courses_2018-19.pdf): Textbooks 1 and 3 are identical duplicates | Unit III heading reads 'leas' (possibly typo for 'least') | Unit V contains '.Link layer' with leading period | Stray '\\' glyph at top of page 3 | Word 'learn' split across line break in Unit I ('l\\nearn?') | Word 'Hijacking' split across line break in Unit I ('Control\\nHijacking') | 'chase.' in Unit I may be a typo | Mapped With URL printed: https://ict.iitk.ac.in/product/computer-system-security/ | patch-b39: NO course code is printed anywhere in this 4-page non-credit doc (checked every page; the doc prints only the subject name as a section header — 'COMPUTER SYSTEM SECURITY' p.2 / 'PYTHON PROGRAMMING' p.3 — with 'Mapped With' MOOC URLs; zero-guess forbids inventing codes; v10 B06 no-code class) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2, btech_y2_non-credit-courses_2018-19.pdf#7d60f5adaf7304ba) — no printed scheme row recoverable",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;w5_scheme_mismatch;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S2646",
+    "subject_id": "seed-process-engg",
+    "subject": "Seed Process Engg",
+    "subject_name_print": "3-Seed Process Engg (NAG-023)",
+    "primary_code": "NAG-023",
+    "all_codes": [
+      "NAG-023"
+    ],
+    "code_history_all": "NAG-023 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Seed processing and its importance, principles of seed processing, seed industry and seed acts; Development of seed industry in India, Preparing seed for processing; Seed conditioning machines. Debearder machines, Hand and power operated shelling machines; Seed cleaning, grading and separating machines& their design."
+      },
+      {
+        "no": 2,
+        "text": "Seed drying, natural and mechanical, dryers for seeds. Types & operation and maintenance of seed dryers; Seed cleaning; different type of air-screen cleaning/ separating machines, Seed grading; different types of seed graders such as length and breadth separators, disc separators, Indented cylinder separator, gravity separator; De-stoner; Air classifier Magnetic separators, colour separators and operation, care & maintenance of cleaners and graders."
+      },
+      {
+        "no": 3,
+        "text": "Seed treatment; types of treatment, methods and related equipments such as liquid treaters, slurry treaters, dust and fumigants, precautions regarding the seed treatment and ISI recommendations; Seed packaging, stitching and bag closing machines, automatic weighing machines and tagging etc."
+      },
+      {
+        "no": 4,
+        "text": "Seed storage; principles of seed storage, storage structures; Dehumidifiers to control temp, RH and moisture, changes in seed quality during storage. CAP storage of hermetically sealed storages; Grain bins and silos, drying-cum-storage bins and their design."
+      },
+      {
+        "no": 5,
+        "text": "Seed conveyors; bucket elevators, belt conveyors, screw conveyors, trucks Wagons; Repair and maintenance of different types of conveying devices; Seed plant layout design and construction."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted (Sem VII scheme row 2 (p.1): 2 | NAG041-043 | Open Elective other Depts -2 | L3 T1 P0 | CA:30 TA:20 Sessional Total:50 | )",
+    "source_history": "btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_y4_syllabus_2016-17.pdf",
+    "notes": "flags: code_collision_in_document,code_collision_in_document_pool_list_stripped | Print quirks (btech_ag_y4_syllabus_2016-17.pdf): Detail page prints code NAG-023 while the p.1 list prints NAG-043 for the same slot; both recorded. | Typos kept verbatim: 'machines& their' (Unit-1), 'Air classifier Magnetic separators' (missing punctuation, Unit-2). | Unit headings print in mixed styles in this subject: 'Unit-1' then 'UNIT- II'..'UNIT- V'. | NAG-043 is ALSO printed as the detail code of 'Wasteland Development' (p.16) — code collision inside the document. | Printed sessional sub-columns are 'CA' and 'TA'; draft marks map CA->sessional_ct, TA->sessional_ta. | PATCH-B08-COLLISION: pool-list prints NAG-043 stripped from codes. detail p.4 prints NAG-023 for Seed Process Engg; the OE-2 pool list prints NAG-043 for it, but NAG-043 is the DE-IV detail print of Wasteland Development. Printed evidence kept verbatim here per RULES §6.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

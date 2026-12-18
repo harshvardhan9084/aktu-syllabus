@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S1946",
+    "subject_id": "microwave-radar",
+    "subject": "Microwave & Radar",
+    "subject_name_print": "MICROWAVE & RADAR",
+    "primary_code": "EEC-066",
+    "all_codes": [
+      "EEC-066"
+    ],
+    "code_history_all": "EEC-066 (2009-10, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 8,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "PROPAGATION THROUGH WAVEGUIDES: Rectangular waveguide, solution of wave equation in rectangular co-ordintes derivation of field equations for TE & TM modes degenerate and dominate mode, Power Transmission and Power loss, Excitation of waveguides, nonexistence of TEM mode in wave guides, Introduction to circular of TEM mode in waveguides, Introduction to circular of TEM mode in waveguides, Introduction to circular Waveguides, Stripline and microstripline."
+      },
+      {
+        "no": 2,
+        "text": "MICROWAVE CAVITY RESONATORS: Rectangular and cylindrical cavities, Quality factor, Excitation of cavities. MICROWAVE COMPONENTS: Wave guide couplings, bends and twists, Transitions, Directional couplers, hybrid couplers, Matched load, Attenuators and phase shifters, E-plane, H-plane and Hybrid Tees, Hybrid ring. Waveguide discontinuities, Windows, Irises and Tuning screws, Detectors, wave meters; Isolators and Circulators, tunable detector, slotted line carriage, VSWR meter. Scattering Matrix."
+      },
+      {
+        "no": 3,
+        "text": "MICROWAVE MEASUREMENTS: Measurement of frequency, Wave length, VSWR, Impedance Attenuation, Low and high power. Radiation pattern."
+      },
+      {
+        "no": 4,
+        "text": "Limitation of conventional active devices at Microwave frequency."
+      },
+      {
+        "no": 5,
+        "text": "MICROWAVE TUBES: Klystron, Reflex Klystron, Magnetron, TWT, BWO: Their schematic, Principle of operation, performance characteristics and application."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Liao, S.Y. / Microwave Devices & Circuits; PHI 3rd Ed."
+      },
+      {
+        "no": 2,
+        "book": "2 M.I. Skolnik, Introduction to Radar Engineering ; THM"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Collin, R.E. Foundations for Microwave Engineering; TMH 2nd Ed."
+      },
+      {
+        "no": 2,
+        "book": "Rizzi, Microwave Engineering: Passive Circuits; PHI."
+      },
+      {
+        "no": 3,
+        "book": "A Das and S.K. Das, Microwave Engineering; TMH."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (MICROWAVE & RADAR)",
+    "source_history": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_en_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_en_syllabus_2009-10.pdf): L-T-P not printed on the syllabus header; recorded from the Sem-VIII scheme row for the ‘Departmental Elective-VI’ slot (3 1 0, p.7). | Eight units printed (UNIT-I..UNIT-VIII); topic headings in caps kept inline. | Unit-I prints ‘Introduction to circular of TEM mode in waveguides’ twice in succession — kept verbatim (print duplication). | Text book 2 printed as ‘2 M.I. Skolnik, Introduction to Radar Engineering ; THM’ with a stray leading ‘2’ — kept verbatim. | Print typos kept: ‘co-ordintes’, ‘dominate mode’, ‘SEMICUNDOTOR’, ‘THM’ (for TMH), ‘Principal of operation’. | Reference book numbering restarts at 1, as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

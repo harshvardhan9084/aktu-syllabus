@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S1689",
+    "subject_id": "introduction-to-microprocessor",
+    "subject": "Introduction to Microprocessor",
+    "subject_name_print": "EEC-406 : INTRODUCTION TO MICROPROCESSOR | detailed-doc print: REC405: INTRODUCTION TO MICROPROCESSOR",
+    "primary_code": "EEC-406",
+    "all_codes": [
+      "EEC-406",
+      "REC405"
+    ],
+    "code_history_all": "EEC-406 (2009-10, sem-4) -> REC405 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Microprocessor, Microprocessor architecture and its operations, Memory, Input & output devices, Logic devices for interfacing, The 8085 MPU, Example of an 8085 based computer, Memory interfacing."
+      },
+      {
+        "no": 2,
+        "text": "Basic interfacing concepts, Interfacing output displays, Interfacing input devices, Memory mapped I/O, Flow chart symbols, Data Transfer operations, Arithmetic operations, Logic Operations, Branch operation, Writing assembly language programs, Programming techniques: looping, counting and indexing."
+      },
+      {
+        "no": 3,
+        "text": "Additional data transfer and 16 bit arithmetic instruction, Arithmetic operations related to memory, Logic operation: rotate, compare, counter and time delays, Illustrative program: Hexadecimal counter, zero-to-nine, (module ten) counter, generating pulse waveforms, debugging counter and time delay, Stack, Subroutine, Restart, Conditional call and return instructions, Advance subroutine concepts, The 8085 Interrupts, 8085 vector interrupts."
+      },
+      {
+        "no": 4,
+        "text": "Program: BCD-to-Binary conversion, Binary-to-BCD conversion, BCD-to-Seven segment code converter, Binary-to-ASCII and ASCII-to-Binary code conversion, BCD Addition, BCD Subtraction, Introduction to Advance instructions and Application, Multiplication, Subtraction with carry."
+      },
+      {
+        "no": 5,
+        "text": "8255 Programmable peripheral interface, interfacing keyboard and seven segment display, 8254 (8253) programmable interval timer, 8259A programmable interrupt controller, Direct Memory Access and 8237 DMA controller. Introduction to 8086 microprocessor: Architecture of 8086 (Pin diagram, Functional block diagram, Register organization)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Gaonkar, Ramesh S, “Microprocessor Architecture, Programming and Applications with 8085”, Penram International Publishing."
+      },
+      {
+        "no": 2,
+        "book": "Ray A K, Bhurchandi K M, “Advanced Microprocessors and Peripherals”, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Hall D V,”Microprocessor Interfacing’, TMH"
+      },
+      {
+        "no": 4,
+        "book": "Liu and Gibson G A, “ Microcomputer System: The 8086/8088 family’’,PHI"
+      },
+      {
+        "no": 5,
+        "book": "Aditya P Mathur, “ Introduction to Microprocessor”, TMH"
+      },
+      {
+        "no": 6,
+        "book": "Brey, Barry B, “INTEL Microprocessors”, PHI"
+      },
+      {
+        "no": 7,
+        "book": "Renu Sigh & B.P.Sigh, “Microprocessor, Interfacing and Applications"
+      },
+      {
+        "no": 8,
+        "book": "M Rafiqzzaman, “Microprocessors, Theory and Applications”,"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Ramesh Gaonkar, “Microprocessor Architecture, Programming, and Applications with the 8085”, 5th Edition, Penram International Publication (India) Pvt. Ltd."
+      },
+      {
+        "no": 2,
+        "book": "Douglas V. Hall, “Microprocessors and Interfacing”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Yu-cheng Liu, Glenn A. Gibson, “Microcomputer Systems: The 8086 / 8088 Family - Architecture, Programming and Design”, Second Edition, Prentice Hall of India."
+      },
+      {
+        "no": 4,
+        "book": "Barry B. Brey, “The Intel Microprocessors, 8086/8088, 80186/80188, 80286, 80386, 80486, Pentium, Pentium Pro Processor, Pentium II, Pentium III, Pentium IV, Architecture,  Programming & Interfacing”, Eighth Edition, Pearson Prentice Hall, 2009."
+      },
+      {
+        "no": 5,
+        "book": "Peter Abel, “IBM PC Assembly language and programming”, Fifth Edition, Prentice Hall of India Pvt. Ltd."
+      },
+      {
+        "no": 6,
+        "book": "Mohamed Ali Mazidi, Janice Gillispie Mazidi, Rolin McKinlay, “The 8051 Microcontroller  and Embedded Systems: Using Assembly and C”, Pearson education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (EEC-406 : INTRODUCTION TO MICROPROCESSOR)",
+    "source_history": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (first ingestion 2009-10); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_cse_y2_scheme-syllabus_2009-10.pdf; 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Unit-II heading prints '*-bit Microprocessors:' (text-layer glyph confirmed); adjacent Unit-III prints '16-bit'; the '*' likely stands for '8' in print but is unresolvable without page-image access in this run — left verbatim. | Printed typos kept verbatim: 'Control & statu', '8253/8254programmable' (missing space), 'intel' lowercase; 'Instruction formats' and 'Instruction Classification' printed as consecutive lines without punctuation. | Book list printed under the single label 'Books' (no separate reference list). | Book quote marks malformed as printed: item 3 opens with a closing curly quote and closes with an apostrophe, item 4 closes with doubled apostrophes, item 7 has no closing quote, item 8 ends with a comma and no publisher. | 'Renu Sigh & B.P.Sigh' as printed (likely 'Singh'). | Printed under the title: 'Fourth Semester B.Tech CSE'. | L-T-P printed on the syllabus page as '3 1 0'. | Scheme row (p.3, Sem-IV row 3): EEC-406 | Introduction to Microprocessor | 3 1 0 | 30 20 50 100 150 | Credits 4; syllabus pp.10-11. | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): Printed typo kept verbatim: UNIT III '(module ten) counter' (sic) and 'Advance subroutine concepts'; UNIT IV 'Introduction to Advance instructions and Application'. | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9a2 probe: print_garbled @ textbooks_structured[7] at btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 p.11 — source print itself ends abruptly (print-faithful storage) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776, btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07) — no printed scheme row recoverable",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

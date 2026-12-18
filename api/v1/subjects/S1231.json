@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S1231",
+    "subject_id": "farm-power",
+    "subject": "Farm Power",
+    "subject_name_print": "Farm Power | detailed-doc print: FARM POWER",
+    "primary_code": "EAG-403",
+    "all_codes": [
+      "EAG-403",
+      "NAG-504"
+    ],
+    "code_history_all": "EAG-403 (2009-10, sem-4) -> NAG-504 (2015-16) - codes printed with detailed syllabus in btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Sources of farm power -conventional & non-conventional energy sources and their utilization. Classification of tractors and IC engines. Review of thermodynamic principles of IC (CI & SI) engines and deviation from ideal cycle."
+      },
+      {
+        "no": 2,
+        "text": "Engine & their components, their construction, operating principles and functions. Valves & valve mechanism. Firing order and diagram, criteria for selection."
+      },
+      {
+        "no": 3,
+        "text": "Study of constructional details, adjustments & operating principles of fuel & air supply, cooling, lubricating, ignition, governing and electrical systems."
+      },
+      {
+        "no": 4,
+        "text": "IC engine fuels - their properties & combustion of fuels, gasoline tests and their significance, diesel fuel tests and their significance, detonation and knocking in IC engines. Properties of coolants, anti freeze and anti-corrosion materials, lubricant types & study of their properties."
+      },
+      {
+        "no": 5,
+        "text": "Transmission systems of wheel and track type tractors: clutch, gear box, differential and final drive mechanism PTO system, type, standardization, belt and pulley on tractor and their standardization. Preventive maintenance of various systems"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tractors and their Power Units,John B. Lijiedahal, Paul K. Turnquist :CBS Publication"
+      },
+      {
+        "no": 2,
+        "book": "Farm Tractor maintenance and repair, S.C.Jain; Standard Publishers Distributors"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted; btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (Farm Power)",
+    "source_history": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (first ingestion 2009-10); btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ag_y3-4_syllabus_2009-10.pdf; 2015-16: detailed syllabus ingested/verified from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, P, name_print, codes+NAG-504)",
+    "notes": "Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Detailed section prints code as 'EAG -403' (space after EAG) and credit '4(3+1)' (p13); scheme prints 'EAG-403'. | Unit-2 prints glued 'functions.Engine'; Unit-3 prints 'starting,Engine' (p13) - as printed. | Unit-5 has no full stop (p14) - as printed. | Text Book block prints after EAG-453 lab list (p14); recorded here for the Farm Power group; author prints 'John B. Lijiedahal' (p14) as printed. | Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Heading prints code as 'NAG -504' (space before hyphen) — code recorded as NAG-504. | Books printed under heading 'Text Book' without serial numbers; numbered 1-2 here for structure only. | Textbook 1 prints 'Lijiedahal' (typo) — kept verbatim. | Scheme table (p.2) prints subject name 'Farm power'. | Syllabus page prints credit notation '4(3+1)'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

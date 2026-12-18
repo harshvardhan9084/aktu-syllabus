@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1054",
+    "subject_id": "engg-physics",
+    "subject": "Engg. Physics",
+    "subject_name_print": "Engg. Physics",
+    "primary_code": "EAG-102",
+    "all_codes": [
+      "EAG-102"
+    ],
+    "code_history_all": "EAG-102 (2008-09, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2008-09",
+    "first_introduced_session": "2008-09",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Surface tension-angle of contact, excess of pressure inside a spherical surface, capillary rise, determination of surface tension of jaeger's method. Viscosity:-stream line and turbulent motion, coefficient of viscosity, critical velocity, poiscullic's equation for flow of liquid through a tube, viscometer 06 Hrs"
+      },
+      {
+        "no": 2,
+        "text": "Interference-Thin films testing of the optical plane ness of surface, young’s double slit Experiment coherent sources lasers, intensity in young’s experiment. Interference in thin films Newton’s and Michelson's interferometer. Diffraction: Fraunhofer diffraction at single slit, diffraction at circular aperture, diffraction at double slit, diffraction gratings, resolving & dispersive power of a grating 10 Hrs"
+      },
+      {
+        "no": 3,
+        "text": "Polarisation: Production and detection of circularly and elliptically polarised light, Quater and half wave plates, optical activity, specific rotation,Loneniz half shade polarimeter,Determination of specific rotation and strength of sugar solution Lasers- Spontaneous and stimulated emission, Einstein A and B coefficients, population inversion, he-ne and ruby lasers, 08 Hrs"
+      },
+      {
+        "no": 4,
+        "text": "Magnetic properties of Materials: Para –Dia and Ferromagnetism, Langevinus theory od Dia- Magnetism. B. H –Curve, Hysteresis loss.Quantum theory: wave particle duality, Heisenberg uncertainty principle, wave function. De- Boglie –waves Time dependent and time independent Schrodinger’s Wave equations 08 Hrs"
+      },
+      {
+        "no": 5,
+        "text": "X Rays X- Rays, absorption of X-rays, diffraction of X rays, Bragg”s spectrometer Electronics- distinction between metals, insulators and semiconductors, intrinsic and extrinsic semiconductors, determination of energy gap in semiconductors, 06 Hrs"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A.K. Ghatak : Optics, TMH Publishers, 2006"
+      },
+      {
+        "no": 2,
+        "book": "Mechanics by DS Mathur,2007"
+      },
+      {
+        "no": 3,
+        "book": "Aurthur Beiser : Concepts of Modern Physics, TMH Publications, 2006"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Robert Resnick Wiley: Introduction to Special Theory of Relativity"
+      },
+      {
+        "no": 2,
+        "book": "Wehr Richords & Adiav : Physics of Atoms"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted; btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted",
+    "source_scheme_line": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (Engg. Physics)",
+    "source_history": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (first ingestion 2008-09); btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from btech_ag_evaluation-scheme_2008-09.pdf; 2008-09: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2008-09.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_y4_syllabus_2008-09.pdf): Detail page (p.5) header prints 'EAG- 102 ENGG PHYSICS'. | Printed typos kept verbatim: 'poiscullic's', 'plane ness', 'Quater', 'Loneniz', 'Langevinus theory od Dia- Magnetism', 'De- Boglie –waves', 'Bragg”s spectrometer'. | Unit hour annotations printed inside unit text: 06/10/08/08/06 Hrs. | W9a2 probe: print_garbled @ reference_books_structured[0] at btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 p.5 — source print itself ends abruptly (print-faithful storage) | W12a (owner directive D2 2026-11-13): noted typo(s) Wiely FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

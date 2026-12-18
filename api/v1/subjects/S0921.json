@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S0921",
+    "subject_id": "e-business",
+    "subject": "E-BUSINESS",
+    "subject_name_print": "E-BUSINESS",
+    "primary_code": "MBA218",
+    "all_codes": [
+      "MBA218"
+    ],
+    "code_history_all": "MBA218 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to E-Business: Overview of E-Business; Information Services; Interpersonal Communication; Shopping Services; \nVirtual Enterprises \nE-Commerce: Origin and Need of  E-Commerce; Factors affecting E-Commerce; Business dimension and technological \ndimension of E-Commerce; E-Commerce frame work; Internet as an E-Commerce enabler handling business transactions; \nHandling payments: Electronic Fund Transfer System, Digital Token an notational based electronic payment system, smart \ncard, credit card and emerging financial instruments"
+      },
+      {
+        "no": 2,
+        "text": "B2B E-Commerce: B2B E-Commerce models: supply oriented, buyer oriented, intermediary oriented; Just-in-time for B2B \ncommerce  \nMobile Commerce: Introduction to mobile commerce; Frame required for mobile computing; Challenges emerging in mobile \ncommerce security considerations"
+      },
+      {
+        "no": 3,
+        "text": "E-Commerce and Banking: changing dynamics in banking industry; Home banking and its implementation; Management issues \nin on-line banking \nE-Commerce and retailing: On-line retail industry dynamics; On-line mercantile models from customer perspective; \nManagement challenges in on-line retailing"
+      },
+      {
+        "no": 4,
+        "text": "E-Commerce and on-line publishing: On-line publishing approach from customer prospective; Supply chain management \nfundamentals; Intranets and Supply Chain Management; Managing retail supply chains, Supply chain Application Software \nEDI: EDI application in business development; EDI technology; EDI as a re-engineering tool; Financial EDI"
+      },
+      {
+        "no": 5,
+        "text": "Indian Perspective: Benefits of E-Commerce; Drawbacks and limitations of E-Commerce; \nMajor requirements in E-Business; Emerging trends and technologies in E-Business; From E-Commerce to E-Business \nWeb security: Introduction; Firewalls and transaction security;."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Bhaskar- E-Commerce (Tata McGraw-Hill)"
+      },
+      {
+        "no": 2,
+        "book": "Krishnamurthy- E-Commerce Management: Text and Cases (Vikas)"
+      },
+      {
+        "no": 3,
+        "book": "Laudon and Traver- E-Commerce: Business, Technology, Society (Pearson Education)"
+      },
+      {
+        "no": 4,
+        "book": "Michel D et al- Business-to-Business Marketing (Palgrave, 2003)"
+      },
+      {
+        "no": 5,
+        "book": "Greenstein and Feinman- Internet securities"
+      },
+      {
+        "no": 6,
+        "book": "Kalakota and Whinston- Frontiers of electronic commerce (Pearson Education),"
+      },
+      {
+        "no": 7,
+        "book": "Kalakota R- Electronic Commerce: A manager’s guide (Pearson Education) 2000,"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted",
+    "source_scheme_line": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted (E-BUSINESS)",
+    "source_history": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from mba_syllabus.pdf",
+    "notes": "Print quirks (mba_syllabus.pdf): Digital Token an notational based electronic payment system - likely typo for 'and notational' | Frame required for mobile computing - possibly 'Framework' | On-line publishing approach from customer prospective - possibly 'perspective' | Firewalls and transaction security;. - trailing semicolon and period | From E-Commerce to E-Business - line ends without punctuation",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

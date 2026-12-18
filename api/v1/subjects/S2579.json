@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2579",
+    "subject_id": "remedial-mathematics",
+    "subject": "REMEDIAL MATHEMATICS",
+    "subject_name_print": "BP106RMT. REMEDIAL MATHEMATICS (Theory)",
+    "primary_code": "BP106RMT",
+    "all_codes": [
+      "BP106RMT"
+    ],
+    "code_history_all": "BP106RMT (2019-20, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "Theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 6, '2': 6, '3': 6, '4': 6, '5': 6}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Partial fraction: Introduction, Polynomial, Rational fractions, Proper and Improper fractions, Partial fraction, Resolving into Partial fraction, Application of Partial Fraction in Chemical Kinetics and Pharmacokinetics. Logarithms: Introduction, Definition, Theorems/Properties of logarithms, Common logarithms, Characteristic and Mantissa, worked examples, application of logarithm to solve pharmaceutical problems. Function: Real Valued function, Classification of real valued functions. Limits and continuity: Introduction, Limit of a function, Definition of limit of a function (∈ - δ definition), lim(x→a) (x − a)^n / (x − a) = n a^(n−1), lim(θ→0) sin θ / θ = 1,"
+      },
+      {
+        "no": 2,
+        "text": "Matrices and Determinant: Introduction matrices, Types of matrices, Operation on matrices, Transpose of a matrix, Matrix Multiplication, Determinants, Properties of determinants, Product of determinants, Minors and co-Factors, Adjoint or adjugate of a square matrix, Singular and non-singular matrices, Inverse of a matrix, Solution of system of linear of equations using matrix method, Cramer’s rule, Characteristic equation and roots of a square matrix, Cayley-Hamilton theorem, Application of Matrices in solving Pharmacokinetic equations."
+      },
+      {
+        "no": 3,
+        "text": "Calculus Differentiation : Introductions, Derivative of a function, Derivative of a constant, Derivative of a product of a constant and a function, Derivative of the sum or difference of two functions, Derivative of the product of two functions (product formula), Derivative of the quotient of two functions (Quotient formula) – Without Proof, Derivative of xn w.r.tx, where n is any rational number, Derivative of ex, Derivative of loge x, Derivative of ax, Derivative of trigonometric functions from first principles (without Proof), Successive Differentiation, Conditions for a function to be a maximum or a minimum at a point. Application."
+      },
+      {
+        "no": 4,
+        "text": "Analytical Geometry Introduction: Signs of the Coordinates, Distance formula. Straight Line: Slope or gradient of a straight line, Conditions for parallelism and perpendicularity of two lines, Slope of a line joining two points, Slope – intercept form of a straight line. Integration: Introduction, Definition, Standard formulae, Rules of integration, Method of substitution, Method of Partial fractions, Integration by parts, definite integrals, application."
+      },
+      {
+        "no": 5,
+        "text": "Differential Equations: Some basic definitions, Order and degree, Equations in separable form, Homogeneous equations, Linear Differential equations, Exact equations, Application in solving Pharmacokinetic equations. Laplace Transform: Introduction, Definition, Properties of Laplace transform, Laplace Transforms of elementary functions, Inverse Laplace transforms, Laplace transform of derivatives, Application to solve Linear differential equations, Application in solving chemical kinetics and Pharmacokinetics equations."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Differential Calculus by Shanthinarayan."
+      },
+      {
+        "no": 2,
+        "book": "Pharmaceutical Mathematics with Application to Pharmacy by Panchaksharappa Gowda D.H."
+      },
+      {
+        "no": 3,
+        "book": "Integral Calculus by Shanthinarayan."
+      },
+      {
+        "no": 4,
+        "book": "Higher Engineering Mathematics by Dr. B.S. Grewal."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted",
+    "source_scheme_line": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (BP106RMT. REMEDIAL MATHEMATICS (Theory))",
+    "source_history": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (first ingestion 2019-20); bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (detailed syllabus ingested 2017-18); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from bpharm_y1-4_syllabus_2019-20.pdf; 2017-18: scheme-line corroboration from bpharm_y1_syllabus_2017-18.pdf (no field changes; provenance/history extended) | B04-repair (2026-10-29): printed lecture-count cells ('N Hours', 2019-20 layout prints the count at unit-row start) moved from unitN_text into lectures_per_unit (CSV-established dict format; B02 BPharm precedent) — text content otherwise unchanged, verbatim print.; 2019-20: scheme-line corroboration from bpharm_y1-4_syllabus_2019-20.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (bpharm_y1-4_syllabus_2019-20.pdf): p.27: Unit-I limit-formula region garbled in text layer: 'lim x − a = na n−1 , lim s in θ = 1,' / 'x→a x − a θ →0 θ'; stray 'n n' line above heading. Page image could not be rendered in subagent context; fragments recorded verbatim here, unit text cut before formula. | Unit-III prints 'Derivative of ex,,' (double comma) and 'w.r.tx' (missing space), kept verbatim. | Print quirks (bpharm_y1_syllabus_2017-18.pdf): A stray fragment 'n           n' is printed at the top of p.26 above the heading (print artifact). | Unit I limit formulas are garbled in print: 'lim x − a = na n−1' and 'lim s in θ = 1' with the subscripts 'x→a', 'θ→0' and denominators 'x − a', 'θ' printed detached below (math typesetting broken in print); transcribed in printed order. | Heading printed with space: 'BP 106RMT'. Print typos kept: 'Introductions', 'Derivative of ex,,', 'w.r.tx', 's in θ'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

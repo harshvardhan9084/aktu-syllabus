@@ -1,0 +1,170 @@
+{
+  "data": {
+    "rr_id": "S1683",
+    "subject_id": "introduction-to-finite-element-methods",
+    "subject": "Introduction to Finite Element Methods",
+    "subject_name_print": "Introduction to Finite Element Methods | detailed-doc print: Subject Code: KAE-074 Introduction to Finite Element Methods",
+    "primary_code": "KAE074",
+    "all_codes": [
+      "KAE074",
+      "RAE075",
+      "NAE‐044"
+    ],
+    "code_history_all": "KAE074 (2020-21, sem-7) -> RAE075 (2019-20) - codes printed with detailed syllabus in btech_ae_y4_syllabus-cbcs_2019-20.pdf -> NAE‐044 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the different governing equations of theory of elasticity to solve for deformation field in a component."
+      },
+      {
+        "no": 2,
+        "text": "Understand the methods of numerical differentiation and make proper selection based on the problem."
+      },
+      {
+        "no": 3,
+        "text": "Understand the different methods of meshing and their advantages and drawbacks."
+      },
+      {
+        "no": 4,
+        "text": "Understand the generation of stiffness matrix for simple problems."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concepts of planar and axial symmetry while using the FEM methods."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 (8 hours) Introduction to Finite Element Method, Element Calculations, Global Assembly, Application of Boundary Conditions and Higher Order Approximation, Review of various approximate methods variational approach and weighted residual approach application to structural mechanics problems, finite difference methods, governing equation and convergence criteria of finite element method."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 (8 hours) Finite Element Method for Higher Order Approximation, Natural Coordinate, Numerical Integration, Programming of Element Calculation1-D Finite Element Code, bar elements, uniform section, mechanical and thermal loading, varying section, 2D and 3D truss element. Beam element - problems for various loadings and boundary conditions."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 (8 hours) Pre-Processor, Processor and Post-Processor, Testing of 1-D FE Code, Integral  Formulations  for  Beam Problem, Finite Element Formulation for Beam Problem: Shape Functions, Evaluation  of Element Quantities and Assembly Procedure, Plane stress, plane strain and axi-symmetric problems, Derivation of element matrices for constant and linear strain triangular elements and axi-symmetric element."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 (8 hours) Integral Formulations of Two-Dimensional Problems, Finite  Element  Formulation  of  2-D Problems: FE Equations, Evaluation of Element Quantities, Assembly and Application of Dirichlet Boundary condition, Evaluation of Element Right Side Vectors, Assembly and  Application of Dirichlet Boundary condition, stiffness matrix and consistent load vector, evaluation of element matrices using numerical integration."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5 (8 hours) Lagrangian Triangular Elements, Simplest Rectangular Element, Axi-symmetric Problems, Heat transfer problems, steady state fin problems, derivation of element matrices for two dimensional problems, torsion problems. Method of factorization for solving simultaneous algebraic equations – Features of software packages, sources of error, 3D Frame elements - longitudinal and lateral vibration, Use of local and natural coordinates."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tirupathi. R. Chandrapatha and Ashok D. Belegundu, \"Introduction to Finite Elements in Engineering\", Prentice Hall India, Third Edition"
+      },
+      {
+        "no": 2,
+        "book": "Rao. S.S., \"Finite Element Methods in Engineering,\" Butterworth and Heinemann"
+      },
+      {
+        "no": 3,
+        "book": "Reddy J.N., \"An Introduction to Finite Element Method\", McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Krishnamurthy, C.S., \"Finite Element Analysis\", Tata McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Bathe, K.J. and Wilson, E.L., \"Numerical Methods in Finite Elements Analysis\","
+      },
+      {
+        "no": 6,
+        "book": "Larry J Segerlind, \"Applied Finite Element Analysis\", Second Edition, John Wiley and Sons."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Tirupathi. R. Chandrapatha and Ashok D. Belegundu, \"Introduction to Finite Elements in Engineering\", Prentice Hall India, Third Edition"
+      },
+      {
+        "no": 2,
+        "book": "Rao. S.S., \"Finite Element Methods in Engineering,\" Butterworth and Heinemann"
+      },
+      {
+        "no": 3,
+        "book": "Reddy J.N., \"An Introduction to Finite Element Method\", McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Krishnamurthy, C.S., \"Finite Element Analysis\", Tata McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Bathe, K.J. and Wilson, E.L., \"Numerical Methods in Finite Elements Analysis\","
+      },
+      {
+        "no": 6,
+        "book": "Larry J Segerlind, \"Applied Finite Element Analysis\", Second Edition, John Wiley and Sons."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted; btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (2 Departmental Elective‐IV 3 0 0 30 20 50 100 150 3)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (detailed syllabus ingested 2019-20); btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted (detailed syllabus ingested 2021-22); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2019-20: detailed syllabus ingested/verified from btech_ae_y4_syllabus-cbcs_2019-20.pdf (codes+RAE075); 2021-22: detailed syllabus ingested/verified from btech_ae_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, T, P, lpu...); : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE‐044); W1(AUTH_TYPO_printice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_effective_2021_22_yet_to_finalized | Print quirks (btech_ae_syllabus_2020-21.pdf): CO table spans pp.53-54 (CO‐1..CO‐4 on p.53, CO‐5 at the p.53/54 boundary). | Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Unit-II prints 'Programming of Element Calculation1-D Finite Element Code' (run-on) verbatim. | Book 1 prints 'Printice Hall India' (sic); book 5 prints without publisher/year tail. | Book list headed 'Books and Reference:' (single combined list). | Print quirks (btech_ae_y4_syllabus_2021-22.pdf): U2 prints 'Programming of Element Calculation1-D Finite Element Code' run-on verbatim. | Book 1 prints 'Printice Hall India' verbatim (cf. Prentice Hall). | Book 5 ends with a comma and no publisher — printed incomplete, kept verbatim. | Books printed as one combined 'Books and Reference:' list without textbook/reference split — recorded under textbooks. | Pool (p.2) prints 'KAE-074 : Introduction to Finite Element Methods'. | Marks taken from the printed scheme rows for Department Elective-IV/V; subject page prints no marks. | Print quirks (btech_ae_y4_syllabus_2016-17.pdf): Unit III text has unusual single-word line breaks (PDF extraction artifact) | \"Text and Reference Books:\" heading combines textbooks and reference books in print; all three books listed under textbooks | Subject code uses unicode hyphen (U+2010) instead of ASCII hyphen | Subject name printed without spaces: INTRODUCTIONTOFINITEELEMENTMETHODS | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W9a2 probe: print_garbled @ reference_books_structured[4] at btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 p.54 — source print itself ends abruptly (print-faithful storage) | W9a2 probe: print_garbled @ textbooks_structured[4] at btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 p.54 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_AUTH_TYPO_printice;reviewed_print_ends_here;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

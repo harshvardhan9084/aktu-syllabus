@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S0734",
+    "subject_id": "data-compression",
+    "subject": "DATA COMPRESSION",
+    "subject_name_print": "Data Compression | detailed-doc print: Data Compression (BCS064) | detailed-doc print: Data Compression (BCS064) | detailed-doc print: Data Compression (BCS064) | detailed-doc print: Data Compression (BCS064H) | detailed-doc print: Data Compression (",
+    "primary_code": "KCS064",
+    "all_codes": [
+      "KCS064",
+      "BCS064",
+      "NCS-085",
+      "BCS064H",
+      "BCS-064H",
+      "RCS087",
+      "ECS-077"
+    ],
+    "code_history_all": "KCS064 (2022-23, sem-6) -> BCS064 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> NCS-085 (2016-17) - codes printed with detailed syllabus in btech_cse_syllabus_2016-17.pdf -> BCS064H + BCS-064H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS087 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> ECS-077 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the evolution and fundamental concepts of Data Compression and Coding Techniques."
+      },
+      {
+        "no": 2,
+        "text": "Apply and compare different static coding techniques (Huffman & Arithmetic coding) for text compression."
+      },
+      {
+        "no": 3,
+        "text": "Apply and compare different dynamic coding techniques (Dictionary Technique) for text compression."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate the performance of predictive coding technique for Image Compression."
+      },
+      {
+        "no": 5,
+        "text": "Apply and compare different Quantization Techniques for Image Compression."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K2/K3\", \"K2/K3\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Compression Techniques: Loss less compression, Lossy Compression, Measures of performance, Modeling and coding, Mathematical Preliminaries for Lossless compression: A brief introduction to information theory, Models: Physical models, Probability models, Markov models, composite source model, Coding: uniquely decodable codes, Prefix codes."
+      },
+      {
+        "no": 2,
+        "text": "The Huffman coding algorithm: Minimum variance Huffman codes, Adaptive Huffman coding: Update procedure, Encoding procedure, Decoding procedure. Golomb codes, Rice codes, Tunstall codes, Applications of Hoffman coding: Loss less image compression, Text compression, Audio Compression."
+      },
+      {
+        "no": 3,
+        "text": "Coding a sequence, Generating a binary code, Comparison of Binary and Huffman coding, Applications: Bi-level image compression-The JBIG standard, JBIG2, Image compression. Dictionary Techniques: Introduction, Static Dictionary: Diagram Coding, Adaptive Dictionary. The LZ77 Approach, The LZ78 Approach, Applications: File Compression-UNIX compress, Image Compression: The Graphics Interchange Format (GIF), Compression over Modems: V.42 bits, Predictive Coding: Prediction with Partial match (ppm): The basic algorithm, The ESCAPE SYMBOL, length of context, The Exclusion Principle, The Burrows-Wheeler Transform: Moveto-front coding, CALIC, JPEG-LS, Multi-resolution Approaches, Facsimile Encoding, Dynamic Markoy Compression."
+      },
+      {
+        "no": 4,
+        "text": "Distortion criteria, Models, Scalar Ouantization: The Quantization problem, Uniform Quantizer, Adaptive Quantization, Non uniform Quantization."
+      },
+      {
+        "no": 5,
+        "text": "Advantages of Vector Quantization over Scalar Quantization, The Linde-Buzo-Gray Algorithm, Tree structured Vector Quantizers. Structured VectorQuantizers."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Khalid Sayood, Introduction to Data Compression, Morgan Kaufmann Publishers"
+      },
+      {
+        "no": 2,
+        "book": "Elements of Data Compression,Drozdek, Cengage Learning"
+      },
+      {
+        "no": 3,
+        "book": "Introduction to Data Compression, Second Edition, Khalid Sayood,The Morgan aufmann Series"
+      },
+      {
+        "no": 4,
+        "book": "Data Compression: The Complete Reference 4th Edition byDavid Salomon, Springer Text Compression1st Edition by Timothy C. Bell Prentice Hall"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (Data Compression)",
+    "source_history": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (first ingestion 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (T, P); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit3, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, name_print, codes+BCS064); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, textbooks, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (textbooks, name_print); 2016-17: detailed syllabus ingested/verified from btech_cse_syllabus_2016-17.pdf (codes+NCS-085); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co1, co2, co3, co4, co5, textbooks, kls, name_print...); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS087); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit3, textbooks, kls, name_print); 2016-17: scheme-line corroboration from btech_it_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-077); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Printed typos verbatim: 'Hoffman coding' (Unit-II, for Huffman), 'Markoy Compression' (Unit-III, for Markov), 'Scalar Ouantization' (Unit-IV), 'VectorQuantizers' (Unit-V), 'Moveto-front' (Unit-III). | Typos verbatim in books: 'The Morgan aufmann Series' (3), 'byDavid Salomon' (4), 'Text Compression1st Edition' (5). | L-T-P/credit/marks recorded from the printed Deptt. Elective-III slot scheme row (p.3); subject's own DETAILED SYLLABUS prints 3-0-0 (p.33). | Departmental Elective-III membership: list printed on p.3 (4. KCS064 Data Compression). | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Unit-II prints 'Applications of Hoffman coding' (Huffman) - kept verbatim. | Unit-III prints 'V.42 bits' (V.42bis), 'Moveto- front coding' (Move-to-front), 'Dynamic Markoy Compression' (Markov) - kept verbatim. | Unit-IV prints 'Scalar Ouantization' (Quantization); Unit-V prints 'Structured VectorQuantizers.' (missing space) - kept verbatim. | Book 3 prints 'The Morgan aufmann Series' (Kaufmann), book 4 'byDavid Salomon' (missing space), book 5 'Text Compression1st Edition' (missing space) - kept verbatim. | CO-5 KL cell prints 'K2,K3' without space - kept verbatim. | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Unit-II prints 'Applications of Hoffman coding' (Huffman spelled 'Hoffman' here) and 'Loss less' with a space — kept verbatim. | Unit-III prints 'V.42 bits' (for V.42bis), 'Moveto- front coding' (hyphen-space artifact), and 'Dynamic Markoy Compression' (Markov spelled 'Markoy') — kept verbatim. | Unit-IV prints 'Scalar Ouantization' (Q printed as O) — kept verbatim. | Unit-V prints 'Structured VectorQuantizers.' run together (as printed). | Text book 3 prints 'Sayood,The Morgan aufmann Series.' (missing M in Kaufmann) — kept verbatim; book 4 'byDavid Salomon' and book 5 'Text Compression1st Edition' run together — kept verbatim. | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Unit-IV prints 'Scalar Ouantization' (O for Q); Unit-III prints 'Dynamic Markoy Compression' (y for l) and 'Moveto- front coding' — verbatim | Unit-II prints 'Applications of Hoffman coding' (Huffman spelled Hoffman) and 'Loss less' with a space | Unit-V prints 'Structured VectorQuantizers.' (missing space) | Text book numbering is garbled in print: items print '1.' '2.' '3.' '4.Data Compression: ...' then '4.' '5.Text Compression1st Edition ...' — the number '4.' is printed TWICE (word-coordinate verified on p.26); transcribed verbatim including the '4. 5.' prefix | Text book 3 prints 'The Morgan aufmann Series' (missing K in Kaufmann); book 4 prints 'byDavid Salomon'; book 2 prints 'Compression,Drozdek,' missing spaces | KL values in CO 1-4 print with spaces around the comma ('K1 , K2' etc.) | CO4 prints 'Distortion criterias' verbatim | Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective VI' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 45 PERIODS'. | Unit hours printed on heading lines ('Unit - I: 10' ... 'Unit-V: 5'); recorded in lectures_per_unit. | Printed typos kept: 'Hoffman coding' (Huffman, Unit-II), 'Ouantization' (Quantization, Unit-IV), 'Markoy' (Markov, Unit-III), 'VectorQuantizers' (Unit-V), 'aufmannSeries' (Kaufmann, ref 3), 'KhalidSayood', 'byDavid', 'Compression1st'. | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Print typos kept verbatim: “Hoffman coding” (Unit 2), “Moveto- front coding”, “Dynamic Markoy Compression”, “Scalar Ouantization” (Unit 4), “Structured VectorQuantizers” (Unit 5), “The Morgan aufmann Series”, “byDavid Salomon”, “Text Compression1st Edition” (books); CO5 KL prints “K2,K3” without spaces. | Elective code printed dashed in elective list (BCS-064H, p.4) vs undashed in heading (BCS064H); both recorded. | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.29 typos kept verbatim: 'Loss less', 'Applications of Hoffman cod",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

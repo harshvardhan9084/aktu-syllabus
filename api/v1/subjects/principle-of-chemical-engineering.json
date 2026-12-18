@@ -1,0 +1,93 @@
+{
+  "data": {
+    "rr_id": "S2393",
+    "subject_id": "principle-of-chemical-engineering",
+    "subject": "Principle of Chemical Engineering",
+    "subject_name_print": "Principle of Chemical Engineering",
+    "primary_code": "EF402",
+    "all_codes": [
+      "EF402"
+    ],
+    "code_history_all": "EF402 (, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Industrial calculation (2), material balance (4), energy balance (2) \nFlow of fluids (1), mechanism of fluid flow (1), viscosity measure (1),flow meters(2), \nreciprocating pumps (1), centrifugal pumps (1) \nTotal of lectures required=10"
+      },
+      {
+        "no": 2,
+        "text": "Evaporation, \ntypes \nof \nEvaporation(2),drying \ntunnel \nand \nrotary \ndriers \n(1)distillation(1),steam distillation(1)distillation method (1),mixing type of mixers(1),paddle \nstirrers, kneeding m/c(1) \nTotal of lectures required=8"
+      },
+      {
+        "no": 3,
+        "text": "Gas absorption (1),gas absorption equipment (1), theory of Gas absorption (1), \nextraction, type of extraction (1) theory of extraction \n(1) \nTotal of lectures required=5"
+      },
+      {
+        "no": 4,
+        "text": "Crystallization, crystal forms (1) Crystallization theory (1) rate of growth of crystal \n(1), Crystallization apparatus (1), filtration (1), filtration apparatus (2) \nTotal of lectures required=7"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Principle of Chemical Engineering)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ",
+    "notes": "Print quirks (): Unit-2 has irregular line breaks in the source: 'Evaporation, types of Evaporation(2),drying tunnel and rotary driers (1)distillation(1),steam distillation(1)distillation method (1),mixing type of mixers(1),paddle stirrers, kneeding m/c(1)' | Missing spaces between items: 'driers (1)distillation(1)', 'steam distillation(1)distillation method (1)' | 'kneeding' printed as-is (likely typo for 'kneading') | No textbooks, reference books, COs, or objectives printed for this subject | Grand total 'Total of lectures required=30' printed after Unit-4 | W10d probe: 2/2 spans verified (unit3_text@7a468bc7f1bd6ba0 pp.107; unit4_text@7a468bc7f1bd6ba0 pp.107) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard)",
+    "quality_flags": "TOKEN_N_LOWER;w10d_token_n_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

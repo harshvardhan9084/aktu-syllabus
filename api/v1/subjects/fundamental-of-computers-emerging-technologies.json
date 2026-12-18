@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S1343",
+    "subject_id": "fundamental-of-computers-emerging-technologies",
+    "subject": "FUNDAMENTAL OF COMPUTERS & EMERGING TECHNOLOGIES",
+    "subject_name_print": "FUNDAMENTAL OF COMPUTERS & EMERGING TECHNOLOGIES",
+    "primary_code": "KCA101",
+    "all_codes": [
+      "KCA101",
+      "BMC101"
+    ],
+    "code_history_all": "KCA101 (2020-21, sem-1) -> BMC101 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the knowledge of the basic structure, components, features and\ngenerations of computers."
+      },
+      {
+        "no": 2,
+        "text": "Describe the concept of computer languages, language translators and construct\nalgorithms to solve problems using programming concepts."
+      },
+      {
+        "no": 3,
+        "text": "Compare and contrast features, functioning & types of operating system and\ncomputer networks."
+      },
+      {
+        "no": 4,
+        "text": "Demonstrate architecture, functioning & services of the Internet and basics of\nmultimedia."
+      },
+      {
+        "no": 5,
+        "text": "Illustrate the emerging trends and technologies in the field of Information\nTechnology."
+      }
+    ],
+    "co_kls": "[null, null, \"K4\", \"K2\", null]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Computer: Definition, Computer Hardware & Computer\nSoftware\nComponents: Hardware – Introduction, Input devices, Output devices, Central\nProcessing Unit, Memory- Primary and Secondary. Software - Introduction, Types\n– System and Application.\nComputer Languages: Introduction, Concept of Compiler, Interpreter &\nAssembler\nProblem solving concept: Algorithms – Introduction, Definition, Characteristics,\nLimitations, Conditions in pseudo-code, Loops in pseudo code."
+      },
+      {
+        "no": 2,
+        "text": "Operating system: Definition, Functions, Types, Classification, Elements of\ncommand based and GUI based operating system.\nComputer Network: Overview, Types (LAN, WAN and MAN), Data\ncommunication, topologies."
+      },
+      {
+        "no": 3,
+        "text": "Internet: Overview, Architecture, Functioning, Basic services like WWW, FTP,\nTelnet, Gopher etc., Search engines, E-mail, Web Browsers.\nInternet of Things (IoT): Definition, Sensors, their types and features, Smart\nCities, Industrial Internet of Things."
+      },
+      {
+        "no": 4,
+        "text": "Block chain: Introduction, overview, features, limitations and application areas\nfundamentals of Block Chain.\nCrypto currencies: Introduction, Applications and use cases\nCloud Computing:  nature and benefits, AWS, Google, Microsoft & IBM\nServices"
+      },
+      {
+        "no": 5,
+        "text": "Emerging Technologies: Introduction, overview, features, limitations and\napplication areas of Augmented Reality, Virtual Reality, Grid computing, Green\ncomputing, Big data analytics, Quantum Computing and Brain Computer\nInterface"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rajaraman V., “Fundamentals of Computers”, Prentice-Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "Norton P., “Introduction to Computers”, McGraw Hill Education."
+      },
+      {
+        "no": 3,
+        "book": "Goel A., “Computer Fundamentals”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Balagurusamy E., “Fundamentals of Computers”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Thareja R., “Fundamentals of Computers”, Oxford University Press."
+      },
+      {
+        "no": 6,
+        "book": "Bindra J., “The Tech Whisperer- on Digital Transformation and the Technologies that Enable it”, Penguin\nBooks."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted",
+    "source_scheme_line": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (FUNDAMENTAL OF COMPUTERS & EMERGING TECHNOLOGIES)",
+    "source_history": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (first ingestion 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mca_y1_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca_y1_syllabus_2020-21.pdf): Subject name printed as 'FUNDAMENTAL OF COMPUTERS' (singular) in detailed syllabus, while scheme table has 'Fundamental of Computers'. | Unit IV: 'Crypto currencies: Introduction , Applications' has space before comma. | Unit IV: 'Cloud Computing: It nature and benefits' should be 'Its nature'. | Unit V: 'Augmented Reality , Virtual Reality' has space before comma. | Unit V: 'Brain Computer Interface' missing hyphen. | Unit IV: 'Block chain' two words instead of 'Blockchain'. | Unit IV: 'Crypto currencies' two words instead of 'Cryptocurrencies'. | CO header: 'At the end of course ,' has space before comma. | Print quirks (mca_y1_syllabus_2024-25.pdf): Subject name printed as 'FUNDAMENTAL' (misspelling) in detail page vs 'Fundamental' in scheme. | Unit IV has 'Block chain' and 'Crypto currencies' as two words. | Unit IV 'Cloud Computing:  nature and benefits' has double space. | Suggested Reading 6 has a line break: 'Penguin\nBooks.' | CO numbering uses 'CO 1' with space. | KL values like 'K1, K2' with comma and space.",
+    "quality_flags": "PUNCT_ARTIFACT;kls_partially_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

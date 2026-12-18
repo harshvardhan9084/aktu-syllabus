@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0907",
+    "subject_id": "distributed-systems",
+    "subject": "DISTRIBUTED SYSTEMS",
+    "subject_name_print": "DISTRIBUTED SYSTEMS | detailed-doc print: Distributed Systems | detailed-doc print: DISTRIBUTED SYSTEMS",
+    "primary_code": "NBC-9043",
+    "all_codes": [
+      "NBC-9043",
+      "NMCAE15",
+      "RCA-E35",
+      "RCAI034"
+    ],
+    "code_history_all": "NBC-9043 (2016-17, sem-9) -> NMCAE15 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf -> RCA-E35 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf -> RCAI034 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Distributed Systems: Introduction, Characteristics, Examples of distributed Systems, Resource sharing and Web \nChallenges. Architectural models, Fundamental Models. \nTheoretical Foundation for Distributed Systems: Limitation of Distributed system, absence of global clock, \nshared memory, Logical clocks, Lamport’s & vectors logical clocks. \nConcepts in Message Passing Systems: Causal order, total order, total causal order, Techniques for Message \nOrdering, Causal ordering of messages, global state, and termination detection."
+      },
+      {
+        "no": 2,
+        "text": "Distributed Mutual Exclusion: Classification of distributed mutual exclusion, requirement of mutual exclusion \ntheorem, Token based and non-token based algorithms, performance metric for distributed mutual exclusion \nalgorithms. \nDistributed Deadlock Detection: system model, resource vs communication deadlocks, deadlock prevention, \navoidance, detection & resolution, centralized dead lock detection, distributed dead lock detection, path pushing \nalgorithms, edge chasing algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Agreement Protocols: Introduction, System models, classification of Agreement Problem, Byzantine agreement \nproblem, Consensus problem, Interactive consistency Problem, Solution to Byzantine Agreement problem, \nApplication of Agreement problem, Atomic Commit in Distributed Database system. \nDistributed Resource Management: Issues in distributed File Systems, Mechanism for building distributed file \nsystems, Design issues in Distributed Shared Memory, Algorithm for Implementation of Distributed Shared \nMemory."
+      },
+      {
+        "no": 4,
+        "text": "Failure Recovery in Distributed Systems: Concepts in Backward and Forward recovery, Recovery in \nConcurrent systems, obtaining consistent Checkpoints, Recovery in Distributed Database Systems. \nFault Tolerance: Issues in Fault Tolerance, Commit Protocols, Voting protocols, Dynamic voting protocols."
+      },
+      {
+        "no": 5,
+        "text": "Transactions and Concurrency Control: Transactions, Nested transactions, Locks, Optimistic Concurrency \ncontrol, Timestamp ordering, Comparison of methods for concurrency control. \nDistributed Transactions: Flat and nested distributed transactions, Atomic Commit protocols, Concurrency \ncontrol in distributed transactions, Distributed deadlocks, Transaction recovery. Replication: System model and \ngroup communication, Fault - tolerant services, highly available services, Transactions with replicated data."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Singhal & Shivaratri, \"Advanced Concept in Operating Systems\", McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna, Gehrke,” Database Management Systems”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Vijay K.Garg Elements of Distributed Computing, Wiley"
+      },
+      {
+        "no": 4,
+        "book": "Coulouris, Dollimore, Kindberg, \"Distributed System: Concepts and Design”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Tanenbaum, Steen,” Distributed Systems”, PHI"
+      },
+      {
+        "no": 6,
+        "book": "Gerald Tel, \"Distributed Algorithms\", Cambridge University Press"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Singhal and Shivaratri, \"Advanced Concept in Operating Systems\", McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna and Gehrke, “Database Management Systems”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Garg V. K., “Elements of Distributed Computing”, Wiley."
+      },
+      {
+        "no": 4,
+        "book": "Coulouris, Dollimore and Kindberg, \"Distributed System: Concepts and Design”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Tanenbaum A. S. and Steen M. V., “Distributed Systems: Principles and Practices”, Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (DISTRIBUTED SYSTEMS)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCAE15); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (unit1, unit2, unit4, unit5, P, credit, sessional_ct, sessional_ta...); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, refbooks, session=2021-22, name_print...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Elective list on page 2 prints 'DISTRIBUTED SYSTEM' (singular) while detail page header prints 'DISTRIBUTED SYSTEMS' (plural) | Typo 'Tenanuanbaum' printed for 'Tanenbaum' in textbook 5 | Typo 'Compuitng' printed for 'Computing' in textbook 3 | Odd glyph 'Lamport’s&' with ampersand directly after apostrophe in Unit-I | Print quirks (mca_y2_syllabus_2014-15.pdf): Title printed as 'DISTRIBUTED SYSTEM' (all caps) in the detailed syllabus; scheme row lists 'Distributed system' lowercase. | Unit headings use varying dash styles: Unit–I, Unit-II, Unit–III, Unit–IV, Unit –V. | Unit V continues on page 19 with 'Replication:' paragraph. | Print quirks (mca_y3_syllabus_2018-19.pdf): Section header printed as 'REFRENCES' (misspelling of REFERENCES) | Reference 5 author printed as 'Tenanuanbaum' (typo for Tanenbaum) | Unit headings use inconsistent dash styles: UNIT–I, UNIT-II, UNIT–III, UNIT–IV, UNIT–V | Scheme table row for Elective-III shows code as 'RCA-' with subject name 'Elective – III'; detailed code RCA-E35 resolved from elective list on page 3 | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Compuitng, Tenanuanbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2991",
+    "subject_id": "vibration-and-aeroelasticity",
+    "subject": "VIBRATION AND AEROELASTICITY",
+    "subject_name_print": "VIBRATION AND AEROELASTICITY",
+    "primary_code": "NAE062",
+    "all_codes": [
+      "NAE062"
+    ],
+    "code_history_all": "NAE062 (, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Rectilinear motion of a particle- Differential equation of motion in resisting  medium, Free vibrations \nwith viscous damping, Forced ration with harmonic disturbing force and general disturbing force, plane \nharmonic motion, Motion of a projectile with and without damp, motion of a particle subjected to a \ncentral force: planetary motion."
+      },
+      {
+        "no": 2,
+        "text": "Dynamics of a System of Particles: Principle of Linear momentum and regular momentum, Rectilinear \nmotion of a variable mass: Rockets, Kinetic energy and work, Law of conservation of energy. \n\n \nDynamics of a System with Constraints: Equations of constraints, generalized coordinates, Generalized \nforces, Equations of equilibrium, Generalized co-ordinates, Application of generalized coordinates in \nbending of beams, D’ Alembert’s principle, Lagrange’s equation and applications, Hamilton’s principle \nand application."
+      },
+      {
+        "no": 3,
+        "text": "Small Oscillations of Conservative Systems: Free vibrations of servative systems, Linear oscillations of \ntwo coupled masses, Free variation of system with two degrees of freedom and system “with  several \ndegrees of freedom, Principal modes and their orthogonal property, Normal modes static coupling and \ndynamic coupling, Approximate methods of calculating principal frequencies."
+      },
+      {
+        "no": 4,
+        "text": "Dynamics of Elastic Bodies: Vibration of a string under tension, Free vibration of beams with various \nend condition and the determination of the various modes of vibrations and their natural frequencies, \nvariation of beams with concentrated masses, Critical speed of a rotating Forced vibration of beams, \nTensional vibration of a shaft and –shaft combination, Approximate methods of calculating natural \nfrequencies."
+      },
+      {
+        "no": 5,
+        "text": "Aero elasticity- Elements of aero elasticity, General nature of acrostic problems, Nature of static \naeroelastic phenomenon, Wing diver, Gene and control system reversal for an idealized tow dimensional \nwing and approximate solution for a finite wing, Flutter phenomena and flutter analysis Difference \nbetween flutter instability and resonance, Simplified expressions for aerodynamic forced and moments \nfor an oscillating airfoil, Determination of flutter speed and frequency for an idealized two dimensional \nwing as well as for a finite wing, Methods of flutter control and prevention, Elementary theory of \nbuffeting."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "S. Timoshenko, Vibration Problems in Engineering, Van Nonstrand 1959."
+      },
+      {
+        "no": 2,
+        "book": "W.T. Thomson, Vibration Theory and Application, Allen and Unwin 1966."
+      },
+      {
+        "no": 3,
+        "book": "S. Timoshenko & D,H Young; Engineering Mechanics."
+      },
+      {
+        "no": 4,
+        "book": "S. Timoshenko and D,H, Young, Advanced Dynamics, McGraw Hill, 1948."
+      },
+      {
+        "no": 5,
+        "book": "Y.C. Fung, Introduction to the Theory of Aeroelasticity, Addison Wesley, 1965."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (VIBRATION AND AEROELASTICITY)",
+    "source_history": "btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ae_y4_syllabus_2016-17.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ae_y4_syllabus_2016-17.pdf): Code printed as 'NAE ‐062' with a non-standard hyphen character | Unit headings use Roman numerals (UNIT I, UNIT II, etc.) | 'Forced ration' likely a typo for 'Forced vibration' | 'servative systems' likely a typo for 'conservative systems' | 'acrostic problems' likely a typo for 'aeroelastic problems' | 'Wing diver' likely a typo for 'Wing divergence' | 'tow dimensional' likely a typo for 'two dimensional' | 'Van Nonstrand' likely a typo for 'Van Nostrand' | References section titled 'References:' rather than 'Text and Reference Books' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S0491",
+    "subject_id": "chemical-technology-i",
+    "subject": "Chemical Technology I",
+    "subject_name_print": "Chemical Technology I",
+    "primary_code": "NCH505",
+    "all_codes": [
+      "NCH505",
+      "ECH404"
+    ],
+    "code_history_all": "NCH505 (2015-16, sem-5) -> ECH404 (2009-10) - codes printed with detailed syllabus in btech_che_y2-4_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction - Mono and Disaccharides - Important reactions - Polysaccharides - Starch and Cellulose - Derivatives of Cellulose - Carboxy Methyl Cellulose and gun cotton - Structural aspects of cellulose."
+      },
+      {
+        "no": 2,
+        "text": "Sugar, Glucose, Starch, Fermentation products such as Alcohol, Acetic acid, Citric acid and antibiotics"
+      },
+      {
+        "no": 3,
+        "text": "Soap and Surfactants, Glycerin, Fatty acids, Hydrogenation of edible oils, paper and pulp"
+      },
+      {
+        "no": 4,
+        "text": "Synthetic and natural fibers: Nylon, Dacron, Terylene, Polyester and other new products, Viscose rayon, acetate rayon, synthetic rubber with special reference to manufacture, vulcanization and reclaiming of rubber, SBR, Plastics, Thermosetting and Thermo Plastics (PVC, Polyethylene, Polyurethane, Teflon )"
+      },
+      {
+        "no": 5,
+        "text": "Crude oil distillation, Thermal conversion processes (visbreaking, coking), Catalytic conversion processes (fluid catalytic cracking, catalytic reforming, hydro cracking, alkylation, isomerisation, polymerization) Finishing processes, sulphur removal process, lub oil manufacture; Petrochemicals (ethylene, propylene, formaldehyde, methanol, ethylene oxide, ethanolamine, cumene, ethylene glycol, ethyl benzene)"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Dryden, C. E. “Outlines of Chemical Technology” (Edited and Revised by M. Gopala Rao and M. Sittig) East West Press. Pvt. Ltd, New Delhi, 3rd Edition (1997)."
+      },
+      {
+        "no": 2,
+        "book": "Austin G. T. Shreve’s Chemical Process Industries”, 5th Edition, McGraw Hill (1984)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted; btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (5 NCH505 Chemical Technology I L2 T1 P0 CT15 TA10 Total25 ESE50 Subject75 Credits3)",
+    "source_history": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (first ingestion 2015-16); btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_che_syllabus_2015-16.pdf; 2009-10: detailed syllabus ingested/verified from btech_che_y2-4_syllabus_2009-10.pdf (codes+ECH404); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: LTP_MISMATCH_SCHEME_VS_HEADER | Print quirks (btech_che_syllabus_2015-16.pdf): L-T-P MISMATCH: scheme row (p.2) prints L2 T1 P0 but the syllabus page header (p.8) prints “(3:1:0)” — both recorded verbatim; ltp field carries the scheme row | intro prints “Process symbols. ;” double punctuation and “lying emphasis” (sic, likely ‘laying’) | Unit-4 prints “Terylyne” (sic, Terylene) and “acetate rayon  ,” space before comma; “Teflon )” space before closing paren | Unit-5 prints “polymerization) Finishing processes” with no punctuation after closing paren | Textbook 2 prints unbalanced quotation: “Austin G. T. Shreve’s Chemical Process Industries”,... | Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Only four units (I-IV) printed for this subject; no Unit V in print | Note paragraph printed before Unit I on p.15 (transcribed to description_print) | Stray '»' character printed in book 2 ('Austin G. T » Shreve’s...') | Printed typos kept verbatim: 'Terylyne', 'under taken', 'Sittig .M' | W12a (owner directive D2 2026-11-13): noted typo(s) Terylyne FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

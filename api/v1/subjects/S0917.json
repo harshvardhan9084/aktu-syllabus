@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S0917",
+    "subject_id": "drone-technology",
+    "subject": "Drone Technology",
+    "subject_name_print": "BCIT070                          Drone Technology",
+    "primary_code": "BCIT070",
+    "all_codes": [
+      "BCIT070",
+      "BVL062",
+      "BIC053"
+    ],
+    "code_history_all": "BCIT070 (2025-26, sem-7) -> BVL062 () - codes printed with detailed syllabus in  -> BIC053 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the concept of Flight dynamics for building Quadcopter"
+      },
+      {
+        "no": 2,
+        "text": "Assemble and Program the Quadcopter"
+      },
+      {
+        "no": 3,
+        "text": "Perform Testing and Control operations on the Quadcopter"
+      },
+      {
+        "no": 4,
+        "text": "Implement Quadcopter for real world applications"
+      },
+      {
+        "no": 5,
+        "text": "Design and Develop the Drone"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K1\", \"K4\", \"K3\", \"K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Flight Dynamics of Aerial Vehicles Definitions of Drone, UAV, RPA, Quad copters -Basic Components and Categories – Principles of Flight - Flight Maneuvers – Airframes - Creating a Frame: Materials, Different Frame Shapes – Building Airframes - Flight dynamics - Applications - Future potential - Comparison with other aerial vehicles"
+      },
+      {
+        "no": 2,
+        "text": "Hardware Anatomy of Quadcopter Power Train – Propellers, Motors- Total Lift - Electronic Speed Controllers – Flight Battery – Radio transmitter and receiver – Flight Controller – GPS, Compass, Camera Assembling for Quad copter – Connectors, Mounting of Propellers and Powering up."
+      },
+      {
+        "no": 3,
+        "text": "Testing And Maintenance of Quadcopter Key Flight Safety Rules - Preflight Checklist and Flight Log Information – Flight Instructions - Repair and Maintenance: Crash analysis, Common issues, Voltage testing. Test and troubleshoot Flight Controller Board (FCB), Electronic Speed Controller (ESC), and its associated peripherals."
+      },
+      {
+        "no": 4,
+        "text": "Perform programming and configure the flight control board (FCB). Identify, explore, and test the interconnectivity of different peripherals with FCB. Establish connection of FCB with motor, GPS, ESC, and sensors. Configure, test, and record FCB with battery to monitor battery level and perform return to home operation Perform and carry out drone leveling using IMU sensor. Perform calibration of the compass, Lidar, and gyro sensor. The test communication link between FCB and RF transceiver. Write and upload computer code to FCB to test sensor results. Test and record data of motor connectivity with ESC. Perform motor rotation using FCB and ESC. Test signal flow into the drone to test ESC parameters on FCB to check its operation. Write and upload computer code to FCB to ESC working."
+      },
+      {
+        "no": 5,
+        "text": "Real World Applications and Case Studies Beneficial Drones, Aerial Photography, Mapping and Surveying, Precision Agriculture, Search and Rescue, Infrastructure Inspection, and Conservation. Case Studies: Agriculture Weed Classification, Microdrone surveillances."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Reg Austin “Unmanned Aircraft Systems UAV design, development and deployment”, Wiley, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Robert C. Nelson, “Flight Stability and Automatic Control”, McGraw-Hill, Inc, 1998."
+      },
+      {
+        "no": 3,
+        "book": "Kimon P. Valavanis, “Advances in Unmanned Aerial Vehicles: State of the Art and the Road to Autonomy”, Springer, 2007."
+      },
+      {
+        "no": 4,
+        "book": "Paul G Fahlstrom, Thomas J Gleason, “Introduction to UAV Systems”, UAV Systems, Inc, 1998."
+      },
+      {
+        "no": 5,
+        "book": "A. J. Chaput, “Design of Unmanned Air Vehicle Systems”, Lockheed Martin Aeronautics Company, 2001."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted (BCIT070                          Drone Technology)",
+    "source_history": "btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted (first ingestion 2025-26); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_cse-iot_y4_syllabus_2025-26.pdf; : detailed syllabus ingested/verified from  (codes+BVL062); 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (codes+BIC053); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cse-iot_y4_syllabus_2025-26.pdf): p.6 fifth outcome label prints 'CO5' (no space) vs 'CO 1'..'CO 4' — verbatim (label_print 'CO5') | p.6 prints 'Quad copters' / 'Quad copter' (two words) in Units I-II but 'Quadcopter' in COs and Unit-III — verbatim | p.6 Unit-I prints 'Quad copters -Basic Components' (no space after hyphen); Unit-II 'Motors- Total Lift' — verbatim | p.6 Unit-IV prints 'return to home operation Perform and carry out drone leveling' (no punctuation between sentences) — verbatim | Marks/credit taken from the printed scheme slot row 'B**07* Deptt- Elective-IV' (CT 20, TA 10, Total 30, TE 70, Total 100, Credit 3, L 3 T '-' P '-') on p.2 | Print quirks (): Code printed as 'BVL-062' split across lines with hyphen; spaces removed to 'BVL062' | Unit I: 'Quadcopters -Basic' missing space after hyphen | Unit II: 'Controllers– Flight' uses en dash without spacing; 'Battery –Radio' missing space after dash | Textbook 3 ends with double period '2007..' | Unit V title 'Drone Technology:' duplicates subject name | Print quirks (btech_y3_syllabus_2024-25.pdf): Code printed as 'BIC-053' with hyphen | Double space after colon in Unit IV: 'Controls:  Payloads' | Reference books section header printed as 'Reference Books / Other Resources' with leading spaces | Page header indicates 'Curriculum & Evaluation Scheme (V & VI semester)' but specific semester for this subject not printed | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

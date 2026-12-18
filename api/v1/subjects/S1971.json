@@ -1,0 +1,78 @@
+{
+  "data": {
+    "rr_id": "S1971",
+    "subject_id": "mini-project-internship",
+    "subject": "Mini Project/Internship **",
+    "subject_name_print": "Mini Project/Internship **",
+    "primary_code": "BEC554",
+    "all_codes": [
+      "BEC554",
+      "BEC-554",
+      "KEC-554"
+    ],
+    "code_history_all": "BEC554 (2025-26, sem-5) / BEC-554 (2025-26, sem-5) -> KEC-554 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (Mini Project/Internship **)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-554); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended)",
+    "notes": "flags: bec554-marks-row-print-anomaly,detailed_syllabus_not_printed: print gives scheme-table row(s) only — no unit/experiment detail block anywhere in this document (non-credit audit / mini-project scheme rows) | Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Scheme-row only: no detailed syllabus page printed for BEC-554 in this document. | Printed row: 'BEC-554 Mini Project/Internship ** P PC 0 0 2 [blank] 50 50 [blank] 50 1' — Sessional(SW) 50 (printed twice across merged cell), ESE(TE/PE) cell blank, Total cell prints '50' where sibling lab rows (BEC551/552/553) print '100' — apparent print error, recorded verbatim. | Footnote (p2): '**The Mini Project or Internship (4weeks) conducted during summer break after IV Semester and will be assessed during Vth Semester.' | Print quirks (btech_ece_syllabus_2020-21.pdf): Scheme-row-only: no units, COs, experiments, textbooks or any syllabus detail for this course is printed anywhere in this document — nothing invented. | Footnote printed below the V-Semester scheme table (p.2): '**The Mini Project or Internship (4weeks) conducted during summer break after IV Semester and will be assessed during Vth Semester.' | Marks cells print '50 50 1' (CT/TA blank); recorded PS 50 + Total 50, Credits 1 (sub-column assignment not disambiguated by the text layer). | Name prints with a trailing 'double asterisk' footnote marker in the scheme table; name_print kept verbatim. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Scheme-row-only subject: detailed units/COs/books for Mini Project/Internship are NOT printed in this document — nothing invented. | Name printed with double asterisk: 'Mini Project/Internship **'; footnote (p.2): '**The Mini Project or Internship (4weeks) conducted during summer break after IV Semester and will be assessed during Vth Semester.' | Scheme row marks: Sessional (SW)(TS/PS)=50, ESE TE/PE printed blank, Total=50 (text layer prints three '50' tokens against seven printed columns; mapping per table arithmetic, V-sem grand total 850 = 5×100 theory + 3×100 labs + 50). | Print quirks (): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (btech_y3_syllabus_2024-25.pdf): scheme table row only (p.2); detailed syllabus not printed in this document",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

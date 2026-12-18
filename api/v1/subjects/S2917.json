@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S2917",
+    "subject_id": "tissue-engineering",
+    "subject": "TISSUE ENGINEERING",
+    "subject_name_print": "EBM 032 TISSUE ENGINEERING | detailed-doc print: TISSUE ENGINEERING",
+    "primary_code": "EBM-032",
+    "all_codes": [
+      "EBM-032",
+      "RBM082"
+    ],
+    "code_history_all": "EBM-032 (2011-12, sem-8) -> RBM082 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic definition, Structural and organization of tissues: Epithelial, connective; vascularity and angiogenesis, basic wound healing, cell migration, current scope of development and use in therapeutic and in-vitro testing."
+      },
+      {
+        "no": 2,
+        "text": "Cell culture: Different cell types, progenitor cells and cell differentiations, different kind of matrix, cell-cell interaction. Aspect of cell culture: cell expansion, cell transfer, cell storage and cell characterization, Bioreactors."
+      },
+      {
+        "no": 3,
+        "text": "Molecular biology aspects: Cell signaling molecules, growth factors, hormone and growth factor signaling, growth factor delivery in tissue engineering, cell attachment: differential cell adhesion, receptor-ligand binding, and Cell surface markers."
+      },
+      {
+        "no": 4,
+        "text": "Scaffold and transplant: Engineering biomaterials for tissue engineering, Degradable materials (collagen, silk and polylactic acid), porosity, mechanical strength, 3-D architecture and cell incorporation. Engineering tissues for replacing bone, cartilage, tendons, ligaments, skin and liver. Basic transplant immunology, stems cells: introduction, hepatopoiesis."
+      },
+      {
+        "no": 5,
+        "text": "Case study and regulatory issues: Case study of multiple approaches: cell transplantation for liver, musculoskeletal, cardiovascular, neural, visceral tissue engineering. Ethical, FDA and regulatory issues of tissue engineering."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Clemens van Blitterswijk, Tissue Engineering, Academic Press, 2008"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Principles of tissue engineering, Robert. P.Lanza, Robert Langer & William L. Chick, Academic press."
+      },
+      {
+        "no": 2,
+        "book": "The Biomedical Engineering –Handbook, Joseph D. Bronzino, CRC press."
+      },
+      {
+        "no": 3,
+        "book": "Introduction to Biomedical Engg. Endarle, Blanchard & Bronzino, Academic press."
+      },
+      {
+        "no": 4,
+        "book": "Tissue Engineering, B. Palsson, J.A. Hubbell, R.Plonsey & J.D. Bronzino, CRC- Taylor & Francis"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 032 TISSUE ENGINEERING)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (P, sessional_ct, sessional_ta, ese_te_pe, total_marks, name_print, codes+RBM082); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Elective III pool subject (scheme p.7). | Printed typos kept verbatim: 'Robert. P.Lanza', 'Endarle' (Enderle), 'stems cells', 'The Biomedical Engineering –Handbook'. | Single TEXT BOOK entry; heading printed 'TEXT BOOK' and 'REFERENCE BOOKS:'. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): Printed oddities kept verbatim: 'stems cells' (UNIT-IV), 'Robert. P.Lanza', 'Endarle', 'CRC- Taylor & Francis'. | 'in-vitro' hyphenated across a line break in print, joined here. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308, btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5) — no printed scheme row recoverable",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;w5_scheme_mismatch;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

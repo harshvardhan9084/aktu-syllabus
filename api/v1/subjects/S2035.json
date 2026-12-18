@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S2035",
+    "subject_id": "nature-inspired-computing",
+    "subject": "Nature-Inspired Computing",
+    "subject_name_print": "Nature-Inspired Computing",
+    "primary_code": "KAI078",
+    "all_codes": [
+      "KAI078"
+    ],
+    "code_history_all": "KAI078 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "The basics of Natural systems"
+      },
+      {
+        "no": 2,
+        "text": "The concepts of Natural systems and its applications"
+      },
+      {
+        "no": 3,
+        "text": "Basic Natural systems functions(operations)"
+      },
+      {
+        "no": 4,
+        "text": "Natural design considerations."
+      },
+      {
+        "no": 5,
+        "text": "Integration of Hardware and software in Natural applications."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K2\", \"K2/K3\", \"K3/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: From Nature to Nature Computing, Philosophy, Three Branches: A Brief Overview, Individuals, Entities and agents - Parallelism and Distributivity Interactivity,Adaptation Feedback-Self-Organization-Complexity, Emergence and,Bottom-up Vs Top-Down- Determination, Chaos and Fractals"
+      },
+      {
+        "no": 2,
+        "text": "Computing Inspired by Nature: Evolutionary Computing, Hill Climbing and Simulated Annealing, Darwin's Dangerous Idea, Genetics Principles, Standard Evolutionary Algorithm –Genetic Algorithms, Reproduction-Crossover, Mutation, Evolutionary Programming, Genetic Programming"
+      },
+      {
+        "no": 3,
+        "text": "SWARM INTELLIGENCE: Introduction - Ant Colonies, Ant Foraging Behavior, Ant Colony Optimization, SACO and scope of ACO algorithms, Ant Colony Algorithm (ACA), Swarm Robotics, Foraging for food, Social Adaptation of Knowledge, Particle Swarm Optimization (PSO)"
+      },
+      {
+        "no": 4,
+        "text": "IMMUNOCOMPUTING: Introduction- Immune System, Physiology and main components, Pattern Recognition and Binding, Immune Network Theory- Danger Theory, Evaluation Interaction- Immune Algorithms, Introduction – Genetic algorithms, Bone Marrow Models,Forest's Algorithm, Artificial Immune Networks"
+      },
+      {
+        "no": 5,
+        "text": "COMPUTING WITH NEW NATURAL MATERIALS: DNA Computing: Motivation, DNA Molecule, Adleman's experiment, Test tube programming language, Universal DNA Computers, PAM Model, Splicing Systems, Lipton's Solution to SAT Problem, Scope of DNA Computing, From Classical o DNA Computing"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Leandro Nunes de Castro, \" Fundamentals of Natural Computing, Basic Concepts, Algorithms and Applications\", Chapman & Hall/ CRC, Taylor and Francis Group, 2007"
+      },
+      {
+        "no": 3,
+        "book": "Floreano D. and Mattiussi C., \"Bio-Inspired Artificial Intelligence: Theories, Methods, and Technologies\", MIT Press, Cambridge, MA, 2008."
+      },
+      {
+        "no": 4,
+        "book": "Albert Y.Zomaya, \"Handbook of Nature-Inspired and Innovative Computing\", Springer, 2006."
+      },
+      {
+        "no": 5,
+        "book": "Marco Dorrigo, Thomas Stutzle,” Ant Colony Optimization”, PHI,2005"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Nature-Inspired Computing)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (unit1, T, P, textbooks); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.12 Text books numbering artifact: item '2.' begins the continuation line of book 1's title ('Applications\", Chapman & Hall/ CRC, Taylor and Francis Group, 2007'); list transcribed as printed (1-5). | p.12 Unit-V printed 'From Classical o DNA Computing' — typo 'o' (for 'to') kept verbatim. | p.12 Unit-I narrow-column wrap 'Top-Down-' + 'Determination' reconstructed as 'Top-Down-Determination'. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Textbook 1 title line-wrap places a spurious '2.' inside the title ('Algorithms and 2. Applications') as printed; numbering then resumes at 3 | Unit I print has irregular comma/spacing ('Interactivity ,Adaptation Feedback-Self-Organization-Complexity, Emergence and ,Bottom-up Vs Top-Down- Determination') | Unit V prints 'From Classical o DNA Computing' (typo 'o' for 'to') as printed | CO texts are noun phrases without verbs, as printed; CO preamble prints 'the student will be able :' without 'understand' | Print typos kept: 'Marco Dorrigo, Thomas Stutzle', 'Albert Y.Zomaya', ',Forest's Algorithm' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_BOOK_NUMART;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

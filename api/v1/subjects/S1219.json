@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S1219",
+    "subject_id": "facility-planning-and-layout-design",
+    "subject": "FACILITY PLANNING AND LAYOUT DESIGN",
+    "subject_name_print": "FACILITY PLANNING AND LAYOUT DESIGN",
+    "primary_code": "RPI051",
+    "all_codes": [
+      "RPI051"
+    ],
+    "code_history_all": "RPI051 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Plant Location and layout : Factors influencing plant location, location economics - problems. Objectives of plant layout, Principles of plant layout, types of plant layout, their merits and demerits. Line Balancing"
+      },
+      {
+        "no": 2,
+        "text": "Material Handling : Objectives and principles of Material handling, Unit load concept, classification and types of material handling equipment, Modern material handling concepts and equipment, RFID. Muther’s Systematic Layout Planning procedure – problems."
+      },
+      {
+        "no": 3,
+        "text": "Space Determination and Area Allocation : Factors for consideration in space planning, area allocation factors to be considered, Plot plan, Sequence demand Straight line and non directional methods – Analytical treatment. Determination of manpower and equipment requirement, use of travel chart for layout planning, analytical treatment."
+      },
+      {
+        "no": 4,
+        "text": "Layout Evaluation: Methods of constructing the layout, efficiency indices. Layout models: Single facility and multi facility location models, warehouse layout models, Warehouse design as per International standards. Conveyor and Storage models (discussion only)"
+      },
+      {
+        "no": 5,
+        "text": "Computer Aided Layout: Introduction to CRAFT, COFAD, PLANET, CORELAP and ALDEP – Analytical treatment. Layout for software and service organizations: An over view"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "James M Apple -Plant Layout and Material handling, 2nd Edition, John, Wiley and Sons."
+      },
+      {
+        "no": 2,
+        "book": "Francies,R.L. and White,J.A -Facility layout and Location, Mc Graw Hill, 2nd edition."
+      },
+      {
+        "no": 3,
+        "book": "Tompkins J A, White, Bozer and Tanchoco -A Facilities planning, John Wiley & Sons; 4th edition, 2010"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Muther Richard -Practical Plant Layout, Mc Graw Hill-1955."
+      },
+      {
+        "no": 2,
+        "book": "Sunderesh Heragu -Facilities Design, PWS Publishing Company, ISBN-0-534 - 95183."
+      },
+      {
+        "no": 3,
+        "book": "James M Moore -Plant Layout Design, Mac Millan Co.1962 LCCCN61- 5204."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted",
+    "source_scheme_line": "btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (FACILITY PLANNING AND LAYOUT DESIGN)",
+    "source_history": "btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_pe-ipe_y3_syllabus_2018-19.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_pe-ipe_y3_syllabus_2018-19.pdf): V-semester DE row (row 6, p.2) prints no L-T-P, marks or credit for the elective pool (blank cells; omitted here rather than invented) | elective list (p.2) prints '1. RPI051: Facility Planning and Layout Design.' (trailing period as printed) | no COs/K-levels printed for this subject | W12a (owner directive D2 2026-11-13): noted typo(s) Wiely FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010157",
+        "branch": "Production Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010147",
+        "branch": "Industrial Production Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S1281",
+    "subject_id": "fluid-mechanics-for-biotechnology",
+    "subject": "Fluid Mechanics for Biotechnology",
+    "subject_name_print": "Fluid Mechanics for Biotechnology",
+    "primary_code": "RCE309",
+    "all_codes": [
+      "RCE309"
+    ],
+    "code_history_all": "RCE309 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Definitions and Fluid Properties: Viscosity, Newton’s Law of viscosity, Kinematic Viscosity, Rheological Diagram, Euler Equation and its application, Derivation of Bernoulli Equation from Euler Equation, Applications of Bernoulli’s Theorem, Pascal’s Law, Hydrostatic Law."
+      },
+      {
+        "no": 2,
+        "text": "Measurement of Pressure: Definition of Gauge and & Absolute Pressure, Barometer, Various Manometers (Peizometer, U-tube manometer, Single column manometers, U-tube & Inverted U-tube differential manometers) & their industrial applications."
+      },
+      {
+        "no": 3,
+        "text": "Flow Measuring Equipment: Head Flow Meters, Nozzel Meter, Orifice Meter, Venturi Meter, Area Flow Meters, Rotameter, Pitot Tube & Applications of these equipments."
+      },
+      {
+        "no": 4,
+        "text": "Pipe fittings, major and minor losses in pipe flow, Calculation of Pressure Drop in a Pipe, Equivalent Length & ‘K’ factor, Methods of finding dimensional numbers - methods of governing equations, Method of force ratios and Buckingham’s π method, Outline of procedure for Buckingham Pi method, Physical significance of dimensionless numbers."
+      },
+      {
+        "no": 5,
+        "text": "Pumps: Reciprocating Pumps, working of reciprocating pump, work done by reciprocating pump & its applications. Centrifugal Pumps, Main parts of centrifugal pump, Characteristic Curves of Centrifugal Pumps, NPSH, Advantages and Disadvantages of Centrifugal Pumps, applications of centrifugal pumps."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Fluid Mechanics & Hydraulic Machines by Dr. RK Bansal."
+      },
+      {
+        "no": 2,
+        "book": "McCabe Smith: Unit Operations in Chemical Engineering, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Fox, RA & McDonald, AT, “Introduction to Fluid Mechanics”, 5th ed: John Wiley (1998)."
+      },
+      {
+        "no": 4,
+        "book": "Kumar, DS, \"Fluid Mechanics\", SK Katria and Sons, Delhi (1998.)"
+      },
+      {
+        "no": 5,
+        "book": "Rajput RK, Text book of Fluid Mechanics”, S. Chand and Co., New Delhi, (1998)."
+      },
+      {
+        "no": 6,
+        "book": "Gupta, Vijay and SK Gupta, “Fluid Mechanics and its Applications”, Wiley Eastern, New Delhi."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (Fluid Mechanics for Biotechnology)",
+    "source_history": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_bt_y2_scheme-syllabus_2017-18.pdf",
+    "notes": "Print quirks (btech_bt_y2_scheme-syllabus_2017-18.pdf): Book list is printed under the single combined heading 'Text Books and Reference Books' (p.5); all 6 entries recorded under textbooks, no separate reference-books list is printed. | Print typos kept verbatim (p.5): 'Definition of Gauge and & Absolute Pressure' (doubled '&'), 'Peizometer', 'Nozzel Meter', 'equipments', 'SK Katria and Sons, Delhi (1998.)', entry 5 has an unmatched closing quote 'Text book of Fluid Mechanics”', 'Buckingham’s π method'. | W10c probe: no_header_above at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.2 | W10c2 probe: no_header_above at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.None | W10f probe: code_found_no_header at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.2; btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.5",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

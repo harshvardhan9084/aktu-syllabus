@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S0313",
+    "subject_id": "big-data-and-analytics-lab",
+    "subject": "BIG DATA AND ANALYTICS LAB",
+    "subject_name_print": "Big Data and Analytics Lab | detailed-doc print: BIG DATA AND ANALYTICS LAB",
+    "primary_code": "KCS651",
+    "all_codes": [
+      "KCS651",
+      "BCDS651"
+    ],
+    "code_history_all": "KCS651 (2022-23, sem-6) -> BCDS651 (2024-25) - codes printed with detailed syllabus in btech_cse-ds_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Optimize business decisions and create competitive advantage with Big data analytics"
+      },
+      {
+        "no": 2,
+        "text": "Practice java concepts required for developing map reduce programs"
+      },
+      {
+        "no": 3,
+        "text": "Impart the architectural concepts of Hadoop and introducing map reduce paradigm."
+      },
+      {
+        "no": 4,
+        "text": "Practice programming tools PIG and HIVE in Hadoop eco system."
+      },
+      {
+        "no": 5,
+        "text": "Implement best practices for Hadoop development."
+      }
+    ],
+    "co_kls": "[\"K3/K5\", \"K4/K5\", \"K4/K5\", \"K5\", \"K5/K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Downloading and installing Hadoop; Understanding different Hadoop modes. Startup scripts, Configuration files."
+      },
+      {
+        "no": 2,
+        "exp": "Implement the following file management tasks in Hadoop: i. Adding files and directories ii. Retrieving files iii. Deleting files Hint: A typical Hadoop workflow creates data files (such as log files) elsewhere and copies them into HDFS using one of the above command line utilities"
+      },
+      {
+        "no": 3,
+        "exp": "Implement of Matrix Multiplication with Hadoop Map Reduce"
+      },
+      {
+        "no": 4,
+        "exp": "Write a Map Reduce program that mines weather data. Hint: Weather sensors collecting data every hour at many locations across the globe gather a large volume of log data, which is a good candidate for analysis with Map Reduce, since it is semi structured and record-oriented"
+      },
+      {
+        "no": 5,
+        "exp": "Run a basic Word Count Map Reduce program to understand Map Reduce Paradigm."
+      },
+      {
+        "no": 6,
+        "exp": "Implementation of K-means clustering using Map Reduce"
+      },
+      {
+        "no": 7,
+        "exp": "Installation of Hive along with practice examples."
+      },
+      {
+        "no": 8,
+        "exp": "Installation of HBase, Installing thrift along with Practice examples"
+      },
+      {
+        "no": 9,
+        "exp": "Patrice importing and exporting data from various data bases ."
+      },
+      {
+        "no": 10,
+        "exp": "Write PIG Commands: Write Pig Latin scripts sort, group, join, project, and filter your data."
+      },
+      {
+        "no": 11,
+        "exp": "Run the Pig Latin Scripts to find Word Count ."
+      },
+      {
+        "no": 12,
+        "exp": "Run the Pig Latin Scripts to find a max temp for each and every year."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (Big Data and Analytics Lab)",
+    "source_history": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (first ingestion 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (L, T); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (ese_te_pe, total_marks, experiments, type, name_print, codes+BCDS651)",
+    "notes": "Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Typos verbatim: 'Patrice importing and exporting data' (experiment 9, likely 'Practice'), 'Implement of Matrix Multiplication' (experiment 3). | Lab has no L-T-P print of its own in the detailed syllabus; 0-0-2, PS/PE 25/25, Total 50, Credit 1 recorded from its own printed scheme row (p.3). | Printed note (p.35): 'Note: The Instructor may add/delete/modify/tune experiments' - recorded in non_subject_rows. | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): Experiment 9 prints 'Patrice importing' (for Practice) and 'data bases .' (space before period). | Experiments 5 and 6 are printed run together on one line ('...Paradigm. 6. Implementation of K-means clustering...'); split at the printed number. | Note line is printed without the 'wherever he/she feels in a justified manner' tail and with no open-source-tools line.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0973",
+    "subject_id": "electrical-measurements-and-instrumentation-lab",
+    "subject": "Electrical Measurements and instrumentation Lab",
+    "subject_name_print": "ELECTRICAL MEASUREMENT AND INSTRUMENTATION LAB | detailed-doc print: ELECTRICAL MEASUREMENTS AND INSTRUMENTATION LAB",
+    "primary_code": "KEE352",
+    "all_codes": [
+      "KEE352"
+    ],
+    "code_history_all": "KEE352 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the importance of calibration of measuring instruments."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the construction and working of different measuring instruments."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the construction and working of different AC and DC bridges, along with their applications."
+      },
+      {
+        "no": 4,
+        "text": "Ability to measure electrical engineering parameters like voltage, current, power & phase difference in industry as well as in power generation, transmission and distribution sectors."
+      },
+      {
+        "no": 5,
+        "text": "Capability to analyze and solving the variety of problems in the field of electrical measurements."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K2\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Calibration of AC voltmeter and AC ammeter."
+      },
+      {
+        "no": 2,
+        "exp": "Measurement of inductance using Maxwell’s Bridge."
+      },
+      {
+        "no": 3,
+        "exp": "Measurement of capacitance using Schering Bridge."
+      },
+      {
+        "no": 4,
+        "exp": "Measurement of low resistance using Kelvin’s Double Bridge."
+      },
+      {
+        "no": 5,
+        "exp": "Measurement of Power using CT and PT."
+      },
+      {
+        "no": 6,
+        "exp": "Measuring displacement using LVDT."
+      },
+      {
+        "no": 7,
+        "exp": "Measuring temperature using thermocouple."
+      },
+      {
+        "no": 8,
+        "exp": "Measuring pressure using piezoelectric pick up."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of speed of DC motor by photoelectric pick up."
+      },
+      {
+        "no": 10,
+        "exp": "Speed measurement using Hall Effect sensor."
+      },
+      {
+        "no": 11,
+        "exp": "PC based data logging of temperature sensor using LabVIEW/ MATLAB."
+      },
+      {
+        "no": 12,
+        "exp": "Signal conditioning of analog signal using LabVIEW/ MATLAB."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (ELECTRICAL MEASUREMENT AND INSTRUMENTATION LAB)",
+    "source_history": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (first ingestion 2019-20); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y2_model-curriculum_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (L, T, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): Name mismatch between print forms: scheme table (p.2) prints 'Electrical Measurements and instrumentation Lab' (lowercase 'instrumentation'), detail header (p.8) prints 'ELECTRICAL MEASUREMENT AND INSTRUMENTATION LAB' — both kept. | Experiments note printed (p.8): 'Note : Minimum ten experiments are to be performed from the following list:' | Pre-requisite line printed: 'Pre-requisites of course: Basic Electrical Engineering'. | No unit-theory table, no textbooks/reference books printed for this lab. | Subject code not printed in the detail section; code KEE352 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): Printed experiment-note kept verbatim: 'Note : Minimum ten experiments are to be performed from the following list:' (p.8, space before colon). | Pre-requisite printed as 'Pre-requisites of course: Basic Electrical Engineering' (p.8). | No textbooks/reference books, no unit-theory table printed for this lab. | Subject code not printed in the detail section; code KEE352 taken from the p.2 scheme table.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

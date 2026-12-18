@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0617",
+    "subject_id": "computer-fundamentals-project",
+    "subject": "Computer Fundamentals Project",
+    "subject_name_print": "Computer Fundamentals Project/ Pharmaceutical Mathematics and Biostatistics Project",
+    "primary_code": "RPH-105P",
+    "all_codes": [
+      "RPH-105P",
+      "RPH-110P"
+    ],
+    "code_history_all": "RPH-105P (2016-17, sem-1) / RPH-110P (2016-17, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "project-or-capstone",
+    "subject_type_norm": "project-or-capstone",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 4,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Sinha R.K., Computer Fundamentals, BPB Publications, New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Raja Raman V., Computer Programming in ‘C’, PHI Publication, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Hunt N and Shelley J., Computers and Common Sense, Prentice Hall of India, New Delhi."
+      },
+      {
+        "no": 4,
+        "book": "Tiwari, N.K., Computer fundamentals with Pharmacy Applications, PharmaMed Press, Hyderabad."
+      },
+      {
+        "no": 5,
+        "book": "Rao G.N., Biostatistics and Computer Applications, PharmaMed Press/ BSP Books, Hyderabad."
+      },
+      {
+        "no": 6,
+        "book": "Mansfield R., Working in Microsoft Office, Tata McGraw-Hill Publishing Company Ltd, New Delhi."
+      },
+      {
+        "no": 7,
+        "book": "Leon M. and Leon A., Fundamentals of Computer Science and Communication Engineering\", UBS Publishers Distributors Ltd, New Delhi."
+      },
+      {
+        "no": 8,
+        "book": "Norton, P. Peter Norton’s Introduction to Computers, Tata McGraw-Hill, New Delhi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Windows, Managing Windows, Working with Disk, Folders and files."
+      },
+      {
+        "no": 2,
+        "exp": "MS-Office 2003 (MS Word, MS Power point, MS Excel, MS Access)."
+      },
+      {
+        "no": 3,
+        "exp": "Computer Operating System like DOS and Windows."
+      },
+      {
+        "no": 4,
+        "exp": "Internet Features (E-mail, Browser etc.)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1_scheme_2016-17.pdf#9362eee0de49feea pp.as-drafted",
+    "source_scheme_line": "bpharm_y1_scheme_2016-17.pdf#9362eee0de49feea pp.as-drafted (10. | RPH-105P/ RPH-110P | Computer Fundamentals Project/ Pharmaceutical Mathematics and Biostatistics Project | 0---0--)",
+    "source_history": "bpharm_y1_scheme_2016-17.pdf#9362eee0de49feea pp.as-drafted (first ingestion 2016-17); bpharm_y1_scheme_2016-17.pdf#9362eee0de49feea pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from bpharm_y1_scheme_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from bpharm_y1_scheme_2016-17.pdf (L, T); W10b(§6b): subject_type filled from own name-print/recorded evidence (proj; before preserved in corrections_json)",
+    "notes": "flags: alternative_pair_row | Print quirks (bpharm_y1_scheme_2016-17.pdf): Alternative-pair scheme row: also names Pharmaceutical Mathematics and Biostatistics Project; its printed practical (p.25, header 'RPH-210P/RPH-110P') is extracted in full under the paired sem-2 row entry RPH210P (RPH-210P/RPH-205P). | Scheme names this row 'Computer Fundamentals Project' but the practical section (p.15) is titled 'COMPUTER FUNDAMENTALS PRACTICAL' and prints header codes 'RPH-105/RPH-205' without P suffixes. | Book 2 prints 'Programming in ‘C’' with single quotation marks as printed; book 7 prints a stray closing double quote after 'Engineering\"' — as printed. | Scheme table Sessional-Test cell printed blank; only Assignment/Attendance '50' printed (verified by word coordinates p.2).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

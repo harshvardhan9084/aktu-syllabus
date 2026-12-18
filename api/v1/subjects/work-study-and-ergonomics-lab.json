@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S3051",
+    "subject_id": "work-study-and-ergonomics-lab",
+    "subject": "Work Study and Ergonomics Lab",
+    "subject_name_print": "WORK STUDY & ERGONOMICS LAB",
+    "primary_code": "RMI651",
+    "all_codes": [
+      "RMI651"
+    ],
+    "code_history_all": "RMI651 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "ILO -Introduction to work study, ISBN 13:9788120406025 Publisher: India Book House Pvt. Ltd, 4th Revised Edition,2008."
+      },
+      {
+        "no": 2,
+        "book": "Ralph M Barnes -Motion and Time study, ISBN:13:978981426182 Publisher: John Wiley, 7th edition2009."
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Construction of Outline Process Chart for simpleassembly"
+      },
+      {
+        "no": 2,
+        "exp": "Recording the given activity using Flow ProcessChart"
+      },
+      {
+        "no": 3,
+        "exp": "Recording the given activity using Multiple ActivityChart"
+      },
+      {
+        "no": 4,
+        "exp": "Constructing the String Diagram for a shop-flooractivity"
+      },
+      {
+        "no": 5,
+        "exp": "Construction of Two Handed Process Chart for pin board / Nut and Boltassembly."
+      },
+      {
+        "no": 6,
+        "exp": "Rating practice using walkingsimulator"
+      },
+      {
+        "no": 7,
+        "exp": "Rating practice for dealing a deck ofcards"
+      },
+      {
+        "no": 8,
+        "exp": "Determination of standard time/ rating of pin board assembly using centi minute stop watch."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of standard time for simple operation using Timer ProSoftware"
+      },
+      {
+        "no": 10,
+        "exp": "Measurement of parameters (heart beat rate, calorie consumption) using walking simulator"
+      },
+      {
+        "no": 11,
+        "exp": "Measurement of parameters (heart beat rate, calorie consumption, revolutions per minute) usingergometer"
+      },
+      {
+        "no": 12,
+        "exp": "Conduction of work sampling in office environment to determine standardtime."
+      },
+      {
+        "no": 13,
+        "exp": "Effect of noise, light and heat on human efficiency in workenvironment."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (WORK STUDY & ERGONOMICS LAB)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): extraction joins kept verbatim: 'simpleassembly', 'walkingsimulator', 'usingergometer', 'standardtime.', 'workenvironment.' | scheme table prints name as 'Work studyand Ergonomicslab' (missing spaces) - kept as printed",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

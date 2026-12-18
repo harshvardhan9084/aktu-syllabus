@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1005",
+    "subject_id": "elementary-agriculture-surveying-and-levelling",
+    "subject": "Elementary Agriculture & Surveying and Levelling",
+    "subject_name_print": "ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING",
+    "primary_code": "KAG302",
+    "all_codes": [
+      "KAG302"
+    ],
+    "code_history_all": "KAG302 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Engineering Course",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic knowledge of mathematics of higher secondary level.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Remember and understand about soil, its classification, properties and nutrients that are essential for plant growth."
+      },
+      {
+        "no": 2,
+        "text": "Understand the cropping patterns, scope of agronomy, horticulture and floriculture in present scenario of agriculture."
+      },
+      {
+        "no": 3,
+        "text": "Understand the basic concepts and principle of surveying & analyze chain surveying."
+      },
+      {
+        "no": 4,
+        "text": "Analyze compass surveying and evaluate area of the surveyed land."
+      },
+      {
+        "no": 5,
+        "text": "Understand the basic concepts of leveling and analyze theodolite surveying"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Module 1: Introduction to soils, Nature and origin of soil, Soil forming rocks and minerals, their classification and composition, Classification of soils, Soil taxonomy orders, Important soil physical properties; and their importance, Soil particle distribution, Soil Organic Matter-Its composition and decomposition, effect on soil fertility, Essential plants nutrients. Functions and deficiency symptoms in plants, important inorganic fertilizers and their reactions in soils."
+      },
+      {
+        "no": 2,
+        "text": "Module 2: Definition and scope of agronomy,Classification of crops, Principles of tillage, water requirement of crops, Crop rotation,Cropping systems,Relay cropping,Mixed cropping, Organic farming-Sustainable agriculture. Soil water plant relationship, crop coefficients, critical stages for irrigation. Scope of horticultural and vegetable crops, Soil and climatic requirements for fruits, Soil and climatic requirements for Vegetables, Soil and climatic requirements for Floriculture crops, High-tech horticulture- Polyhouses for flowers and vegetables."
+      },
+      {
+        "no": 3,
+        "text": "Module 3: Principle and basic concepts of surveying. Plans and maps. Classification of surveying. Basic measurements. Units of measurement. Types of Scales, Principle of chain surveying. Types of Chains. Types of Ranging and Chaining. Chain and tape errors & corrections. Cross Staff, Optical Square, Prism Square. Obstacles in chaining and ranging."
+      },
+      {
+        "no": 4,
+        "text": "Module 4: Methods of traversing. Prismatic compass. Surveyors compass. Angle and bearing, Quadrantal system, Local attraction, Dip of angle. Magnetic declination, plotting a traverse survey, Errors In compass survey. Plane tabling instruments and accessories, Methods and principal, Two points problem, Three points problem, Errors in plane tabling, Computation of areas methods."
+      },
+      {
+        "no": 5,
+        "text": "Module 5: Definition, Basic principal of levelling, Benchmark, Types of levels optical, Levelling staff, Temporary adjustment, Permanent adjustment of levels, Field book entries, Types of levelling, Simple, differential levelling, reciprocal levelling, & profile levelling, Theodolite traversing, Theodolite Surveying, Ranging by theodolite. Temporary & Permanent adjustment of theodolite."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed subject pages p.5-6. Header table prints: L-T-P 3-1-0, Theory Marks 100, Sessional Test 30, Assig/Att. 20, Total 150, Credit 4; corroborated by Sem-III scheme row (p.2 Sl.4). | CO5 prints without a trailing period: 'Understand the basic concepts of leveling and analyze theodolite surveying' — kept verbatim. | Printed typos kept verbatim: 'Principle and basic concepts of surveying' (Module 3), 'principal' for principle (Module 4), 'Basic principal of levelling' (Module 5), spacing artifacts like 'agronomy ,Classification'. | Its lab is detailed on p.6 as [KAG352] ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING LAB — recorded as its own subject entry.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

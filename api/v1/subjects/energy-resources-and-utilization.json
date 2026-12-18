@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S1040",
+    "subject_id": "energy-resources-and-utilization",
+    "subject": "ENERGY RESOURCES AND UTILIZATION",
+    "subject_name_print": "ENERGY RESOURCES AND UTILIZATION",
+    "primary_code": "ECH011",
+    "all_codes": [
+      "ECH011"
+    ],
+    "code_history_all": "ECH011 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Energy Scenario Indian and global, energy crisis, Classification of various energy sources, Renewable and non-renewable energy sources, Remedial measures to some energy crisis. Energy Conservation Energy: Biogas plants and their operation, Biomass and its conversion routes to gaseous and liquid fuels. Wind energy, its potential and generation by wind mills, [8]"
+      },
+      {
+        "no": 2,
+        "text": "Alternative Sources of Energy Fuel cell,Solar Energy : Photo thermal and photovoltaic conversion and utilisation methods, solar water heating, cooking, drying and its use for other industrial processes, solar cells their material and mode of operation . direct and indirect methods solar energy storage, sensible heat and latent heat storage materials Solar ponds . Bio energy, biogas plants and their operation, biomass and its conversion roots to gaseous and liquid fuels,wind energy, its potential and generation by wind mills [8]"
+      },
+      {
+        "no": 3,
+        "text": "Hydroelectric potential, its utilization & production, Geothermal energy its potential status and production, Nuclear energy : Status, nuclear raw materials, nuclear reactors and other classification, Generation of Nuclear power, Nuclear installations in India and their capacity of generation, Limitations of nuclear energy, Reprocessing of spent nuclear fuel, Cogeneration of fuel and power, Energy from tidal and ocean thermal sources, MHD systems. [8]"
+      },
+      {
+        "no": 4,
+        "text": "Fossil and Processed Fuel Coal its origin and formation, Coal analysis, Coal classification, Coal preparation, Coal washing and coal blending, Coal carbonization, Treatment of coal gas and recovery of chemical from coal tar, Coal gasification, liquid fuel synthesis from coal, CBM. [8]"
+      },
+      {
+        "no": 5,
+        "text": "Petroleum crude, Types of crude,emergence of petroleum products as energy, Gaseous Fuels: Natural gas, Water gas, producer gas, L.P.G., bio- gas, coke oven gas, blast furnace gas, LNG,CNG,Gas hydrates,GTL Technology (gas to liquid), Biodisel. [ 8]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Brame J.S.S. and King J.G., Edward Arnold “Fuel Solid, Liquid and Gases” Edward Arnold (1967)."
+      },
+      {
+        "no": 2,
+        "book": "Sukhatme S.P, \"Solar Energy - Principles of Thermal Collection and Storage\",2nd Ed., Tata McGraw- Hill.(1996)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (ENERGY RESOURCES AND UTILIZATION)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Scheme (p.5) prints pool code range 'ECH 011- ECH 013' for Departmental Elective -I; individual elective list prints 'ECH-011: Energy Resources & Utilization' (ampersand form) | Unit I carries two sub-titles in print ('Energy Scenario' and 'Energy Conservation') and repeats biogas/wind content also present in Unit II | Printed typos kept verbatim: 'Biodisel', 'conversion roots' (Unit II), '[ 8]' spacing",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "6",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

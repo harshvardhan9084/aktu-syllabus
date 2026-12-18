@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2146",
+    "subject_id": "pattern-recognition",
+    "subject": "Pattern Recognition",
+    "subject_name_print": "PATTERN RECOGNITION",
+    "primary_code": "NCS-080",
+    "all_codes": [
+      "NCS-080",
+      "ECS-074"
+    ],
+    "code_history_all": "NCS-080 (2016-17, sem-8) -> ECS-074 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 12, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: 8 Basics of pattern recognition, Design principles of pattern recognition system,Learning and adaptation, Pattern recognition approaches, Mathematical foundations – Linear algebra, Probability Theory, Expectation, mean and covariance, Normal distribution, multivariate normal densities, Chi squared test."
+      },
+      {
+        "no": 2,
+        "text": "Statistical Patten Recognition: 8 Bayesian Decision Theory, Classifiers, Normal density anddiscriminant functions,"
+      },
+      {
+        "no": 3,
+        "text": "Parameter estimation methods:12                             Maximum-Likelihood estimation, Bayesian Parameterestimation, Dimension reduction methods - Principal Component Analysis (PCA), Fisher Linear discriminant analysis, Expectation-maximization (EM), Hidden Markov Models (HMM), Gaussian mixture models."
+      },
+      {
+        "no": 4,
+        "text": "Nonparametric Techniques:8 Density Estimation, Parzen Windows, K-Nearest NeighborEstimation, Nearest Neighbor Rule, Fuzzy classification."
+      },
+      {
+        "no": 5,
+        "text": "Unsupervised Learning & Clustering: 8 Criterion functions for clustering, Clustering Techniques:Iterative square - error partitional clustering – K means, agglomerative hierarchical clustering, Cluster validation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Richard O. Duda, Peter E. Hart and David G. Stork, “Pattern Classification”, 2nd Edition, John Wiley, 2006."
+      },
+      {
+        "no": 2,
+        "book": "C. M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2009."
+      },
+      {
+        "no": 3,
+        "book": "S. Theodoridis and K. Koutroumbas, “Pattern Recognition”, 4th Edition, Academic Press, 2009."
+      },
+      {
+        "no": 4,
+        "book": "Pattern Recognition,Narasimha Murty,Universities Press."
+      },
+      {
+        "no": 5,
+        "book": "Pattern Recognition and Image Analysis,Gose, Johnsonbaugh & Jost,PHI Learning."
+      },
+      {
+        "no": 6,
+        "book": "PATTERN RECOGNITION: TECHNIQUES AND APPLICATIONS,SHINGHAL,OXFORD UNIVERSITY PRESS."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Richard O. Duda, Peter E. Hart and David G. Stork, “Pattern Classification”, 2nd Edition, John Wiley, 2006."
+      },
+      {
+        "no": 2,
+        "book": "C. M. Bishop, “Pattern Recognition and Machine Learning”, Springer, 2009."
+      },
+      {
+        "no": 3,
+        "book": "S. Theodoridis and K. Koutroumbas, “Pattern Recognition”, 4th Edition, Academic Press, 2009."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (PATTERN RECOGNITION)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit3, unit4, P, textbooks); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-074)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective V' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 44 PERIODS'. | Unit hours printed trailing the topic line of each unit; kept verbatim in body; also recorded in lectures_per_unit. | Printed run-together words / typos kept: 'system,Learning', 'Patten' (Pattern), 'anddiscriminant', 'Parameterestimation', 'NeighborEstimation', 'Techniques:Iterative'; Unit-II body ends with a printed trailing comma. | Unit-III topic line printed 'Parameter estimation methods:' while Unit-II reads 'Statistical Patten Recognition:' — print as-is. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   44 PERIODS'. | Hour counts: I=8, II=8, III=12, IV=8, V=8. | Typos verbatim: 'Patten Recognition', 'system,Learning', 'anddiscriminant', 'Parameterestimation', 'NeighborEstimation', 'Techniques:Iterative', books 4-6 comma-run-together. | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective V' (p.2). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Typo 'Patten' instead of 'Pattern' in Unit-II | Inconsistent unit heading formatting (Unit – III, Unit - IV) | References section only, no separate Text Books/Reference Books distinction | Unit headings have varying spacing (Unit-I, Unit-II, Unit – III, Unit - IV, Unit - V) | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

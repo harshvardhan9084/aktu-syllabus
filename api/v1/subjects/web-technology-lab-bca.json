@@ -1,0 +1,170 @@
+{
+  "data": {
+    "rr_id": "S3040",
+    "subject_id": "web-technology-lab-bca",
+    "subject": "Web Technology Lab",
+    "subject_name_print": "BBC352: WEB TECHNOLOGY LAB | detailed-doc print: Web Technology Lab",
+    "primary_code": "BBC352",
+    "all_codes": [
+      "BBC352"
+    ],
+    "code_history_all": "BBC352 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design web pages using HTML, DHTML."
+      },
+      {
+        "no": 2,
+        "text": "Design web pages using Cascading Styles sheets."
+      },
+      {
+        "no": 3,
+        "text": "Develop dynamic web pages using JavaScript."
+      },
+      {
+        "no": 4,
+        "text": "Develop an interactive web applications using JSP."
+      },
+      {
+        "no": 5,
+        "text": "Create web applications using Spring & Spring Boot."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Create a simple webpage using HTML"
+      },
+      {
+        "no": 2,
+        "exp": "Create a HTML page, which has properly aligned paragraphs with image along with it."
+      },
+      {
+        "no": 3,
+        "exp": "Write a program to display list of items in different styles."
+      },
+      {
+        "no": 4,
+        "exp": "Use frames to Include Images and Videos."
+      },
+      {
+        "no": 5,
+        "exp": "Design a website with different methods of embedding CSS in a web page."
+      },
+      {
+        "no": 6,
+        "exp": "Add a Cascading Style sheet for designing the web page."
+      },
+      {
+        "no": 7,
+        "exp": "Write programs using Java script for Web Page to display browsers information."
+      },
+      {
+        "no": 8,
+        "exp": "Design a dynamic web page with validation using JavaScript."
+      },
+      {
+        "no": 9,
+        "exp": "Write a program using JavaScript to demonstrate the concept of built-in array methods."
+      },
+      {
+        "no": 10,
+        "exp": "Write a program using JavaScript to demonstrate the concept of nested functions."
+      },
+      {
+        "no": 11,
+        "exp": "Write programs using JavaScript for Web Page to display browsers information."
+      },
+      {
+        "no": 12,
+        "exp": "Write a program using JavaScript to merge property of two objects."
+      },
+      {
+        "no": 13,
+        "exp": "Write a program using JavaScript to include a JS file into another JS file."
+      },
+      {
+        "no": 14,
+        "exp": "Develop a Servlet to validate user name and password stored in database. Display authorized user is she/he is Authorized else display unauthorized user."
+      },
+      {
+        "no": 15,
+        "exp": "Write JSP & Servlet program to store student details sent from registration form in to database table."
+      },
+      {
+        "no": 16,
+        "exp": "Write appropriate JSP pages to insert, update and delete data in student table in a single application with proper Linking of JSP pages and session management."
+      },
+      {
+        "no": 17,
+        "exp": "Write a java program/servlet application to connect to a database and extract data from the table containing Employee’s information and display them."
+      },
+      {
+        "no": 18,
+        "exp": "Write program to demonstrate the concept of spring and spring boot."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN7 | BBC352 | Web Technology Lab | L:0 T:0 P:3 | CT:30 TA:20 CT+TA:50 | ESE:50 | Total:100 | Cr:2)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (L, T, experiments, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Heading prints 'DETAILED SYLLABUS' before the experiment list (BBC351 lacks this header) — as printed; experiments 7 and 11 are duplicated wordings ('Write programs using JavaScript for Web Page to display browsers information.') — as printed. | Experiment 1 prints without trailing period; experiment 14 prints 'Display authorized user is she/he is Authorized else display unauthorized user.' — grammar as printed. | No units, no L-T-P/credit line and no books printed in the lab section; 0-0-3 / Cr 2 / 30-20-50-50-100 taken from the scheme table row (p.2). | subject_id 'web-technology-lab' is owned by another course's row; id suffixed to 'web-technology-lab-bca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:web-technology-lab — kept separate; course boundaries are real. | Print quirks (bca_y2_syllabus_2025-26.pdf): Experiments 7 and 11 print identical text ('Write programs using Java script for Web Page to display browsers information.') — duplicated as printed. | Experiment 14 prints 'Display authorized user is she/he is Authorized else display unauthorized user.' — as printed. | Experiment 15 prints 'in to database table' — as printed. | Experiment 1 ends without a period — as printed. | No textbooks/reference books printed for this lab subject (printed blank). | W9b2 probe: accepted-print — printed scheme row matches storage verbatim (AKTU's own table breaks the arithmetic) — recorded-honest; printed row: bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN7 | BBC352 | Web T (provenance-quote; provenance-pipe)",
+    "quality_flags": "corrected_KLS_BACKFILL;formula_variance_faithful_print;corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

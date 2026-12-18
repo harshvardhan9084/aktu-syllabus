@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S0799",
+    "subject_id": "design-and-analysis-of-algorithm",
+    "subject": "Design and Analysis of Algorithm",
+    "subject_name_print": "DESIGN AND ANALYSIS OF ALGORITHM | detailed-doc print: Design and Analysis of Algorithm (BCS503) | detailed-doc print: BCS503 Design and Analysis of Algorithm | detailed-doc print: DESIGN AND ANALYSIS OF ALGORITHM | detailed-doc print: DESIGN AND ANA",
+    "primary_code": "BCS503",
+    "all_codes": [
+      "BCS503",
+      "KCS503",
+      "NCS501",
+      "BCS503H",
+      "RCS-502",
+      "KECZ-603",
+      "ECS-502"
+    ],
+    "code_history_all": "KCS503 'Design and Analysis of Algorithm' (2022-23 CSE-AI, sem-5, 3-1-0, 4 cr) - first print in registry; BCS503 (2024-25 AIML, sem-5 core, 3-1-0, 4 cr) - latest print -> NCS501 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS503H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-502 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KECZ-603 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> ECS-502 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design new algorithms, prove them correct, and analyze their asymptotic and absolute runtime and memory demands."
+      },
+      {
+        "no": 2,
+        "text": "Find an algorithm to solve the problem (create) and prove that the algorithm solves the problem correctly (validate)."
+      },
+      {
+        "no": 3,
+        "text": "Understand the mathematical criterion for deciding whether an algorithm is efficient, and know many practically important problems that do not admit any efficient algorithms."
+      },
+      {
+        "no": 4,
+        "text": "Apply classical sorting, searching, optimization and graph algorithms."
+      },
+      {
+        "no": 5,
+        "text": "Understand basic techniques for designing algorithms, including the techniques of recursion, divide-and-conquer, and greedy."
+      }
+    ],
+    "co_kls": "[\"K4/K6\", \"K5/K6\", \"K2/K5\", \"K2/K4\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Algorithms, Analyzing Algorithms, Complexity of Algorithms, Growth of Functions, Performance Measurements, Sorting and Order Statistics - Shell Sort, Quick Sort, Merge Sort, Heap Sort, Comparison of Sorting Algorithms, Sorting in Linear Time."
+      },
+      {
+        "no": 2,
+        "text": "Advanced Data Structures: Red-Black Trees, B – Trees, Binomial Heaps, Fibonacci Heaps, Tries, Skip List"
+      },
+      {
+        "no": 3,
+        "text": "Divide and Conquer with Examples Such as Sorting, Matrix Multiplication, Convex Hull and Searching. Greedy Methods with Examples Such as Optimal Reliability Allocation, Knapsack, Minimum Spanning Trees – Prim’s and Kruskal’s Algorithms, Single Source Shortest Paths - Dijkstra’s and Bellman Ford Algorithms."
+      },
+      {
+        "no": 4,
+        "text": "Dynamic Programming with Examples Such as Knapsack. All Pair Shortest Paths – Warshall’s and Floyd’s Algorithms, Resource Allocation Problem. Backtracking, Branch and Bound with Examples Such as Travelling Salesman Problem, Graph Coloring, n-Queen Problem, Hamiltonian Cycles and Sum of Subsets."
+      },
+      {
+        "no": 5,
+        "text": "Selected Topics: Algebraic Computation, Fast Fourier Transform, String Matching, Theory of NP- Completeness, Approximation Algorithms and Randomized Algorithms."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Thomas H. Cormen, Charles E. Leiserson and Ronald L. Rivest, “Introduction to Algorithms”, Prentice Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "E. Horowitz & S Sahni, \"Fundamentals of Computer Algorithms\","
+      },
+      {
+        "no": 3,
+        "book": "Aho, Hopcroft, Ullman, “The Design and Analysis of Computer Algorithms” Pearson Education, 2008."
+      },
+      {
+        "no": 4,
+        "book": "LEE \"Design & Analysis of Algorithms (POD)\",McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Richard E.Neapolitan \"Foundations of Algorithms\" Jones & Bartlett Learning"
+      },
+      {
+        "no": 6,
+        "book": "Jon Kleinberg and Éva Tardos, Algorithm Design, Pearson, 2005."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.6; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-3 (3-1-0 / CT 20 + TA 10 / TE 70 / 100 / 4 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.6 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-3 (3-1-0 / CT 30 + TA 20 / TE 100 / 150 / 4 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new subject row built from the scheme line + full detailed syllabus (5 COs, 5 units, 11 textbooks).; v6 merge (2024-25 AIML doc): code KCS503 -> BCS503; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit2, unit3, unit4, unit5, lpu, textbooks, kls); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit5, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit5, name_print); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (unit5, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit5, textbooks, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (unit5, textbooks, name_print); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS501); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (textbooks, name_print, codes+BCS503H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-502); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-603); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit5, textbooks, name_print); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-502); W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_coreman): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_printice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_hopcraft): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "'Coreman', 'Printice', 'Hopcraft' and 'Warshal's' are printed typos kept as-is (verified on the page image).; 2024-25 re-print textually identical (containment 100%) incl. 'Coreman', 'Printice', 'Hopcraft', 'Warshal's' typos; the book list prints 'Eva Tardos' where the 2022-23 PDF stream carried the ti-ligature artifact (page renders 'Eva' in both). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Printed typos kept verbatim: 'Coreman', 'Printice Hall', 'Warshal’s Algorithms'. | Book 2 prints 'E. Horowitz & S Sahni, \"Fundamentals of Computer Algorithms\",' with a trailing comma and no publisher (kept verbatim). | Detailed-syllabus header prints '3-1-0', matching the curriculum-table row (3 1 0, credit 4). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Typos verbatim in books: 'Coreman' (1), 'Printice Hall of India' (1), book 2 has no publisher after comma. | 'Warshal's' (Unit-IV) printed as such. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.7 prints 'Coreman' (usually Cormen) and 'Printice Hall of India' (typo) - kept verbatim. | p.7 Unit-IV prints 'Warshal’s' (usually Warshall’s) - kept verbatim. | p.7 textbook item 2 prints with trailing comma and no publisher - kept verbatim. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Text book 1 prints 'Coreman' (Cormen) and 'Printice Hall' (Prentice Hall) - kept verbatim. | Text book 2 ends with a trailing comma and no publisher: 'E. Horowitz & S Sahni, \"Fundamentals of Computer Algorithms\",' - kept verbatim. | Unit-IV prints 'Warshal’s' (Warshall’s) - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Text book 1 prints 'Coreman' and 'Printice Hall' (typos) — kept verbatim. | Text book 2 ends with a comma and no publisher — kept verbatim. | Unit-IV prints 'Warshal’s' (typo for Warshall’s) — kept verbatim. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Print typos kept verbatim: 'Coreman' (for Cormen), 'Printice Hall', 'Hopcraft', 'Warshal’s' (for Warshall’s), textbook item 2 has no publisher and ends with a comma | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Text book 1 prints 'Coreman' (for Cormen) and 'Printice Hall' (for Prentice Hall); book 3 prints 'Hopcraft' (for Hopcroft); book 6 prints 'ÉvaTardos' without space; book 10 prints 'FirstEdition,Oxford' without spaces (kept verbatim) | Unit IV prints 'Warshal’s' (for Warshall’s, kept verbatim); text layer scatters 'Floyd’s Algorithms, Resource Allocation Problem.' one word per line (layout artifact, rejoined with single spaces) | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Book 1 prints 'Thomas H. Coreman' (for Cormen) and 'Printice Hall of India' (for Prentice) — kept verbatim. | Book 2 ends at the title with a trailing comma and no publisher ('E. Horowitz & S Sahni, \"Fundamentals of Computer Algorithms\",') — as printed. | Unit-IV prints 'Warshal’s' (for Warshall’s) — kept verbatim. | Book 10/11 print run-together punctuation ('”Algorithm Design and Analysis”,First Edition,Oxford', 'Bratley,Algorithmics:Theory') — kept verbatim. | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Unit-IV prints 'Warshal’s' (for Warshall’s) — kept verbatim. | Text book 1 prints 'Coreman' (for Cormen) and 'Printice Hall' (for Prentice Hall) — kept verbatim. | Text book 2 ends with a trailing comma and no publisher (as printed). | Text book 6 prints 'ÉvaTardos' run together; book 10 'FirstEdition,Oxford' run together; book 11 'Bratley,Algorithmics:Theory and Practice,Prentice Hall,1995' run together — kept verbatim. | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): Textbook 1 prints 'Coreman' (for Cormen) and 'Printice Hall of India' (for Prentice Hall); textbook 3 prints 'Hopcraft' (for Hopcroft); textbook 2 has no publisher after the closing quote; textbook 11 prints 'Algorithmics:Theory and Practice,Prentice Hall,1995.' without spaces. | Only a 'Text books:' section is printed (no separate reference-books section). | Print quirk | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W9a2 probe: sha_unresolved @ textbooks_structured[1] — cited doc sha not locally resolvable - re-supply PDF to resume",
+    "quality_flags": "KLS_MISSING;corrected_AUTH_TYPO_warshal;corrected_AUTH_TYPO_coreman;corrected_AUTH_TYPO_printice;corrected_AUTH_TYPO_hopcraft;corrected_KLS_FORMAT_NORMALIZE;reviewed_BOOK_TRUNC_print_complete",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0124",
+    "subject_id": "aircraft-instruments",
+    "subject": "Aircraft Instruments",
+    "subject_name_print": "Aircraft Instruments",
+    "primary_code": "KAE055",
+    "all_codes": [
+      "KAE055",
+      "BAE055"
+    ],
+    "code_history_all": "KAE055 (2020-21, sem-5) -> BAE055 (2024-25) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand layout of instruments in cockpit, convert numbers from one to other system and logic gates."
+      },
+      {
+        "no": 2,
+        "text": "Understand operation of data conversion, transportation of data and bus architecture used in aircraft."
+      },
+      {
+        "no": 3,
+        "text": "Apply the concept of microprocessor architecture, operation and its elements function in aircraft digital system."
+      },
+      {
+        "no": 4,
+        "text": "Apply the knowledge of shielding, screening, earthing and static charge to reduce the interference in the electronics instruments."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Design of basic display system used in aircraft instruments and operation of avionic system used in aircraft."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 9, '4': 9, '5': 9}",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I   \n(8 Hours)\nElectronic Instrument System and logic gates\nTypical system arrangement and cockpit layout of Electronics instrument systems. Numbering System: binary, octal and hexadecimal: Demonstration of conversion between the decimal And binary, octal and hexadecimal systems and vice versa. Logic Circuits: Identification of common logic gate symbols and equivalent circuits. Application used for aircraft systems."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II                                                                                                                  \n(8 Hours)\nData Conversion and data buses\nAnalogue Data, Digital Data: Operation and application of analogue to digital, and digital to analogue converters, inputs and outputs, limitations of various types Data Buses: Operation of data buses in aircraft systems, including knowledge of ARINC and other specifications. schematic diagrams. Interpretation of logic diagrams."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III                                                                                                                \n\n(9 Hours)\nMicroprocessors\nFunctions performed and overall operation of a microprocessor. Basic operation of each of the following microprocessor elements: control and processing unit, clock, register, arithmetic logic unit.\n\n Integrated Circuits\nOperation and use of encoders and decoders; Function of encoder types; Uses of medium, large and very large scale integration. Multiplexing. Operation, application and identification in logic diagrams of multiplexers and de-multiplexers."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV                                                                                                                \n\n\n(9 Hours)\nFiber Optics\nAdvantages and disadvantages of fiber optic data transmission over electrical wire propagation: Fiber optic data bus, Fiber optic related terms, Termination, Couplers, control terminals, remote terminals. Application of fiber optics in aircraft systems.\n\nElectronic Displays\nPrinciples of operation of common types of displays used in modern aircraft, including Cathode Ray Tubes, Light Emitting Diodes and Liquid Crystal Display. Electrostatic Sensitive Devices. Special handling of components sensitive to electrostatic discharges. Awareness of risks and possible damage, component and personnel anti-state protection devices."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V                                                                                                                   \n\n\n(9 Hours)\nElectromagnetic Environment\nInfluence of the following phenomena on maintenance practices for electronic system: EMC-Electromagnetic Compatibility EMI Electromagnetic Interference HIRF-High Intensity, Radiated Field. Lightning, lightning protection.  \n\nDigital aircraft system and associated BITE (Built in Test Equipment)\nSuch as: ACARS-ARINC Aircraft Communication & Addressing and Reporting System, ECAM-Electronics. Centralized Aircraft Monitoring. EFIS-Electronics Flight Instrument System, EICAS-Engine Indication & Crew Alerting System, FBW-Fly by Wire, FMS-Flight Management System, GPS-Global Positioning System & IRS-Inertial Reference System."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Aircraft instruments E H J Pallett, Pearson."
+      },
+      {
+        "no": 2,
+        "book": "Aircraft digital electronic and computer system Mike Tooley, Elsevier."
+      },
+      {
+        "no": 3,
+        "book": "Aircraft instruments and integrated system E H J Pallett, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Aircraft instrumentation and system, S Nagabhushana and L. K. Sudha, I. K. International Pvt Ltd,"
+      },
+      {
+        "no": 5,
+        "book": "Aircraft instruments and avionics Max F. Henderson, Jeppesen"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (5 KAE 055‐058 Department Elective‐II 3 0 0 30 20 50 100 150 3)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co2, co3, co4...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ae_syllabus_2020-21.pdf): Unit-III has two subsections (\"Microprocessors\", \"Integrated Circuits\") and Unit-IV two (\"Fiber Optics\", \"Electronic Displays\"); kept verbatim inside the unit text. | Unit labels print as Roman numerals (UNIT‐I..UNIT‐V); recorded under keys 1..5. | Print quirks (btech_ae_y3_syllabus_2024-25.pdf): locator: pp.20-21 | Department Elective-II (scheme pool 'BAE 055-058', p.2). | Combined book list printed under header 'Books and References:'; textbooks key left empty. | Printed oddities kept verbatim: 'the decimal And binary', 'limitation of various types Data Buses', 'personnel anti-state protection devices', 'EMC-Electromagnetic Compatibility EMI Electromagnetic Interference' (run-on), book 4 ends with a comma 'I. K. International Pvt Ltd,'. | Unit heading hour tags print after wide whitespace gaps; whitespace preserved partially in transcription.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

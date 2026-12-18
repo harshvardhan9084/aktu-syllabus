@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0102",
+    "subject_id": "agricultural-structures-and-environmental-control-lab",
+    "subject": "Agricultural Structures and Environmental Control Lab",
+    "subject_name_print": "BMSD, Agricultural Structures and Environment Control Lab",
+    "primary_code": "RAG751",
+    "all_codes": [
+      "RAG751"
+    ],
+    "code_history_all": "RAG751 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Measurements for environmental parameters and cooling load of a farm building,"
+      },
+      {
+        "no": 2,
+        "exp": "Design and layout of a dairy farm."
+      },
+      {
+        "no": 3,
+        "exp": "Design and layout of a poultry house."
+      },
+      {
+        "no": 4,
+        "exp": "Design and layout of a goat house/sheep house."
+      },
+      {
+        "no": 5,
+        "exp": "Design of a farm fencing system"
+      },
+      {
+        "no": 6,
+        "exp": "Design of a feed/fodder storage structures,"
+      },
+      {
+        "no": 7,
+        "exp": "Design of grain storage structures,"
+      },
+      {
+        "no": 8,
+        "exp": "Design and layout of commercial bag and bulk storage facilities,"
+      },
+      {
+        "no": 9,
+        "exp": "Study and performance evaluation of different domestic storage structure,"
+      },
+      {
+        "no": 10,
+        "exp": "Estimation of a Farm building."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted (BMSD, Agricultural Structures and Environment Control Lab)",
+    "source_history": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ag_y4_syllabus-cbcs_2019-20.pdf): Scheme table (p.2 row 6) prints subject name as 'BMSD Agricultural Structures and Environmental Control' without the word 'Lab'; detailed heading (p.4) prints 'BMSD, Agricultural Structures and Environment Control Lab'. | Scheme row prints 0-0-2 | 50 | 50 | 100 | 1: Th/Lab Marks=50, Assig/Att=50, Total=100, Credit=1 (Sessional Test cell blank); column assignment decoded from the printed Total row '450 100 450 1000 24' (p.2) — all five column sums match exactly with this mapping. | Experiments list printed (1)-(10) on p.4; trailing commas/periods kept verbatim. | No separate Suggested Reading printed inside the lab block; the p.5 Suggested Reading block follows this experiment list and is shared with RAG701.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

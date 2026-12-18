@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0232",
+    "subject_id": "artificial-intelligence-and-machine-learning-in-bioinformati",
+    "subject": "Artificial Intelligence and Machine Learning in Bioinformatics",
+    "subject_name_print": "BIOINFORMATICS",
+    "primary_code": "BBI602",
+    "all_codes": [
+      "BBI602"
+    ],
+    "code_history_all": "BBI602 (2026-27, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental concepts of Artificial Intelligence."
+      },
+      {
+        "no": 2,
+        "text": "Describe modern AI technologies and their applications in intelligent systems and healthcare."
+      },
+      {
+        "no": 3,
+        "text": "Apply the fundamental concepts and workflow of machine learning for data analysis and predictive modeling."
+      },
+      {
+        "no": 4,
+        "text": "Apply supervised and unsupervised machine learning algorithms to solve classification, regression and clustering problems."
+      },
+      {
+        "no": 5,
+        "text": "Apply AI and machine learning approaches to solve bioinformatics and healthcare problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "FUNDAMENTALS OF ARTIFICIAL INTELLIGENCE: Introduction to Artificial Intelligence, history and evolution of AI, types of AI (Narrow, General and Super AI), intelligent agents, problem-solving approaches, knowledge representation and reasoning, search techniques (Breadth First Search, Depth First Search and A* Search)."
+      },
+      {
+        "no": 2,
+        "text": "MODERN ARTIFICIAL INTELLIGENCE: Expert systems, Natural Language Processing (NLP), computer vision, robotics, introduction to Generative AI and Large Language Models (LLMs), AI ethics, bias, privacy and security, and emerging trends in Artificial Intelligence."
+      },
+      {
+        "no": 3,
+        "text": "FUNDAMENTALS OF MACHINE LEARNING: Introduction to Machine Learning, Artificial Intelligence vs Machine Learning vs Deep Learning, machine learning workflow, types of machine learning (Supervised Learning, Unsupervised Learning and Reinforcement Learning), data collection and pre-processing, feature selection, training, validation and testing datasets, overfitting and under fitting, and model evaluation using accuracy, precision, recall, F1-score and confusion matrix."
+      },
+      {
+        "no": 4,
+        "text": "SUPERVISED AND UNSUPERVISED LEARNING ALGORITHMS: Supervised learning algorithms: Linear Regression, Logistic Regression, Decision Tree, Random Forest, Support Vector Machine (SVM), K-Nearest Neighbour (KNN) and Naïve Bayes. Unsupervised learning algorithms: K-Means Clustering, Hierarchical Clustering and Principal Component Analysis (PCA). Introduction to Artificial Neural Networks (ANN) and Convolutional Neural Networks (CNN)."
+      },
+      {
+        "no": 5,
+        "text": "APPLICATIONS OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING IN BIOINFORMATICS: Applications of Artificial Intelligence and Machine Learning in genomics, proteomics, transcriptomics, biological sequence analysis, disease diagnosis, drug discovery, protein structure prediction, precision medicine, medical image analysis, personalized medicine, AI-assisted clinical decision support systems, and ethical considerations in AI-based healthcare."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stuart Russell, Peter Norvig, “Artificial Intelligence: A Modern Approach”, 4th Edition, Pearson Education, 2021."
+      },
+      {
+        "no": 2,
+        "book": "Aurélien Géron, “Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow”, 3rd Edition, O'Reilly Media, 2022."
+      },
+      {
+        "no": 3,
+        "book": "Arthur Lesk, “Introduction to Bioinformatics”, 5th Edition, Oxford University Press, 2019."
+      },
+      {
+        "no": 4,
+        "book": "David W. Mount, “Bioinformatics: Sequence and Genome Analysis”, 2nd Edition, Cold Spring Harbor Laboratory Press, 2004."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (BIOINFORMATICS)",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Detailed-syllabus header spans two printed lines (p.31): 'ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING IN' / 'BIOINFORMATICS'. | Unit-IV topic spans pp.31-32; its '08' Proposed-Lecture number is printed after 'Principal Component' at the bottom of p.31; text joined across the page break. | Unit-III prints 'under fitting' (for 'underfitting'), kept verbatim. | Detailed-syllabus locator: pp.31-32.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0590",
+    "subject_id": "computer-aided-process-planning",
+    "subject": "COMPUTER AIDED PROCESS PLANNING",
+    "subject_name_print": "COMPUTER AIDED PROCESS PLANNING | detailed-doc print: NME-064: COMPUTER AIDED PROCESS PLANNING",
+    "primary_code": "NME-064",
+    "all_codes": [
+      "NME-064"
+    ],
+    "code_history_all": "NME-064 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to CAPP: Principles, scope and information requirement for CAPP, Role of process planning, Manual and experienced based process planning, Advantages of CAPP over conventional process planning, Decision table and decision trees, process capability analysis, Tolerance analysis, Variant process planning, Generative approach, Forward and Backward planning."
+      },
+      {
+        "no": 2,
+        "text": "Computer Aided Process Planning: Logical design of process planning systems, Implementation considerations, Computer based process monitoring and control, Computer and process interfacing, Totally integrated process planning systems, Process planning for rotational and prismatic parts, Machining of curves and surfaces, Five axis machining, Process planning of freedom surfaces, Development of NC codes, Computer aided design of fixtures, Inspection policies and inspection planning, Expert systems and their use in developing process planning systems."
+      },
+      {
+        "no": 3,
+        "text": "Retrieval CAPP system: Significance, group technology, structure, relative advantages, implementation, and applications. Selection of manufacturing sequence: Significance, alternative-manufacturing processes, reduction of total set-up cost for a particular sequence, quantitative methods for optimal selection, examples. Generative CAPP system: importance, principle of Generative CAPP system, automation of logical decisions, Knowledge based systems, Inference Engine, implementation, benefits."
+      },
+      {
+        "no": 4,
+        "text": "Determination of machining parameters: Reasons for optimal selection of machining parameters, effect of parameters on production, cost and surface quality, different approaches, advantages of mathematical approach over conventional approach, solving optimization models of machining processes, design and manufacturing tolerances, methods of tolerance allocation, sequential approach, integration of design and manufacturing tolerances."
+      },
+      {
+        "no": 5,
+        "text": "Generation of tool path: Simulation of machining processes, NC tool path generation, graphical implementation, determination of optimal index positions for executing fixed sequence, quantitative methods. Implementation techniques for CAPP: MIPLAN system, Computer programming languages tbr CAPP, criteria for selecting a CAPP system and benefits of CAPP. Computer integrated planning systems, and Capacity planning system."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Production Systems and Computer Integrated Manufacturing System, by- Mikell P Groover, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Computer Processing of Remotely Sensed Images: An Introduction, 3rd Edition, by- Mather Paul, Wiley."
+      },
+      {
+        "no": 3,
+        "book": "Computer Aided Process Control, by- SK Singh, PHI Learning Pvt. Ltd."
+      },
+      {
+        "no": 4,
+        "book": "Computer Aided Design and Manufacturing, by- M. Sarcar, K. L. Narayan, PHI Learning Pvt. Ltd."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted",
+    "source_scheme_line": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (COMPUTER AIDED PROCESS PLANNING)",
+    "source_history": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (first ingestion 2016-17); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (P, name_print)",
+    "notes": "Print quirks (btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf): Departmental Elective-VI member (scheme pp.2-3) | Unit-V prints 'Computer programming languages tbr CAPP' (tbr as printed) | textbook 2 prints 'Mather Paul' (as printed) | all five units print lecture count 8 (lectures_per_unit=8) | no COs/K-levels printed for this subject | Print quirks (btech_mfg-tech_y4_syllabus_2016-17.pdf): Printed typo kept verbatim: 'Computer programming languages tbr CAPP' (tbr). | Single combined 'Books and References' list printed; stored under textbooks. | No course outcomes/K-levels, objectives, eligibility or prerequisites printed for this subject.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

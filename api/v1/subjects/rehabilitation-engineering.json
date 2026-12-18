@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S2571",
+    "subject_id": "rehabilitation-engineering",
+    "subject": "REHABILITATION ENGINEERING",
+    "subject_name_print": "REHABILITATION ENGINEERING",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "EBM-012 (2010-11, sem-6); EBM012 re-assigned by AKTU to BIOELECTRICITY per the 2011-12 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Rehabilitation Engineering Principles and Application involved in the study of Rehabilitation Engineering."
+      },
+      {
+        "no": 2,
+        "text": "Rehabilitation Engineering – Science and Technology Concepts in Motor rehabilitation and Communication disorders."
+      },
+      {
+        "no": 3,
+        "text": "Prosthetics and Orthotics in Rehabilitation Engineering Introduction, Fundamentals and applications of externally powered and controlled orthotics and prosthetics."
+      },
+      {
+        "no": 4,
+        "text": "Sensory Augmentation and Substitution Visual Systems – Retinal Implants, Auditory system- Cochlear Implants, Tactual System."
+      },
+      {
+        "no": 5,
+        "text": "Future development of Rehabilitation Science – Neural Prosthesis"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "The Biomedical Engineering Handbook ; Joseph D Bronzino ; 3rd Ed.; CRC Press(2006)"
+      },
+      {
+        "no": 2,
+        "book": "Handbook of Biomedical Engineering (Handbooks in Science and Technology);Jacob Kline ; Academic Press (1988)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (REHABILITATION ENGINEERING)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; EBM012 ownership transferred to bioelectricity per newest printed scheme/syllabus evidence (recorded B3 remedy); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Subject page prints label 'Elective-II' though the scheme (p.5) lists it under the single pool 'Departmental Elective-I'. | Books printed under one combined heading 'Text book / Reference Books' - recorded under textbooks. | Scheme pool prints 'EBM 012 :Rehabilitation Engineering.' (spacing verbatim). | Printed pp.21-22.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

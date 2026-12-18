@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S0677",
+    "subject_id": "control-system-lab",
+    "subject": "Control System Lab",
+    "subject_name_print": "CONTROL SYSTEM LAB",
+    "primary_code": "BEC652",
+    "all_codes": [
+      "BEC652",
+      "BEC-652",
+      "EIC-551",
+      "RBM551",
+      "KEC-652",
+      "KEE552",
+      "KIC-652",
+      "KECZ-652",
+      "BECZ551",
+      "EEE-552"
+    ],
+    "code_history_all": "BEC652 (2025-26, sem-6) / BEC-652 (2025-26, sem-6) -> EIC-551 (2010-11) - codes printed with detailed syllabus in btech_bme_syllabus_2009-10.pdf -> RBM551 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf -> KEC-652 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> KEE552 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> KIC-652 (2020-21) - codes printed with detailed syllabus in btech_ei_syllabus_2020-21.pdf -> KECZ-652 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ551 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf -> EEE-552 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify different tools in MATLAB along with the basic matrix operations used in MATLAB."
+      },
+      {
+        "no": 2,
+        "text": "Evaluate the poles and zeros on s-plane along with transfer function of a given system."
+      },
+      {
+        "no": 3,
+        "text": "Construct state space model of a linear continuous system."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate the various specifications of time domain response of a given system."
+      },
+      {
+        "no": 5,
+        "text": "Appraise the steady state error of a given transfer function."
+      },
+      {
+        "no": 6,
+        "text": "Examine the relative stability of a given transfer function using various methods such as root locus, Bode plot and Nyquist plot."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to MATLAB Control System Toolbox."
+      },
+      {
+        "no": 2,
+        "exp": "Determine transpose, inverse values of given matrix."
+      },
+      {
+        "no": 3,
+        "exp": "Plot the pole-zero configuration in s-plane for the given transfer function."
+      },
+      {
+        "no": 4,
+        "exp": "Determine the transfer function for given closed loop system in block diagram representation."
+      },
+      {
+        "no": 5,
+        "exp": "Create the state space model of a linear continuous system."
+      },
+      {
+        "no": 6,
+        "exp": "Determine the State Space representations of the given transfer function."
+      },
+      {
+        "no": 7,
+        "exp": "Determine the time response of the given system subjected to any arbitrary input."
+      },
+      {
+        "no": 8,
+        "exp": "Plot unit step response of given transfer function and find delay time, rise time, peak time, peak overshoot and settling time."
+      },
+      {
+        "no": 9,
+        "exp": "Determine the steady state errors of a given transfer function."
+      },
+      {
+        "no": 10,
+        "exp": "Plot root locus of given transfer function, locate closed loop poles for different values ofk."
+      },
+      {
+        "no": 11,
+        "exp": "Plot bode plot of given transfer function. Also determine gain and phase margins."
+      },
+      {
+        "no": 12,
+        "exp": "Plot Nyquist plot for given transfer function. Also determine the relative stability by measuring gain and phase margin."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (CONTROL SYSTEM LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (detailed syllabus ingested 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2010-11: detailed syllabus ingested/verified from btech_bme_syllabus_2009-10.pdf (codes+EIC-551); 2011-12: scheme-line corroboration from btech_bme_syllabus_2011-12.pdf (no field changes; provenance/history extended); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (codes+RBM551); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-652); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (codes+KEE552); 2020-21: scheme-line corroboration from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (codes+KIC-652); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-652); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (codes+BECZ551); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEE-552); EEE552 ownership recorded per the 2009-10 print (code-reassigned EEE552: owned by control-system-laboratory; name identity -> control-system-lab); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Prints 6 Course Outcomes (numbered 1-6) — as printed. | Experiment 10 prints 'values ofk' run-on — as printed. | Lab scheme row (p3) prints three '50' tokens before '100 1' (Sessional(SW) cell duplicated); recorded marks SW=50, ESE=50, Total=100. | Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | L-T-P printed 'LTP : 002' on subject page. | Experiment groups 1-8 print lettered/roman sub-items (a)-(d) / (i)-(iii) / (I)-(III); group 9 prints sub-items a-l; transcribed inline verbatim. | Scheme prints name 'Control System Lab'. | Printed p.14. | Print quirks (btech_bme_syllabus_2011-12.pdf): Page prints 'LTP : 002' (spacing verbatim). | Experiment 7 sub-items print '(a)' then '(c)' - '(b)' is not printed - kept verbatim. | Experiment 9 sub-items run a. to l. with mixed punctuation - kept verbatim. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Experiment 7 prints sub-items (a) then (c); sub-item (b) is not printed. | Printed scheme sessional CT cell is blank for lab rows; only TA 50 is printed (scheme p.2). | No 'LIST OF EXPERIMENTS' heading is printed on this page; the numbered list follows the title directly. | Print quirks (btech_ece_syllabus_2009-10.pdf): Experiments are printed as 9 numbered groups with lettered/roman sub-items (p.22); sub-items transcribed inline in printed order. | Scheme row (p.4) prints 'Control Systems Lab'; detail header prints 'CONTROL SYSTEM LAB' (no 's'). | No objective line printed for this lab. | Print quirks (btech_ece_syllabus_2020-21.pdf): No unit-wise theory is printed; only 'SUGGESTIVE LIST OF EXPERIMENTS'. | Lab marks cells print '25 25 50' with CT/TA blank; recorded PS 25 + PE 25 = Total 50 (see doc-level quirk). | Subject page title prints with a double space: 'CONTROL SYSTEM  LAB' (kept verbatim in name_print). | This lab prints six COs (1-6), unlike most subjects which print five. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Experiment 10 prints 'values ofk' (sic, missing space). | This lab prints six Course Outcomes (1-6); all other subjects in this document print five. | No Virtual Lab link printed for this lab (unlike the other labs). | Scheme row (p.3): CT/TA/CT+TA printed blank; Sessional (SW)(TS/PS)=50, ESE TE/PE=50, Total=100 (column mapping per table arithmetic; see document quirk). | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Experiments 1-8 printed as the main list; experiments 9-13 printed under 'Software based experiments (Scilab/MATLAB or any equivalent open source software)' with numbering continuing 9-13. | Experiments note printed: 'Note: Minimum 10 experiments are to be performed from the following list:'. | MOOCs line printed: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | Printed typo kept verbatim: '1st& 2nd order' (CO3); experiment 3 prints K in curly quotes '’K’'. | Reference Books printed for this lab (recorded under reference_books); no Text Books section printed. | Subject code not printed in the detail section; code KEE552 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table name 'Control System Lab' vs detail header 'CONTROL SYSTEM LABORATORY' - both printed forms kept. | Experiments printed in two blocks: hardware list (nos 1-8) then 'Software based experiments (Scilab/MATLAB or any equivalent open source software)' (nos 9-13, numbering continues as printed). | Experiments note printed: 'Note: Minimum 10 experiments are to be performed from the following list:'. | MOOCs line printed: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | No textbooks printed for this lab (only Reference Books). | Subject code not printed in t",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1540",
+    "subject_id": "image-analytics",
+    "subject": "Image Analytics",
+    "subject_name_print": "IMAGE ANALYTICS",
+    "primary_code": "BCDS061",
+    "all_codes": [
+      "BCDS061",
+      "KDS061"
+    ],
+    "code_history_all": "KDS061 'Image Analytics' (2022-23 CSE-AI, sem-6 Dept. Elective-III member, 3-0-0 slot, 3 cr) - first print in registry; BCDS061 (2024-25 AIML, sem-6 DE-III slot, 3-0-0, 3 cr) - latest print",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme (elective slot): sessional CT 20 + TA 10 (=30), ESE 70, total 100.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Infer the basics and fundamentals of digital image processing and Apply the various techniques for intensity transformations functions. Implement Color image Smoothing and Sharpening."
+      },
+      {
+        "no": 2,
+        "text": "Illustrate Morphological operation and Apply Some Basic Morphological Algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Apply image segmentation techniques such as Optimum Global Thresholding using Otsu’s Method, Active Contours: Snakes and Level Sets for various real-time applications."
+      },
+      {
+        "no": 4,
+        "text": "Analysis various Feature Extraction methods and Implement for various real-time applications."
+      },
+      {
+        "no": 5,
+        "text": "Apply and Analysis various Image Pattern Classification methods such as MinimumDistance Classification, Optimum (Bayes) Statistical Classification, and Deep Convolutional Neural Network."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K3/K4\", \"K3/K4\", \"K3/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals: Introduction – Fundamental steps in Image Processing Systems – Image Acquisition – Sampling and Quantization – Pixel Relationships – Mathematical Tools Used in Digital Image Processing. Some Basic Intensity Transformation Functions: Image Negatives, Log Transformations, Power-Law Transformations – Histogram Processing. Color Fundamentals – Fundamentals of Spatial Filtering – Smoothing Spatial Filters – Sharpening Spatial Filters. Practical Component: Use Python/ MATLAB 1. Apply various intensity transformations functions. 2. Computing and plotting image histograms and use standard image processing toolbox Spatial filters. 3. Implement color image Smoothing and Sharpening."
+      },
+      {
+        "no": 2,
+        "text": "Morphological Image Processing: Morphological Image Processing: Fundamentals – Erosion and Dilation – Opening and Closing – Hit or Miss Transform – Some Basic Morphological Algorithms – Morphological Reconstruction – Grayscale Morphology Practical Component: Use Python/ MATLAB 1. Implement Morphological operations. 2. Implement Morphological Reconstruction. 3. Implement Grayscale Morphology."
+      },
+      {
+        "no": 3,
+        "text": "Colour Image Processing: Colour fundamentals, colour models, pseudo colour image processing, basics of full colour image processing, colour transformation, smoothing and sharpening. Image Segmentation based on colour, Active Contours: Snakes and Level Sets, noise in colour images, colour image compressions. Thresholding: Foundation, Basic Global thresholding, Optimum Global Thresholding using Otsu’s Method, Multiple Thresholds, Variable Thresholding –Segmentation by Region Growing and by Region Splitting and Merging. Practical Component: Use Python/ MATLAB 1. Implement Optimum Global Thresholding using Otsu’s Method. 2. Implement Image smoothing and sharpening. 3. Implement Image Segmentation by Active Contours using anyone method Snakes and Level Sets"
+      },
+      {
+        "no": 4,
+        "text": "Feature Extraction Background – Representation – Boundary Preprocessing – Boundary Feature Descriptors: Some Basic Boundary Descriptors, Shape Numbers, Fourier Descriptors, Statistical Moments – Regional Feature Descriptors: Some Basic Descriptors, Topological and Texture Descriptors, Moment Invariants – Principal Components as Feature Descriptors – Whole-image Features Object – Scale-Invariant Feature Transform (SIFT). Practical Component: Use Python/ MATLAB 1. Implement Boundary Feature Descriptors 2. Implement Topological and Texture Descriptors 3. Implement Scale-Invariant Feature Transform (SIFT)"
+      },
+      {
+        "no": 5,
+        "text": "Image Pattern Classification Background –Patterns and Pattern Classes – Pattern Classification by Prototype Matching: Minimum-Distance Classifier, Using Correlation for 2-D prototype matching, Matching SIFT Features, Matching Structural Prototypes – Optimum (Bayes) Statistical Classifiers – Neural Networks and Deep Learning: Background – The Perceptron – Multilayer Feedforward Neural Networks – Deep Convolutional Neural Networks Practical Component: Use Python/ MATLAB 1. Implement Minimum-Distance Classification Algorithm. 2. Implement Optimum (Bayes) Statistical Classification Algorithm. 3. Implement Deep Convolutional Neural Network."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rafael C Gonzalez, Richard E Woods, “Digital Image Processing”, 4th Edition, Pearson, 2018."
+      },
+      {
+        "no": 2,
+        "book": "Kenneth R. Castleman, Digital Image Processing Pearson, 2006."
+      },
+      {
+        "no": 3,
+        "book": "Anil K.Jain, “Fundamentals of Digital Image Processing”, Person Education, 2003."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE3-CSEAI-3Y;CG-DE3-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-III (Sem-VI): the five printed members (KAI061, KDS061, KML061, KML062, KDS063) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document. || [CG-DE3-AIML-3Y] Departmental Elective-III (Sem-VI, AIML 2024-25): the four printed members (BCAI061, BCDS061, BCAM061, BCAM062) form the basket; the scheme slot counts ONE of them (3-0-0, CT 20 + TA 10, TE 70, total 100, 3 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.31-32; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.3 SN-4 (Dept. Elective-III slot, 3-0-0 / 100 / 3 cr) + p.3 (Departmental Elective-III list, member 2)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.26-27 (text superseded by the 2024-25 print (unit3 updated)); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-4 (Dept. Elective-III slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-III list, member 2); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-III member) with full detailed syllabus (5 COs, 5 units incl. printed Practical Components, 3 textbooks).; v6 merge (2024-25 AIML doc): code KDS061 -> BCDS061; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; elective basket += CG-DE3-AIML-3Y; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co3, co5, lpu...); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit2, unit4, unit5, co4); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit3, unit4, unit5, co1); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit4, co1, co4, co5)",
+    "notes": "'Person Education' (for Pearson) is a printed typo kept as-is. Unit III's Practical Component list carries no lecture count cell of its own (the 08 cell sits at the unit boundary) - text transcribed as printed.; 2024-25 UNIT-III GENUINELY REVISED: was 'Image Segmentation' (point/line/edge detection, thresholding, region growing/splitting practicals); now 'Colour Image Processing' (colour models, pseudo-colour, compression + Otsu/active-contours thresholding practicals). Units I, II, IV, V re-printed identically (containment 100% each). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 2 under the printed 'Departmental Elective-III' pool on p.3. | Subject spans pp.26-27: Unit-III begins on p.26 and Units III (continued), IV, V print on p.27. | Every unit embeds a printed 'Practical Component: Use Python/ MATLAB' block (kept inside the unit string). | Printed typos kept verbatim: 'Person Education' (book 3), 'using anyone method' (Unit-III practical 3), 'Analysis various' (CO-4/Unit-V phrasing as printed). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Unit-IV text is split across the page break pp.30→31 ('...Statistical Moments -' / 'Regional Feature Descriptors: ...'); joined at page break; Unit-IV lecture count '08' printed at bottom of p.30. | Unit-IV 'Practical Component' appears after the page break (p.31) with no separate lecture count; Unit-V lecture count '08' printed on p.31. | Typos verbatim: 'Person Education' (book 3), 'Analysis various Feature Extraction methods' (CO-4). | L-T-P/credit/marks recorded from the printed Deptt. Elective-III slot scheme row (p.3); subject's own DETAILED SYLLABUS prints 3-0-0 (p.30). | Departmental Elective-III membership: list printed on p.3 (2. KDS061 Image Analytics). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.33-34 each unit prints a 'Practical Component: Use Python/ MATLAB' list inside the unit - included verbatim in unit text. | p.33 Unit-III practical 3 prints 'using anyone method Snakes and Level Sets' (typo 'anyone' for 'any one', kept verbatim). | p.34 Unit-IV prints 'Whole-image Features Object – Scale-Invariant Feature Transform (SIFT)' as printed. | p.34 textbook item 3 prints 'Person Education' (usually Pearson, kept verbatim). | Listed as Departmental Elective-III (pool list p.3). | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Each unit embeds 'Practical Component: Use Python/ MATLAB' with 3 numbered items; transcribed inline as printed | CO4/CO5 use 'Analysis' as verb ('Analysis various...', 'Apply and Analysis various...') kept verbatim | Unit-III 'using anyone method Snakes and Level Sets' kept verbatim; textbook item 3 prints 'Person Education' (for Pearson) | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Each unit embeds a 'Practical Component: Use Python/ MATLAB' block inside the topic text (kept verbatim within units, not split out) | Unit III prints 'using anyone method Snakes and Level Sets' (for 'any one', kept verbatim); CO4/CO5 print 'Analysis various...' (for Analyze, kept verbatim) | Text book 3 prints 'Anil K.Jain' without space and 'Person Education' (for Pearson, kept verbatim) | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Each unit cell carries an inline 'Practical Component: Use Python/ MATLAB' numbered list printed inside the unit (transcribed within the unit text). | CO4/CO5 print 'Analysis various ...' (for Analyse) — kept verbatim. | Unit-III practical 3 prints 'using anyone method' (for any one); Unit-IV prints 'Whole- image Features Object –' with stray spacing — kept verbatim. | Book 3 prints 'Anil K.Jain' (no space) and 'Person Education' (for Pearson) — kept verbatim. | Unit-V heading 'Image Pattern Classification' runs directly into 'Background –Patterns' (no separator, no space before dash) — kept verbatim. | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): Each unit embeds a printed 'Practical Component: Use Python/ MATLAB' list (1-3 items); kept verbat",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

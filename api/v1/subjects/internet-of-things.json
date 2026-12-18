@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S1657",
+    "subject_id": "internet-of-things",
+    "subject": "Internet of Things",
+    "subject_name_print": "Internet of Things",
+    "primary_code": "BBC012",
+    "all_codes": [
+      "BBC012"
+    ],
+    "code_history_all": "BBC012 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate basic concepts, principles and challenges in IoT."
+      },
+      {
+        "no": 2,
+        "text": "Illustrate functioning of hardware devices and sensors used for IoT."
+      },
+      {
+        "no": 3,
+        "text": "Analyze network communication aspects and protocols used in IoT."
+      },
+      {
+        "no": 4,
+        "text": "Apply IoT for developing real life applications using Arduino programming."
+      },
+      {
+        "no": 5,
+        "text": "To develop IoT infrastructure for popular applications"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Internet of Things (IoT): Vision, Definition, Conceptual Framework, Architectural view, technology behind IoT, Sources of the IoT, M2M Communication, IoT Examples. Design Principles for Connected Devices: IoT/M2M systems layers and design standardization, communication technologies, data enrichment and consolidation, ease of designing and affordability"
+      },
+      {
+        "no": 2,
+        "text": "Hardware for IoT: Sensors, Digital sensors, actuators, radio frequency identification (RFID) technology, wireless sensor networks, participatory sensing technology. Embedded Platforms for IoT: Embedded computing basics, Overview of IOT supported Hardware platforms such as Arduino, NetArduino, Raspberry pi, Beagle Bone, Intel Galileo boards and ARM cortex."
+      },
+      {
+        "no": 3,
+        "text": "Network & Communication aspects in IoT: Wireless Medium access issues, MAC protocol survey, Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination"
+      },
+      {
+        "no": 4,
+        "text": "Programming the Arduino: Arduino Platform Boards Anatomy, Arduino IDE, coding, using emulator, using libraries, additions in Arduino, programming the Arduino for IoT."
+      },
+      {
+        "no": 5,
+        "text": "Challenges in IoT Design challenges: Development Challenges, Security Challenges, Other challenges IoT Applications: Smart Metering, E-health, City Automation, Automotive Applications, home automation, smart cards, communicating data with H/W units, mobiles, tablets, Designing of smart street lights in smart city."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Olivier Hersent,DavidBoswarthick, Omar Elloumi“The Internet of Things key applications and protocols”, Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Jeeva Jose, Internet of Things, Khanna Publishing House"
+      },
+      {
+        "no": 3,
+        "book": "Michael Miller “The Internet of Things” by Pearson"
+      },
+      {
+        "no": 4,
+        "book": "Raj Kamal “INTERNET OF THINGS”, McGraw-Hill, 1ST Edition, 2016"
+      },
+      {
+        "no": 5,
+        "book": "ArshdeepBahga, Vijay Madisetti “Internet of Things (A hands on approach)” 1ST edition, VPI publications,2014"
+      },
+      {
+        "no": 6,
+        "book": "Adrian McEwen,Hakin Cassimally “Designing the Internet of Things” Wiley India"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Internet of Things)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.13: CO5 is printed as 'CP 5' (CO misprint); kept verbatim as CP 5 in print, recorded as CO5. | p.13: 'Ardunio' typo printed repeatedly for Arduino in CO4 and Unit-IV; kept verbatim. | p.14: book 1 prints 'Olivier Hersent,DavidBoswarthick, Omar Elloumi“The Internet of Things...' with missing spaces and 'willey' for Wiley; book 5 prints 'ArshdeepBahga' unspaced; kept verbatim. | Elective-I pool subject (Sem-V); scheme values from printed 'Elective-I' scheme row (p.2). | W12a (owner directive D2 2026-11-13): noted typo(s) Ardunio, willey FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

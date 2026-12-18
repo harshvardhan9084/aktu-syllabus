@@ -1,0 +1,77 @@
+{
+  "data": {
+    "rr_id": "S0211",
+    "subject_id": "applied-chemistry-lab",
+    "subject": "Applied Chemistry Lab",
+    "subject_name_print": "Applied Physics Lab (Common to all)/ Applied Chemistry Lab (Stream Specific)",
+    "primary_code": "AAS152",
+    "all_codes": [
+      "AAS152",
+      "AAS252"
+    ],
+    "code_history_all": "AAS152 (2026-27, sem-1) / AAS252 (2026-27, sem-1) - AAS152 = Sem-I scheme-row code (p.2); AAS252 = Sem-II scheme-row code (p.7); per-stream lab variants AAS152A-AAS152H / AAS202A-AAS202H are named in the Applied Chemistry variant tables (pp.4, 10)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "BSC",
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "IA (TS/PS) (CT+TA): 50; EA (TE/PE): 50; Total Marks (IA+EA): 100; Credits: 01",
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21)",
+    "source_scheme_line": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (7 BSC AAS151/ AAS152 Applied Physics Lab (Common to all)/ Applied Chemistry Lab (Stream Specific) AS&H 0-0-2, 30 Hrs., I)",
+    "source_history": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_course-structure_2026-27.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: no_detailed_syllabus_printed,paired_scheme_row_split,lab_subject | Print quirks (btech_course-structure_2026-27.pdf): Scheme row prints two alternative courses; split into two subject rows per the subject-first registry (RULES §3/§11); the full printed row title is kept verbatim in name_print. | The Sem-I row-7 title tail '(Stream Specific)' prints at the top of page 3 (page-break orphan in the text layer); the visible print belongs to the row-7 title. | Per-stream lab codes AAS152A-AAS152H / AAS202A-AAS202H carry their own printed course names ('Applied Chemistry for ... Lab') in the stream-variant tables — recorded in non_subject_rows.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

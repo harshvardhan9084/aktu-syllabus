@@ -1,0 +1,108 @@
+{
+  "data": {
+    "rr_id": "S0610",
+    "subject_id": "computer-based-statistical-numerical-techniques-lab",
+    "subject": "Computer Based Statistical & Numerical Techniques Lab",
+    "subject_name_print": "ECE 454  COMPUTER BASED STAISTICAL & NUMERICAL TECHNIQUES LAB (syllabus header, printed 'STAISTICAL') / scheme row prints 'CBSNT Lab' | detailed-doc print: Computer Based Statistical & Numerical Techniques Lab | detailed-doc print: NCE 454 COMPUTER B",
+    "primary_code": "ECE454",
+    "all_codes": [
+      "ECE454",
+      "RCE354",
+      "NCE454",
+      "NCE455"
+    ],
+    "code_history_all": "ECE454 (2009-10, sem-4) -> RCE354 (2017-18) - codes printed with detailed syllabus in btech_ce_y2_scheme-syllabus_2017-18.pdf -> NCE454 + NCE455 (2014-15) - codes printed with detailed syllabus in btech_ce_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To Find out the root of the Algebraic and Transcendental equations using Bisection, Regula- falsi, Newton Raphson and Iterative Methods. Also give the rate of convergence of roots in tabular form for each of these methods."
+      },
+      {
+        "no": 2,
+        "exp": "To implement Newton’s Forward and Backward Interpolation formula."
+      },
+      {
+        "no": 3,
+        "exp": "To implement Gauss Forward and Backward, Bessel’s, Sterling’s and Evertt’s Interpolation formula"
+      },
+      {
+        "no": 4,
+        "exp": "To implement Numerical Differentiations & Integration"
+      },
+      {
+        "no": 5,
+        "exp": "To implement Least Square Method for curve fitting."
+      },
+      {
+        "no": 6,
+        "exp": "Computation of central tendencies, coefficient of variance and skewness"
+      },
+      {
+        "no": 7,
+        "exp": "Linear correlation and regression"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted; btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted; btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted",
+    "source_scheme_line": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (ECE 454  COMPUTER BASED STAISTICAL & NUMERICAL TECHNIQUES LAB (syllabus header, printed 'STAISTICAL') / scheme row print)",
+    "source_history": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (first ingestion 2009-10); btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted (detailed syllabus ingested 2017-18); btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ce-env_y2_scheme-syllabus_2009-10.pdf; 2017-18: detailed syllabus ingested/verified from btech_ce_y2_scheme-syllabus_2017-18.pdf (L, T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); 2014-15: detailed syllabus ingested/verified from btech_ce_y2_syllabus_2014-15.pdf (P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, experiments, name_print...)",
+    "notes": "Print quirks (btech_ce-env_y2_scheme-syllabus_2009-10.pdf): Syllabus header typo 'STAISTICAL' kept verbatim (scheme row abbreviates the name as 'CBSNT Lab'). | Printed preamble above the list: 'Write Programs in ‘C’ Language:'. | Print typos kept verbatim: 'Sterling’s' (Stirling's), 'Evertt’s' (Everett's), 'Numerical Differentiations & Integration'. | Print quirks (btech_ce_y2_scheme-syllabus_2017-18.pdf): Print preserved verbatim: 'C/C++ /visual basic', 'Gauss forward interpolation formula and back ward interpolation formula'. | Print quirks (btech_ce_y2_syllabus_2014-15.pdf): Code discrepancy: scheme table prints 'NCE-455 CBSNT Lab' (row 10, sem-IV) while the subject detail page prints 'NCE 454 COMPUTER BASED STATISTICAL & NUMERICAL TECHNIQUES LAB'; both printed codes recorded. | Subject page prints L-T-P 0 0 3 while the scheme table prints 0 0 2 for NCE-455/CBSNT Lab. | Item 1 prints 'Regula- falsi' (hyphenated line-break) and 'tabular' isolated on its own line mid-sentence (as printed). | Item 3 prints 'Sterling’s and Evertt’s' (for Stirling's/Everett's, as printed); prints without trailing period. | Item 4 prints 'Numerical Differentiations & Integration' (as printed). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b, btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952, btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

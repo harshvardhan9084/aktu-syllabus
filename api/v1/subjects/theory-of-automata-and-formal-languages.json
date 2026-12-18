@@ -1,0 +1,234 @@
+{
+  "data": {
+    "rr_id": "S2887",
+    "subject_id": "theory-of-automata-and-formal-languages",
+    "subject": "Theory of Automata and Formal Languages",
+    "subject_name_print": "Theory of Automata and Formal   Languages | detailed-doc print: BCS402 Theory of Automata and Formal Languages | detailed-doc print: BCS402 Theory of Automata and Formal Languages | detailed-doc print: BEEZ062: Theory of Automata and Formal Languages",
+    "primary_code": "BCS402",
+    "all_codes": [
+      "BCS402",
+      "KCS402",
+      "ECS-403",
+      "KCS402H",
+      "RCS403",
+      "BEEZ062",
+      "NCS402",
+      "EIT-072"
+    ],
+    "code_history_all": "KCS402 (2021-22, sem-4) -> BCS402 (2023-24, sem-4) -> ECS-403 (2009-10) - codes printed with detailed syllabus in btech_cse_y2_scheme-syllabus_2009-10.pdf -> KCS402H (2022-23) - codes printed with detailed syllabus in btech_cse_y2_syllabus-hindi-rev_2022-23.pdf -> RCS403 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf -> BEEZ062 (2024-25) - codes printed with detailed syllabus in btech_electrical-computer_y3_syllabus_2024-25.pdf -> NCS402 (2014-15) - codes printed with detailed syllabus in btech_it_y2_syllabus-rev_2014-15.pdf -> EIT-072 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyse and design finite automata, pushdown automata, Turing machines, formal languages, and grammars."
+      },
+      {
+        "no": 2,
+        "text": "Analyse and design, Turing machines, formal languages, and grammars"
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the understanding of key notions, such as algorithm, computability, decidability, and complexity through problem solving"
+      },
+      {
+        "no": 4,
+        "text": "Prove the basic results of the Theory of Computation."
+      },
+      {
+        "no": 5,
+        "text": "State and explain the relevance of the Church-Turing thesis."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Concepts and Automata Theory: Introduction to Theory of Computation- Automata, Computability and Complexity, Alphabet, Symbol, String, Formal Languages, Deterministic Finite Automaton (DFA)- Definition, Representation, Acceptability of a String and Language, Non Deterministic Finite Automaton (NFA), Equivalence of DFA and NFA, NFA with ε-Transition, Equivalence of NFA’s with and without ε-Transition, Finite Automata with output- Moore Machine, Mealy Machine, Equivalence of Moore and Mealy Machine, Minimization of Finite Automata."
+      },
+      {
+        "no": 2,
+        "text": "Regular Expressions and Languages: Regular Expressions, Transition Graph, Kleen’s Theorem, Finite Automata and Regular Expression- Arden’s theorem, Algebraic Method Using Arden’s Theorem, Regular and Non-Regular Languages- Closure properties of Regular Languages, Pigeonhole Principle, Pumping Lemma, Application of Pumping Lemma, Decidability- Decision properties, Finite Automata and Regular Languages"
+      },
+      {
+        "no": 3,
+        "text": "Regular and Non-Regular Grammars: Context Free Grammar (CFG)-Definition, Derivations, Languages, Derivation Trees and Ambiguity, Regular Grammars-Right Linear and Left Linear grammars, Conversion of FA into CFG and Regular grammar into FA, Simplification of CFG, Normal Forms- Chomsky Normal Form(CNF), Greibach Normal Form (GNF), Chomsky Hierarchy, Programming problems based on the properties of CFGs."
+      },
+      {
+        "no": 4,
+        "text": "Push Down Automata and Properties of Context Free Languages: Nondeterministic Pushdown Automata (NPDA)- Definition, Moves, A Language Accepted by NPDA, Deterministic Pushdown Automata(DPDA) and Deterministic Context free Languages(DCFL), Pushdown Automata for Context Free Languages, Context Free grammars for Pushdown Automata, Two stack Pushdown Automata, Pumping Lemma for CFL, Closure properties of CFL, Decision Problems of CFL, Programming problems based on the properties of CFLs."
+      },
+      {
+        "no": 5,
+        "text": "Turing Machines and Recursive Function Theory: Basic Turing Machine Model, Representation of Turing Machines, Language Acceptability of Turing Machines, Techniques for Turing Machine Construction, Modifications of Turing Machine, Turing Machine as Computer of Integer Functions, Universal Turing machine, Linear Bounded Automata, Church’s Thesis, Recursive and Recursively Enumerable language, Halting Problem, Post’s Correspondance Problem, Introduction to Recursive Function Theory."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Introduction to Automata theory, Languages and Computation, J.E.Hopcroft, R.Motwani, and Ullman. 2nd edition, Pearson Education Asia"
+      },
+      {
+        "no": 2,
+        "book": "Introduction to languages and the theory of computation, J Martin, 3rd Edition, Tata McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Elements and Theory of Computation, C Papadimitrou and C. L. Lewis, PHI"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.14; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted; btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.3 SN-4 (3-1-0 / 4 cr)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#e502b74f4c4b p.11 (detailed syllabus), p.3 SN-4; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (detailed syllabus ingested 2021-22); B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (detailed syllabus ingested 2009-10); btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18); btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted (detailed syllabus ingested 2014-15); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "Override 2021-22 -> 2023-24: units essentially identical with two small trims in B-era - unit I drops 'Myhill-Nerode Theorem, Simulation of DFA and NFA' and unit II drops 'Regular Languages and Computers, Simulation of Transition Graph and Regular language'; COs and books unchanged; L-T-P 3-1-0 / 4 cr unchanged; evaluation 150 -> 100 pattern.; 2021-22: scheme-line corroboration from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf (no field changes; provenance/history extended); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (unit1, unit2, unit5, lpu, textbooks, kls, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2022-23: scheme-line corroboration from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_cse_y2_scheme-syllabus_2009-10.pdf (codes+ECS-403); 2022-23: detailed syllabus ingested/verified from btech_cse_y2_syllabus-hindi-rev_2022-23.pdf (codes+KCS402H); 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (codes+RCS403); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit3, unit5, co1, T, credit, textbooks, name_print, codes+BEEZ062); 2019-20: scheme-line corroboration from btech_it_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from btech_it_y2_scheme-syllabus_2017-18.pdf (no field changes; provenance/history extended); 2014-15: detailed syllabus ingested/verified from btech_it_y2_syllabus-rev_2014-15.pdf (codes+NCS402); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-072); W1(AUTH_TYPO_hopcraft): primary-field correction per RULES §6b — before-form preserved in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "'Hopcraft'/'Papadimitrou'/'Internationa' printed spellings kept (real names: Hopcroft, Papadimitriou, International). | Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Unit-V heading line wraps so that the colon starting the body prints at line start: 'Turing Machines and Recursive Function Theory' / ': Basic Turing Machine Model,' — kept with the newline as printed (line-break artifact). | Text book print typos kept verbatim: 'J.E.Hopcraft' (probable Hopcroft), 'C Papadimitrou' (probable Papadimitriou), 'New Age Internationa' (truncated, probable International). | CO-2 repeats CO-1's wording minus 'finite automata, pushdown' with a comma after 'design' ('Analyse and design, Turing machines...') — as printed. CO-4 prints 'K2,K3' without a space. No separate reference-books list is printed. | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Book item 4 prints publisher truncated as 'New Age Internationa' (p.15 top) — as printed. | CO2 nearly duplicates CO1 ('Analyse and design, Turing machines, formal languages, and grammars') — as printed. | Printed typos kept verbatim: 'J.E.Hopcraft' (Hopcroft), 'Kleen’s Theorem', 'Papadimitrou', 'Post’s Correspondance Problem'. | Scheme name cell prints 'Theory of Automata and Formal   Languages' (wide space before 'Languages') — whitespace run collapsed in name field. | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): CO2 partially duplicates CO1 (prints 'Analyze and design, Turing machines, formal languages, and grammars' without 'finite automata, pushdown') — verbatim. | CO4 prints 'K2,K3' (no space after comma) — verbatim. | Typos kept verbatim: 'Hopcraft' (Hopcroft), 'Kleen's Theorem' (Kleene), 'Papadimitrou', 'Post's Correspondance Problem' (Correspondence). | Scheme table (p.3 row 4) prints 'Theory of Automata and Formal   Languages' (extra spaces) — collapsed in name_print; L-T-P 3-1-0, Credit 4. | Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Book list printed under the single label 'Text Books and References:' (not split into separate Text/Reference lists). | Printed typos kept verbatim: 'therr precedence', 'Kleen’s Theorem', 'Context Freee Languages', 'Ambiguity in Grammer', 'Memership', 'Papadimitrou'; Unit-III ends with a printed trailing comma after 'Pumping lemma for CFLs,'. | Scheme table prints 'Theory of Automata & Formal Languages' (with '&'); syllabus page title prints 'THEORY OF AUTOMATA AND FORMAL LANGUAGES' (with 'AND'); both verbatim. | L-T-P printed on the syllabus page as '3 1 0'. | Scheme row (p.3, Sem-IV row 6): ECS-403 | Theory of Automata & Formal Languages | 3 1 0 | 30 20 50 100 150 | Credits 4; syllabus pp.14-15. | Print quirks (btech_cse_y2_syllabus-hindi-rev_2022-23.pdf): Detailed syllabus page prints code with a space: \"KCS 402H\" (scheme row prints \"KCS402H\"). | Detailed page prints L-T-P \"3-1-0\" (matches scheme row 3-1-0 credit 4). | Typos kept verbatim: \"Hopcraft\", \"Papadimitrou\", \"Kleen’s Theorem\", \"Post’s Correspondance Problem\". | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): References list spans pages: items 1-6 on p15, items 7-10 on p16. | Printed typos kept verbatim: UNIT II 'Kleen’s Theorem' and 'regular Languages .' spacing; UNIT III 'Closure proper ties of CFLs'; UNIT V 'TM as Computerof Integer functions'; ref 5 'BPaperback Publications'; ref 6 'Papadimitrou'; ref 9 'Micheal Sipser, “Introduction of the Theory and Computation”'. | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Unit V heading prints 'Turing Machines and Recursive Function Theory' then the colon at the start of the next line (': Basic Turing Machine Model,') — joined with a space in transcription. | Book 1 'J.E.Hopcraft' (sic), book 3 'C Papadimitrou' (sic), book 4 'New Age Internationa' (truncated, sic) — kept verbatim. | Unit II 'Kleen’s Theorem' (sic) and Unit V 'Post’s Correspondance Problem' (sic) — ke | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "corrected_AUTH_TYPO_hopcraft;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 13
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "data": {
+    "rr_id": "S2433",
+    "subject_id": "process-control-in-spinning",
+    "subject": "Process Control in Spinning",
+    "subject_name_print": "Process Control in Spinning",
+    "primary_code": "ETEF-041",
+    "all_codes": [
+      "ETEF-041",
+      "ETFE041"
+    ],
+    "code_history_all": "ETEF-041 () -> ETFE041 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-1: Importance and considerations for evolving a system for process control (1) \nScope for process control in spinning, Key variable for process control, Establishing \nnorms and standards, Taking corrective action. (Control of Mixing quality and Cost)- \nInstrumental evaluation of cotton, Control of mixing quality through fibre Characteristics, \nSimultaneous control of mixing cost and quality, Bale Management (1)"
+      },
+      {
+        "no": 2,
+        "text": "Unit-2: Control of waste and cleaning (1) in Blow room and carding-Determination of \ntrash (1) control and cleaning efficiency, Cleaning and waste in Blow (1) room and card, \nNorms for waste and (1) cleaning in card & Blow room, Assessment of performance of \nBlow room (1). Optimizing cleaning at cards (1) Control of comber waste (1) Control of \nyarn realization (1)"
+      },
+      {
+        "no": 3,
+        "text": "Unit-3: Measurement and analysis of productivity definition of indices of productivity \n(1), Measurement of productivity (1), Productivity analysis, productivity and profitability \n(1), Means to Improve productivity (1) Maximizing machine efficiency in ring spinning \n(1) Controlling end breakage rate in ring spinning (1)."
+      },
+      {
+        "no": 4,
+        "text": "Unit-4: Control of yarn quality(1)- Count,  Strength and their variability(1), Study  of \nwith in bobbin and between bobbin count variation(1), Control of variability of lea \nstrength(1), Single yarn strength and elongation(1) Control of yarn unevenness \nimperfection(1)"
+      },
+      {
+        "no": 5,
+        "text": "Unit-5: Control of yarn faults and package defects (1) - slubs, crackers, spinners doubles \n(2) bad piecing, slough of and hairiness (1). Machinery Audit- Impact of machine \nconditions on processing performance and yarn quality (1), test instruments for \nMachinery Audit (1)"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Process Control in Spinning)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (codes+ETFE041); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): Reference Books: heading appears with no books listed before the next subject 'Process Control in Weaving' | Study of with in bobbin (likely 'within' misspelled) | slough of (likely 'slough off') | crackers (possibly 'crackers' as printed) | spinners doubles (possibly 'spinner's doubles') | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): scheme-row extraction empty | W10d probe: 5/5 spans verified (unit2_text@7a468bc7f1bd6ba0 pp.31; unit2_text@7a468bc7f1bd6ba0 pp.31; unit2_text@7a468bc7f1bd6ba0 pp.31 …) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard)",
+    "quality_flags": "TOKEN_N_LOWER;corrected_TYPE_NORM_RECORDED;w10d_token_n_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

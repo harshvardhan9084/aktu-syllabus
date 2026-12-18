@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S1880",
+    "subject_id": "mechanical-engineering",
+    "subject": "Mechanical Engineering",
+    "subject_name_print": "BMN 302- MECHANICAL ENGINEERING",
+    "primary_code": "BMN302",
+    "all_codes": [
+      "BMN302"
+    ],
+    "code_history_all": "BMN302 (2024-25, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Understand stress-strain behavior, elastic constants, and principal stresses.\", \"Learn beam deflection, pressure vessel stresses, and torsion analysis.\", \"Grasp basic machine theory, gears, mechanisms, and machine elements.\", \"Analyze thermodynamic processes and air standard cycles.\", \"Study gas turbines, air compressors, and internal combustion engine performance.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Interpret stress-strain diagrams and calculate thermal stresses."
+      },
+      {
+        "no": 2,
+        "text": "Analyze beam deflection, pressure vessels, and shaft torsion."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate mechanisms, gear trains, and machine element performance."
+      },
+      {
+        "no": 4,
+        "text": "Apply thermodynamic principles to air standard cycles and processes."
+      },
+      {
+        "no": 5,
+        "text": "Assess the performance of engines, compressors, and turbines."
+      },
+      {
+        "no": 6,
+        "text": "Conduct case studies based on lab setups for real-world applications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Strength of Materials: Stress-strain diagram; Elastic constants and their relations, Thermal stresses and strains, Stresses in oblique planes - Principal stresses and principal planes."
+      },
+      {
+        "no": 2,
+        "text": "Theory of simple bending: Deflection of beams-integration method and moment area method. Analysis of stresses in pressure vessels- thin and thick cylinders. Torsion of solid and hollow circular Shafts."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to theory of Machines: Basic concepts: degrees of freedom, kinematic constrains, linkages, mechanisms. Different types of gears, gear trains, reduction ratio and torque assessment, application of gearboxes. Basic principles and constructions of governors, flywheels, brakes, clutches and dynamometers."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to thermodynamics; Analysis of various thermodynamic processes, P-V and T-S diagrams. Analysis of air standard cycles – Otto, Diesel and Dual cycles. Classifications, applications and performance estimation of internal combustion engines;"
+      },
+      {
+        "no": 5,
+        "text": "Fundamentals of simple open cycle and closed cycle gas turbines and reciprocating air compressors – single and multi-stage. Performance study and power estimation on laboratory experimental data. Case study based on laboratory setups."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mechanics of Materials – Beer, Johnston et-al."
+      },
+      {
+        "no": 2,
+        "book": "Strength of Materials – S.S. Rattan."
+      },
+      {
+        "no": 3,
+        "book": "Strength of Materials – V.S. Prasad."
+      },
+      {
+        "no": 4,
+        "book": "Theory of Machines – Sadhu Singh."
+      },
+      {
+        "no": 5,
+        "book": "Theory of Machines – S.S. Rattan."
+      },
+      {
+        "no": 6,
+        "book": "Theory of Machines and Mechanisms – Uicker, Pennock and Sigley."
+      },
+      {
+        "no": 7,
+        "book": "Engg. Thermodynamics – P.K.Nag."
+      },
+      {
+        "no": 8,
+        "book": "Thermodynamics – Cengel and Boles."
+      },
+      {
+        "no": 9,
+        "book": "Thermal Engg. - Rathore"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN4 | BMN302 | Mechanical Engineering | T | PC | 3 1 0 | CT:20 TA:10 CT+TA:30 TE/PE:70 | Total:100 | Cr:4)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (P); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: units_cos_books_printed | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Heading prints code with space: 'BMN 302- MECHANICAL ENGINEERING' (scheme table prints 'BMN302'). | Single combined 'Books and References:' section (items 1-4 on p.6, items 5-9 on p.7); no separate reference list. | 'kinematic constrains' printed verbatim in Unit-III; Unit-IV text ends with ';' before the inline 'UNIT V (08 Lecture)' header. | CO list has 6 items (others have 5). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

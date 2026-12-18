@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S1694",
+    "subject_id": "introduction-to-programming-and-computer-organization",
+    "subject": "Introduction to Programming and Computer Organization",
+    "subject_name_print": "Introduction to Programming and Computer Organization",
+    "primary_code": "RCA-A01",
+    "all_codes": [
+      "RCA-A01"
+    ],
+    "code_history_all": "RCA-A01 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Natural Numbers: - Well Ordering Principle, Principle of Mathematical Induction.\nSet Theory: - Ordered Sets, Relations, Equivalence Relations and Partitions, Modular Arithmetic.\nFunctions: - Functions, Composition of Functions, one-one, onto and Inverse of a function"
+      },
+      {
+        "no": 2,
+        "text": "Data representation: - signed and unsigned number representation, fixed and floating point representations.\nBasic Electronics: - Digital Logic Boolean algebra. Combinational and sequential circuits, Gate\nMinimization.\nComputers Fundamentals:- Functional Units-Processor, Memory, Input/ output, Register Organized\nComputer, Buses- Organization, Hierarchical Bus, Types, Control, Timing, Width, Clock."
+      },
+      {
+        "no": 3,
+        "text": "CPU Organization: Fundamentals, Instruction Set formats, modes, types, Fixed and Floating point\narithmetic.\nArchitecture Concepts: - Instruction set architecture of a CPU-register, instruction execution cycle.\nPipelining: Basic concepts of pipelining, throughput and speedup, pipeline hazards."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to programming: - Problem solving and expression of solution through flow chart and\nalgorithm.\nParts of a program: - primitive data types, variables, operators and their precedence, expressions,\ninput/output, conditionals and branching, looping statements.\nStored Programs: Procedures, Functions, Storage classes-scope and life time, recursion."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Discrete Mathematics and Its Applications: Kenneth H. Rosen"
+      },
+      {
+        "no": 2,
+        "book": "Digital Logic and Computer Design: M. Morris Mano"
+      },
+      {
+        "no": 3,
+        "book": "Fundamentals of Programming Languages: Dipali P. Bavishankar, Technical Publications"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted",
+    "source_scheme_line": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (Introduction to Programming and Computer Organization)",
+    "source_history": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca_y2_scheme-syllabus_2017-18.pdf; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Scheme table shows credit as '--' and marks subject as 'Practical' though it is an audit course; code appears as 'RCAA01' in scheme and 'RCA-A01' in syllabus header. | Only four units are printed (I–IV), no Unit V.",
+    "quality_flags": "corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

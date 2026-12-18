@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S2430",
+    "subject_id": "process-analytical-technology-pat-and-qbd-in-formulation-sci",
+    "subject": "Process Analytical Technology (PAT) and QbD in Formulation Science (Practical)",
+    "subject_name_print": "Process Analytical Technology (PAT) and QbD in Formulation Science (Practical)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP611P (2026-27, sem-6) - BP611P slot print owned by professional-skills-elective-pool per the 2026-27 era scheme (elective-pool row owns the printed slot code (B06-prep rule 1)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Introduce PAT concepts so students grasp how in-line sensors monitor critical quality attributes (CQAs).\", \"2. Explain QbD thinking for defining design space, critical process parameters (CPPs), and risk-based control strategies.\", \"3. Teach basic PAT tools near-infrared (NIR) probes, focused-beam reflectance (FBRM), and multivariate models.\", \"4. Demonstrate mini-DoE methods that link process variables to CQAs and support real-time release testing (RTRT).\", \"5. Instil risk-analysis skills using Ishikawa diagrams and FMEA to prioritise and mitigate formulation hazards.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the role of PAT and QbD in ensuring consistent product quality throughout a formulation process."
+      },
+      {
+        "no": 2,
+        "text": "Identify and justify key CQAs, CPPs, and potential failure modes for a solid-dosage product."
+      },
+      {
+        "no": 3,
+        "text": "Collect and interpret real-time data from an NIR or FBRM sensor and decide when a blend or granulation meets targets."
+      },
+      {
+        "no": 4,
+        "text": "Design and analyse a small factorial experiment that optimises at least one CQA within a defined design space."
+      },
+      {
+        "no": 5,
+        "text": "Prepare a brief risk-control plan showing ranked RPN values and proposed PAT-based monitoring to enable RTRT."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bakeev KA, editor. Process Analytical Technology: Spectroscopic Tools and Implementation Strategies for the Chemical and Pharmaceutical Industries. 2nd ed. Chichester: Wiley; 2010."
+      },
+      {
+        "no": 2,
+        "book": "Rathore AS, Winkle H. Quality by Design for Biopharmaceuticals. 2nd ed. Hoboken: Wiley; 2019."
+      },
+      {
+        "no": 3,
+        "book": "Kourti T, Bakeev K. Process Analytical Technology: Theory and Applications. 1st ed. Oxford: Butterworth-Heinemann; 2022."
+      },
+      {
+        "no": 4,
+        "book": "Patil AS, Rane VP. Practical Implementation of Quality by Design (QbD) for Pharmaceutical Product Development. 1st ed. Amsterdam: Elsevier; 2019. SEMESTER VII"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Identify Critical Quality Attributes (CQAs) Brainstorm and list five tablet CQAs (hardness, dissolution, etc.) and link each to patient safety or efficacy."
+      },
+      {
+        "no": 2,
+        "exp": "Ishikawa (Fish-Bone) Diagram Draw a cause-and-effect diagram for poor tablet dissolution, categorising factors into Materials, Methods, Machines and Manpower."
+      },
+      {
+        "no": 3,
+        "exp": "Blend-Uniformity by NIR Probe  Collect in-line near-infrared spectra during 10 min of blender operation and plot real-time API concentration trends."
+      },
+      {
+        "no": 4,
+        "exp": "Moisture Tracking with NIR Use a portable NIR gun to measure LOD in wet granules every 2 min, stopping when the plot hits the 3 % target."
+      },
+      {
+        "no": 5,
+        "exp": "Mini DoE for Granulation Run a 2² design varying impeller speed and granulation time; measure granule mean size and create main-effects plots."
+      },
+      {
+        "no": 6,
+        "exp": "Real-Time Release Test (RTRT) Set up an at-line NIR hardness prediction model, test 20 tablets, and compare predicted vs. actual hardness."
+      },
+      {
+        "no": 7,
+        "exp": "Control Chart of Particle Size (FBRM) Stream Focused Beam Reflectance data during milling; plot"
+      },
+      {
+        "no": 8,
+        "exp": "Multivariate Calibration Model Build a partial-least-squares (PLS) model correlating NIR spectra to drug content; report R² and RMSEP."
+      },
+      {
+        "no": 9,
+        "exp": "FMEA Risk-Priority Number  Score severity, occurrence and detectability for three high-risk process variables; rank them by RPN and suggest mitigation."
+      },
+      {
+        "no": 10,
+        "exp": "PAT Model Verification Batch Run the optimised process, capture PAT data, and confirm that all CQAs meet specification without end-product testing."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP611P | VAC* – Elective 5 (Practical) | 2 | 10 | 10 | 3 Hr | 20 | 30 | 3 Hr | 50 | 1)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP611P dropped to narrative (owner: professional-skills-elective-pool)",
+    "notes": "flags: elective-pool-code-slot (AKTU print: APPENDIX 'List of Recommended Electives (AEC/SEC/VAC)' assigns ONE code to SEVERAL candidate courses — p.220 + per-course appendix sections) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S3047",
+    "subject_id": "wireless-communication",
+    "subject": "Wireless Communication",
+    "subject_name_print": "WIRELESS COMMUNICATION",
+    "primary_code": "EEC-028",
+    "all_codes": [
+      "EEC-028"
+    ],
+    "code_history_all": "EEC-028 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Evolution of mobile radio communication fundamentals. Large scale path loss: propagation models, reflection, diffraction, scattering, practical link budget design using path loss model. Small scale fading & multi-path propagation and measurements, impulse response model and parameters of multi-path channels, types of fading, theory of multi-path shape factor for fading wireless channels."
+      },
+      {
+        "no": 2,
+        "text": "Spread spectrum modulation techniques: Pseudo-noise sequence, direct sequence spread spectrum (DS-SS), frequency hopped spread spectrum(FH-SS), performance of DS-SS, performance of FH-SS, modulation performance in fading and multi-path channels, fundamentals of equalization, equalizer in communication receiver, survey of equalization techniques, linear equalizer, linear equalizer, non-linear equalizations, diversity techniques, RAKE receiver."
+      },
+      {
+        "no": 3,
+        "text": "Characteristics of speech signals, quantisation techniques, vocoders, linear predictive coders, time division multiple access, space division multiple access, and frequency division multiple access."
+      },
+      {
+        "no": 4,
+        "text": "Frequency reuse, channel assignment strategies, handoff strategies, interference and system capacity, improving coverage and capacity in cellular systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T.S. Rappaport, “Wireless Communication-Principles and practice”, Pearson"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Willium C. Y. Lee, “Mobile communication Design and fundamentals”"
+      },
+      {
+        "no": 2,
+        "book": "D. R. Kamilo Fehar, “Wireless digital communication”"
+      },
+      {
+        "no": 3,
+        "book": "Haykin S & Moher M., “Modern wireless communication”, Pearson, 2005."
+      },
+      {
+        "no": 4,
+        "book": "R. Pandya, “ Mobile and personal communication system”, PHI."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (WIRELESS COMMUNICATION)",
+    "source_history": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_en_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_en_syllabus_2009-10.pdf): Only four units printed (no Unit-V); a stray ‘.’ prints alone on p.44 before the Text Book heading. | Text books list has a single entry; reference book numbering restarts at 1, as printed. | Print typos kept: ‘Willium C. Y. Lee’, ‘Kamilo Fehar’, ‘spectrum(FH-SS)’ (missing space), ‘linear equalizer, linear equalizer’ (duplicated phrase as printed).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

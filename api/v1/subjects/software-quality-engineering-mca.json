@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2698",
+    "subject_id": "software-quality-engineering-mca",
+    "subject": "Software Quality Engineering",
+    "subject_name_print": "Software Quality Engineering",
+    "primary_code": "KCA035",
+    "all_codes": [
+      "KCA035",
+      "BMC035"
+    ],
+    "code_history_all": "KCA035 (2021-22, sem-4) -> BMC035 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to:\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand basic concepts of Software Quality along with its documents and \nprocess"
+      },
+      {
+        "no": 2,
+        "text": "Apply knowledge of Software Quality in various types of software"
+      },
+      {
+        "no": 3,
+        "text": "Compare the various reliability models for different scenarios"
+      },
+      {
+        "no": 4,
+        "text": "Illustrate the software Quality Planning and Assurance"
+      },
+      {
+        "no": 5,
+        "text": "Make use of various testing techniques in software implementation"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Software Quality: Definition, Software Quality Attributes and Specification, Cost \nof Quality, Defects, Faults, Failures, Defect Rate and Reliability, Defect Prevention, \nReduction, and Containment, Overview of Different Types of Software \nReview, Introduction to Measurement and Inspection Process, Documents and \nMetrics."
+      },
+      {
+        "no": 2,
+        "text": "Software Quality Metrics Product Quality Metrics: Defect Density, Customer \nProblems Metric, Customer Satisfaction Metrics, Function Points, In-Process \nQuality Metrics: Defect Arrival Pattern, Phase-Based Defect Removal Pattern, \nDefect Removal Effectiveness, Metrics for Software Maintenance: Backlog \nManagement Index, Fix Response Time, Fix Quality, Software Quality Indicators."
+      },
+      {
+        "no": 3,
+        "text": "Software Quality Management and Models:Modeling Process, Software \nReliability Models: The Rayleigh Model, Exponential Distribution and Software \nReliability Growth Models, Software Reliability Allocation Models, Criteria for \nModel Evaluation, Software Quality Assessment Models: Hierarchical Model of \nSoftware Quality Assessment."
+      },
+      {
+        "no": 4,
+        "text": "Software Quality Assurance: Quality Planning and Control, Quality Improvement \nProcess, Evolution of Software Quality Assurance (SQA), Major SQA Activities, \nMajor SQA Issues, Zero Defect Software, SQA Techniques, Statistical Quality \nAssurance, Total Quality Management, Quality Standards and Processes."
+      },
+      {
+        "no": 5,
+        "text": "Software Verification, Validation & Testing: Verification and Validation, \nEvolutionary Nature of Verification and Validation, Impracticality of Testing all \nData and Paths, Proof of Correctness, Software Testing, Functional, Structural and \nError-Oriented  Analysis  &  Testing,  Static  and  Dynamic  Testing  Tools, \nCharacteristics of Modern Testing Tools."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jeff Tian, Software Quality Engineering (SQE), Wiley-Interscience, 2005; ISBN 0-471- \n71345 -7"
+      },
+      {
+        "no": 2,
+        "book": "Metrics and Models in Software Quality Engineering, Stephen H. Kan, AddisonWesley \n(2002), ISBN: 0201729156"
+      },
+      {
+        "no": 3,
+        "book": "Norman E. Fenton and Shari Lawrence Pfleeger, “Software Metrics” Thomson, 2003"
+      },
+      {
+        "no": 4,
+        "book": "Mordechai Ben – Menachem and Garry S.Marliss, “Software Quality”, Thomson Asia \nPte Ltd, 2003."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (Software Quality Engineering)",
+    "source_history": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (first ingestion 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y2_syllabus_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y2_syllabus_2021-22.pdf): Unit II title has 'Software Quality Metrics Product Quality Metrics:' (repetition) | Unit III title has 'Software Quality Management and Models:Modeling Process' (missing space after colon) | Textbook 1 has ISBN split across lines with an extra space before 7: '0-471-\n71345 -7' | Textbook 2 has 'AddisonWesley' without space | subject_id 'software-quality-engineering' is owned by another course's row; id suffixed to 'software-quality-engineering-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:software-quality-engineering — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2025-26.pdf): Scheme table lists BMC035 as Elective-3 in Semester IV with L-T-P 3-0-0, but detailed syllabus header says 3-1-0. | Missing space in 'Models:Modeling'. | Missing space in 'AddisonWesley'. | ISBN line break: 'ISBN 0-471- 71345 -7'. | Double spaces in 'Error-Oriented  Analysis  &  Testing,  Static  and  Dynamic  Testing  Tools'. | CO table header prints 'Course Outcome ( CO)' with space before parenthesis. | Section header 'Text books:' includes a space. | Unit II heading 'Software Quality Metrics Product Quality Metrics:' lacks clear separation. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826, mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1) — no printed scheme row recoverable",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

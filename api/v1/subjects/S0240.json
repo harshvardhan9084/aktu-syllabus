@@ -1,0 +1,200 @@
+{
+  "data": {
+    "rr_id": "S0240",
+    "subject_id": "artificial-intelligence-lab",
+    "subject": "Artificial Intelligence Lab",
+    "subject_name_print": "ARTIFICIAL INTELLIGENCE LAB | detailed-doc print: BCS751 ARTIFICIAL INTELLIGENCE LAB | detailed-doc print: ARTIFICIAL INTELLIGENCE LAB",
+    "primary_code": "BCAI551",
+    "all_codes": [
+      "BCAI551",
+      "KAI551",
+      "BCS751",
+      "RCS752",
+      "BCS751H",
+      "ECS851",
+      "EIT752"
+    ],
+    "code_history_all": "KAI551 'Artificial Intelligence Lab' (2022-23 CSE-AI, sem-5, 0-0-2, 1 cr) - first print in registry; BCAI551 (2024-25 AIML, sem-5 lab slot, 0-0-2, 1 cr) - latest print -> BCS751 (2025-26) - codes printed with detailed syllabus in btech_ce-cse_y4_syllabus_2025-26.pdf -> RCS752 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> BCS751H (2025-26) - codes printed with detailed syllabus in btech_cse_y4_syllabus-hindi_2025-26.pdf -> ECS851 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> EIT752 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML lab pattern: End Semester PS 50 + TE 50, total 100, no sessional cells printed, 1 cr.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and apply basic search algorithms and intelligent problem-solving approaches in Python."
+      },
+      {
+        "no": 2,
+        "text": "Design and implement logic-based knowledge representations and reasoning using Python and Prolog."
+      },
+      {
+        "no": 3,
+        "text": "Use Natural Language Toolkit (NLTK) for basic NLP tasks like stemming, tagging, and classification."
+      },
+      {
+        "no": 4,
+        "text": "Analyze and implement basic AI game strategies like Minimax and Alpha-Beta pruning."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate AI techniques in real-world tasks such as text processing, planning, or constraint satisfaction."
+      }
+    ],
+    "co_kls": "[\"K2\", null, null, null, null]",
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Implement Breadth First Search (BFS) for a given graph or maze."
+      },
+      {
+        "no": 2,
+        "exp": "Implement Depth First Search (DFS) for a tree or graph structure."
+      },
+      {
+        "no": 3,
+        "exp": "Solve the 8-Puzzle Problem using A* Search Algorithm."
+      },
+      {
+        "no": 4,
+        "exp": "Implement Hill Climbing Algorithm for numerical optimization or pathfinding."
+      },
+      {
+        "no": 5,
+        "exp": "Implement Simulated Annealing Algorithm for constraint-based search problems."
+      },
+      {
+        "no": 6,
+        "exp": "Solve Water Jug Problem using state-space search (BFS or DFS)."
+      },
+      {
+        "no": 7,
+        "exp": "Write Prolog programs to define family relationships using predicates."
+      },
+      {
+        "no": 8,
+        "exp": "Implement 4-Queens Problem in Prolog using backtracking."
+      },
+      {
+        "no": 9,
+        "exp": "Implement Unification Algorithm in Python or Prolog."
+      },
+      {
+        "no": 10,
+        "exp": "Implement Forward and Backward Chaining in a rule-based system (manual or code-based)."
+      },
+      {
+        "no": 11,
+        "exp": "Demonstrate Resolution in Propositional Logic through a basic example (e.g. proving a theorem)."
+      },
+      {
+        "no": 12,
+        "exp": "Remove punctuation and stop words from a paragraph using nltk."
+      },
+      {
+        "no": 13,
+        "exp": "Perform stemming and lemmatization on user-input text."
+      },
+      {
+        "no": 14,
+        "exp": "Apply POS (Part of Speech) tagging using NLTK on a given sentence."
+      },
+      {
+        "no": 15,
+        "exp": "Build a simple text classifier using NLTK (e.g. classify messages as spam/ham)."
+      },
+      {
+        "no": 16,
+        "exp": "Implement Tic-Tac-Toe game with a basic AI opponent."
+      },
+      {
+        "no": 17,
+        "exp": "Implement Min-Max (Minimax) Algorithm for decision making in turn-based games."
+      },
+      {
+        "no": 18,
+        "exp": "Enhance the game with Alpha-Beta Pruning to optimize Min-Max."
+      },
+      {
+        "no": 19,
+        "exp": "Simulate a Vacuum Cleaner Agent that intelligently cleans a 2D environment."
+      },
+      {
+        "no": 20,
+        "exp": "Build a simple chatbot using rules or pre-trained logic (can use regex or basic intent matching)."
+      },
+      {
+        "no": 21,
+        "exp": "Design a Constraint Satisfaction Problem solver, e.g., Sudoku, or Map Coloring."
+      },
+      {
+        "no": 22,
+        "exp": "Perform simple Bayesian reasoning for a probability-based decision problem (e.g. medical diagnosis)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.22; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted; btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted; btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-7 (0-0-2 / PS 50 + TE 50 / 100 / 1 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.20 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-7 (0-0-2 / PS 25 + TE 25 / 50 / 1 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted (detailed syllabus ingested 2025-26); btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted (detailed syllabus ingested 2025-26); btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted (detailed syllabus ingested 2025-26); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new lab row (11 printed experiments).; v6 merge (2024-25 AIML doc): code KAI551 -> BCAI551; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (experiments, kls); 2025-26: detailed syllabus ingested/verified from btech_ce-cse_y4_syllabus_2025-26.pdf (co1, co2, co3, co4, co5, experiments, kls, codes+BCS751); 2025-26: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2025-26.pdf (kls); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, experiments, kls); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (ese_te_pe); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS752); 2025-26: detailed syllabus ingested/verified from btech_cse_y4_syllabus-hindi_2025-26.pdf (co1, co2, co3, co4, co5, experiments, kls, name_print...); 2025-26: detailed syllabus ingested/verified from btech_csit-ce-it_y4_syllabus_2025-26.pdf (co5, kls, name_print); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS851); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT752); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Printed note: 'The Instructor may add/delete/modify/tune experiments'. 'fileusing'/'usingNLTK'/'give sentence usingNLTK' spacing quirks kept as printed.; 2024-25 re-print textually identical: same 11 python/NLTK experiments (containment 100%). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Lab subject: curriculum-table row prints L-T-P 0-0-2, PS 25, PE 25, Total 50, Credit 1; no L-T-P printed on the subject's own pages. | Printed typos kept verbatim: 'text fileusing NLTK' (exp 7), 'usingNLTK' (exp 9), 'to for Text Classification' (exp 11). | A printed 'Note: The Instructor may add/delete/modify/tune experiments' line follows the experiment list (recorded verbatim in draft non_subject_rows, kind lab_note). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.24 printed note (verbatim): 'Note: The Instructor may add/delete/modify/tune experiments'. | p.24 experiment typos kept verbatim: 'for the give sentence' (items 9, 11). | Print quirks (btech_ce-cse_y4_syllabus_2025-26.pdf): Section prints code 'BCS751' on its own line above the title 'ARTIFICIAL INTELLIGENCE LAB' | Scheme table (p.2) prints subject as 'Artificial Intelligence LAB'; marks cells CT/TA/Total '-' and PS=50, TE='-', PE=50, Total=100, Credit 1 | 'DETAILED SYLLABUS' section prints no L-T-P and no units — experiment list only | 'Instructions to the Instructor' (2 points) printed below the experiment list — captured in non_subject_rows | Print quirks (btech_csd_y4_syllabus_2025-26.pdf): Detailed page title block prints code and name on separate lines: 'BCS751' / 'ARTIFICIAL INTELLIGENCE LAB'; scheme row prints 'Artificial Intelligence LAB'. | Scheme row prints PS=50 and PE=50, Total=100, Credit=1 (CT/TA/Sessional-Total/TE printed '-'); column mapping verified via page-2 word coordinates. | No units table printed; the 'DETAILED SYLLABUS' section is the numbered experiments list (22 items). | 'Instructions to the Instructor:' block (2 items) on p.8 recorded in non_subject_rows. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Experiments 9-11 print 'the give sentence' (for 'given') kept verbatim; experiment 11 printed without trailing '?' | Printed note after experiment list ('Note: The Instructor may add/delete/modify/tune experiments') recorded in non_subject_rows | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Page header prints 'ARTIFICIAL INTELLIGENCE  LAB' with double space (kept verbatim) | Experiments 9 and 11 print 'for the give sentence' (for 'given', kept verbatim); experiment 11 prints 'Write a python program to for Text Classification' (kept verbatim) | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Experiments 9 and 11 print 'the give sentence' (for 'the given sentence') and experiment 11 prints 'to for Text Classification' — kept verbatim. | Experiment 11 ends 'using NLTK' with no closing punctuation (as printed). | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Scheme-only lab: no unit table/COs printed; experiments list only. | Item 1 prints '1.Study of Prolog.' without space after '1.'; items 2-9 use bare numbers without dots, as printed. | Print quirks (btech_cse_y4_syllabus-hindi_2025-26.pdf): Scheme table (p.3) prints code 'BCS751H'; detail heading (p.9) prints 'BCS751' without H — both variants recorded in codes. | No LTP printed on the detail page (p.9); LTP 0-0-2, PS50 PE50 Total100 Credit1 taken from the Semester-VII scheme row (p.3 row 4). | Scheme table subject cell prints 'Artificial Intelligence LAB'; detail heading prints all-caps 'ARTIFICIAL INTELLIGENCE LAB'. | 'Instructions to the Instructor' note (p.9) recorded in non_subject_rows. | No units/textbooks printed; experiments list + CO block only. | Print quirks (btech_csit-ce-it_y4_syllabus_2025-26.pdf): Semester-VII scheme row (p.2) prints PS=50, PE=50, Total=100 for BCS751; the PyMuPDF text layer dropped the PE '50' token — recovered from the word-coordinate render of the visible print (RULES §6). | Detailed-syllabus heading (p.8) p",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;kls_partially_printed;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

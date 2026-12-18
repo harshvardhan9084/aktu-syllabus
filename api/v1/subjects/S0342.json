@@ -1,0 +1,184 @@
+{
+  "data": {
+    "rr_id": "S0342",
+    "subject_id": "bioinformatics-i",
+    "subject": "Bioinformatics –I",
+    "subject_name_print": "Bioinformatics –I | detailed-doc print: NBT-502: Bioinformatics-I | detailed-doc print: Bioinformatics-I | detailed-doc print: Bioinformatics-I | detailed-doc print: Bioinformatics I",
+    "primary_code": "EBT-404",
+    "all_codes": [
+      "EBT-404",
+      "NBT-502",
+      "RBT-503",
+      "KBT503",
+      "BBT503"
+    ],
+    "code_history_all": "EBT-404 (2009-10, sem-4) -> NBT-502 (2015-16) - codes printed with detailed syllabus in btech_bt_syllabus_2015-16.pdf -> RBT-503 (2018-19) - codes printed with detailed syllabus in btech_bt_syllabus_2018-19.pdf -> KBT503 (2020-21) - codes printed with detailed syllabus in btech_bt_y3_syllabus_2020-21.pdf -> BBT503 (2024-25) - codes printed with detailed syllabus in btech_bt_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Elementary knowledge of Molecular Biology, Mathematics and Computer",
+    "objectives_print": "[\"Teach the basic concept of Bioinformatics, databases & Sequence analysis.\", \"Develop the understanding of sequence analysis.\", \"Provide knowledge of scoring matrix and detection of functional sites etc.\", \"To impart knowledge related to phylogenetic analysis protein structure prediction.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand concepts and application of Bioinformatics, types of databases, sequence similarity, sequence patterns and profiles."
+      },
+      {
+        "no": 2,
+        "text": "Use sequence alignment techniques, database searching, pair wise and multiple sequence alignment using various tools."
+      },
+      {
+        "no": 3,
+        "text": "Understand scoring matrices and its types including PAM, BLOSUM series and matrices for nucleic acid and protein sequences."
+      },
+      {
+        "no": 4,
+        "text": "Apply phylogeny and its concepts in molecular evolution and different methods of Phylogenetic tree construction."
+      },
+      {
+        "no": 5,
+        "text": "Understand and apply the protein structure prediction and application of bioinformatics in drug designing."
+      },
+      {
+        "no": 6,
+        "text": "Identify and utilize various biomolecular sequence file formats such as GenBank, EMBL, FASTA, GCG, and others."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': '8', '2': '7', '3': '7', '4': '8', '5': '10'}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Bioinformatics; Biological databases: Nucleotide databases, Protein databases, Specialized databases; Laboratory data submission and data retrieval; Various file formats for biomolecular sequences: Genbank, EMBL, FASTA, GCG, msf, nbrf-pir etc.; Basic concepts of sequence similarity: identity and homology, definitions of homologues, orthologues, paralogues; Sequence patterns and profiles"
+      },
+      {
+        "no": 2,
+        "text": "Sequence Alignment And Database Searching: Introduction, Evolutionary Basis of Sequence Alignment, Optimal alignment method, Statistical Significance of Alignment. Database searching Artifacts; Database similarity searching: FASTA, BLAST, Various versions of basic BLAST and FASTA, Advance version of BLAST: PHI-BLAST and profile-based database searches using PSIBLAST; Multiple sequence alignment: progressive method and Iterative method; Applications of pairwise and multiple sequence alignment; Tools for multiple sequence alignment: CLUSTALW and Pileup (Algorithmic concepts)."
+      },
+      {
+        "no": 3,
+        "text": "Scoring Matrices: Basic concept of a scoring matrix, Similarity and distance matrix, Substitution matrices: Matrices for nucleic acid and proteins sequences, PAM and BLOSUM series, Principles based on which these matrices are derived and Gap Penalty; Predictive Method using Nucleotide Sequence: Introduction, Marking repetitive DNA, Database search, Codon bias detection, detecting functional site in DNA."
+      },
+      {
+        "no": 4,
+        "text": "Phylogenetics: Phylogeny and concepts in molecular evolution; nature of data used in taxonomy and phylogeny; definition and description of Phylogenetic trees and various types of trees; Different methods of Phylogenetic tree construction: UPGMA and Fitch-Margoliash Algorithm; case studies in phylogenetic sequence analysis."
+      },
+      {
+        "no": 5,
+        "text": "Protein identification based on composition, Physical properties based on sequence, Motif and pattern, Secondary structure (Statistical method: Chou Fasman and GOR method, Neural Network and Nearest neighbor method) and folding classes, specialized structure or features, Tertiary structures (Homology Modeling); Structure visualization methods (RASMOL, CHIME etc.); Protein Structure alignment and analysis. Application of bioinformatics in drug discovery and drug designing."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D.W.Mount; Bioinformatics- Sequence and genome analysis; Cold Spring Harbour Lab press."
+      },
+      {
+        "no": 2,
+        "book": "B.N.Mishra; Bioinformatics: Concept and application, Pearson Education (in press)"
+      },
+      {
+        "no": 3,
+        "book": "O’ Reilly; Developing Bioinformatics computer skills- 1st Indian edition, SPD publication."
+      },
+      {
+        "no": 4,
+        "book": "Anthony J.F. Griffiths et al; An introduction to genetic analysis, 1st Ed."
+      },
+      {
+        "no": 5,
+        "book": "Michael Starkey and Ramnath Elaswarapu; Genomics protocols, Humana press."
+      },
+      {
+        "no": 6,
+        "book": "Stephen Misner & Stephen Kraeetz; bioinformatics- Methods and protocols, Humana press."
+      },
+      {
+        "no": 7,
+        "book": "Lawrence Hunter –Artificial intelligence & Molecular Biology, free on web"
+      },
+      {
+        "no": 8,
+        "book": "Westhead, P; instant notes in bioinformatics; viva publications."
+      },
+      {
+        "no": 9,
+        "book": "Hooman H Rasid; Bioinformatics basics- Application in biological science and medicine; CRC press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "D.W.Mount; Bioinformatics-Sequence and genome analysis; Cold Spring HarbourLab press."
+      },
+      {
+        "no": 2,
+        "book": "B.N.Mishra; Bioinformatics: Concept and application, Pearson Education (in press)"
+      },
+      {
+        "no": 3,
+        "book": "O’ Reilly; Developing Bioinformatics computer skills-1stIndian edition, SPD publication."
+      },
+      {
+        "no": 4,
+        "book": "Anthony J.F. Griffiths et al; An introduction to genetic analysis, 1stEd"
+      },
+      {
+        "no": 5,
+        "book": "Michael Starkey and Ramnath Elaswarapu; Genomics protocols, Humana press"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted; btech_bt_syllabus_2015-16.pdf#7ae4e38503d235fd pp.as-drafted; btech_bt_syllabus_2018-19.pdf#105ec8a18fd8981b pp.as-drafted; btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted; btech_bt_y3_syllabus_2024-25.pdf#421ea0b792f7ab84 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Bioinformatics –I)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10); btech_bt_syllabus_2015-16.pdf#7ae4e38503d235fd pp.as-drafted (detailed syllabus ingested 2015-16); btech_bt_syllabus_2018-19.pdf#105ec8a18fd8981b pp.as-drafted (detailed syllabus ingested 2018-19); btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bt_y3_syllabus_2024-25.pdf#421ea0b792f7ab84 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; 2015-16: detailed syllabus ingested/verified from btech_bt_syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, name_print...); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); 2020-21: detailed syllabus ingested/verified from btech_bt_y3_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_bt_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, co6, sessional_ct, sessional_ta...)",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Typos kept verbatim: 'TFB Sites' (likely TFB/TFBS as printed), 'Edmand degradation', 'FAST' for FASTA in algorithm list, 'Boxevanis', 'Dan e. krane', 'Tweman', unbalanced parenthesis in book 1 '(oxford) university press)'. | Print quirks (btech_bt_syllabus_2015-16.pdf): Heading prints 'Text books and References'; books 1-3 on page 6/24, books 4-8 on page 7/24. | Printed typos kept verbatim: 'Scoring Matrics', 'O’ Reilly', 'Kraeetz', 'Rasid', 'Harbour'. | Per-unit lecture counts printed in square brackets at unit end, transcribed verbatim. | Print quirks (btech_bt_syllabus_2018-19.pdf): Subject page (p.5) prints L-T-P 3-1-0; scheme table row (p.2) prints 3-0-0 with credit 3. Both prints recorded. | Books printed as one combined 'Text books and References' list (pp.5-6); textbook/reference split not printed. | Typo kept verbatim: 'Scoring Matrics', 'Misner', 'Kraeetz'. | Print quirks (btech_bt_y3_syllabus_2020-21.pdf): No K-levels printed against course outcomes. | Objective 4 prints typo 'predicvtion' (page 9) — kept verbatim. | Print quirks (btech_bt_y3_syllabus_2024-25.pdf): COURSE DETAILS table header 'Unit / Content / Contact Hours' (p.10); no lecture-hours total printed | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

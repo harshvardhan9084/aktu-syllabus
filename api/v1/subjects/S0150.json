@@ -1,0 +1,256 @@
+{
+  "data": {
+    "rr_id": "S0150",
+    "subject_id": "analog-electronics-circuits",
+    "subject": "Analog Electronics Circuits",
+    "subject_name_print": "ANALOG ELECTRONICS CIRCUITS",
+    "primary_code": "BOE308",
+    "all_codes": [
+      "BOE308",
+      "BOE408",
+      "BOE308H",
+      "BOE408H",
+      "KOE037",
+      "KOE047",
+      "KOE037H",
+      "KOE047H",
+      "KOE037/047"
+    ],
+    "code_history_all": "BOE308 (2023-24) / BOE408 (2023-24) / BOE308H (2023-24) / BOE408H (2023-24) -> KOE037 + KOE047 + KOE037H + KOE047H (2019-20) - codes printed with detailed syllabus in btech_cse_y2_engg-science-course.pdf -> KOE037/047 (2019-20) - codes printed with detailed syllabus in btech_y2_engg-science-course_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the characteristics of diodes and transistors."
+      },
+      {
+        "no": 2,
+        "text": "Design and analyze various rectifier and amplifier circuits."
+      },
+      {
+        "no": 3,
+        "text": "Design sinusoidal and non-sinusoidal oscillators."
+      },
+      {
+        "no": 4,
+        "text": "Understand the functioning of OP-AMP and design OP-AMP based circuits."
+      },
+      {
+        "no": 5,
+        "text": "Design LPF, HPF, BPF, BSF."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Diode circuits, amplifier models: Voltage amplifier, current amplifier, trans-conductance amplifier and trans-resistance amplifier. biasing schemes for BJT and FET amplifiers, bias stability, various configurations (such as CE/CS, CB/CG, CC/CD) and their features, small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance etc., design procedure for particular specifications, low frequency analysis of multistage amplifiers."
+      },
+      {
+        "no": 2,
+        "text": "High frequency transistor models, frequency response of single stage and multistage amplifiers, cascode amplifier, various classes of operation (Class A, B, AB, C etc.), their power efficiency and linearity issues, feedback topologies: Voltage series, current series, voltage shunt, current shunt, effect of feedback on gain, bandwidth etc., calculation with practical circuits, concept of stability, gain margin and phase margin."
+      },
+      {
+        "no": 3,
+        "text": "Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators (phase shift, Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc.), non-sinusoidal oscillators."
+      },
+      {
+        "no": 4,
+        "text": "Current mirror: Basic topology and its variants, V-I characteristics, output resistance and minimum sustainable voltage (VON), maximum usable load, differential amplifier: Basic structure and principle of operation, calculation of differential gain, common mode gain, CMRR and ICMR, Op-Amp design: Design of differential amplifier for a given specification, design of gain stages and output stages, compensation."
+      },
+      {
+        "no": 5,
+        "text": "Op-Amp applications: Review of inverting and non-inverting amplifiers, integrator and differentiator, summing amplifier, precision rectifier, Schmitt trigger and its applications, active filters: Low pass, high pass, band pass and band stop, design guidelines."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "J.V. Wait, L.P. Huelsman and GA Korn, “Introduction to Operational Amplifier theory and applications,” McGraw Hill, 1992."
+      },
+      {
+        "no": 2,
+        "book": "J. Millman and A. Grabel, “Microelectronics,” 2ndedition, McGraw Hill, 1988."
+      },
+      {
+        "no": 3,
+        "book": "P. Horowitz and W. Hill, “The Art of Electronics,” 2ndedition, Cambridge University Press, 1989."
+      },
+      {
+        "no": 4,
+        "book": "A.S. Sedra and K.C. Smith, “Microelectronic Circuits,”Saunder's College11 Publishing, 4th edition."
+      },
+      {
+        "no": 5,
+        "book": "Paul R. Gray and Robert G. Meyer, “Analysis and Design of Analog Integrated Circuits,” John Wiley, 3rd edition."
+      },
+      {
+        "no": 6,
+        "book": "Muhammad H. Rashid, “Electronic Devices and Circuits,” Cengage publication, 2014."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except EC and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted; btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted; btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (8. BOE308/ BOE408 BOE308H/BOE408H Analog Electronics Circuits — Any Engg. Branch except EC and allied branches)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_cse_y2_engg-science-course.pdf (codes+KOE037,KOE047,KOE037H,KOE047H); 2019-20: detailed syllabus ingested/verified from btech_y2_engg-science-course_2019-20.pdf (codes+KOE037/047); 2021-22: scheme-line corroboration from btech_y2_engg-science-course_2021-22.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks: No KL column printed for the 5 numbered COs | Run-ons kept verbatim: '2ndedition' (books 2 and 3), '“Microelectronic Circuits,”Saunder's College11 Publishing' (book 4 — stray '11' as printed) | Combined book list under 'Text/Reference Books:' — no separate Reference Books list | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): No KL column printed for the 5 numbered COs | Run-ons kept verbatim: '2ndedition' (books 2 and 3), '“Microelectronic Circuits,”Saunder's College11 Publishing' (book 4 — stray '11' as printed) | Combined book list under 'Text/Reference Books:' — no separate Reference Books list | Print quirks (btech_cse_y2_engg-science-course.pdf): Subject page prints '3L:1T:0P 4 Credits' (matches scheme row L3 T1 P0, credit 4). | Books printed under combined heading 'Text/Reference Books:'. | Course Outcomes printed WITHOUT K-levels; caption prints: 'At the end of this course students will demonstrate the ability to:'. | Printed as-is: book 4 'Saunder's College11 Publishing' (stray 11); books 2-3 print '2ndedition' without space. | Print quirks (btech_y2_engg-science-course_2019-20.pdf): Book 4 prints 'Saunder's College11 Publishing' — stray '11' after 'College' | Books 2 and 3 print '2ndedition' without space | Heading reads 'Text/Reference Books:' combining both categories; all 6 books placed under textbooks | No marks/sessional breakdown printed | No semester printed | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y2_engg-science-course_2021-22.pdf): Books listed under combined heading 'Text/Reference Books:' — no distinction between textbooks and reference books printed | Lecture count 8 printed for each unit | Typo 'trans-conductance' printed verbatim | Typo 'Saunder's College11 Publishing' printed verbatim (stray '11') | Typo '2ndedition' printed verbatim (missing space) | No semester, marks breakdown, or subject type printed | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

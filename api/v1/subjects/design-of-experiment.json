@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S0821",
+    "subject_id": "design-of-experiment",
+    "subject": "Design of Experiment",
+    "subject_name_print": "DESIGN OF EXPERIMENT",
+    "primary_code": "RPI080",
+    "all_codes": [
+      "RPI080"
+    ],
+    "code_history_all": "RPI080 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Strategy of Experimentation, Typical applications of Experimental design, Basic Principles, Guidelines for Designing Experiments. Concepts of random variable, probability, density function cumulative distribution function. Sample and population, Measure of Central tendency; Mean median and mode, Measures of Variability, Concept of confidence level. Statistical Distributions: Normal, Log Normal & Weibull distributions. Hypothesis testing, Probability plots, choice of sample size. Illustration through Numerical examples."
+      },
+      {
+        "no": 2,
+        "text": "Classical Experiments: Factorial Experiments: Terminology: factors, levels, interactions, treatment combination, randomization, Two-level experimental designs for two factors and three factors. Three-level experimental designs for two factors and three factors, Factor effects, Factor interactions, Fractional factorial design, Saturated Designs, Central composite designs. Illustration through Numerical examples. Measures of variability, Ranking method, Column effect method & Plotting method, Analysis of variance (ANOVA) in Factorial Experiments: YATE’s algorithm for ANOVA, Regression analysis, Mathematical models from experimental data. Illustration through Numerical examples."
+      },
+      {
+        "no": 3,
+        "text": "Quality, Western and Taguchi’s quality philosophy, elements of cost, Noise factors causes of variation. Quadratic loss function & variations of quadratic loss function. Robust Design: Steps in Robust Design: Parameter design and Tolerance Design. Reliability Improvement through experiments, Illustration through Numerical examples."
+      },
+      {
+        "no": 4,
+        "text": "Types of Orthogonal Arrays, selection of standard orthogonal arrays, Linear graphs and Interaction assignment, Dummy level Technique, Compound factor method, Modification of linear graphs. Illustration through Numerical examples."
+      },
+      {
+        "no": 5,
+        "text": "Evaluation of sensitivity to noise. Signal to Noise ratios for static problems: Smaller-the-better type, Nominal-the –better-type, Larger-the-better type. Signal to Noise ratios for Dynamic problems. Illustration through Numerical examples. Parameter and tolerance design concepts, Taguchi’s inner and outer arrays, parameter design strategy, tolerance design strategy. Illustration through Numerical examples."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Statistics for Experimenters: Design, Innovation, and Discovery, 2nd Edition[Hardcover] George E. P. Box (Author) J. Stuart Hunter (Author), William G. Hunter (Author)."
+      },
+      {
+        "no": 2,
+        "book": "Design and Analysis of Experiments [Hardcover] Douglas C. Montgomery (Author)."
+      },
+      {
+        "no": 3,
+        "book": "Design of Experiments: An Introduction Based on Linear Models (Chapman & Hall/CRC Texts in Statistical Science) [Hardcover] Max Morris (Author)."
+      },
+      {
+        "no": 4,
+        "book": "Design and Analysis of Experiments (Springer Texts in Statistics) [Hardcover] Angela M. Dean (Author), Daniel Voss (Author)."
+      },
+      {
+        "no": 5,
+        "book": "Experiments: Planning, Analysis, and Optimization (Wiley Series in Probability and Statistics) [Hardcover] C. F. Jeff Wu (Author), Michael S. Hamada (Author)."
+      },
+      {
+        "no": 6,
+        "book": "Statistical Design and Analysis of Experiments, with Applications to Engineering and Science [Hardcover] Robert L. Mason (Author), Richard F. Gunst (Author), James L. Hess (Author)."
+      },
+      {
+        "no": 7,
+        "book": "Statistical Design and Analysis of Experiments (Classics in Applied Mathematics No 22. ) [Paperback] Peter W. M. John (Author)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted",
+    "source_scheme_line": "btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted (DESIGN OF EXPERIMENT)",
+    "source_history": "btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf): First subject printed under divider heading 'DEPARTMENTAL ELECTIVE-V' (p.21); code RPI080 and slot L-T-P 3-1-0 / ESE 70 / CT 20 / TA 10 / Total 100 / Credit 4 mapped from the DEPARTMENTAL ELECTIVE-5 pool list, VIII-semester scheme (p.2). | Unit-V prints 'Nominal-the –better-type' with irregular hyphen/dash spacing — kept verbatim. | Book 1 prints '2nd Edition[Hardcover]' with no space before the bracket — kept verbatim; book 7 prints '(Classics in Applied Mathematics No 22. )' spacing kept verbatim. | Books 1-6 print on p.21; book 7 continues at the top of p.22 (before the LEAN MANUFACTURING heading on the same page). | Book list printed under single heading 'Books and References:' (pp.21-22); no separate reference-books section. | No COs, printed objectives, eligibility or prerequisites printed for this subject; keys omitted per zero-guessing rule.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010157",
+        "branch": "Production Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010147",
+        "branch": "Industrial Production Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

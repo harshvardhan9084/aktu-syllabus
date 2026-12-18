@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2034",
+    "subject_id": "natural-language-processing-mca",
+    "subject": "Natural Language Processing",
+    "subject_name_print": "Natural Language Processing",
+    "primary_code": "KCA053",
+    "all_codes": [
+      "KCA053",
+      "BMC053",
+      "RCA-E22",
+      "RCAI023"
+    ],
+    "code_history_all": "KCA053 (2021-22, sem-4) -> BMC053 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> RCA-E22 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf -> RCAI023 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Study and understand basic concepts, background and representations of\nnatural language."
+      },
+      {
+        "no": 2,
+        "text": "Analyze various real-world applications of NLP."
+      },
+      {
+        "no": 3,
+        "text": "Apply different parsing techniques in NLP."
+      },
+      {
+        "no": 4,
+        "text": "Understand grammatical concepts and apply them in NLP."
+      },
+      {
+        "no": 5,
+        "text": "Apply various statistical and probabilistic grammar methods to handle and\nevaluate ambiguity."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Natural Language Understanding: The study of Language,\nApplications of NLP, Evaluating Language Understanding Systems, Different\nlevels of Language Analysis, Representations and Understanding, Organization\nof Natural language Understanding Systems, Linguistic Background: An\noutline of English syntax."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to semantics and knowledge representation, some applications like\nmachine translation, database interface."
+      },
+      {
+        "no": 3,
+        "text": "Grammars and Parsing: Grammars and sentence Structure, Top-Down and\nBottom-Up Parsers, Transition Network Grammars, Top- Down Chart Parsing.\nFeature Systems and Augmented Grammars: Basic Feature system for English,\nMorphological Analysis and the Lexicon, Parsing with Features, Augmented\nTransition Networks."
+      },
+      {
+        "no": 4,
+        "text": "Grammars for Natural Language: Auxiliary Verbs and Verb Phrases,\nMovement Phenomenon in Language, Handling questions in Context-Free\nGrammars. Human preferences in Parsing, Encoding uncertainty, Deterministic\nParser."
+      },
+      {
+        "no": 5,
+        "text": "Ambiguity Resolution: Statistical Methods, Probabilistic Language Processing,\nEstimating Probabilities, Part-of Speech tagging, Obtaining\nLexical\nProbabilities, Probabilistic Context-Free Grammars, Best First Parsing.\nSemantics and Logical Form, Word senses and Ambiguity, Encoding\nAmbiguity in Logical Form."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Akshar Bharti, Vineet Chaitanya and Rajeev Sangal, “NLP: A Paninian Perspective”, Prentice Hall, New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "James Allen, “Natural Language Understanding”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "D. Jurafsky, J. H. Martin, “Speech and Language Processing”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "L. M. Ivansca, S. C. Shapiro, “Natural Language Processing and Language Representation”, AAAI Press, 2000."
+      },
+      {
+        "no": 5,
+        "book": "T. Winograd, Language as a Cognitive Process, Addison-Wesley."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (Natural Language Processing)",
+    "source_history": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (first ingestion 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y2_syllabus_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co5, T...); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (codes+RCA-E22); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (codes+RCAI023); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mca_y2_syllabus_2021-22.pdf): Unit V text has unusual line wrapping in PDF text layer: \"Ambiguity \nResolution: \nStatistical \nMethods, \nProbabilistic \nLanguage \nProcessing\" | Suggested Readings section not explicitly labeled as Text books or Reference books | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'natural-language-processing' is owned by another course's row; id suffixed to 'natural-language-processing-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:natural-language-processing — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2025-26.pdf): Unit texts and CO texts contain line breaks from PDF extraction; preserved as \\n. | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y3_syllabus_2018-19.pdf): Header prints 'Natural language Processing' with lowercase 'l' in 'language' | References heading printed as 'REFRENCES' (misspelled) | Unit headers contain large blank gaps before the lecture-count marker (8) | Print quirks (mca_y5_syllabus_2021-22.pdf): Reference 2 uses mismatched quotes: “Natural Language Understanding’ (opening double, closing single) | Reference 4 has a stray leading space before 'Language': “ Language as a Cognitive Process” | Code printed as RCAI023 in scheme table without hyphen, while other subjects use hyphens (e.g., RCAI-901) | No Course Outcomes (COs) printed for this subject | No objectives or prerequisites section printed | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

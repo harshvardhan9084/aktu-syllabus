@@ -1,0 +1,74 @@
+{
+  "data": {
+    "rr_id": "S2104",
+    "subject_id": "open-elective-ii-annexure-b-iv",
+    "subject": "Open Elective – II [Annexure – B(iv)]",
+    "subject_name_print": "Open Elective – II [Annexure – B(iv)]",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted",
+    "source_scheme_line": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (4 | (no code printed) | Open Elective – II [Annexure – B(iv)] | 3 0 0 | CT 30 TA 20 Total 50 | PS blank | TE 100 PE blan)",
+    "source_history": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_env_y4_syllabus_2021-22.pdf",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_env_y4_syllabus_2021-22.pdf): No subject code is printed for this row; syllabus referenced via '[Annexure – B(iv)]' which is not included in this document. | Detailed syllabus NOT printed in this document. | 'End Semester' in the scheme table is a spanning header over the separate TE and PE columns; ese_te_pe set from the printed TE (theory) or PE (practical) cell; see marks_print. | no code printed on this scheme row (slot/assessment-level program-structure print; the printed row carries the name and credits only) — patch-b26 verify remedy (verifier v10 no-code evidence rule, B06 recorded class)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

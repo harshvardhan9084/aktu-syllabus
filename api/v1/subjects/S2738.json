@@ -1,0 +1,77 @@
+{
+  "data": {
+    "rr_id": "S2738",
+    "subject_id": "startup-and-entrepreneurial-activity-assessment-mca",
+    "subject": "Startup and Entrepreneurial Activity Assessment",
+    "subject_name_print": "Startup and Entrepreneurial Activity Assessment",
+    "primary_code": "BMI651",
+    "all_codes": [
+      "BMI651",
+      "BMC451"
+    ],
+    "code_history_all": "BMI651 (2026-27, sem-6) -> BMC451 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (Startup and Entrepreneurial Activity Assessment)",
+    "source_history": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (first ingestion 2026-27); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from mca-integrated_y3_syllabus_2026-27.pdf; 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (codes+BMC451); W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed,scheme_row_only_detailed_syllabus_not_printed | Print quirks (mca-integrated_y3_syllabus_2026-27.pdf): print-anchored scheme row (p.2 Sem-VI table) | empty/first-pass extraction remedied as a print-anchored scheme row from the p.2 Sem-VI table (B44 KMHC251/NMBA029 class); verbatim row print: 'Startup and Entrepreneurial Activity Assessment' | subject_id 'startup-and-entrepreneurial-activity-assessment' is owned by another course's row; id suffixed to 'startup-and-entrepreneurial-activity-assessment-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:startup-and-entrepreneurial-activity-assessment, BTech:startup-and-entrepreneurial-activity-assessment-btech — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2025-26.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | W10c probe: print_category -> elective at mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 p.2 | W10c2 reaudit: REVERT (was elective) table column-header starts between header and code (code,credit,ct,ese,l,p); semester break between header and code at mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 p.2 | W10f probe: code_found_no_header at mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 p.2",
+    "quality_flags": "reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

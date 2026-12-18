@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S2916",
+    "subject_id": "time-series-analysis-and-forecasting",
+    "subject": "Time series analysis and Forecasting",
+    "subject_name_print": "Time series analysis and Forecasting | detailed-doc print: Time Series Analysis and Forecasting",
+    "primary_code": "KAI076",
+    "all_codes": [
+      "KAI076"
+    ],
+    "code_history_all": "KAI076 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze any time series data using various statistical approaches."
+      },
+      {
+        "no": 2,
+        "text": "Know basic concepts of univariate time series analysis; build appropriate econometric time series models."
+      },
+      {
+        "no": 3,
+        "text": "Know basic concepts of multivariate time series analysis; build appropriate econometric time series models."
+      },
+      {
+        "no": 4,
+        "text": "Understand limitation and relevance of the models."
+      },
+      {
+        "no": 5,
+        "text": "Generate reasonable forecast values, and to make concise decisions based on forecasts obtained"
+      }
+    ],
+    "co_kls": "[\"K2/K3\", \"K3/K4\", \"K1/K2\", \"K1/K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION OF TIMESERIES ANALYSIS: Introduction to Time Series and Forecasting, Different types of data, Internal structures of time series. Models for time series analysis, Autocorrelation and Partial autocorrelation. Examples of Time series Nature and uses of forecasting, Forecasting Process, Data for forecasting, Resources for forecasting."
+      },
+      {
+        "no": 2,
+        "text": "STATISTICS BACKGROUND FOR FORECASTING: Graphical Displays, Time Series Plots, Plotting Smoothed Data, Numerical Description of Time Series Data, Use of Data Transformations and Adjustments, General Approach to Time Series Modeling and Forecasting, Evaluating and Monitoring Forecasting Model Performance."
+      },
+      {
+        "no": 3,
+        "text": "TIME SERIES REGRESSION MODEL: Introduction Least Squares Estimation in Linear Regression Models, Statistical Inference in Linear Regression, Prediction of New Observations, Model Adequacy Checking, Variable Selection Methods in Regression, Generalized and Weighted Least Squares, Regression Models for General Time Series Data, Exponential Smoothing, First order and Second order."
+      },
+      {
+        "no": 4,
+        "text": "AUTOREGRESSIVE INTEGRATED MOVING AVERAGE (ARIMA) MODELS: Autoregressive Moving Average (ARMA) Models – Stationary and Inevitability of ARMA Models - Checking for Stationary using Variogram- Detecting Non-stationary - Autoregressive Integrated Moving Average (ARIMA) Models - Forecasting using ARIMA - Seasonal Data -Seasonal ARIMA Models Forecasting using Seasonal ARIMA Models Introduction - Finding the “BEST” Model -Example: Internet Users Data Model Selection Criteria - Impulse Response Function to Study the Differences in Models Comparing Impulse Response Functions for Competing Models ."
+      },
+      {
+        "no": 5,
+        "text": "MULTIVARIATE TIME SERIES MODELS AND FORECASTING: Multivariate Time Series Models and Forecasting, Multivariate Stationary Process, Vector ARIMA Models, Vector AR (VAR) Models, Neural Networks and Forecasting Spectral Analysis, Bayesian Methods in Forecasting."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Introduction To Time Series Analysis And Forecasting, 2nd Edition, Wiley Series In Probability And Statistics, By Douglas C. Montgomery, Cheryl L. Jen(2015)"
+      },
+      {
+        "no": 2,
+        "book": "Master Time Series Data Processing, Visualization, And Modeling Using Python Dr. Avishek Pal Dr. Pks Prakash (2017)"
+      },
+      {
+        "no": 3,
+        "book": "Kendall M.G. (1976): Time Series, Charles Griffin."
+      },
+      {
+        "no": 4,
+        "book": "Chatfield C. (1980): The Analysis of Time Series –An Introduction, Chapman & Hall."
+      },
+      {
+        "no": 5,
+        "book": "Mukhopadhyay P. (2011): Applied Statistics, 2nd ed. Revised reprint, Books and Allied"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Time series analysis and Forecasting)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (unit4, T, P, textbooks, name_print); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Unit I title prints 'TIMESERIES' (one word) as printed | Unit IV ends 'Competing Models .' with space before period as printed; 'Data -Seasonal' spacing as printed | Justification gaps in unit IV title (AUTOREGRESSIVE INTEGRATED MOVING AVERAGE) collapsed to single spaces",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S1672",
+    "subject_id": "introduction-to-automata-theory-languages",
+    "subject": "Introduction to Automata Theory &Languages",
+    "subject_name_print": "Introduction to Automata Theory &Languages",
+    "primary_code": "RCAI-604",
+    "all_codes": [
+      "RCAI-604",
+      "NMCA-214",
+      "RCA203"
+    ],
+    "code_history_all": "RCAI-604 (2019-20, sem-6) -> NMCA-214 (2013-14) - codes printed with detailed syllabus in mca_syllabus_2013-14.pdf -> RCA203 (2016-17) - codes printed with detailed syllabus in mca_y1_scheme_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic concepts of Automata Theory: Alphabets, Strings and Languages, Deterministic Finite Automata (DFA) and \nNondeterministic Finite Automata (NFA) – Definition, Representation using Transition Tables and State Diagrams, \nLanguage of DFA and NFA. NFA with ε-transitions, Language of NFA with ε-transitions, Equivalence of NFA and \nDFA."
+      },
+      {
+        "no": 2,
+        "text": "Regular Expressions and Languages: Introduction, Definition of regular expression, Kleen’s Theorem, Equivalence \nof regular expression and Finite Automata, Pumping Lemma for regular Languages, Closure properties of Regular \nLanguages, Decision properties of Regular Languages, Finite Automata with Output: Moore and Mealy Machine, \nEquivalence of Moore and Mealy Machines."
+      },
+      {
+        "no": 3,
+        "text": "Non-Regular Grammars: Definition of Grammar, Classification of Grammars, Chomosky's Hierarchy. Context Free \nGrammars (CFG) and Context Free Languages (CFL) - Definition, Examples, Derivation trees, Ambiguous \nGrammars, Simplification of Grammars, Normal forms of CFGs: CNF and GNF, Closure properties of CFLs, \nDecision Properties of CFLs, Pumping lemma for CFLs. Push Down Automata (PDA): Definition and Description, \nLanguage of PDA and its applications."
+      },
+      {
+        "no": 4,
+        "text": "Turing Machines: Introduction, Basic Features of a Turing Machine, Language of a Turing Machine, Variants of \nTuring Machine: Multitapes, Nondeterministic Turing Machine, Universal Turing Machine. Turing Machine as \nComputer of Integer functions, Halting problem of Turing Machine, Church-Turing Thesis 10. 11."
+      },
+      {
+        "no": 5,
+        "text": "Undecidability: Introduction, Undecidable problems about Turing Machines, Rice's Theorem, Post's Correspondence \nproblem (PCP) and Modified PCP. Tractable and Intractable Problems: P and NP, NPComplete Problems, \nIntroduction to recursive function theory."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Introduction to Automata theory, Languages and Computation, J.E.Hopcroft, R.Motwani, and Ullman. 2nd \nedition, Pearson Education Asia."
+      },
+      {
+        "no": 2,
+        "book": "Introduction to languages and the theory of computation, J Martin, 3rd Edition, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Elements and Theory of Computation, C Papadimitrou and C. L. Lewis, PHI."
+      },
+      {
+        "no": 4,
+        "book": "Mathematical Foundation of Computer Science, Y.N.Singh, New Age International."
+      },
+      {
+        "no": 5,
+        "book": "Theory of Computation and Application: Automata Theory And Formal Languages, Dr. Anil Kumar Malviya \nand Dr. MalabikaDatta, BPB Publication"
+      },
+      {
+        "no": 6,
+        "book": "Mishra, K. L. P., Chandrasekaran, N. “Theory of Computer Science Automata, Languages and Computation” \nPHI."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted; mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted; mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (Introduction to Automata Theory &Languages)",
+    "source_history": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (first ingestion 2019-20); mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (detailed syllabus ingested 2013-14); mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from mca-integrated_y3_syllabus-cbcs_2019-20.pdf; 2013-14: detailed syllabus ingested/verified from mca_syllabus_2013-14.pdf (codes+NMCA-214); 2016-17: detailed syllabus ingested/verified from mca_y1_scheme_2016-17.pdf (codes+RCA203); W1(AUTH_TYPO_hopcraft): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (mca-integrated_y3_syllabus-cbcs_2019-20.pdf): Unit-IV ends with stray numbering 'Church-Turing Thesis 10. 11.' | Printed typo 'Chomosky's Hierarchy' (kept verbatim) | Scheme table (page 2) prints subject name as 'Introduction to Automata Theory & Languages' while detail header prints 'Introduction to Automata Theory &Languages' (no space before Languages) | Printed typo 'Kleen’s Theorem' (kept verbatim) | Printed typo 'Multitapes' (kept verbatim) | Textbook 6 lacks the standard author-title format; kept verbatim | Print quirks (mca_syllabus_2013-14.pdf): Code printed as 'NMCA - 214' with spaces in subject header | Typo in printed text: 'Kleen’s' (should be Kleene's) | Typo in printed text: 'Chomosky's' (should be Chomsky's) | Typo in printed text: 'Multitapes' (likely should be Multitape) | Inconsistent unit heading format: 'Unit-I' vs 'Unit – II', 'Unit – III', 'Unit – IV', 'Unit – V' | Print quirks (mca_y1_scheme_2016-17.pdf): Stray line '38.' appears between Unit-I and Unit-II. | Unit texts contain leading list numbers (e.g., '3.', '6.', '9.', '12.') that are likely artifacts of the original document's numbering. | Subject name on detail page is 'Introduction to Automata Theory & Formal Languages', while scheme row lists 'Introduction to Automata Theory & Languages'. | Typo 'Chomosky's' preserved as printed. | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_AUTH_TYPO_hopcraft",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

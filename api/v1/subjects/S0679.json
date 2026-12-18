@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0679",
+    "subject_id": "control-system-lab-ii",
+    "subject": "CONTROL SYSTEM LAB II",
+    "subject_name_print": "CONTROL SYSTEM LAB II",
+    "primary_code": "RIC751",
+    "all_codes": [
+      "RIC751",
+      "NIC-751"
+    ],
+    "code_history_all": "RIC751 (2019-20, sem-7) -> NIC-751 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"COURSE OBJECTIVE: Students undergoing this course are expected to:\", \"1. Understand Discrete Time LTI model.\", \"2. Evaluate digital DC motor speed control with PID controller.\", \"3. Design Lead & Lag Compensators and Kalman Filter design.\", \"4. Write a Matlab Program to find a. LTI characteristics b. PID control response\", \"5. Write a program to check for controllability and observability for the second order system.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the Discrete Time LTI model."
+      },
+      {
+        "no": 2,
+        "text": "Design Discrete pole locations & transients response."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate Digital DC motor Speed control with PID controller."
+      },
+      {
+        "no": 4,
+        "text": "Design Lead & Lag Compensators, and Kalman Filter design."
+      },
+      {
+        "no": 5,
+        "text": "Perform State space design for the Inverted pendulum and Consider modelling of DC Motor."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Discrete Time LTI model."
+      },
+      {
+        "no": 2,
+        "exp": "Discrete pole locations & transients response Small damping (ε = 0.1 Wn = 4π/5T) Medium damping (ε = 0.4 Wn = 11 π /5T) Large damping (ε = 0.8 Wn = π /4T)"
+      },
+      {
+        "no": 3,
+        "exp": "Digital DC motor Speed control with PID controller."
+      },
+      {
+        "no": 4,
+        "exp": "Designing Lead & Lag Compensators."
+      },
+      {
+        "no": 5,
+        "exp": "Kalman Filter design."
+      },
+      {
+        "no": 6,
+        "exp": "State space design for the Inverted pendulum."
+      },
+      {
+        "no": 7,
+        "exp": "Consider modelling of DC Motor shown in figure."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to check for controllability and observability for the second order system."
+      },
+      {
+        "no": 9,
+        "exp": "Write a MATLAB program to compute and display the poles and zeros, to compute and display the factored form, and to generate the pole-zero plot of a z-transform that is a ratio of two polynomials in z −1 . Using this program, Find and plot the poles and zeroes of G(z) .Also Find the radius of the resulting poles."
+      },
+      {
+        "no": 10,
+        "exp": "To design feedback and feedforward compensators to regulate the temperature of a chemical reactor through a heat exchanger."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted",
+    "source_scheme_line": "btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (CONTROL SYSTEM LAB II)",
+    "source_history": "btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (first ingestion 2019-20); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ei_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from  (codes+NIC-751); : scheme-line corroboration from  (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17_2.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Scheme table prints name as 'Control System Lab - II' (with hyphen and trailing spaces) vs heading 'CONTROL SYSTEM LAB II'. | Heading 'CONTROL SYSTEM LAB II' printed twice on p.7 (once at top, once above the experiment list). | CT cell printed '-' in scheme row; no sessional-total column per row. | Verbatim block printed between experiment 7 and 8 (p.8, belongs to the DC motor task of item 7): 'The motor Physical Parameters are (J) Moment of inertia of the rotor 0.01 kg.m2 (b) Motor viscous friction constant 0.1 N.m.s (Ke) Electromotive force constant 0.01 V/rad/sec (Kt) Motor torque constant 0.01 N.m/Amp (R) Electric resistance 1 Ohm (L) Electric inductance 0.5 H and the design requirements are i. Settling time less than 2 seconds ii. Overshoot less than 5% iii. Steady-state error less than 1% Write a Matlab Program to find a) LTI characteristics b) PID control response' | No L-T-P printed on the detail page; scheme row prints 0--0--2. | Print quirks (): scheme table row only (p.1, PRACTICAL/DESIGN/DRAWING block); detailed syllabus not printed in this document (zero-guess: fields transcribed from the visible scheme print) | Print quirks (): Experiment 2 has additional lines describing damping parameters after the main title. | Experiment 7 includes a long description with sub-numbered requirements and parameters. | The list contains 10 experiments, but the numbering is inconsistent (e.g., experiment 7 has internal numbering). | There is a blank line between experiment 7's title and its description. | Print quirks (btech_y4_syllabus_2016-17.pdf): scheme table row only (p.1, PRACTICAL/DESIGN/DRAWING block); detailed syllabus not printed in this document (zero-guess: fields transcribed from the visible scheme print) | Print quirks (btech_y4_syllabus_2016-17_2.pdf): Experiment 2 has additional lines describing damping parameters after the main title. | Experiment 7 includes a long description with sub-numbered requirements and parameters. | The list contains 10 experiments, but the numbering is inconsistent (e.g., experiment 7 has internal numbering). | There is a blank line between experiment 7's title and its description. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

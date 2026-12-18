@@ -6,47 +6,51 @@
     "slug": "master-of-technology-part-time",
     "branch_rows": 5,
     "institute_count": 1,
-    "institutes": [
+    "branch_pair_count": 5,
+    "subject_count": 0,
+    "branches": [
       {
-        "institute_code": "104",
-        "institute_rr_id": "I01096",
-        "institute_name": "KAMLA NEHRU INSTITUTE OF TECHNOLOGY,SULTANPUR",
+        "branch_rr_id": "B011501",
         "branch": "Civil Engineering",
-        "branch_rr_id": "B011501"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011501.json"
       },
       {
-        "institute_code": "104",
-        "institute_rr_id": "I01096",
-        "institute_name": "KAMLA NEHRU INSTITUTE OF TECHNOLOGY,SULTANPUR",
+        "branch_rr_id": "B011502",
         "branch": "Computer Science and Engineering",
-        "branch_rr_id": "B011502"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011502.json"
       },
       {
-        "institute_code": "104",
-        "institute_rr_id": "I01096",
-        "institute_name": "KAMLA NEHRU INSTITUTE OF TECHNOLOGY,SULTANPUR",
+        "branch_rr_id": "B011503",
         "branch": "Electrical Engineering",
-        "branch_rr_id": "B011503"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011503.json"
       },
       {
-        "institute_code": "104",
-        "institute_rr_id": "I01096",
-        "institute_name": "KAMLA NEHRU INSTITUTE OF TECHNOLOGY,SULTANPUR",
+        "branch_rr_id": "B011504",
         "branch": "Electronics Engineering",
-        "branch_rr_id": "B011504"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011504.json"
       },
       {
-        "institute_code": "104",
-        "institute_rr_id": "I01096",
-        "institute_name": "KAMLA NEHRU INSTITUTE OF TECHNOLOGY,SULTANPUR",
+        "branch_rr_id": "B011505",
         "branch": "Mechanical Engineering",
-        "branch_rr_id": "B011505"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011505.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
     "count": 5
   }
 }

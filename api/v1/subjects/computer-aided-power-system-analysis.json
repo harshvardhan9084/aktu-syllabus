@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S0589",
+    "subject_id": "computer-aided-power-system-analysis",
+    "subject": "COMPUTER AIDED POWER SYSTEM ANALYSIS",
+    "subject_name_print": "COMPUTER AIDED POWER SYSTEM ANALYSIS",
+    "primary_code": "REE083",
+    "all_codes": [
+      "REE083"
+    ],
+    "code_history_all": "REE083 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I: Introduction: Modern Power Systems Operation and Control, Different types of Power System Analysis. AC Power Flow Analysis: Introduction, Modeling of Power System Components, Power Flow Equations, Formation of Ybus Matrix, Power Flow Solution Algorithms, Newton Raphson Load Flow Method, Fast Decoupled Load Flow Method and DC Load Flow Method, AC-DC System Power Flow Analysis- Sequential and Simultaneous Solution Algorithms"
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II: Sparse Matrices: Sparsity directed Optimal Ordering Schemes, Solution Algorithms - LU factorization, Bi-factorization and Iterative Methods."
+      },
+      {
+        "no": 3,
+        "text": "UNIT –III:Analysis of Faulted Power System: Symmetrical and Asymmetrical Faults, Zbus Formulation, Short Circuit Analysis of Large Power Systems using Zbus, Analysis of Open Circuit faults."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV: Security Analysis: Basic Concepts, Static Security Analysis at Control Centers, Contingency Analysis, Contingency Selection."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V: Stability Analysis: Classification of Power System Stability, Classical Model of Synchronous Machines and Excitation System, Transient Stability Analysis of Multi-Machine Systems, Eigen Analysis of Dynamical Systems, Small Signal Stability Analysis using Classical Model, Basic Concepts of Voltage Stability Analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D.P. Kothari & I.J. Nagrath, “Modern Power System Analysis”, Tata Mc Graw Hill, 3rd Edition"
+      },
+      {
+        "no": 2,
+        "book": "P.S.R. Murty, “Operation and Control in Power Systems”, B.S. Publications"
+      },
+      {
+        "no": 3,
+        "book": "O.I.Elgerd,Electric Energy Systems Theory - An Introduction, McGraw-Hill, 1988."
+      },
+      {
+        "no": 4,
+        "book": "J.D. Glover, M.Sarma and T.J. Overbye,Power System Analysis and Design, Fourth Edition, Thomson Engineering Press, 2008."
+      },
+      {
+        "no": 5,
+        "book": "J. Wood & B.F. Wollenburg, “Power Generation, Operation and Control”, John Wiley & Sons"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (COMPUTER AIDED POWER SYSTEM ANALYSIS)",
+    "source_history": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): detail p.22; unit headings mixed formats 'UNIT-I:'/'UNIT –III:Analysis' (no space after colon in Unit-III heading) as printed; Unit-I contains two sub-headings | no separate reference-books section printed | marks not printed on detail page; no COs/objectives printed | W9a2 probe: verified_complete @ textbooks_structured[0] at btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 p.17 — printed entry verified complete (verbatim print)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0572",
+    "subject_id": "computer-aided-design-lab",
+    "subject": "Computer Aided Design Lab",
+    "subject_name_print": "COMPUTER AIDED DESIGN LAB",
+    "primary_code": "RMT751",
+    "all_codes": [
+      "RMT751",
+      "RPL751"
+    ],
+    "code_history_all": "RMT751 (2019-20, sem-7) -> RPL751 (2019-20) - codes printed with detailed syllabus in btech_plastic_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Line Drawing or Circle Drawing experiment: Writing and validation of computer program."
+      },
+      {
+        "no": 2,
+        "exp": "Geometric Transformation algorithm experiment for translation/rotation/scaling: Writing and validation of computer program."
+      },
+      {
+        "no": 3,
+        "exp": "Design of machine component or other system experiment: Writing and validation of computer program."
+      },
+      {
+        "no": 4,
+        "exp": "Understanding and use of any 3-D Modeling Software commands."
+      },
+      {
+        "no": 5,
+        "exp": "Pro/E/Idea etc. Experiment: Solid modeling of a machine component."
+      },
+      {
+        "no": 6,
+        "exp": "Writing a small program for FEM for 2 spring system and validation of program or using a FEM Package."
+      },
+      {
+        "no": 7,
+        "exp": "Root findings or curve fitting experiment: Writing and validation of computer program."
+      },
+      {
+        "no": 8,
+        "exp": "Numerical differentiation or numerical integration experiment: Writing and validation of computer program."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted; btech_plastic_y4_syllabus-cbcs_2019-20.pdf#0cbe0cde1dcf85fa pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted (COMPUTER AIDED DESIGN LAB)",
+    "source_history": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted (first ingestion 2019-20); btech_plastic_y4_syllabus-cbcs_2019-20.pdf#0cbe0cde1dcf85fa pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_plastic_y4_syllabus-cbcs_2019-20.pdf (L, T, sessional_total, experiments, codes+RPL751)",
+    "notes": "Print quirks (btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf): Printed preamble: 'List of Experiments: (At least 8 of the following)' followed by 'Students are advised to use design data book for the design. Drawing shall be made wherever necessary on small drawing sheets.' | 'Bench Vies' printed (p.8) — printed typo kept verbatim. | No unit texts, COs or books printed for this lab. | Marks from its own Sem-VII scheme row (p.2): ESE 50, CT (blank), TA 50, total 100, credit 1. | Print quirks (btech_plastic_y4_syllabus-cbcs_2019-20.pdf): Detailed-syllabus page (p.7) prints no subject code; code RPL751 mapped from the VII-semester scheme table (p.2, row 6: 'RPL751 Computer Aided Design Lab 0-0-2 50 [blank] 50 100 1'). | Preamble prints 'Total 7 Experiments are to be carried out.' but 8 numbered experiments are listed (printed discrepancy, p.7). | Experiment list printed under subheading 'CAD Experiments'; experiment 8 printed with a leading space before the number in the source line (' 8.'). | No unit theory printed (lab by design); no COs, objectives, eligibility or prerequisites printed in this document.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

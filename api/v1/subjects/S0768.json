@@ -1,0 +1,179 @@
+{
+  "data": {
+    "rr_id": "S0768",
+    "subject_id": "database-management-system-mba",
+    "subject": "DATABASE MANAGEMENT SYSTEM",
+    "subject_name_print": "DATABASE MANAGEMENT SYSTEM | detailed-doc print: DATABASE MANAGEMENT SYSTEM AND SQL | detailed-doc print: DATABASE MANAGEMENT SYSTEM",
+    "primary_code": "KMBIIT02",
+    "all_codes": [
+      "KMBIIT02",
+      "BMBA205",
+      "KMBA406",
+      "KMBNIT03",
+      "BMBIT03",
+      "MBAIT1",
+      "MBAIT01",
+      "NMBA0IT1",
+      "RMBIT04",
+      "KMBIT04"
+    ],
+    "code_history_all": "KMBIIT02 (2021-22) -> BMBA205 (2024-25) - codes printed with detailed syllabus in mba_business-analytics_y1_syllabus_2024-25.pdf -> KMBA406 (2021-22) - codes printed with detailed syllabus in mba_business-analytics_y2_syllabus_2021-22.pdf -> KMBNIT03 (2021-22) - codes printed with detailed syllabus in mba_common_y2_syllabus_2021-22.pdf -> BMBIT03 (2025-26) - codes printed with detailed syllabus in mba_common_y2_syllabus_2025-26.pdf -> MBAIT1 (2004-05) - codes printed with detailed syllabus in mba_electives_2004-05.pdf -> MBAIT01 (2008-09) - codes printed with detailed syllabus in mba_syllabus_2008-09.pdf -> NMBA0IT1 (2013-14) - codes printed with detailed syllabus in mba_syllabus_2013-14.pdf -> RMBIT04 (2017-18) - codes printed with detailed syllabus in mba_syllabus_2017-18.pdf -> KMBIT04 (2019-20) - codes printed with detailed syllabus in mba_y2_model-curriculum-rev-aicte_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration (Integrated)",
+    "course_rr_id": "C0112",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 40,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the core principles and architecture of database systems.\", \"To develop ER models and relational schema for real-world applications.\", \"To formulate complex SQL queries and apply normalization techniques.\", \"To analyze query optimization and transaction management strategies.\", \"To examine database security, recovery, and concurrency mechanisms.\", \"To explore emerging concepts in distributed databases and data warehousing.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand fundamental database concepts and the need for DBMS in modern organizations."
+      },
+      {
+        "no": 2,
+        "text": "Apply data modeling techniques to design relational databases and use SQL for data manipulation."
+      },
+      {
+        "no": 3,
+        "text": "Analyze database normalization and indexing methods for data integrity and performance."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate transaction management, backup, and recovery mechanisms."
+      },
+      {
+        "no": 5,
+        "text": "Design and implement secure, scalable databases and understand trends in warehousing and data mining."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K6\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit - I: 6 hrs\nIntroduction to Database Systems: Basic concepts: Data, information, fields, records, files, databases; Evolution and need for database systems in business; Data models: Hierarchical, network, relational, object-oriented; File-oriented systems vs. Database systems; Three-layered architecture of DBMS; Applications and advantages/disadvantages of DBMS"
+      },
+      {
+        "no": 2,
+        "text": "Unit - II: 8 hrs\nData Modelling & Database Design: Entity-Relationship (ER) Model - Entities, attributes, relationships, constraints, ER diagrams, extended features (generalization, specialization, aggregation); Relational database model - Structure, keys (primary, foreign), integrity constraints, Normalization (1NF, 2NF, 3NF, BCNF); Relational schema and table design; Role and responsibilities of the Database Administrator (DBA)"
+      },
+      {
+        "no": 3,
+        "text": "Unit - III: 8 hrs\nRelational Query Languages: Structured Query Language (SQL) -Data Definition Language (DDL), Data Manipulation Language (DML), Creating, altering, and deleting tables, Data types, constraints, aggregate functions, Joins, sub-queries, views, transaction control commands (commit, rollback); Relational algebra and calculus - Operators: Selection, projection, join, set operations"
+      },
+      {
+        "no": 4,
+        "text": "Unit - IV: 8 hrs\nDatabase Implementation & Management: Database storage and physical structures - Indexing, B-trees, hashing; Query processing and optimization - Evaluation strategies, query cost analysis; Backup, recovery, and disaster management; Concurrency control: Locking, timestamping, deadlocks; Transaction management and ACID properties"
+      },
+      {
+        "no": 5,
+        "text": "Unit - V: 10 hrs\nSecurity, Authorization, and Advanced Topics: Database security: Authentication, authorization, privileges, threats; Auditing, access controls, violation handling; Data integrity and constraints; Distributed databases and client-server architecture basics; Introduction to data warehousing, OLAP, OLTP, and data mining concepts"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Database System Concepts by Abraham Silberschatz, Henry F. Korth, and S. Sudarshan, McGraw-\nHill"
+      },
+      {
+        "no": 2,
+        "book": "SQL in 10 Minutes, Sams Teach Yourself by Ben Forta, Kindle Edition"
+      },
+      {
+        "no": 3,
+        "book": "Learning SQL: Generate, Manipulate, and Retrieve Data by Alan Beaulieu, O’Reilly Publication"
+      },
+      {
+        "no": 4,
+        "book": "Fundamentals of Database Systems by Ramez Elmasri and Shamkant B. Navathe, Pearson"
+      },
+      {
+        "no": 5,
+        "book": "SQL Performance Explained by Markus Winand"
+      },
+      {
+        "no": 6,
+        "book": "The Practical SQL Handbook: Using SQL Variants by Judith S. Bowman, Sandra L. Emerson, and \nMarcy Darnovsky, Addison-Wesley Professional"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Chakrabarti- Advance Database Management System (Wiley Dreamtech)"
+      },
+      {
+        "no": 2,
+        "book": "Beynon- Davies P- Database Systems (Palgrave, 2003)"
+      },
+      {
+        "no": 3,
+        "book": "Karthikeyan- Understanding Database Management System (Acme Learning)"
+      },
+      {
+        "no": 4,
+        "book": "Hoffer- Modern Database Management (Pearson Education, 6th edition)"
+      },
+      {
+        "no": 5,
+        "book": "Alexis and Leo- Database Management System (Vikas, 2003.)"
+      },
+      {
+        "no": 6,
+        "book": "Majumdar and Bhattacharya- Database Management System (Tata Mc Graw Hill, 1996)."
+      },
+      {
+        "no": 7,
+        "book": "Navathe- e-Fundamentals of Database Systems (Pearson Education, 3rd Ed.)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba-integrated_y4_syllabus-kcode_2021-22.pdf#bc43ca7c9773579e pp.as-drafted; mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted; mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 pp.as-drafted; mba_common_y2_syllabus_2021-22.pdf#6bb5962d27ac93c0 pp.as-drafted; mba_common_y2_syllabus_2025-26.pdf#06a98edeaab37570 pp.as-drafted; mba_electives_2004-05.pdf#da3736500f724173 pp.as-drafted; mba_syllabus_2008-09.pdf#68d20890457ebae8 pp.as-drafted; mba_syllabus_2013-14.pdf#01412a9dc739ca69 pp.as-drafted; mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted; mba_y1_scheme_2008-09.pdf#02aff4a3f724d9b3 pp.as-drafted; mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 pp.as-drafted; mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af pp.as-drafted; mba_syllabus.pdf#69dc350828669675 pp.as-drafted",
+    "source_scheme_line": "mba-integrated_y4_syllabus-kcode_2021-22.pdf#bc43ca7c9773579e pp.as-drafted (DATABASE MANAGEMENT SYSTEM)",
+    "source_history": "mba-integrated_y4_syllabus-kcode_2021-22.pdf#bc43ca7c9773579e pp.as-drafted (first ingestion 2021-22); mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted (detailed syllabus ingested 2024-25); mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 pp.as-drafted (detailed syllabus ingested 2021-22); mba_common_y2_syllabus_2021-22.pdf#6bb5962d27ac93c0 pp.as-drafted (detailed syllabus ingested 2021-22); mba_common_y2_syllabus_2025-26.pdf#06a98edeaab37570 pp.as-drafted (detailed syllabus ingested 2025-26); mba_electives_2004-05.pdf#da3736500f724173 pp.as-drafted (detailed syllabus ingested 2004-05); mba_syllabus_2008-09.pdf#68d20890457ebae8 pp.as-drafted (detailed syllabus ingested 2008-09); mba_syllabus_2013-14.pdf#01412a9dc739ca69 pp.as-drafted (detailed syllabus ingested 2013-14); mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted (detailed syllabus ingested 2017-18); mba_y1_scheme_2008-09.pdf#02aff4a3f724d9b3 pp.as-drafted (detailed syllabus ingested 2008-09); mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 pp.as-drafted (detailed syllabus ingested 2019-20); mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af pp.as-drafted (detailed syllabus ingested 2013-14); mba_syllabus.pdf#69dc350828669675 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mba-integrated_y4_syllabus-kcode_2021-22.pdf; 2024-25: detailed syllabus ingested/verified from mba_business-analytics_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2021-22: detailed syllabus ingested/verified from mba_business-analytics_y2_syllabus_2021-22.pdf (codes+KMBA406); 2021-22: detailed syllabus ingested/verified from mba_common_y2_syllabus_2021-22.pdf (codes+KMBNIT03); 2025-26: detailed syllabus ingested/verified from mba_common_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2004-05: detailed syllabus ingested/verified from mba_electives_2004-05.pdf (codes+MBAIT1); 2008-09: detailed syllabus ingested/verified from mba_syllabus_2008-09.pdf (codes+MBAIT01); 2013-14: detailed syllabus ingested/verified from mba_syllabus_2013-14.pdf (codes+NMBA0IT1); 2017-18: detailed syllabus ingested/verified from mba_syllabus_2017-18.pdf (codes+RMBIT04); 2008-09: scheme-line corroboration from mba_y1_scheme_2008-09.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from mba_y2_model-curriculum-rev-aicte_2019-20.pdf (codes+KMBIT04); 2013-14: scheme-line corroboration from mba_y2_syllabus_2013-14.pdf (no field changes; provenance/history extended); : scheme-line corroboration from mba_syllabus.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mba-integrated_y4_syllabus-kcode_2021-22.pdf): No semester specified for this subject. | No LTP breakdown provided. | No marks scheme provided. | No course outcomes (COs) listed. | No textbooks section; only references provided. | Typo: 'PhysicalDatabase' missing space. | Typo: 'Sequences.Cursor' missing space. | Odd spacing: double spaces in 'Database  Utilities', 'Security,  Object', 'Remote  Data Access'. | Unit V heading has space: 'Unit -V'. | Sessions per unit are given but not used as lectures_per_unit. | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'database-management-system' is owned by another course's row; id suffixed to 'database-management-system-mba' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:database-management-system — kept separate; course boundaries are real. | Print quirks (mba_business-analytics_y1_syllabus_2024-25.pdf): Course Outcome intro line reads 'students will be able:' — missing 'to' before 'able' (printed typo) | CO5 Bloom's level printed as 'Evaluate (K6)' (K5 skipped) | Suggested Readings section heading used; no explicit 'Textbooks' vs 'Reference Books' distinction printed | row repaired in-batch round 2: prior extraction returned empty/invalid output | Print quirks (mba_business-analytics_y2_syllabus_2021-22.pdf): Unit-I ends with trailing comma: 'mapping constraints,' | Unit-IV has 'backup ,Recovery' with space before comma | Unit-IV ends with trailing comma: 'Multi version schemes,' | Code printed as 'KMBA406' without space | 'SQL/PL SQL' has inconsistent spacing | 'Beynon -Davies P-' has unusual hyphenation | 'Chakrabarti- Advance' missing space after hyphen | 'Karthikeyan-Understanding' missing space after hyphen | Print quirks (mba_common_y2_syllabus_2021-22.pdf): CO 3 has an extra K4 (Analyze) line that appears after its K3, possibly a stray cell. | Multiple double spaces: 'DBMS  for' in CO 3, 'SQL/PL SQL  ' in Unit-III, 'deadlock handling.  ' in Unit-IV. | Trailing commas after 'mapping constraints,' (Unit-I), 'Multi version schemes,' (Unit-IV), and 'Active Databases' (Unit-V has no comma). | 'backup ,Recovery' has a space before the comma in Unit-IV. | The course outcomes table is fragmented across lines; CO texts were reconstructed by joining fragments. | Print quirks (mba_common_y2_syllabus_2025-26.pdf): The 'Practical Applications & Case Studies:' section appears after Unit V but is not labeled as a unit. | In Unit III, there is a missing space: 'SQL) -Data' should be 'SQL) - Data'. | The course code is printed as 'BMB IT 03' with spaces. | Contact hours are given as '40 L' indicating only lectures. | Print quirks (mba_electives_2004-05.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (mba_syllabus_2008-09.pdf): Code printed as 'MBA IT 01' with spaces; unit headings include session counts in parentheses. | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mba_syllabus_2013-14.pdf): Unit III has a leading space before 'Introduction'. | Refe | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_really_absent (cited docs full text layer, token-concat locator)",
+    "quality_flags": "corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0112",
+        "course": "Master of Business Administration (Integrated)",
+        "branch_rr_id": "B011201",
+        "branch": "Master of Business Administration (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

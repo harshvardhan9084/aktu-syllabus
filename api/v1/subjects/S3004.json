@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S3004",
+    "subject_id": "waste-treatment-and-management",
+    "subject": "Waste Treatment and Management",
+    "subject_name_print": "NBT033: Waste Treatment and Management (p.10); elective list (p.4) 'NBT033: Waste Treatment & Management'",
+    "primary_code": "NBT033",
+    "all_codes": [
+      "NBT033"
+    ],
+    "code_history_all": "NBT033 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I (8) Waste management: the definition of waste, and its classification in the context of EU legislation, policy and other drivers for change, including the planning and permitting regime for the delivery of waste management solutions."
+      },
+      {
+        "no": 2,
+        "text": "UNIT II (8) Waste treatment technologies including waste incineration and energy from waste, advanced conversion technologies of pyrolysis and gasification, anaerobic digestion, composting and mechanical biological treatment of wastes."
+      },
+      {
+        "no": 3,
+        "text": "UNIT III (8) Health considerations in the context of operation of facilities, handling of materials and impact of outputs on the environment; Advances in waste recycling and recovery technologies to deliver added-value products; Landfill engineering and the management of landfill leachate and the mining of old landfills."
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV (8) Specific waste streams including healthcare wastes, food wastes, mineral and mining wastes, hazardous wastes and producer responsibility wastes; Sustainability and resource efficiency with consideration for materials flow through the economy, steps towards designing out waste and maximizing the value of outputs from waste treatment processes;"
+      },
+      {
+        "no": 5,
+        "text": "UNIT V (8) Interface of waste and resource management and civil engineering in the context of sustainable waste management in global cities and developing countries; and Use of decision support tools including multi-criteria analysis, carbon foot-printing and life-cycle analysis, as appropriate."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "George Tchobanoglous et.al. “Integrated Solid Waste Management”, McGraw-Hill Publishers, 1993."
+      },
+      {
+        "no": 2,
+        "book": "B.Bilitewski, G.HardHe, K.Marek, A.Weissbach, and H.Boeddicker, “Waste Management”, Springer, 1994."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2016-17.pdf#7a3de70ca66d9fc3 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2016-17.pdf#7a3de70ca66d9fc3 pp.as-drafted (NBT033: Waste Treatment and Management (p.10); elective list (p.4) 'NBT033: Waste Treatment & Management')",
+    "source_history": "btech_bt_syllabus_2016-17.pdf#7a3de70ca66d9fc3 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_bt_syllabus_2016-17.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_syllabus_2016-17.pdf): Elective list (p.4) prints 'Waste Treatment & Management'; subject page (p.10) prints 'Waste Treatment and Management' — both verbatim. | Book 2 prints 'G.HardHe' (print) verbatim; 'et.al.' punctuation verbatim. | Marks/credit from Semester-VII scheme row 'NBT031 to 033 Departmental Elective-III' (p.2).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

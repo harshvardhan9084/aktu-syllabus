@@ -1,0 +1,82 @@
+{
+  "data": {
+    "rr_id": "S1395",
+    "subject_id": "general-proficiency-lab",
+    "subject": "General Proficiency Lab",
+    "subject_name_print": "General Proficiency Lab",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "GP-301 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf; GP301 re-assigned by AKTU to General Proficiency per the  scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (General Proficiency Lab)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+GP-301); GP301 ownership recorded per the 2009-10 print (code-reassigned GP301: owned by general-proficiency; name identity -> general-proficiency-lab); GP301 ownership transferred to general-proficiency per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): scheme-row-only; detailed syllabus not printed in this document | row prints '-' for L, T, P, CT, TA, ESE and credit; only sessional total 50 and subject total 50 printed — omitted keys are printed-blank, zero guessing | printed as Sl. No. 12 under PRACTICAL / DESIGN / DRAWING, Sem-III scheme table | Code NGP301 prints on this subject in the 2014-15 scheme, but the code is owned by ngp from its 2014-15 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.17 < 0.84 = different subject, not a print variant) | Print quirks (btech_ee_syllabus_2009-10.pdf): scheme-row-only; detailed syllabus not printed in this document | Scheme row (p2) cells after subject name print '- - - - - 50 - 50 1': L-T-P and CT/TA printed as dashes; sessional TOTAL 50, ESE '-', SUBJECT TOTAL 50, CREDIT 1 (EXAM column blank in print).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

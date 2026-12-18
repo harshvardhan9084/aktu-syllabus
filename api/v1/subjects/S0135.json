@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S0135",
+    "subject_id": "aircraft-structural-dynamics",
+    "subject": "Aircraft Structural Dynamics",
+    "subject_name_print": "AIRCRAFT STRUCTURAL DYNAMICS",
+    "primary_code": "RAE071",
+    "all_codes": [
+      "RAE071"
+    ],
+    "code_history_all": "RAE071 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Aerospace Structural Dynamics. Oscillatory motion. Oscillatory Motion. Free vibration of Undamped Single Degree of Freedom System (SDOF).Damped Single-degree of Freedom System Free Vibration of Damped 2nd Order System. Damped Single-degree of Freedom System Free Vibration of Damped System. Damped Single-degree of Freedom System Free Vibration of Damped System."
+      },
+      {
+        "no": 2,
+        "text": "Characteristic of Harmonic Motion. Response Due to Harmonic Excitation Forces. Response Due to Harmonic Excitation Forces. Frequency response function. Rotating Unbalance. Support Motion. Energy dissipated by damping. Transient Loading. Response of single degree freedom with general type loading function (Forcing) Duhamel Integral, Convolution/Superposition Integral."
+      },
+      {
+        "no": 3,
+        "text": "Laplace Transformation. Numerical solution of a dynamic system. The Newmark Method. System with two DOF. System with two DOF. Beat Phenomenon. Co-ordinate Coupling. Response of 2DOF System to Harmonic Excitation. Vibration Absorber."
+      },
+      {
+        "no": 4,
+        "text": "Steps of Modal Analysis. Steps of Modal Analysis. Steps of Modal Analysis. With viscous damping (under damped).Distributed Parameter Systems or Continuous Systems. Vibration of Bars or rods. Vibration of Bars or rods."
+      },
+      {
+        "no": 5,
+        "text": "Vibration of Bars or rods. Approximate Methods. Rayleigh Ritz Method. Gale kinds MethodGale kinds Method. Derivation of the element stiffness matrix for a bar. Derivation of the element stiffness matrix for a bar."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Megson T M G, ‘Aircraft Structures for Engineering Students’, Edward Arnold,1995."
+      },
+      {
+        "no": 2,
+        "book": "Bruhn. E.H., ‘Analysis and Design of Flight Vehicles Structures’, Tri-state offset company."
+      },
+      {
+        "no": 3,
+        "book": "Howard D Curtis, ‘Fundamentals of Aircraft Structural Analysis’, WCBMcGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Rivello, R.M., Theory and Analysis of Flight Structures, McGraw Hill, 1993."
+      },
+      {
+        "no": 5,
+        "book": "Peery, D.J., and Azar, J.J., Aircraft Structures, 2nd edition, McGraw – Hill, N.Y., 1999."
+      },
+      {
+        "no": 6,
+        "book": "E.E. Sechler& L, G, Dunn, Airplane Structural Analysis & Design, Wiley & Sons Ltd."
+      },
+      {
+        "no": 7,
+        "book": "A.S. Niles & J, S, Newel, Airplane Structural Analysis and Design, Vol & II Wiley & Sons."
+      },
+      {
+        "no": 8,
+        "book": "F.R. Shanley, Weight Strength Analysis of Aircraft Structures, Dover Publication."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (AIRCRAFT STRUCTURAL DYNAMICS)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Unit texts repeat phrases in print: 'Oscillatory Motion.', 'Response Due to Harmonic Excitation Forces.', 'System with two DOF.', 'Steps of Modal Analysis.' (x3), 'Vibration of Bars or rods.', 'Gale kinds MethodGale kinds Method', 'Derivation of the element stiffness matrix for a bar.' - transcribed verbatim. | Book list headed 'Books and References:' (single combined list).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

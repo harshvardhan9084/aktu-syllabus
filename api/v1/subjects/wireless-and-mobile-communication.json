@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S3046",
+    "subject_id": "wireless-and-mobile-communication",
+    "subject": "Wireless and Mobile Communication",
+    "subject_name_print": "Wireless and Mobile Communication",
+    "primary_code": "BEC071",
+    "all_codes": [
+      "BEC071",
+      "BEC-071",
+      "KEC-076",
+      "KEC076",
+      "REC085",
+      "EEC 801",
+      "NEC 801",
+      "KECZ-073"
+    ],
+    "code_history_all": "BEC071 (2026-27, sem-7) / BEC-071 (2026-27, sem-7) -> KEC-076 + KEC076 (2021-22) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rcode_2021-22.pdf -> REC085 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 801 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 801 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> KECZ-073 (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Express the basic knowledge of mobile radio & cellular communication fundamentals and their application to propagation mechanisms, path loss models and multi-path phenomenon."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the performance of various voice coding and diversity techniques."
+      },
+      {
+        "no": 3,
+        "text": "Apply the knowledge of wireless transmission basics to understand the concepts of equalization and multiple access techniques."
+      },
+      {
+        "no": 4,
+        "text": "Examine the performance of cellular systems being employed such as GSM, CDMA and LTE using various theoretical and mathematical aspects."
+      },
+      {
+        "no": 5,
+        "text": "Express basic knowledge of Mobile Adhoc networks and the existing & upcoming data communication networks in wireless and mobile communication domain."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Wireless Communication Fundamentals: Evolution of mobile radio communication fundamentals. General Model of Wireless Communication Link, Types of Signals, Cellular Infrastructure, Cellular System Components, Antennas for Cellular Systems, Operation of Cellular Systems, Channel Assignment, Frequency reuse, Channel Assignment strategies, Handoff Strategies Cellular Interferences, Sectorization; Wireless Channel and Radio Communication, Free Space Propagation Model, Channel Noise and Losses, Fading in Land Mobile Systems, Multipath Fading, Fading Effects on Signal and Frequency, Shadowing; Wireless Channel Modeling: AWGN Channel, Rayleigh Channel, Rician Fading Channel, Nakagami Fading Channel, Ocumura and Hata Path Loss Model; Channel Modeling: Stochastic, Flat Fading, Wideband Time-Dispersive Channel Modeling."
+      },
+      {
+        "no": 2,
+        "text": "Spread Spectrum and Diversity: Theory of Vocoders, Types of Vocoders; Spread Spectrum Modulation, Pseudo-Noise Codes with Properties and Code Generation Mechanisms, DSSS and FHSS Systems, Time Hopping and Hybrid Spread Systems; Multicarrier Modulation Techniques, Zero Inter Symbol Interference Communication Techniques, Detection Strategies, Diversity Combining Techniques: Selection Combining, Threshold Combining, Equal Gain Combining, Maximum Ratio Combining; Spatial Diversity and Multiplexing in MIMO Systems, Channel Estimation."
+      },
+      {
+        "no": 3,
+        "text": "Equalization and Multiple Access: Equalization Techniques: Transversal Filters, Adaptive Equalizers, Zero Forcing Equalizers, Decision Feedback Equalizers, and related algorithms; Multiplexing and Multiple Access: FDMA, TDMA, CDMA, OFDMA, SC-FDMA, IDMA Schemes and Hybrid Method of Multiple Access Schemes, RAKE Receiver; Multiple Access for Radio Packet Systems: Pure ALOHA, Slotted ALOHA, CSMA and their versions; Packet and Pooling Reservation Based Multiple Access Schemes."
+      },
+      {
+        "no": 4,
+        "text": "Cellular Networks: GSM system for mobile Telecommunication, General Packet Radio Service, Edge Technology; CDMA Based Standards: IS 95 to CDMA 2000, Wireless Local Loop, IMT 2000 and UMTS, Long Term Evolution (LTE), Mobile Satellite Communication."
+      },
+      {
+        "no": 5,
+        "text": "Other Wireless Networks: Introduction to Mobile Adhoc Networks, Bluetooth, Wi-Fi Standards, WiMax Standards, Li-Fi Communication, Ultra-Wideband Communication, Mobile data networks, Wireless Standards IMT 2000, Introduction to 4G & 5G and concept of NGN."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T.S. Rappaport, “Wireless Communication-Principles and practice”, Pearson Publications, Second Edition."
+      },
+      {
+        "no": 2,
+        "book": "Upena Dalal, “Wireless Communication and Networks”, Oxford Press Publications, first edition."
+      },
+      {
+        "no": 3,
+        "book": "T L Singal, “Wireless Communications”, McGraw Hill Publications, 2010."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Andrea Goldsmith, “Wireless Communications”, Cambridge University Press, 2005."
+      },
+      {
+        "no": 2,
+        "book": "S. Haykin & M. Moher, “Modern wireless communication”, Pearson, 2005."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted; btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted; btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted",
+    "source_scheme_line": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (Wireless and Mobile Communication)",
+    "source_history": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (first ingestion 2026-27); btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (detailed syllabus ingested 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (detailed syllabus ingested 2021-22); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_act_y4_syllabus_2026-27.pdf; 2021-22: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rcode_2021-22.pdf (codes+KEC-076,KEC076); 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC085); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 801); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 801); 2025-26: scheme-line corroboration from btech_ece_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_ei_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (codes+KECZ-073)",
+    "notes": "Print quirks (btech_act_y4_syllabus_2026-27.pdf): p.2 pool list prints 'BEC-071 Wireless & Mobile Communication' (hyphenated code, '&' title); p.7 syllabus header prints 'BEC071 Wireless and Mobile Communication' — both kept verbatim. | Unit I prints 'Handoff Strategies Cellular Interferences,' with no comma after 'Strategies' (kept verbatim). | Unit I prints 'Ocumura and Hata Path Loss Model' (kept verbatim). | Unit III 'SC-FDMA' is line-broken after the hyphen in print; transcribed joined. | Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): units on p.11, textbooks/COs on p.12 (subject spans two pages) | p.2 mapping table prints title 'Wireless & Mobile Communication' (ampersand) vs subject page 'Wireless and Mobile Communication' — both recorded | Unit-I is heavily space-justified in print; multiple spaces collapsed to single spaces (words verbatim) | no K-levels printed for COs in this document | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): p.3 elective list prints a stray ')' after 'Wireless & Mobile Communication ' (sic) | unit II ends with a lone '.' line as printed | textbook 1 prints 'Publications,Second Edition' (sic); textbook 5 prints 'Singal ,“Wireless' (sic spacing) | unit III continues across page break pp.32-33 ('Maximum Ratio' / 'Combining; Spatial Diversity...') | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | name mismatch between the two printed forms: syllabus heading (p.13) prints 'Mobile and Wireless Communication' while the scheme table row 3 (p.2) prints 'Wireless & Mobile Communication' — both kept verbatim | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '3. EEC 801 Wireless & Mobile Communication 3 1 0 30 20 50 100 150 4' (p.2, SEMESTER-VIII table) | subject_type 'core' from the scheme section header 'THEORY SUBJECTS' (non-elective row) | per-unit LECTURES column prints 8 for every unit | books 1-3 printed under the heading 'Text Book:' although three books are listed — kept verbatim | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Scheme row prints subject name wrapped with wide spacing: 'Wireless  &  Mobile Communication'. | Printed typo kept verbatim: 'Ocumura and Hata Path Loss Model' (likely Okumura). | Marks/credit from its own scheme row p.2: 3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4. | Print quirks (btech_ece_y4_syllabus_2025-26.pdf): Scheme row prints pool range 'BEC071-074 Departmental Elective-IV' (p.2); elective list header prints 'Department Elective-I' (p.2) — numbering mismatch, kept verbatim. | Elective list prints 'Wireless & Mobile Communication' (p.2); syllabus page prints 'Wireless and Mobile Communication' (p.7); syllabus-page code text layer uses U+2010 'BEC‐071'. | Unit-I print 'Ocumura and Hata Path Loss Model' kept verbatim (usual spelling Okumura). | Unit-III print 'SC- FDMA' kept verbatim. | Scheme-row marks taken from row 2 of VII-semester evaluation scheme (p.2); syllabus page itself prints no marks. | CO K-levels not printed in this document; kl omitted (zero-guessing). | patch-b22: the combined-cell range print 'BEC071-074' (scheme-row DE-IV cell) removed from this subject's codes — the subject's own printed codes are kept; the range print is preserved verbatim in non_subject_rows (BEC071-074 pool scheme row) | Print quirks (btech_ei_syllabus_2021-22.pdf): Elective pool (p.2) prints 'Wireless & Mobile Communication' while the subject page (p.16) prints 'Wireless and Mobile Communication' — both verbatim. | Unit-I prints 'Ocumura and Hata Path Loss Model' — 'Ocumura' as printed (probable 'Okumura'). | Unit-III prints 'SC- FDMA' with hyphen-space — verbatim. | Print quirks (btech_electronics-computer_y4_syllabus-rev_2022-23.pdf): Department Elective-IV (EC Domain) per p.2 scheme; detailed syllabus header p.6 prints 'KECZ-073 / Wireless and Mobile Communication / 3L:0T:0P / 3 Credi | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

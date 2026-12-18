@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0654",
+    "subject_id": "concrete-lab",
+    "subject": "CONCRETE LAB",
+    "subject_name_print": "CONCRETE LAB | detailed-doc print: Concrete Lab",
+    "primary_code": "RCE554",
+    "all_codes": [
+      "RCE554",
+      "KCE751"
+    ],
+    "code_history_all": "RCE554 (2018-19, sem-5) -> KCE751 (2021-22) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Concrete Technology – A.M. Neville & J. J. Brooks, Pearson"
+      },
+      {
+        "no": 2,
+        "book": "Concrete Technology Theory & Practice-M.S. Shetty, S. Chand Publishers"
+      },
+      {
+        "no": 3,
+        "book": "Concrete Technology Theory & Practice-M.L. Gambhir, TMH Publishers"
+      },
+      {
+        "no": 4,
+        "book": "IS:10262-2019-Concrete Mix Proportioning Guidelines"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of IS codes for (i) Aggregates (ii) Cements (iii) Admixtures (iv) Fly ash"
+      },
+      {
+        "no": 2,
+        "exp": "Concrete Mix design computation by ACI 211.1-91 method, IS code method as per 10262-2019 & 456-2000, DOE method for given sample."
+      },
+      {
+        "no": 3,
+        "exp": "Preparation and testing of samples as per any one of the above mentioned computations (Minimum grade of concrete is M30)"
+      },
+      {
+        "no": 4,
+        "exp": "Tests on Concrete- (a) Workability tests - Slump cone test, compaction factor test, Vee-bee consistometer test, flow table test. (b) Strength tests- compressive strength, flexural strength, split tensile strength."
+      },
+      {
+        "no": 5,
+        "exp": "Effects of Admixture - Accelerator, Retarder, Super Plasticizer."
+      },
+      {
+        "no": 6,
+        "exp": "Non destructive Testing - Rebound Hammer test, Ultrasonic Pulse Velocity test."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y3_scheme-syllabus_2018-19.pdf#c7f7ebaf7182ffa8 pp.as-drafted; btech_ce_y4_syllabus_2021-22.pdf#e8a9f24c9ca8616e pp.as-drafted",
+    "source_scheme_line": "btech_ce_y3_scheme-syllabus_2018-19.pdf#c7f7ebaf7182ffa8 pp.as-drafted (CONCRETE LAB)",
+    "source_history": "btech_ce_y3_scheme-syllabus_2018-19.pdf#c7f7ebaf7182ffa8 pp.as-drafted (first ingestion 2018-19); btech_ce_y4_syllabus_2021-22.pdf#e8a9f24c9ca8616e pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ce_y3_scheme-syllabus_2018-19.pdf; 2021-22: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2021-22.pdf (L, T, total_marks, refbooks, experiments, name_print, codes+KCE751); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_y3_scheme-syllabus_2018-19.pdf): Header prints 'RCE 554 CONCRETE LAB (L-T-P 0-0-2)   Credit- 1' (p.13). | Experiment 2 print wraps '10262-' / '2007' across lines; joined as '10262- 2007' (visible print). | Scheme table row (p.3): ESE 50, CT printed blank, TA 50, Total 100, Credit 1. | Print quirks (btech_ce_y4_syllabus_2021-22.pdf): Lab subject: no unit theory and no Course Outcomes printed — numbered study/test list (6 items) recorded as experiments | No 'Text Books' section printed; only 'References' (4 items) | Scheme table (p.2) prints code 'KCE751'; syllabus page prints 'KCE 751' (with space) | Scheme marks columns for this lab row read PS 25 / TE 25 / Total 50 (text layer cell order interleaved; PS-TE-Total reading per sibling lab rows KCE752/KCE753 pattern) — recorded as printed values 25, 25, 50 | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

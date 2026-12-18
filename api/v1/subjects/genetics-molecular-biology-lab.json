@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1400",
+    "subject_id": "genetics-molecular-biology-lab",
+    "subject": "Genetics & Molecular Biology Lab",
+    "subject_name_print": "Genetics & Molecular Biology Lab",
+    "primary_code": "KBT452",
+    "all_codes": [
+      "KBT452",
+      "RBT451",
+      "NBT-354"
+    ],
+    "code_history_all": "KBT452 (2019-20, sem-4) -> RBT451 (2017-18) - codes printed with detailed syllabus in btech_bt_y2_scheme-syllabus_2017-18.pdf -> NBT-354 (2014-15) - codes printed with detailed syllabus in btech_bt_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "How to calculate genetics and allelic frequencies numeric problem analysis."
+      },
+      {
+        "no": 2,
+        "exp": "Isolation of Plasmid DNA"
+      },
+      {
+        "no": 3,
+        "exp": "Isolation of Plant DNA"
+      },
+      {
+        "no": 4,
+        "exp": "Estimation of DNA content in the given sample by spectrophotometer"
+      },
+      {
+        "no": 5,
+        "exp": "Determination of Tm of DNA."
+      },
+      {
+        "no": 6,
+        "exp": "Isolation of bacterial genomic DNA."
+      },
+      {
+        "no": 7,
+        "exp": "Purification of DNA through Electrophoresis & visualization under UV transilluminator."
+      },
+      {
+        "no": 8,
+        "exp": "Polyacrylamide gel electrophoresis of DNA."
+      },
+      {
+        "no": 9,
+        "exp": "PCR amplification of DNA and visualization by gel electrophoresis."
+      },
+      {
+        "no": 10,
+        "exp": "Isolation and study of polytene chromosome in Drosophila."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted; btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted; btech_bt_y2_syllabus_2014-15.pdf#cf99d60169de6571 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (Genetics & Molecular Biology Lab)",
+    "source_history": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (first ingestion 2019-20); btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (detailed syllabus ingested 2017-18); btech_bt_y2_syllabus_2014-15.pdf#cf99d60169de6571 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bt_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_bt_y2_scheme-syllabus_2017-18.pdf (codes+RBT451); 2014-15: detailed syllabus ingested/verified from btech_bt_y2_syllabus_2014-15.pdf (codes+NBT-354); W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (btech_bt_y2_model-curriculum_2019-20.pdf): Syllabus page p.14 header prints 'GENETICS & MOLECULAR BIOLOGY LAB P 2'. | No books/reference list printed on the lab page (p.14). | Print quirks (btech_bt_y2_scheme-syllabus_2017-18.pdf): Laboratory subject: 10-item experiment list, no books printed (p.16); exps 2-4, 8-10 print without terminal full stop, as printed. | Scheme cell wraps the name across lines: 'Genetics & Molecular Biology / Lab' (p.3) — layout artifact only. | Print quirks (btech_bt_y2_syllabus_2014-15.pdf): Printed typos kept verbatim: ‘Plasmid DAN’ (DNA), ‘-200C fridge’ (degree glyph absent in print), ‘transillulminator’ (p.13). Page-13 page-image parse corroborates the text layer.",
+    "quality_flags": "corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

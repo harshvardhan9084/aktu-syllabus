@@ -1,0 +1,99 @@
+{
+  "data": {
+    "rr_id": "S2884",
+    "subject_id": "textured-yarn-technology",
+    "subject": "Textured Yarn Technology",
+    "subject_name_print": "Textured Yarn Technology",
+    "primary_code": "RTT083",
+    "all_codes": [
+      "RTT083",
+      "KTT056",
+      "BTT056"
+    ],
+    "code_history_all": "RTT083 (2019-20, sem-8) -> KTT056 () - codes printed with detailed syllabus in  -> BTT056 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to texturing, General principles involved in the manufacture of textured yarns, \nBulked yarns"
+      },
+      {
+        "no": 2,
+        "text": "Mechanisms of setting and texturing, Thermo-mechanical texturing, Characterization and \noptimization, Influence of material and process parameters, Influence of process parameters"
+      },
+      {
+        "no": 3,
+        "text": "Influence of process parameters, Draw Texturing, Simultaneous draw texturing with POY, Draw \nTexturing Machines & Process Parameters, Draw Texturing : Effect of Process Parameters"
+      },
+      {
+        "no": 4,
+        "text": "Draw Texturing : Positorque System, Friction Draw Texturing, Air-Jet Texturing"
+      },
+      {
+        "no": 5,
+        "text": "Air-Jet Texturing : Effect of Process parameters, Air-Texturing Jets, Interlacement: need and jet \ndesign, Bulked continuous filament yarns, Hi-bulk yarns, Texturing of spun yarns, Solvent texturing."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_textile-chemistry_y4_syllabus-cbcs_2019-20.pdf#70b2d05bfb452830 pp.as-drafted; #6ad16d983268fda9 pp.as-drafted; #6a5e13f63817e1e7 pp.as-drafted; #d76a1daccda463a1 pp.as-drafted",
+    "source_scheme_line": "btech_textile-chemistry_y4_syllabus-cbcs_2019-20.pdf#70b2d05bfb452830 pp.as-drafted (Textured Yarn Technology)",
+    "source_history": "btech_textile-chemistry_y4_syllabus-cbcs_2019-20.pdf#70b2d05bfb452830 pp.as-drafted (first ingestion 2019-20); #6ad16d983268fda9 pp.as-drafted (detailed syllabus ingested ); #6a5e13f63817e1e7 pp.as-drafted (detailed syllabus ingested ); #d76a1daccda463a1 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_textile-chemistry_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from  (codes+KTT056); : detailed syllabus ingested/verified from  (codes+BTT056); : scheme-line corroboration from  (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_textile-chemistry_y4_syllabus-cbcs_2019-20.pdf): Scheme row lists RTT083 among multiple elective codes (RTT080/RTC080/RTT083) in one cell; detail page provides no textbooks or reference books. | Print quirks (): unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Course outcome line ends with a right double quotation mark instead of a colon. | Morphological chances likely a typo for Morphological changes. | cross linking may be intended as cross-linking. | Vaidhya possibly misspelled. | Unit numbers are in parentheses. | Grand total lectures line has no space before equals: =36. | Print quirks (): Lecture counts vary per unit (9, 10, 7, 8, 8); grand total 42 printed after unit 5 | Subject name printed with trailing colon | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

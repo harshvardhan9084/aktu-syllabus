@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S1858",
+    "subject_id": "mathematical-foundation-mca",
+    "subject": "MATHEMATICAL FOUNDATION",
+    "subject_name_print": "MATHEMATICAL FOUNDATION",
+    "primary_code": "BMI102",
+    "all_codes": [
+      "BMI102"
+    ],
+    "code_history_all": "BMI102 (2024-25, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe and interpret the concept of determinants and matrices."
+      },
+      {
+        "no": 2,
+        "text": "Understand the concept of linear equations."
+      },
+      {
+        "no": 3,
+        "text": "Describe differentiation and its uses."
+      },
+      {
+        "no": 4,
+        "text": "Understand the concepts of differential equation, integration and their uses."
+      },
+      {
+        "no": 5,
+        "text": "Develop an understanding on concepts of Laplace Transform and Graph theory."
+      }
+    ],
+    "co_kls": "[null, \"K2\", null, null, null]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Determinants: \nDefinition, \nMinors, \nCofactors, \nProperties \nof \nDeterminants. \n Matrices: Definition, Types of Matrices, Operations on Matrices, \nAlgebra of   Matrices, Determinant of a Square Matrix, Elementary \ntransformations, Inverse of a Square Matrix, Rank of a Matrix, Row - \nreduced Echelon form, Gaussian/Gauss-Jordan elimination."
+      },
+      {
+        "no": 2,
+        "text": "Linear Algebraic system: Linear dependence and Independence of \nvectors, Definition of a Vector in 2 and 3 Dimensions. Consistency of \nlinear system of equations and their solution, Characteristic equation, \nEigenvalues Eigenvectors Cayley-Hamilton Theorem, Rank & Nullity. \nLinear transformations."
+      },
+      {
+        "no": 3,
+        "text": "Differential Calculus: Differentiation and derivatives: Derivative, \nBasic laws of derivative, Successive differentiation (Chain rule), \nLeibnitz’s Theorem, \nPartial derivatives, \nEuler’s \ntheorem \nfor \nhomogeneous functions, Jacobian."
+      },
+      {
+        "no": 4,
+        "text": "Differential Equations:  Linear differential equations of nth order with \nconstant coefficients, Complementary functions and particular integrals. \nIntegral Calculus: Integral, Integration by parts, Beta and Gamma  \nfunctions: definition and properties."
+      },
+      {
+        "no": 5,
+        "text": "Laplace Transform: Laplace transform, Existence theorem, Laplace \ntransform of derivatives and integrals. First shifting and second shifting \ntheorems, Unit Step function, Convolution theorem. \nIntroduction to Graph Theory: Graphs, Paths, Cycles, Euler and \nHamilton graphs, Connectivity, Adjacency matrix, Incidence Matrix. \nPlanar graphs."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Strang G., “Calculus”, Wellesley-Cambridge Press."
+      },
+      {
+        "no": 2,
+        "book": "Apostol T.M., “Calculus, Volume 1: One-Variable Calculus with an Introduction to Linear Algebra”, Wiley India."
+      },
+      {
+        "no": 3,
+        "book": "Jain M.K. and Iyengar S.R.K., “Computational methods for Partial Differential Equations”, New Age International Publishers."
+      },
+      {
+        "no": 4,
+        "book": "Sharma G.C. and Sharma I.J.S., “Engineering Mathematics”, CBS Publishers."
+      },
+      {
+        "no": 5,
+        "book": "Dhami H.S., “Differential Calculus”, New Age International Publishers."
+      },
+      {
+        "no": 6,
+        "book": "Dass H.K. and Verma R., “Introduction to Engineering Mathematics- Volume I”, S. Chand Publishing."
+      },
+      {
+        "no": 7,
+        "book": "Dass H.K and Verma R., “Introduction to Engineering Mathematics- Volume II”, S. Chand Publishing."
+      },
+      {
+        "no": 8,
+        "book": "Bali N.P. and Goyal M., “A Textbook of Engineering Mathematics Semester I”, University Science Press."
+      },
+      {
+        "no": 9,
+        "book": "Bali N.P. and Goyal M., “A Textbook of Engineering Mathematics Semester II”, University Science Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (MATHEMATICAL FOUNDATION)",
+    "source_history": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mca-integrated_y1_syllabus_2024-25.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca-integrated_y1_syllabus_2024-25.pdf): Unit I contains a double comma: 'Rank of a Matrix, , Row -' | Unit II missing comma between 'Eigenvalues' and 'Eigenvectors' | CO header line has space before comma: 'At the end of course ,' | Reading 7 author printed 'Dass H.K' without period after K, while reading 6 has 'Dass H.K.' | Unit I contains multiple spaces in 'Algebra of   Matrices' | subject_id 'mathematical-foundation' is owned by another course's row; id suffixed to 'mathematical-foundation-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:mathematical-foundation — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;kls_partially_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

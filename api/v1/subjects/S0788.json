@@ -1,0 +1,79 @@
+{
+  "data": {
+    "rr_id": "S0788",
+    "subject_id": "departmental-elective-iv",
+    "subject": "Departmental Elective-IV",
+    "subject_name_print": "Departmental Elective-IV",
+    "primary_code": "BME070",
+    "all_codes": [
+      "BME070",
+      "BPE071toBPE074",
+      "NIC-04*",
+      "B*C071-74"
+    ],
+    "code_history_all": "BME070 (2025-26, sem-7) -> BPE071toBPE074 () - codes printed with detailed syllabus in  -> NIC-04* () - codes printed with detailed syllabus in  -> B*C071-74 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted; #86ed009bf61dd7b7 pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #5f58df14a6a5bcf9 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted",
+    "source_scheme_line": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted (Departmental Elective-IV)",
+    "source_history": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted (first ingestion 2025-26); #86ed009bf61dd7b7 pp.as-drafted (detailed syllabus ingested ); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_au_y4_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'COURSE STRUCTURE/EVALUATION SCHEME FOR B.TECH. 4th YEAR AUTOMOBILE ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); : detailed syllabus ingested/verified from  (codes+BPE071toBPE074); : detailed syllabus ingested/verified from  (codes+NIC-04*); : detailed syllabus ingested/verified from  (codes+B*C071-74); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (T, P, ese_te_pe); 2025-26: scheme-line corroboration from btech_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended)",
+    "notes": "flags: scheme_row_only_no_detailed_syllabus | Print quirks (btech_au_y4_syllabus_2025-26.pdf): Scheme-table subject (p.2 SEMESTER- VII row 2); no detailed syllabus page (units/COs/books) printed in this PDF — those keys omitted. | L-T-P printed '3 - -' (T, P as dashes); zeros corroborated by printed Semester-VII total row (L=9, T=0, P=20). | This is the elective slot; its four options BAU072-BAU075 are detailed on pp.6-13 (Departmental Electives table p.3). | PATCH-B10: fulltext evidence — primary code(s) BME070 appear 1 time(s) in this document, only inside printed scheme-table / elective-pool lines; no unit theory is printed for this course anywhere (zero-guess: units not invented). | Print quirks (): scheme table row only (pp.2-3): detailed syllabus not printed in this document (recorded B23/B25/B27 zero-GAP class — flagged subject candidate for the ladder) | code cell prints the slot 'BPE071 to BPE074 Departmental Elective-IV' — all four member codes (BPE071 Polymers for Energy Storage Applications, BPE072 Biomedical Plastics, BPE073 Conducting Polymers, BPE074 Polymer Structure and Property relationship) carry detailed syllabi printed in this same document (individual detail rows in this draft); the detail-area table heading spells 'Departamental Elective-IV' (printed typo, kept verbatim per RULES §6) | Print quirks (): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (btech_y4_syllabus_2016-17.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (btech_y4_syllabus_2025-26.pdf): scheme table row only (p.2); detailed syllabus not printed in this document",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010107",
+        "branch": "Automobile Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

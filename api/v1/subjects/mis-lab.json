@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S1983",
+    "subject_id": "mis-lab",
+    "subject": "MIS Lab",
+    "subject_name_print": "MIS Lab",
+    "primary_code": "MCA-471",
+    "all_codes": [
+      "MCA-471"
+    ],
+    "code_history_all": "MCA-471 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Use of designer tools like for making DFD/ERDs using process analyst tool or any other tool etc."
+      },
+      {
+        "no": 2,
+        "exp": "Laboratory experiments in use of interactive SQL and other 4GLs."
+      },
+      {
+        "no": 3,
+        "exp": "Designing and implementing fully functional information system by using any language."
+      },
+      {
+        "no": 4,
+        "exp": "Develop software for implementation of information system for the supply chain management."
+      },
+      {
+        "no": 5,
+        "exp": "Develop the software module for the testing of the software routines."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (MIS Lab)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): LTP values are printed after the Computer Graphics Lab section, not directly under MIS Lab. | Note: 'Students are advised to use Oracle 91, JAVA2, and Visual Basic 6. However depending upon the availability of software’s, Mini project may also be planned & carried out through out the semester to understand the important concepts of database and testing until the end of semester.' | 'Oracle 91' appears to be a typo for 'Oracle 9i' but is recorded verbatim.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

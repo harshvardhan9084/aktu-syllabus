@@ -1,0 +1,162 @@
+{
+  "data": {
+    "rr_id": "S2114",
+    "subject_id": "operating-systems-mca",
+    "subject": "Operating Systems",
+    "subject_name_print": "Operating Systems | detailed-doc print: OPERATING SYSTEMS | detailed-doc print: OPERATING SYSTEMS",
+    "primary_code": "MCA311",
+    "all_codes": [
+      "MCA311",
+      "KCA203",
+      "BMC203",
+      "RCA-301",
+      "NMCA311"
+    ],
+    "code_history_all": "MCA311 (2009-10) -> KCA203 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> BMC203 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf -> RCA-301 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCA311 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course , the student will be able to\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain main components, services, types and structure of Operating Systems."
+      },
+      {
+        "no": 2,
+        "text": "Apply the various algorithms and techniques to handle the various concurrency control issues."
+      },
+      {
+        "no": 3,
+        "text": "Compare and apply various CPU scheduling algorithms for process execution."
+      },
+      {
+        "no": 4,
+        "text": "Identify occurrence of deadlock and describe ways to handle it."
+      },
+      {
+        "no": 5,
+        "text": "Explain and apply various memory, I/O and disk management techniques."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K3\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Operating System Structure- Layered structure, System Components, Operating system functions, Classification of Operating systems- Batch, Interactive, Time-sharing, Real-Time System, Multiprocessor Systems, Multiuser Systems, Multi process Systems, Multithreaded Systems, Operating System services, Reentrant Kernels, Monolithic and Microkernel Systems."
+      },
+      {
+        "no": 2,
+        "text": "Concurrent Processes: Process Concept, Principle of Concurrency, Producer / Consumer Problem, Mutual Exclusion, Critical Section Problem, Dekker’s solution, Peterson’s solution, Semaphores, Test and Set operation, Classical Problem in Concurrency- Dining Philosopher Problem, Sleeping Barber Problem, Inter Process Communication models and Schemes, Process generation."
+      },
+      {
+        "no": 3,
+        "text": "CPU Scheduling: Scheduling Concepts, Performance Criteria, Process States, Process Transition Diagram, Schedulers, Process Control Block (PCB), Process address space, Process identification information, Threads and their management, Scheduling Algorithms, Multiprocessor Scheduling. Deadlock: System model, Deadlock characterization, Prevention, Avoidance and detection, Recovery from deadlock."
+      },
+      {
+        "no": 4,
+        "text": "Memory Management: Basic bare machine, Resident monitor, Multiprogramming with fixed partitions, Multiprogramming with variable partitions, Protection schemes, Paging, Segmentation, Paged segmentation, Virtual memory concepts, Demand paging, Performance of demand paging, Page replacement algorithms, Thrashing, Cache memory organization, Locality of reference."
+      },
+      {
+        "no": 5,
+        "text": "I/O Management and Disk Scheduling: I/O devices, and I/O subsystems, I/O buffering, Disk storage and disk scheduling, RAID. File System: File concept, File organization and access mechanism, File directories, and File sharing, File system implementation issues, File system protection and security."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz, Galvin and Gagne, \"Operating Systems Concepts\",Wiley Publication."
+      },
+      {
+        "no": 2,
+        "book": "Sibsankar Halder and Alex A Arvind, \"Operating Systems\", Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Harvey M Dietel, \"An Introduction to Operating System\", Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "William Stallings, \"Operating Systems: Internals and Design Principles\", 6th Edition, \nPearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Harris, Schaum's Outline Of Operating Systems, McGraw Hill"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Silberschatz A., Galvin P. B. and Gagne G., “Operating Systems Concepts”, Wiley Pub."
+      },
+      {
+        "no": 2,
+        "book": "Halder S. and Arvind A. A “Operating Systems”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Dietel H. M, “ An Introduction to Operating System”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Stallings W., “Operating Systems: Internals and Design Principles”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Harris J.A., “Operating Systems (Schaum's Outlines)”, McGraw Hill Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (Operating Systems)",
+    "source_history": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (first ingestion 2009-10); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from mca_y1_scheme-syllabus_2009-10.pdf; 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co2, sessional_ct, sessional_ta...); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-301); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCA311)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mca_y1_scheme-syllabus_2009-10.pdf): scheme-row extraction empty | subject_id 'operating-systems' is owned by another course's row; id suffixed to 'operating-systems-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:operating-systems-bca — kept separate; course boundaries are real. | Print quirks (mca_y1_syllabus_2020-21.pdf): Page 17 contains the start of next subject 'KCA204 : DATABASE MANAGEMENT SYSTEMS' at the bottom of the page | Unit IV topic has unusual line breaks (each word on its own line in places) | CO 2 text wraps across two lines in the PDF | Textbook 4 has a line break in the middle of the entry | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Unit III header prints 'MUTUAL' (typo for 'MUTUAL') | Reference 6: 'basedApproach' missing space | Reference 7: stray trailing quote after 'Education' | Reference 8: unconventional punctuation using periods instead of commas/quotes | Scheme table prints code as 'RCA301' (no hyphen); detail page prints 'RCA-301' | Unit headers use inconsistent separators (colon, dash, hyphen) | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y2_syllabus_2014-15.pdf): Code printed as 'NMCA 311' in detail header but 'NMCA-311' in scheme table | Reference 1: 'Addision-Wesley' (typo for Addison-Wesley) | Unit IV: 'Thrasing' (typo for Thrashing) | Reference 5: 'SibsankarHalder' missing space between names | Reference 6: 'basedApproach' missing space | Reference 7: stray quote mark after 'Education' | Reference 2: 'Milankovic' spelling",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

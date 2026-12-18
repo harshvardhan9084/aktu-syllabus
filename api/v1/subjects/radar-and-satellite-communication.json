@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2555",
+    "subject_id": "radar-and-satellite-communication",
+    "subject": "Radar and Satellite Communication",
+    "subject_name_print": "RADAR AND SATELLITE COMMUNICATION",
+    "primary_code": "BAC-053",
+    "all_codes": [
+      "BAC-053"
+    ],
+    "code_history_all": "BAC-053 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the principles of radar and satellite communication systems."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate practical skills in communication system analysis and implementation."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate radar and satellite communication link performance."
+      },
+      {
+        "no": 4,
+        "text": "Apply concepts to design and implement radar and satellite communication solutions."
+      },
+      {
+        "no": 5,
+        "text": "Analyze emerging trends and ethical considerations in satellite communication."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Radar Systems: Analog vs. digital modulation methods, Fundamentals of radar, radar equation and parameters, types of radars and applications, basic concepts of radar signal processing, principles of Synthetic Aperture Radar (SAR), Orbital Mechanics relevant to Radar Satellites, Introduction to Small satellites and CubeSats & their bandwidth requirements, Key components of satellite systems"
+      },
+      {
+        "no": 2,
+        "text": "Radar Components and Signal Processing: Overview of radar transmitters and receivers, Understanding the radar range equation, Antenna types and their radiation patterns, Basics of radar signal processing, Analysing radar signal characteristics using Software Defined Radio"
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Satellite Communication: Evolution and applications of satellite communication, Satellite orbits: Geostationary and non-geostationary, Overview of modern satellite services (e.g. GPS, remote sensing), Concepts of GPS, GLONASS, and BEIDOU, and NAVIC."
+      },
+      {
+        "no": 4,
+        "text": "Satellite Communication Link Design: Understanding uplink and downlink frequencies, Concept of link budget and its significance, Factors affecting signal propagation, communication links setup using the satellite trainer kit and software-defined radio for weather forecast."
+      },
+      {
+        "no": 5,
+        "text": "Emerging Trends and Practical Applications: Ethical and regulatory considerations in satellite communication, Deployment and impact of Low Earth Orbit (LEO) satellite constellations, Development of Next Generation Networks and its convergence with satellite networks, Emergence of satellite-based Internet of Things (IoT) connectivity"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Introduction To Radar Systems (II International Edition), Merrill I. Skolnik, McGraw-Hill, Inc, ISBN 0-07-057909-1"
+      },
+      {
+        "no": 2,
+        "book": "Introduction To Satellite Communication (III International Communication), ARTEC House Boston, ISBN-13: 978-1-59693-210-4"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Satellite Communications Systems Engineering Atmospheric Effects, Satellite Link Design and System Performance, Louis J. Ippolito, Jr. USA, WILEY"
+      },
+      {
+        "no": 2,
+        "book": "Understanding GPS/GNSS: Principles and Applications, Third Edition, Elliott D. Kaplan, Christopher Hegarty, ISBN: 9781630810580, ARTEC House, 2017"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (RADAR AND SATELLITE COMMUNICATION)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Textbook 2 prints 'ARTEC House' (for Artech) — verbatim; CO header prints 'students will able to' — verbatim | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: print_garbled @ textbooks_structured[0] at btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 p.15 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

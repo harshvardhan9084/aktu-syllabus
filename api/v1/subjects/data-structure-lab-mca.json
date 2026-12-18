@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S0747",
+    "subject_id": "data-structure-lab-mca",
+    "subject": "DATA STRUCTURE LAB",
+    "subject_name_print": "DATA STRUCTURE LAB",
+    "primary_code": "MCA271",
+    "all_codes": [
+      "MCA271",
+      "BMI251",
+      "RCA252"
+    ],
+    "code_history_all": "MCA271 (2004-05) -> BMI251 (2024-25) - codes printed with detailed syllabus in mca-integrated_y1_syllabus_2024-25.pdf -> RCA252 (2016-17) - codes printed with detailed syllabus in mca_y1_scheme_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2004-05",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Write and execute programs to implement various searching and sorting algorithms."
+      },
+      {
+        "no": 2,
+        "text": "Write and execute programs to implement various operations on two-dimensional arrays."
+      },
+      {
+        "no": 3,
+        "text": "Implement various operations of Stacks and Queues using both arrays and linked lists data structures."
+      },
+      {
+        "no": 4,
+        "text": "Implement graph algorithm to solve the problem of minimum spanning tree"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a program to implement Bubble sort /Merge sort/ Insertion sort/ Selection sort/. Quick sort to sort an array of numbers."
+      },
+      {
+        "no": 2,
+        "exp": "Write a program to implement Linear Search."
+      },
+      {
+        "no": 3,
+        "exp": "Write a program to implement Binary Search."
+      },
+      {
+        "no": 4,
+        "exp": "Write a program to implement Stack / Queue/ Circular Queue/ Linked List using array."
+      },
+      {
+        "no": 5,
+        "exp": "Write a program to implement Stack using linked list."
+      },
+      {
+        "no": 6,
+        "exp": "Write a program to perform conversion of an expression from Infix to Prefix."
+      },
+      {
+        "no": 7,
+        "exp": "Write a program to perform conversion of an expression from Infix to Postfix."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to implement Queue/ Circular Queue/ Linked List using dynamic memory allocation."
+      },
+      {
+        "no": 9,
+        "exp": "Write a program to implement Binary tree."
+      },
+      {
+        "no": 10,
+        "exp": "Write a program to implement Btree."
+      },
+      {
+        "no": 11,
+        "exp": "Write a program to traverse a tree in preorder / inorder / post order."
+      },
+      {
+        "no": 12,
+        "exp": "Write a program to apply Breadth First Search on a graph."
+      },
+      {
+        "no": 13,
+        "exp": "Write a program to apply Depth First Search on a graph."
+      },
+      {
+        "no": 14,
+        "exp": "Write a program to find shortest path of a graph."
+      },
+      {
+        "no": 15,
+        "exp": "Write a program to implement minimum cost spanning tree."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted; mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (DATA STRUCTURE LAB)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (detailed syllabus ingested 2024-25); mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2024-25: detailed syllabus ingested/verified from mca-integrated_y1_syllabus_2024-25.pdf (co1, co2, co3, co4, L, T, credit, sessional_ct...); 2016-17: detailed syllabus ingested/verified from mca_y1_scheme_2016-17.pdf (codes+RCA252)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): LTP values are printed in a shared table after the third lab (MICROPROCESSOR LAB); DATA STRUCTURE LAB corresponds to the first LTP row (0 0 3) | Stray bullet characters (•) appear on separate lines before each experiment | Code printed as 'MCA - 271' with spaces around hyphen | subject_id 'data-structure-lab' is owned by another course's row; id suffixed to 'data-structure-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:data-structure-lab-bca, BTech:data-structure-lab-btech — kept separate; course boundaries are real. | Print quirks (mca-integrated_y1_syllabus_2024-25.pdf): Experiment 1 has stray punctuation: 'Selection sort/. Quick sort' | Experiment 10 prints 'Btree' (likely B-tree) | CO table has inconsistent blank lines between entries | Print quirks (mca_y1_scheme_2016-17.pdf): scheme-row extraction empty | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ credit at mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea p.2 newest-print-wins printed[L=0.0 P=3.0 T=0.0 credit=2.0 ese_te_pe=50.0 sessional_ct=30.0 sessional_ta=20.0 sessional_total=50.0 total_marks=100.0] row=S. No. Subject Code Subject Name Periods Sessional ESE Total Credit | L T P CT TA Total | 1. BMI201 Digital El",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

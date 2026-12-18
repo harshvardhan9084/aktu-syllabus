@@ -1,0 +1,177 @@
+{
+  "data": {
+    "rr_id": "S0344",
+    "subject_id": "bioinformatics-ii",
+    "subject": "Bioinformatics - II",
+    "subject_name_print": "Bioinformatics - II | detailed-doc print: NBT-603: Bioinformatics-II | detailed-doc print: RBT-603: Bioinformatics-II | detailed-doc print: BIOINFORMATICS II | detailed-doc print: BIOINFORMATICS II",
+    "primary_code": "EBT-502",
+    "all_codes": [
+      "EBT-502",
+      "NBT-603",
+      "RBT603",
+      "RBT-603",
+      "KBT603",
+      "BBT603"
+    ],
+    "code_history_all": "EBT-502 (2009-10, sem-5) -> NBT-603 (2015-16) - codes printed with detailed syllabus in btech_bt_syllabus_2015-16.pdf -> RBT603 + RBT-603 (2018-19) - codes printed with detailed syllabus in btech_bt_syllabus_2018-19.pdf -> KBT603 (2020-21) - codes printed with detailed syllabus in btech_bt_y3_syllabus_2020-21.pdf -> BBT603 (2024-25) - codes printed with detailed syllabus in btech_bt_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Elementary knowledge of bioinformatics I , molecular biology and computer",
+    "objectives_print": "[\"To provide knowledge to analyze various computational methods involved in protein modeling, RNA structure prediction and drug designing.\", \"To teach various concepts of machine learning, Artificial Neural Networks, document clustering.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the various tools and techniques related to insilico modeling of biomolecules along with methods of drug designing, protein docking"
+      },
+      {
+        "no": 2,
+        "text": "Analyze problems related to collection and analysis of biological data"
+      },
+      {
+        "no": 3,
+        "text": "Develop steady and time dependent solutions along with their limitations"
+      },
+      {
+        "no": 4,
+        "text": "Apply Machine learning techniques for decision making"
+      },
+      {
+        "no": 5,
+        "text": "Learning information retrieval using NLP"
+      },
+      {
+        "no": 6,
+        "text": "Understand molecular dynamics and simulation techniques"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': '10', '2': '8', '3': '10', '4': '6', '5': '8'}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Inference problems and techniques for molecular biology. Overview of key inference problems in biology: Homology identification, Genomic sequence annotation (Genes and ORFs identification), Protein structure prediction (Secondary and Tertiary structure prediction), Protein function prediction, Biological network identification, Next generation sequencing, Microarray data analysis"
+      },
+      {
+        "no": 2,
+        "text": "Basics of RNA Structure prediction and its limitations, Features of RNA Secondary Structure, RNA structure prediction methods: Based on selfcomplementary regions in RNA sequence, Minimum free energy methods, Suboptimal structure prediction by MFOLD, Prediction based on finding most probable structure and Sequence co-variance method. Application of RNA structure modeling"
+      },
+      {
+        "no": 3,
+        "text": "Machine learning: Decision tree induction, Artificial Neural Networks, Hidden Markov Models, Genetic Algorithms, Simulated Annealing, Support vector machines; The relation between statistics and machine learning; Evaluation of prediction methods: Parametric and Nonparametric tests, cross-validation and empirical significance testing (empirical cycle), Clustering (Hierarchical and Kmean)."
+      },
+      {
+        "no": 4,
+        "text": "Basic concept of Force field in molecular modeling (Potential energy calculation); Overview of key computational simulation techniques: Introduction to simulation, Computer simulation techniques, Types of computer simulation (Continuous, Discrete-event and Hybrid simulation), Differential equation solvers, Parameter estimation, and Sensitivity analysis."
+      },
+      {
+        "no": 5,
+        "text": "Overview of key techniques for the management of large document collections and the biological literature: Document clustering, Information retrieval system; Natural Language Processing: Introduction, Major areas of NLP, Natural language information extraction; Insilico Drug Designing: Major steps in Drug Designing, Ligand and Structure based drug designing, Protein-ligand docking, QSAR Modeling, Pharmacodynamics (Efficacy & Potency) &Pharmacokinetics (ADME), Lipinski’s rule of five, Pharmacogenomics."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Computational Methods in Biotechnology – Salzberg S. L. et al., Elsevier Science."
+      },
+      {
+        "no": 2,
+        "book": "D.W.Mount; Bioinformatics- Sequence and genome analysis; Cold Spring Harbour Lab press."
+      },
+      {
+        "no": 3,
+        "book": "Statistical Methods in Bioinformatics-Evens & Grants, Springer-Verlag, NY."
+      },
+      {
+        "no": 4,
+        "book": "Computational Molecular Biology- Setubal and Meidanis, PWS publishing Co. 1997."
+      },
+      {
+        "no": 5,
+        "book": "Protein Structure Prediction-A Practical Approach, MJE Sternberg, Oxford University Press."
+      },
+      {
+        "no": 6,
+        "book": "Purifing Protein for Protemics, Richard J. Sinpson, I.K. International Pvt. Ltd."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Computational Methods in Biotechnology – Salzberg S. L. et al., Elsevier Science. | Year: 1998"
+      },
+      {
+        "no": 2,
+        "book": "D.W.Mount; Bioinformatics- Sequence and genome analysis; Cold Spring HarbourLabpress. | Year: 2004"
+      },
+      {
+        "no": 3,
+        "book": "Hand Book Of Bioengineering- Skalak R &ShuChien, McGrawHill. | Year: 1986"
+      },
+      {
+        "no": 4,
+        "book": "Statistical Methods in Bioinformatics-Evens & Grants, Springer-Verlag, NY. | Year: 2006"
+      },
+      {
+        "no": 5,
+        "book": "Purifing Protein for Proteomics, Richard J. Sinpson, I.K. International Pvt. Ltd. | Year: 2004"
+      },
+      {
+        "no": 6,
+        "book": "Computational Molecular Biology- Setubal and Meidanis, PWS publishing Co. | Year: 1997"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted; btech_bt_syllabus_2015-16.pdf#7ae4e38503d235fd pp.as-drafted; btech_bt_syllabus_2018-19.pdf#105ec8a18fd8981b pp.as-drafted; btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted; btech_bt_y3_syllabus_2024-25.pdf#421ea0b792f7ab84 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Bioinformatics - II)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10); btech_bt_syllabus_2015-16.pdf#7ae4e38503d235fd pp.as-drafted (detailed syllabus ingested 2015-16); btech_bt_syllabus_2018-19.pdf#105ec8a18fd8981b pp.as-drafted (detailed syllabus ingested 2018-19); btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bt_y3_syllabus_2024-25.pdf#421ea0b792f7ab84 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; 2015-16: detailed syllabus ingested/verified from btech_bt_syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, P, credit, sessional_ct...); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); 2020-21: detailed syllabus ingested/verified from btech_bt_y3_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_bt_y3_syllabus_2024-25.pdf (unit2, unit3, unit5, co2, co3, co4, co5, co6...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): L-T-P conflict: syllabus body prints 3-1-0 while scheme Sem-V row prints 2-1-0 (credit 3, marks 15-10-25/50/75 used here). Only Units I-IV printed (no Unit-V). Scheme name prints 'Bio-Informatics-II'. Books under heading 'Text Books & References'. Typos kept: 'Evens & Grants', 'Purifing Protein for Protemics', 'Sinpson'. | Print quirks (btech_bt_syllabus_2015-16.pdf): Heading prints 'Text Books & References'; books 1-3 on page 17/24, books 4-8 on page 18/24. | Printed typos kept verbatim: 'Evens & Grants', 'Purifing Protein for Protemics', 'Sinpson', 'Insilico'. | Per-unit lecture counts printed in square brackets at unit end, transcribed verbatim. | Print quirks (btech_bt_syllabus_2018-19.pdf): Subject page (p.16) prints L-T-P 3-1-0; scheme table row (p.13) prints 3-0-0 credit 3. Both prints recorded; ltp taken from the subject's own page. | Scheme table (p.13) prints code 'RBT603' (no dash); detail page prints 'RBT-603'. | Books printed as one combined 'Text Books & References' list (1-6, pp.16-17); textbook/reference split not printed. | Page-number footer '18/ 24' was glued by the text layer to book 4's line (p.16 footer of p.18 of 24); stripped as page furniture. | Typos kept verbatim: 'Evens & Grants', 'Purifing', 'Protemics', 'Sinpson', 'Insilico'. | Print quirks (btech_bt_y3_syllabus_2020-21.pdf): No K-levels printed against course outcomes. | OBJECTIVE header printed without colon ('OBJECTIVE') — verbatim (page 39). | Objective 2 prints doubled comma 'machine learning, , Artificial Neural Networks' — verbatim (page 39). | 'COURSE DETAILS:' printed without subject title on page 40. | Ref 6 name cell carries stray print artifact '18/ 24' after '1997.' (page 39) — kept verbatim. | Ref 2 prints 'HarbourLabpress' run-together; Ref 4 prints 'Evens'; Ref 5 prints 'Purifing' and 'Sinpson' — verbatim typos. | CO 3 prints 'theirlimitations' run-together — verbatim. | Print quirks (btech_bt_y3_syllabus_2024-25.pdf): COs printed as unlabeled bullets under 'Course Outcomes:' — numbered 1-6 in print order | Page prints 'Course Details' twice (standalone then 'Course Details: BIOINFORMATICS II', p.40); contact-hours total printed 42 | 'HarbourLabpress', '&ShuChien', 'Purifing', 'Sinpson', 'Evens', 'Kmean' [sic] kept verbatim | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

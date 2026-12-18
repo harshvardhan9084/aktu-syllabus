@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2677",
+    "subject_id": "social-network-security",
+    "subject": "Social Network Security",
+    "subject_name_print": "BCCS070                          Social Network Security",
+    "primary_code": "BCCS070",
+    "all_codes": [
+      "BCCS070"
+    ],
+    "code_history_all": "BCCS070 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To develop semantic web related simple applications"
+      },
+      {
+        "no": 2,
+        "text": "To explain Privacy and Security issues in Social Networking"
+      },
+      {
+        "no": 3,
+        "text": "To explain the data extraction and mining of social networks"
+      },
+      {
+        "no": 4,
+        "text": "To discuss the prediction of human behavior in social communities"
+      },
+      {
+        "no": 5,
+        "text": "To describe the Access Control, Privacy and Security management of social networks"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "FUNDAMENTALS OF SOCIAL NETWORKING\nIntroduction to Semantic Web, Limitations of current Web, Development of Semantic Web, Emergence of the Social Web, Social Network analysis, Development of Social Network Analysis, Key concepts and measures in network analysis, Historical overview of privacy and security, Major paradigms, for understanding privacy and security"
+      },
+      {
+        "no": 2,
+        "text": "SECURITY ISSUES IN SOCIAL NETWORKS\nThe evolution of privacy and security concerns with networked technologies, Contextual influences on privacy attitudes and behaviors, Anonymity in a networked world."
+      },
+      {
+        "no": 3,
+        "text": "EXTRACTION AND MINING IN SOCIAL NETWORKING DATA\nExtracting evolution of Web Community from a Series of Web Archive, Detecting communities in social networks, Definition of community, Evaluating communities, Methods for community detection and mining, Applications of community mining algorithms, Tools for detecting communities social network infrastructures and communities, Big data and Privacy"
+      },
+      {
+        "no": 4,
+        "text": "PREDICTING HUMAN BEHAVIOR AND PRIVACY ISSUES\nUnderstanding and predicting human behavior for social communities, User data Management, Inference and Distribution, Enabling new human experiences, Reality mining, Context, Awareness, Privacy in online social networks, Trust in online environment, What is Neo4j, Nodes, Relationships, Properties"
+      },
+      {
+        "no": 5,
+        "text": "ACCESS CONTROL, PRIVACY AND IDENTITY MANAGEMENT\nUnderstand the access control requirements for Social Network, Enforcing Access Control Strategies, Authentication and Authorization, Roles-based Access Control, Host, storage and network access control options, Firewalls, Authentication, and Authorization in Social Network, Identity & Access Management, Single Sign-on, Identity Federation, Identity providers and service consumers, The role of Identity provisioning"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Peter Mika, “Social Networks and the Semantic Web”, First Edition, Springer 2007."
+      },
+      {
+        "no": 2,
+        "book": "Borko Furht, “Handbook of Social Network Technologies and Application”, First Edition, Springer, 2010."
+      },
+      {
+        "no": 3,
+        "book": "David Easley, Jon Kleinberg, “Networks, Crowds, and Markets: Reasoning about a Highly Connected World”, First Edition, Cambridge University Press, 2010."
+      },
+      {
+        "no": 4,
+        "book": "Easley D. Kleinberg J., “Networks, Crowds, and Markets – Reasoning about a Highly Connected World”, Cambridge University Press, 2010."
+      },
+      {
+        "no": 5,
+        "book": "Jackson, Matthew O., “Social and Economic Networks”, Princeton University Press, 2008."
+      },
+      {
+        "no": 6,
+        "book": "GuandongXu,Yanchun Zhang and Lin Li, “Web Mining and Social Networking – Techniques and applications”, First Edition, Springer, 2011."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted",
+    "source_scheme_line": "btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted (BCCS070                          Social Network Security)",
+    "source_history": "btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_cse-cyber-security_y4_syllabus_2025-26.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cse-cyber-security_y4_syllabus_2025-26.pdf): p.6 heading prints 'Course Outcome ( CO)' (space before CO) — verbatim | p.6 Text books 3 and 4 are the same Easley/Kleinberg title printed twice (book 4 as 'Easley D. Kleinberg J.') — verbatim | p.6 Text book 6 prints 'GuandongXu ,Yanchun Zhang and Lin Li' (missing space before comma) — verbatim | Marks/credit taken from the printed scheme slot row 'B**07* Deptt- Elective-IV' (CT 20, TA 10, Total 30, TE 70, Total 100, Credit 3, L 3 T '-' P '-') on p.2 | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

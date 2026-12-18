@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S1163",
+    "subject_id": "essentials-of-data-structure",
+    "subject": "Essentials of Data Structure",
+    "subject_name_print": "Essentials of Data Structure | detailed-doc print: Essentials of Data Structure (Common to all) | detailed-doc print: Essentials of Data Structures | detailed-doc print: Essentials of Data Structures | detailed-doc print: Essentials of Data Structure",
+    "primary_code": "ACS201",
+    "all_codes": [
+      "ACS201"
+    ],
+    "code_history_all": "ACS201 (2026-27, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "ACS101 – Programming Language (C/C++ + Python)",
+    "objectives_print": "[\"1. Understand data structures and why choosing the right one affects program performance\", \"2. Implement linked list and perform basic insert, delete, and traverse operations\", \"3. Implement stack and queue and apply them to simple real-world problems\", \"4. Apply searching and sorting algorithms and compare their efficiency\", \"5. Understand trees and graphs at a conceptual level with real-world connections\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain data structure types and Big O; implement array insert, delete, and search in C/Python"
+      },
+      {
+        "no": 2,
+        "text": "Implement singly linked list operations and relate to real-world applications"
+      },
+      {
+        "no": 3,
+        "text": "Implement stack and queue using arrays and apply them to solve simple problems"
+      },
+      {
+        "no": 4,
+        "text": "Apply linear and binary search; trace and implement bubble and insertion sort"
+      },
+      {
+        "no": 5,
+        "text": "Trace BST insert and traversal; trace BFS/DFS on a small graph"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction and Arrays 1. Data structure — definition, need, classification (linear / non-linear, static / dynamic) 2. Algorithm efficiency — Big O notation: O(1), O(n), O(log n), O(n²) — concept only 3. Array — insert, delete, search, traverse in C/Python 4. 2D array — matrix addition and transpose Real connect:NumPy array (AI/ML), image as 2D matrix, sensor data log as array, spreadsheet rows."
+      },
+      {
+        "no": 2,
+        "text": "Linked List 1. Node — data + pointer; why linked list over array 2. Singly linked list — insert (head, tail, position), delete, traverse 3. Doubly linked list — concept and structure only 4. Circular linked list — concept only Real connect: Browser back/forward = doubly linked list. Music playlist = circular. Python deque = doubly linked list (used in BFS, LRU cache)."
+      },
+      {
+        "no": 3,
+        "text": "Stack and Queue 1. Stack — LIFO; push, pop, peek; implementation using array in C/Python 2. Application: balanced parentheses check; function call stack (concept) 3. Queue — FIFO; enqueue, dequeue; implementation using array in C/ Python 4. Application: print spooler; task scheduling queue, Polish Notation Real connect: Ctrl+Z = Stack. WhatsApp delivery = Queue. Python error traceback IS a call stack. CPU scheduling = queue."
+      },
+      {
+        "no": 4,
+        "text": "Searching and Sorting 1. Linear search, binary search, comparison 2. Bubble sort and insertion sort, Quick Sort and Selection Sort — trace + C/ Python 3. Merge sort — concept and trace only 4. Python built-in sort() and sorted() Real connect: Binary search in database index. Python sort() uses Timsort. E-commerce ranking, leaderboard, ML data preprocessing = sorting."
+      },
+      {
+        "no": 5,
+        "text": "Trees and Graphs (Concept Level) 1. Binary tree — terminology (root, leaf, height, level); properties 2. Binary Search Tree — insert, search; inorder/preorder traversal trace 3. Graph — vertex, edge, directed/undirected; adjacency list representation, insertion 4. BFS and DFS — trace on a small graph (5–6 nodes) Real connect: File system = tree. BST in database indexing. Google Maps = weighted graph. Social network = graph. Decision Tree in ML = binary tree."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Data Structures Using C – ReemaThareja (Oxford University Press)"
+      },
+      {
+        "no": 2,
+        "book": "Data Structures and Algorithms in Python – Goodrich, Tamassia, Goldwasser(Wiley)"
+      },
+      {
+        "no": 3,
+        "book": "Problem Solving with Algorithms and Data Structures using Python – Brad Miller (free: runestone.academy)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Unit I Arrays — Trace on Paper: Trace insertion at index 2 in [10,20,30,40] Trace deletion of element 30 from [10,20,30,40] What is O(log n)? Give one example; Code (C/Python): Input N numbers; find max, min, average Count even and odd in array Remove duplicates from array"
+      },
+      {
+        "no": 2,
+        "exp": "Unit II Linked List — Trace on Paper: Draw linked list after inserting 10, 20, 30 at head Trace deletion of node 20 from [10→20→30→NULL] Difference between singly and doubly linked list; Code (C/Python): Create linked list; insert at head; print Insert node at tail Delete node by value"
+      },
+      {
+        "no": 3,
+        "exp": "Unit III Stack & Queue — Trace on Paper: Trace push(5), push(10), pop(), push(15) — what is top? Trace enqueue(A,B), dequeue(), enqueue(C) — what is front? Check '({[]})' balanced — show stack trace; Code (C/Python): Stack using array — push and pop 5 elements Queue using array — enqueue and dequeue Balanced parentheses checker"
+      },
+      {
+        "no": 4,
+        "exp": "Unit IV Search& Sort — Trace on Paper: Binary search for 35 in [10,20,30,35,40,50] — show steps Bubble sort trace on [64,34,25,12] Insertion sort trace on [5,3,8,1]; Code (C/Python): Linear search and binary search — compare Bubble sort — count swaps Python: sort a list ascending and descending"
+      },
+      {
+        "no": 5,
+        "exp": "Unit V Tree & Graph — Trace on Paper: Draw BST after inserting 50,30,70,20,40 Write inorder and preorder of above BST BFS from A on: A-B, A-C, B-D, C-E; Code (C/Python): BST insert and inorder in python Graph as adjacency list in Python dict BFS using queue in Python (10–15 lines)"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Essentials of Data Structure)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, P, experiments, objectives); 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, credit, objectives); 2026-27: detailed syllabus ingested/verified from btech_course-structure_2026-27.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (credit, name_print); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, T, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, objectives...); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (objectives, name_print); : scheme-line corroboration from  (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: needs_review: ACS201 credits/NCrF-hours/tutorial conflict between scheme row (p.5: 2-1-0, 45 hrs, credits 03) and detail header (p.37: Credits 02, NCrF Hours 30, no tutorial) — both recorded, owner to adjudicate | Print quirks (btech_ag_course-structure_2026-27.pdf): Print discrepancy: detail header (p.37) prints Credits 02 / NCrF Hours 30 / 'No Tutorial hour in ACS201' while the Sem-II scheme row 4 (p.5) prints 2-1-0, 45 hrs, credits 03 — both printed values recorded; L-T-P/45-hrs conflict noted. | Pre-requisite print: 'ACS101 – Programming Language (C/C++ + Python)' (differs from ACS101's own printed title 'Programming Languages'). | Unit 1 print typo 'Real connect:NumPy' (no space) kept verbatim. | Units table has a 'Language' column; unit 5's language cell prints 'Trace + Python demo'. | Weightage cells (20%) interleave mid-prose in text layer; relocated to weightage_print. | CO-PO Articulation Matrix printed p.40. | Print quirks (btech_bt_course-structure_2026-27.pdf): Detail page prints 'Suggested Assignment / Practice Problems (Unit-wise) but not limited to — No Tutorial hour in ACS201. The following problems are assigned as class assignments and self-practice. 2–3 per unit recommended for internal assessment.' — recorded under experiments. | Detail page does not print L-T-P; L-T-P 2-1-0 taken from scheme-table row 4 (Sem-II). | Printed typo kept verbatim: 'Real connect:NumPy array' (Unit-1, missing space); 'ReemaThareja' (book 1); 'Goldwasser(Wiley)' (book 2); 'Search& Sort' (Unit IV heading). | Print quirks (btech_che_course-structure_2026-27.pdf): CREDIT CONFLICT: scheme Sem II row 4 prints Credits 03 / NCrF Hrs 45 / L2 T1 P0 while the course detail page (p.36) prints Total Credits 02 / NCrF Hours 30. Both printed values recorded; credit/ncrf/ltp fields carry the scheme row values. | No CO-PO Articulation Matrix printed for this course (CO table ends and Evaluation Pattern follows). | Practice problems table printed as 'Suggested Assignment / Practice Problems (Unit-wise) but not limited to' with 'No Tutorial hour in ACS201' note. | Print quirks (btech_cse_course-structure_2026-27.pdf): Scheme Sem-II row 4 prints title 'Essentials of Data Structure' (singular) while the detail page prints 'Essentials of Data Structures'. | Scheme Sem-II row 4 prints NCrF Hrs 45 / Credits 03 while the detail page (p.33) prints NCrF Hours 30 / Credits 02 — printed contradiction; both recorded verbatim. | Unit 1 prints 'Real connect:NumPy' (no space after colon) — verbatim. | Textbook 1 prints 'ReemaThareja' (no space) — verbatim. | Print quirks (btech_ece_course-structure_2026-27.pdf): Semester 2 from scheme table (Semester-II only). | CONFLICT recorded: scheme row II prints title 'Essentials of Data Structure' (singular), L2 T1 P0, NCrF Hrs. 45, Credits 03; the subject's own detail page prints L – T – P 2 – 0 – 0, Credits 02, NCrF Hours 30. Detail-page values used in fields; scheme variant kept verbatim in scheme_line_print. | Detail page prints Teaching Dept. 'Computer Science Engineering (CSE)' and Pre-requisite 'ACS101 – Programming Language (C/C++ + Python)'. | Unit 1 prints 'Real connect:NumPy array' (missing space after colon) — kept verbatim. | Course Content table header prints 'Unit Language Topics'; Language cell values appended to unit text as 'Language: <print>'. | Print typo 'ReemaThareja' (missing space) and 'Goldwasser(Wiley)' kept verbatim. | Print quirks (btech_ee_course-structure_2026-27.pdf): PRINT CONFLICT: scheme row (Sem-II, p.5) prints L-T-P 2-1-0, NCrF Hrs 45, Credits 03; detail page (p.34) prints 'L – T – P 2 – 0 – 0', 'Credits 02', 'NCrF Hours 30'. Both prints recorded verbatim; machine fields follow the scheme row pending owner adjudication. | Scheme row prints title 'Essentials of Data Structure'; detail page prints 'Essentials of Data Structures' (both verbatim). | Unit header column titled 'Unit Language Topics'; unit cells carry language column values 'C / Python', 'C/Python', 'Trace + Python demo | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

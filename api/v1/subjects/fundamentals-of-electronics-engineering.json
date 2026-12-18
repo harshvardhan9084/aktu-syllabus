@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1366",
+    "subject_id": "fundamentals-of-electronics-engineering",
+    "subject": "Fundamentals of Electronics Engineering",
+    "subject_name_print": "Fundamentals of Electronics Engineering | detailed-doc print: Fundamentals of Electrical Engineering / Fundamentals of Electronics Engineering (Both are Stream Specific) | detailed-doc print: Fundamentals of Electronics Engineering | detailed-doc pri",
+    "primary_code": "AEC101C",
+    "all_codes": [
+      "AEC101C",
+      "AEC201C",
+      "BEC101",
+      "BEC201",
+      "AEC101B",
+      "AEC201B",
+      "AEC101",
+      "AEC201",
+      "AEC101A",
+      "AEC201A"
+    ],
+    "code_history_all": "AEC101C (2026-27, sem-1) / AEC201C (2026-27, sem-1) -> BEC101 + BEC201 (2022-23) - codes printed with detailed syllabus in btech_ag_y1_syllabus_2022-23.pdf -> AEC101B + AEC201B (2026-27) - codes printed with detailed syllabus in btech_ce_course-structure_2026-27.pdf -> AEC101 + AEC201 (2026-27) - codes printed with detailed syllabus in btech_course-structure_2026-27.pdf -> AEC101A + AEC201A (2026-27) - codes printed with detailed syllabus in btech_cse_course-structure_2026-27.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Understand diode and transistor basics sufficient to read and understand electronic circuit diagrams\", \"2. Understand how sensors convert physical quantities into electrical signals\", \"3. Use op-amp-based signal conditioning circuits to process sensor outputs\", \"4. Understand digital basics and how microcontrollers are used in industrial automation\", \"5. Relate electronics to real industrial systems — PLCs, VFD drive electronics, smart sensors, and Industry 4.0\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain diode and rectifier circuit operation and identify their role in industrial power supplies"
+      },
+      {
+        "no": 2,
+        "text": "Explain transistor and optocoupler operation in switching and isolation circuits"
+      },
+      {
+        "no": 3,
+        "text": "Select appropriate sensors for physical measurement and apply op-amp signal conditioning"
+      },
+      {
+        "no": 4,
+        "text": "Interpret digital logic and understand microcontroller/PLC role in industrial automation"
+      },
+      {
+        "no": 5,
+        "text": "Relate PLC, VFD electronics, and IIoT concepts to smart manufacturing and process control"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Diodes, Rectifiers, and Regulated Power Supplies: p-n junction diode — basic concept, forward bias, reverse bias; diode as a switch and rectifier; half-wave and full-wave bridge rectifier; filter capacitor; Zener diode voltage regulator; LED and photodiode (what they do); applications: DC power supply for control panels and PLC units, indicator LEDs in machinery, photoelectric sensors in conveyor lines, regulated supply for field instruments"
+      },
+      {
+        "no": 2,
+        "text": "Transistors and Switching Circuits: BJT — Construction & VI characteristics of BJT, NPN transistor concept; saturation and cut-off (switch operation); transistor driving a relay; Introduction to FETs, MOSFET as a switch (basic idea); transistor/MOSFET in PWM motor speed control; optocoupler — concept and use for isolation; applications: transistor relay driver in industrial control circuits, MOSFET in VFD gate drive (concept), optocoupler isolating PLC output from high-power load, solid-state relay (SSR)"
+      },
+      {
+        "no": 3,
+        "text": "Sensors, Transducers, and Signal Conditioning: Types of sensors — temperature (thermistor, PT100, thermocouple), pressure (strain gauge, piezoresistive), displacement (LVDT concept), proximity (inductive, capacitive, IR); Wheatstone bridge for sensor measurement; op-amp as non-inverting amplifier and comparator for signal conditioning; analog signal (4–20 mA, 0–10V) and why it is used in industry; applications: temperature control in chemical reactors, pressure monitoring in process plants, proximity sensor in textile loom, structural tilt sensor in civil engineering"
+      },
+      {
+        "no": 4,
+        "text": "Digital Basics and Microcontroller Overview: Logic levels and digital signals; basic gates — AND, OR, NOT, NAND (truth table only); Boolean expression for simple industrial logic (e.g. motor ON when switch A AND NOT emergency stop); ADC concept — converting sensor analog output to digital; microcontroller overview (Arduino/PLC concept) — inputs, outputs, program logic; display devices — LCD and 7-segment (what they show); applications: digital readout of temperature/pressure on plant display, automated ON/OFF control logic, PLC ladder logic concept"
+      },
+      {
+        "no": 5,
+        "text": "Industrial Electronics and Smart Systems: Introduction to PLC (Programmable Logic Controller) — what it does, inputs, outputs, ladder logic concept; Variable Frequency Drive (VFD) electronics — rectifier, DC bus, inverter stage (block diagram only); SCADA and HMI — concept of remote monitoring; wireless sensor networks in industry — concept of industrial IoT (IIoT); smart manufacturing electronics — condition monitoring sensor nodes, vibration sensors on motors;"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Electronics: Fundamentals and Applications – D. Chattopadhyay and P.C. Rakshit"
+      },
+      {
+        "no": 2,
+        "book": "Industrial Electronics – G.K. Mithal (Khanna Publishers)"
+      },
+      {
+        "no": 3,
+        "book": "Instrumentation and Measurement – A.K. Sawhney (Dhanpat Rai)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted; btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted; btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Fundamentals of Electronics Engineering)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27); btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted (detailed syllabus ingested 2022-23); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (detailed syllabus ingested 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted (detailed syllabus ingested 2022-23); btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; 2022-23: detailed syllabus ingested/verified from btech_ag_y1_syllabus_2022-23.pdf (codes+BEC101,BEC201); 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (P, objectives); 2022-23: scheme-line corroboration from btech_bt_y1_syllabus_2022-23.pdf (no field changes; provenance/history extended); 2026-27: detailed syllabus ingested/verified from btech_ce_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5); 2022-23: scheme-line corroboration from btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf (no field changes; provenance/history extended); 2026-27: detailed syllabus ingested/verified from btech_course-structure_2026-27.pdf (name_print, codes+AEC101,AEC201); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); : scheme-line corroboration from  (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Detail header prints Course Category 'Engineering Science Course (ESC)' and Total Credits 03 but no L-T-P row; L-T-P 2-1-0 taken from printed Sem-I/II scheme row 3 (pp.2,5). | Weightage cells (20%) interleave mid-prose in text layer (units 2 and 5 page-breaks); relocated to weightage_print. | Unit 5 text continues across the p.28→29 page break ('sensor +' / 'microcontroller + ...'). | CO–PO Articulation Matrix printed p.29. | Print quirks (btech_ag_y1_syllabus_2022-23.pdf): COs printed as numbered list without Bloom's/K levels (p15). | Only 'Text Books' section printed (no Reference Books). | Printed typos kept verbatim: 'MOFET' (CO2), 'Boylestand', 'McGrawPublication', 'UniversityPress', 'McGrawHill', 'StayabrataJit' (Text Books p16), ').Differential' (Unit-3, no space after bracket). | Dual-semester subject: BEC101 offered in Sem-I, BEC201 in Sem-II (evaluation scheme pp.2-3); semester field reflects BEC101. | Print quirks (btech_bt_course-structure_2026-27.pdf): Course code printed as 'AEC101C / AEC201C' on detail page — Sem-I and Sem-II variants of the same course. | Detail page does not print L-T-P; L-T-P 2-1-0 taken from scheme-table row 3. | Printed under single combined heading 'Suggested Textbooks / Reference Books'. | Print quirks (btech_bt_y1_syllabus_2022-23.pdf): Unit rows printed under header 'Topics' (not 'Content') with bare 'Unit-1'..'Unit-5' headings (no unit titles). | CO 2 printed 'Explain the concept of BJT, FET and MOFET.' — 'MOFET' typo (p.19) kept verbatim. | Text book 1 printed 'Robert L. Boylestand' (p.20) kept verbatim. | Text book 2 printed 'McGrawPublication' (p.20) kept verbatim. | Text book 3 printed 'Oxford UniversityPress.' (p.20) kept verbatim. | Text book 4 printed 'StayabrataJit' (p.20) kept verbatim. | Course outcomes printed as a plain numbered list (1.-5.) without Bloom's/K-level column (p.19). | No Reference Books section printed for this subject; no Course Objectives section printed. | Print quirks (btech_che_course-structure_2026-27.pdf): CO–PO Articulation Matrix printed (p.29) — values not transcribed (no field in draft spec). | Scheme row 3 pairs two option subjects (Electrical / Electronics Engineering); this subject is the Electronics option (AEC101B/AEC201B). | Print quirks (btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf): CO2 prints 'MOFET' (for MOSFET) verbatim. | Textbook headings run together: 'McGrawPublication', 'OxfordUniversityPress', 'McGrawHill', 'StayabrataJit', 'Boylestand' — kept verbatim. | Unit-1 prints 'avalanche) Diode Application:' without intervening punctuation (print run-on). | No Bloom's/K-level column in CO list (numbered 1-5 only). | Print quirks (btech_course-structure_2026-27.pdf): Scheme row prints two alternative courses ('Applied Physics/ Applied Chemistry'); split into two subject rows per the subject-first registry (RULES §3/§11); the full printed row title is kept verbatim in name_print. | Stream-variant code tables (pp.3-4 Sem-I, pp.9-10 Sem-II) print per-stream codes/names for this subject — recorded verbatim in stream_variants and in non_subject_rows (kind stream_variant_code_list), not in codes[] (the per-stream subjects are established as their own rows by the branch course-structure docs btech_ag/bt/ce/che 2026-27). | Print quirks (btech_cse_course-structure_2026-27.pdf): Dual-coded subject: Sem-I scheme uses AEC101A, Sem-II scheme uses AEC201A. | Print quirks (btech_ece_course-structure_2026-27.pdf): Paired-code subject: detail page prints Course Code 'AEC101A / AEC201A'; scheme tables place it in both Semester-I (AEC101A) and Semester-II (AEC201A) rows; no semester printed on the detail page. | Detail page prints no L-T-P (L-T-P 2-1-0 taken from scheme rows). | Unit 5 prints 'ADC- ADC types – digital ramp type & flash type ADC' (dash run) — kept verbatim. | Unit 2 cell spans pages 25-26 (continues across page break). | Combined list printed under heading 'Suggested Textbooks / Reference B | W9a2 probe: print_garbled @ textbooks_structured[0] at btech_che_course-structure_2026-27.pdf#f256be81a97e517b p.29 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

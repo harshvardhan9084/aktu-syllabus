@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S3034",
+    "subject_id": "web-technologies-lab",
+    "subject": "Web Technologies Lab",
+    "subject_name_print": "Web Technologies Lab",
+    "primary_code": "RCS-554",
+    "all_codes": [
+      "RCS-554"
+    ],
+    "code_history_all": "RCS-554 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write HTML/Java scripts to display your CV in navigator, your Institute website, Department Website and Tutorial website for specific subject"
+      },
+      {
+        "no": 2,
+        "exp": "Write an HTML program to design an entry form of student details and send it to store at database server like SQL, Oracle or MS Access."
+      },
+      {
+        "no": 3,
+        "exp": "Write programs using Java script for Web Page to display browsers information."
+      },
+      {
+        "no": 5,
+        "exp": "Write a Java applet to display the Application Program screen i.e. calculator and other."
+      },
+      {
+        "no": 6,
+        "exp": "Writing program in XML for creation of DTD, which specifies set of rules. Create a style sheet in CSS/ XSL & display the document in internet explorer."
+      },
+      {
+        "no": 7,
+        "exp": "Program to illustrate JDBC connectivity. Program for maintaining database by sending queries. Design and implement a simple servlet book query with the help of JDBC & SQL. Create MS Access Database, Create on ODBC link, Compile & execute JAVA JDVC Socket."
+      },
+      {
+        "no": 8,
+        "exp": "Install TOMCAT web server and APACHE. Access the above developed static web pages for books web site, using these servers by putting the web pages developed ."
+      },
+      {
+        "no": 9,
+        "exp": "Assume four users user1, user2, user3 and user4 having the passwords pwd1, pwd2, pwd3 and pwd4 respectively. Write a servlet for doing the following. Create a Cookie and add these four user id’s and passwords to this Cookie. Read the user id and passwords entered in the Login form and authenticate with the values available in the cookies."
+      },
+      {
+        "no": 10,
+        "exp": "Install a database (Mysql or Oracle). Create a table which should contain at least the following fields: name, password, email-id, phone number Write a java program/servlet/JSP to connect to that database and extract data from the tables and display them. Insert the details of the users who register with the web site, whenever a new user clicks the submit button in the registration page."
+      },
+      {
+        "no": 11,
+        "exp": "Write a JSP which insert the details of the 3 or 4 users who register with the web site by using registration form. Authenticate the user when he submits the login form using the user name and password from the database"
+      },
+      {
+        "no": 12,
+        "exp": "Design and implement a simple shopping cart example with session tracking API."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (Web Technologies Lab)",
+    "source_history": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_cse_y3_syllabus_2018-19.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_y3_syllabus_2018-19.pdf): Printed experiment numbering skips 4 (runs 1, 2, 3, 5, ..., 12) — transcribed with the printed numbers, verbatim | Experiment 9 contains an internal printed '2.' ('...to this Cookie. 2. Read the user id and passwords...') — verbatim | Experiment 7 prints 'JAVA JDVC Socket' (typo 'JDVC') — verbatim | Experiment 8 prints 'putting the web pages developed .' — verbatim | Scheme table Test column prints '-' for this lab; sessional_ct omitted (printed dash, not a number) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

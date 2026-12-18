@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0380",
+    "subject_id": "blasting-engineering",
+    "subject": "Blasting Engineering",
+    "subject_name_print": "BLASTING ENGINEERING",
+    "primary_code": "BMN-051",
+    "all_codes": [
+      "BMN-051"
+    ],
+    "code_history_all": "BMN-051 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the principles of rock breakage and explosive mechanics used in mining and construction."
+      },
+      {
+        "no": 2,
+        "text": "Select appropriate explosives and initiation systems based on site conditions and blasting objectives."
+      },
+      {
+        "no": 3,
+        "text": "Design blast patterns and charge calculations for both surface and underground operations."
+      },
+      {
+        "no": 4,
+        "text": "Analyse blasting results including fragmentation, ground vibration, air blast, and fly rock control."
+      },
+      {
+        "no": 5,
+        "text": "Implement safety regulations and environmental practices in blasting operations."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 COMMERCIAL EXPLOSIVES Type of explosives, Various Commercial Explosives and their properties, Bulk Explosive Systems, Selection of explosive. Testing, Transportation and Handling of explosives."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 INITIATION SYSTEM & BLASTING ACCESSORIES Various types of Exploder and Detonators. Detonating cord, Safety fuse, detonating relays Non electric initiation and blasting accessories."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 SURFACE BLAST DESIGN Factors affecting blast design, Selection of various blast parameters Burden, Spacing, Stemming distance, Sub-grade drilling, Depth of hole, Bench height, Diameter of hole, Safe charge calculation, Deck Charging, Drilling patterns, Inclined hole drilling, Secondary blasting."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 UNDERGROUND BLAST DESIGN Various cut patterns, U/G blast design, Series & Parallel connection of detonators, Precautions during blasting."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5 ROCK BREAKAGE MECHANISM Breakage mechanism, rock fragmentation, Factors affecting rock fragmentation. Adverse effects of Blasting: Back break, over break, Fly rock, Ground Vibration and Noise."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Explosives and Blasting Technology: G. K. Pradhan"
+      },
+      {
+        "no": 2,
+        "book": "Surface Blast Design: C. J. Kanya"
+      },
+      {
+        "no": 3,
+        "book": "Rock Blasting: Sushil Bhandari"
+      },
+      {
+        "no": 4,
+        "book": "Indian Explosive Act 1884"
+      },
+      {
+        "no": 5,
+        "book": "Legislation in Indian Mines -A Critical Appraisal : Rakesh and Prasad"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (BLASTING ENGINEERING)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Departmental Elective-1 pool subject (p.4 pool table prints code 'BMN 051'); L-T-P, credit and marks from the 'Departmental Elective-1' structure row (p.2: T 3-0-0, 20/10/30/70/100, CR 3). | Single book list printed under heading 'References:'. | Text-layer kerning spaces normalized per visible print: 'mechanic s'→'mechanics' (CO 1), 'ACCESSOR IES'→'ACCESSORIES' (Unit-2 heading), 'SUR FACE'→'SURFACE' (Unit-3 heading), 'UNDER GROUND'→'UNDERGROUND' (Unit-4 heading). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

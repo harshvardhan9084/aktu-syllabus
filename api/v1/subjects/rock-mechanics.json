@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2615",
+    "subject_id": "rock-mechanics",
+    "subject": "Rock Mechanics",
+    "subject_name_print": "ROCK MECHANICS",
+    "primary_code": "BMN-503",
+    "all_codes": [
+      "BMN-503"
+    ],
+    "code_history_all": "BMN-503 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the physical and mechanical properties of rocks relevant to mining engineering."
+      },
+      {
+        "no": 2,
+        "text": "Analyse stress and strain behaviour of rock masses under various loading conditions."
+      },
+      {
+        "no": 3,
+        "text": "Apply laboratory and field-testing methods to determine rock strength and deformation characteristics."
+      },
+      {
+        "no": 4,
+        "text": "Design rock support systems such as bolting, shotcrete, and grouting for underground excavations."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the stability of rock slopes, tunnels, and underground openings using rock mass classification systems."
+      },
+      {
+        "no": 6,
+        "text": "Use numerical and empirical methods for modelling rock behaviour and predicting failure mechanisms."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 Application of rock mechanics in mining, Classification of rock mass, Parameters of rock mass classification, Importance of rock mass classification, RQD, Q-system and Bieniskiwi's Geomechanics, classification of rock mass."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 Rock properties, Physico-mechanical properties of rock, Determination of Physico-Mechanical properties of rock as per ISRM standard testing procedures, Strength indices and their importance. Point load, Protodyaknov, Impact and Cone-Indenter strength Index."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 Rock as an elastic medium, Principle of elastic analysis, Rheological properties of rock, Importance of rheological models, Different types of rheological models, Dynamic properties of rocks."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 Principal stress and Principal plane, Analytical method of determining the magnitudes and directions of normal and shear stress on failure plane, Mohr's circle, Theories of failure of rock, Mohr's theory, Empirical theories of failure of rock, Different modes of failure of rock."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5 Earth stresses, Importance of measurements of in situ stress, measurements of in situ stress by Flat jack, Over coring and Hydraulic fracturing technique. Design of circular and elliptical openings. Determination of safe span of roof."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rock Mechanics by Obert abd Duvall, Publisher: John Wiley & Sons Inc (1 December 1967)"
+      },
+      {
+        "no": 2,
+        "book": "Rock Mechanics by Goodman, Publisher: Wiley India Pvt Ltd; Second edition (16 March 2010)"
+      },
+      {
+        "no": 3,
+        "book": "Rock Mechanics by Jager & Cook, Publisher: Blackwell Pub; 4th edition (4 May 2007)"
+      },
+      {
+        "no": 4,
+        "book": "Rock Mechanics by B.P. Verma, Publisher: Khanna Publishers"
+      },
+      {
+        "no": 5,
+        "book": "Rock Mechanics (Sivakugan, Nagaratnam Shukla, Sanjay Kumar Das, Braja M.), Publisher: CRC Press"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (ROCK MECHANICS)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): L-T-P, credit and marks from the Vth-semester course-structure row (p.2). | Units print no titles (headings are bare 'UNIT-1'..'UNIT-5'). | Single book list printed under heading 'Recommended books:' (no Text/Reference split). | Printed typos kept: 'Bieniskiwi's Geomechanics' (Unit-1, for Bieniawski), 'Protodyaknov' (Unit-2), 'Obert abd Duvall' (book 1, 'abd' for 'and'). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

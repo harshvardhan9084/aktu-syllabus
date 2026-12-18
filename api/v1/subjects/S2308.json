@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S2308",
+    "subject_id": "plant-layout-and-design",
+    "subject": "Plant Layout and Design",
+    "subject_name_print": "Plant Layout and Design",
+    "primary_code": "EMT-503",
+    "all_codes": [
+      "EMT-503",
+      "EMT503",
+      "RMT053"
+    ],
+    "code_history_all": "EMT-503 (2010-11, sem-5) / EMT503 (2010-11, sem-5) -> RMT053 (2018-19) - codes printed with detailed syllabus in btech_mfg-tech_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction : Meaning of plant layout, design-importance and scope. Planning for plant design. Plant Location : Levels of location problems, factors influencing location of a plant, theories of plant location."
+      },
+      {
+        "no": 2,
+        "text": "Industrial Buildings : Relationship between building and the layout, building design and construction, ground and exterior facility. Building fundamentals. Plant Layout and Planning : Purpose and classes of plant layout problems. Classical types of layout, objectives of a good layout, data collection, material and processes, equipment requirement product flow, determining and diagramming the flow, space requirements, building data."
+      },
+      {
+        "no": 3,
+        "text": "Developing and Presenting Layout : Plot plans, detailed layouts, and visualizing layout. Evaluation of layout, cost comparison, pilot plant, productivity, space sequence demand, factor analysis, ranking pros. And cons. Optimising evaluation and line balancing. Checking, presenting and installing layout."
+      },
+      {
+        "no": 4,
+        "text": "Materials Handling : Principles, Classification of Material handling systems,product flow, and material handling equipments. Characteristics of different types of handling - conveyor’s, cranes, trolleys and forklifts."
+      },
+      {
+        "no": 5,
+        "text": "Employee Facilities : Services, working conditions, influence of organisation and incentives..\nPlant Services and Industrial Layout : Electrical, water, sewage, compressed air and gases, steam and heating, and communication facilities. Hazards and prevention - prevention against noise, air and water pollution. Environment management plan."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "James Moore, “Plant Layout and Design”, Macmillan Co."
+      },
+      {
+        "no": 2,
+        "book": "James Apple, “Plant Layout and Materials Handling”"
+      },
+      {
+        "no": 3,
+        "book": "Richard Muther “Practical Plant Layout”, McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Richard Muther “Plant Engineering Handbook” McG"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted; btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (Plant Layout and Design)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11); btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf; 2018-19: detailed syllabus ingested/verified from btech_mfg-tech_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, L, P, credit...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.8 code printed 'EMT503' (unhyphenated) on subject page; p.2 scheme row prints 'EMT-503' with name 'Plant Layout & design' | p.8 printed-typos kept verbatim: 'UNIT_II' (underscore for dash), '7Employee Facilities' (missing space), 'systems,product flow', 'conveyor’s' | Print quirks (btech_mfg-tech_y3_syllabus_2018-19.pdf): Unit-II heading printed as 'UNIT_II' (underscore) — kept verbatim as print artifact | double period 'incentives..' in Unit-V kept verbatim; reference 4 ends 'McG' (truncated in print) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ total_marks at btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 p.2 newest-print-wins printed[L=2.0 P=0.0 T=1.0 sessional_ct=15.0 sessional_ta=10.0 sessional_total=25.0] row=S. No. Course Code SUBJECT PERIODS Evaluation Scheme Subject Total Credits | SESSIONAL EXAM. ESE | L T P CT TA",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

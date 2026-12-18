@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0789",
+    "subject_id": "departmental-elective-lab",
+    "subject": "Departmental Elective Lab",
+    "subject_name_print": "Departmental Elective Lab**",
+    "primary_code": "KCS751A",
+    "all_codes": [
+      "KCS751A"
+    ],
+    "code_history_all": "KCS751A (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Departmental Elective Lab**)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_row_only_no_detailed_syllabus | Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.2 row 5 prints marks in PS/PE columns (CT/TA/TE/PE-empty); 'Lab**' footnote marker is part of the printed name. | PATCH-B08: fulltext evidence — code appears exactly once, inside the printed scheme table line; no unit/CO/book content printed anywhere in this document (zero-guess: units not invented).",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S2030",
+    "subject_id": "nanobiotechnology",
+    "subject": "Nanobiotechnology",
+    "subject_name_print": "NANOBIOTECHNOLOGY",
+    "primary_code": "EBT-052",
+    "all_codes": [
+      "EBT-052"
+    ],
+    "code_history_all": "EBT-052 (2009-10, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I Basic biology principles and practice of micro fabrication techniques, Atomic force microscopy, biological production of metal nano particles, macro molecular assemblies."
+      },
+      {
+        "no": 2,
+        "text": "Unit II Application in Biomedical and biological research, nano particles, viruses as nano-particles, nano chemicals and application. tumor targeting and other diagnostic applications."
+      },
+      {
+        "no": 3,
+        "text": "Unit III Developing drug delivery tools through nano biotechnology, nano particle based immobilization assays, quantum dots technology and its application."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV  Synthesis and characterization of different classes of biomedical polymers- their uses in pharmaceutical, cardiovascular ophthalmologic orthopedic areas."
+      },
+      {
+        "no": 5,
+        "text": "Unit V Biosensors and nano biotechnology principles used in construction of micro electronic devices sensors and macro mechanical structures.and their functioning, immuno-nanotechnology"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Nanobiotechnology- concepts, applications and perspectives, niemeyer, christof m. Mirkin, chad a., wiley publishers."
+      },
+      {
+        "no": 2,
+        "book": "Nanobiotechnology of   biomimetic membranes, martin, donald (edt), springer verlag publishers."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (NANOBIOTECHNOLOGY)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Scheme Sem-VIII Departmental Elective-V row prints 3-1-0 (used here; body prints '3 1 0' matching). Books under heading 'Recommended Books:' (2 items, author names printed lowercase). Typos kept: 'application., tumor targeting', 'structures.and their functioning'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

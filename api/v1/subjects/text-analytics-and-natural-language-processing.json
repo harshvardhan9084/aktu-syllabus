@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S2850",
+    "subject_id": "text-analytics-and-natural-language-processing",
+    "subject": "Text Analytics and Natural Language Processing",
+    "subject_name_print": "Text Analytics and Natural Language Processing",
+    "primary_code": "KAI073",
+    "all_codes": [
+      "KAI073"
+    ],
+    "code_history_all": "KAI073 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the fundamentals of text analytics and natural language processing"
+      },
+      {
+        "no": 2,
+        "text": "To learn understand the use of Natural Language Processing"
+      },
+      {
+        "no": 3,
+        "text": "To understand the role of semantics of sentences and pragmatic"
+      },
+      {
+        "no": 4,
+        "text": "To Introduce Speech Production And Related Parameters Of Speech."
+      },
+      {
+        "no": 5,
+        "text": "To Show The Computation And Use Of Techniques Such As Short Time Fourier Transform, Linear Predictive Coefficients And Other Coefficients In The Analysis Of Speech."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K3\", \"K3/K4\", \"K2/K3\", \"K2/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to natural language processing (NLP) and text analytics. Linguistics Essentials. Foundations of text processing: tokenization, stemming, stopwords, lemmatization, part-of-speech tagging, syntactic parsing."
+      },
+      {
+        "no": 2,
+        "text": "WORD LEVEL ANALYSIS : Unsmoothed N-grams, Evaluating N-grams, Smoothing, Interpolation and Backoff – Word Classes, Part-of-Speech Tagging, Rule-based, Stochastic and Transformation- based tagging, Issues in PoS tagging – Hidden Markov and Maximum Entropy models."
+      },
+      {
+        "no": 3,
+        "text": "SEMANTICS AND PRAGMATICS: Requirements for representation, First-Order Logic, Description Logics – Syntax-Driven Semantic analysis, Semantic attachments – Word Senses, Relations between Senses, Thematic Roles, selectional restrictions – Word Sense Disambiguation, WSD using Supervised, Dictionary & Thesaurus, Bootstrapping methods – Word Similarity using Thesaurus and Distributional methods."
+      },
+      {
+        "no": 4,
+        "text": "BASIC CONCEPTS of Speech Processing : Speech Fundamentals: Articulatory Phonetics – Production And Classification Of Speech Sounds; Acoustic Phonetics – Acoustics Of Speech Production; Review Of Digital Signal Processing Concepts; Short-Time Fourier Transform, Filter- Bank And LPC Methods."
+      },
+      {
+        "no": 5,
+        "text": "SPEECH-ANALYSIS: Features, Feature Extraction And Pattern Comparison Techniques: Speech Distortion Measures– Mathematical And Perceptual – Log–Spectral Distance, Cepstral Distances, Weighted Cepstral Distances And Filtering, Likelihood Distortions, Spectral Distortion Using A Warped Frequency Scale, LPC, PLP And MFCC Coefficients, Time Alignment And Normalization – Dynamic Time Warping, Multiple Time – Alignment Paths. SPEECH MODELING : Hidden Markov Models: Markov Processes, HMMs – Evaluation, Optimal State Sequence – Viterbi Search, Baum-Welch Parameter Re-Estimation, Implementation Issues."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Daniel Jurafsky, James H. Martin―Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics and Speech, Pearson Publication, 2014."
+      },
+      {
+        "no": 2,
+        "book": "Steven Bird, Ewan Klein and Edward Loper, ―Natural Language Processing with Python, First Edition, OReilly Media, 2009."
+      },
+      {
+        "no": 3,
+        "book": "Lawrence Rabiner And Biing-Hwang Juang, “Fundamentals Of Speech Recognition”, Pearson Education, 2003."
+      },
+      {
+        "no": 4,
+        "book": "Daniel Jurafsky And James H Martin, “Speech And Language Processing – An Introduction To Natural Language Processing, Computational Linguistics, And Speech Recognition”, Pearson Education, 2002."
+      },
+      {
+        "no": 5,
+        "book": "Frederick Jelinek, “Statistical Methods Of Speech Recognition”, MIT Press, 1997."
+      },
+      {
+        "no": 6,
+        "book": "Breck Baldwin, ―Language Processing with Java and LingPipe Cookbook, Atlantic Publisher, 2015."
+      },
+      {
+        "no": 7,
+        "book": "Richard M Reese, ―Natural Language Processing with Java, OReilly Media, 2015."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted",
+    "source_scheme_line": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (Text Analytics and Natural Language Processing)",
+    "source_history": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ml_y4_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Em-dash '―' printed directly attached to author names (e.g. 'Martin―Speech', '―Natural Language Processing with Python') — kept as printed | CO 4/CO 5 printed in Title Case as in print | Textbook list spans pp.6-7 (book 1 on p.6, books 2-7 on p.7) | Unit II wrap keeps 'Transformation- based', unit IV 'Filter- Bank' — trailing hyphen at wrap kept as printed",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

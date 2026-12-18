@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S3029",
+    "subject_id": "web-and-database-security",
+    "subject": "Web and Database Security",
+    "subject_name_print": "Web and Database Security (BCCS051)",
+    "primary_code": "BCCS051",
+    "all_codes": [
+      "BCCS051"
+    ],
+    "code_history_all": "BCCS051 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understanding Web Application Fundamentals"
+      },
+      {
+        "no": 2,
+        "text": "Understand various authentication techniques and identify common design and implementation flaws."
+      },
+      {
+        "no": 3,
+        "text": "To gain proficiency in reviewing source code to identify security vulnerabilities in various platforms (Java, ASP.NET, PHP, Perl, Javascript, SQL) and learn about fundamental data security requirements"
+      },
+      {
+        "no": 4,
+        "text": "Understand the mechanisms of user authentication and password protection in databases."
+      },
+      {
+        "no": 5,
+        "text": "Understand how to protect the data dictionary, manage system and object privileges, and secure data outsourcing"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K4\", \"K3/K4\", \"K2/K5\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I Web Application Basics: Introduction, HTTP Protocol, Web Functionality, Encoding Schemes, Enumerating Content and Functionality, Analyzing the Application,Authentication Security: Authentication Techniques, Design Flaws in Authentication, Implementation Flaws in Authentication, Securing Authentication, Path Traversal Attacks, Injection Attacks: Injecting into Interpreted Contexts, SQL Injection, NoSQL Injection, XPath Injection, LDAP Injection, XML Injection, Http Injection, Mail Service Injection"
+      },
+      {
+        "no": 2,
+        "text": "UNIT II Cross Site Scripting (XSS): Types of XSS, XSS in Real World, Finding and Exploiting XSS Vulnerabilities, Preventing XSS Attacks, User Attacks: Inducing User Actions, Capturing Cross-Domain Data, Client-Side Injection Attacks, Local Privacy Attacks, ActiveX Control attacks, Browser Attacks"
+      },
+      {
+        "no": 3,
+        "text": "Unit III Vulnerability Analysis of Source Code: Approaches to Code Review, Signatures of Common Vulnerabilities, Analysis of Java platform, Analysis of ASP.NET platform, Analysis of PHP, Analysis of Perl, Analysis of Javascript, Analysis of SQL, Introduction To Database Security: Fundamental Data Security Requirements, Data Security Concerns, Compliance Mandates, Security Risks, Developing Enterprise Security Policy, Defining a Security Policy, Implementing a Security Policy, Techniques to Enforce Security"
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV Database Access Control: User Authentication, Protecting Passwords, Creating Fixed Database Links, Encrypting Database Link Passwords, Using Database Links Without Credentials, Using Database Links And Changing Passwords, Auditing With Database Links, Restricting A Database Link With Views, Trust Management & Negotiation,"
+      },
+      {
+        "no": 5,
+        "text": "UNIT V Database Security Issues: Database Security Basics, Security Checklist, Reducing Administrative Effort, Applying Security Patches, Default Security Settings, Secure Password Support, Enforcing Password Management, Protecting The Data Dictionary, System and Object Privileges, Secure Data Outsourcing, Security in Advanced Database Systems, Managing Enterprise User Security."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "“The Web Application Hacker’s Handbook”, Dafydd Stuttard, Wiley India Pvt. Ltd."
+      },
+      {
+        "no": 2,
+        "book": "“ Database Security”, S.Castano, M. Fugini, G. Martella,P. Samarati, Addison-Wesley"
+      },
+      {
+        "no": 3,
+        "book": "“ Database Security “ Alfred Basta, Melissa Zgola, Cengage Publication, 2012."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted",
+    "source_scheme_line": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (Web and Database Security (BCCS051))",
+    "source_history": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-cyber-security_y3_syllabus_2024-25.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Topic cells repeat the unit heading inside the cell ('UNIT I', 'UNIT II', 'Unit III', 'UNIT IV', 'UNIT V' — inconsistent casing as printed); transcribed verbatim inside unit text. | CO5 prints KL as 'K2,' with a trailing comma (no second level printed). | Unit-I prints 'Analyzing the Application ,Authentication Security:' (comma-space before 'Authentication' run together) — kept verbatim. | Unit-IV ends 'Trust Management & Negotiation ,' with a dangling comma-space (as printed). | CO1 prints 'Understanding Web Application Fundamentals' (noun-form, no period) — as printed. | Text books print 'Addision-Wesley' (for Addison-Wesley) — kept verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

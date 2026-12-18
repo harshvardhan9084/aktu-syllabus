@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S3070",
+    "subject_id": "yarn-manufacturing-i-lab",
+    "subject": "YARN MANUFACTURING– I (LAB)",
+    "subject_name_print": "YARN MANUFACTURING– I (LAB)",
+    "primary_code": "ECT351",
+    "all_codes": [
+      "ECT351",
+      "KTT351"
+    ],
+    "code_history_all": "ECT351 (2009-10, sem-3) -> KTT351 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study working mechanism of a mixing bale opener."
+      },
+      {
+        "no": 2,
+        "exp": "To study different parts of miniature blow room line and also to sketch the passage of cotton through it."
+      },
+      {
+        "no": 3,
+        "exp": "To study gearing diagram of a miniature Blow room line and calculate the speed of individual components."
+      },
+      {
+        "no": 4,
+        "exp": "To study the mechanism of piano feed regulating motion of Blow Room."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of cleaning efficiency of an opener/cleaner."
+      },
+      {
+        "no": 6,
+        "exp": "Calculate the production per hour of a miniature blow room line for a given lap density."
+      },
+      {
+        "no": 7,
+        "exp": "To study the different parts of miniature carding machine and calculate the speed of various movable parts."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of cleaning efficiency of miniature card."
+      },
+      {
+        "no": 9,
+        "exp": "Calculation of total draft and draft distribution in a miniature carding machine."
+      },
+      {
+        "no": 10,
+        "exp": "To find the important settings between various carding organs of miniature card."
+      },
+      {
+        "no": 11,
+        "exp": "To study the different parts of LC 300 carding machine including the various stop motions incorporated and their function."
+      },
+      {
+        "no": 12,
+        "exp": "To study the important settings between the various carding organs of LC 300 carding machine."
+      },
+      {
+        "no": 13,
+        "exp": "To draw the gearing diagram of carding machine and calculate the speed of various moving parts of LC 300 carding machine."
+      },
+      {
+        "no": 14,
+        "exp": "Calculate the production per hour of LC 300 carding machine for given sliver hank."
+      },
+      {
+        "no": 15,
+        "exp": "To study the different parts of draw frame including various stop motion incorporated and their functions."
+      },
+      {
+        "no": 16,
+        "exp": "Draw the gearing diagram of draw frame and calculate the speed of various moving parts."
+      },
+      {
+        "no": 17,
+        "exp": "Draw the gearing diagram of draw frame and calculate the delivery speed and production for given hank."
+      },
+      {
+        "no": 18,
+        "exp": "Study of various settings and calculation of total draft and distribution of the draft of a draw frame."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted; #54f982d6912f1431 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted (YARN MANUFACTURING– I (LAB))",
+    "source_history": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted (first ingestion 2009-10); #54f982d6912f1431 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_carpet-textile_syllabus_2009-10.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'Syllabus 2nd, 3rd and 4th Year [Effective from session 2009-10] — B.TECH. CARPET & TEXTILE TECHNOLOGY' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); : detailed syllabus ingested/verified from  (codes+KTT351)",
+    "notes": "Print quirks (btech_carpet-textile_syllabus_2009-10.pdf): Lab content printed as unnumbered bullets under group headers 'BLOW ROOM' (6 items), 'CARDING' (8 items), 'DRAWFRAME' (4 items); experiment numbering assigned in extraction order (not printed). Scheme (p.2) prints CT as '--' (omitted). Printed NOTE: 'Experiments shall be decided on factors like: 1. Facilities installed at Institute. 2. Accessibility to Industry & nearby Institutes. 3. Trend of Technological Developments in National & International perspective.' No COs/objectives printed. | Print quirks (): scheme-row extraction empty",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

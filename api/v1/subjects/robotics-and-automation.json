@@ -1,0 +1,178 @@
+{
+  "data": {
+    "rr_id": "S2614",
+    "subject_id": "robotics-and-automation",
+    "subject": "Robotics and Automation",
+    "subject_name_print": "Robotics and Automation",
+    "primary_code": "KAD073",
+    "all_codes": [
+      "KAD073",
+      "EAU013",
+      "RME078"
+    ],
+    "code_history_all": "KAD073 (2024-25, sem-7) -> EAU013 (2009-10) - codes printed with detailed syllabus in btech_au_syllabus_2009-10.pdf -> RME078 (2019-20) - codes printed with detailed syllabus in btech_au_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the integration of machine learning techniques with network security."
+      },
+      {
+        "no": 2,
+        "text": "Analyze different network threats and apply machine learning models for threat detection."
+      },
+      {
+        "no": 3,
+        "text": "Implement supervised and unsupervised machine learning algorithms for anomaly detection in network traffic."
+      },
+      {
+        "no": 4,
+        "text": "Develop systems for predicting and mitigating security breaches using advanced machine learning techniques."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the effectiveness and scalability of machine learning models in diverse network environments."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Machine Learning in Network Security: Overview of machine learning techniques, Introduction to network security, Integration of machine learning in network security."
+      },
+      {
+        "no": 2,
+        "text": "Anomaly Detection and Intrusion Detection Systems (IDS): Machine Learning Models for Anomaly Detection, Supervised and Unsupervised Learning Techniques, Data Preprocessing, Types of IDS, Implementing IDS using Machine Learning, Case Studies of Machine Learning based IDS, Challenges and Future Directions."
+      },
+      {
+        "no": 3,
+        "text": "Malware Analysis and Network Traffic Analysis: Types of Malware, Feature Extraction Techniques, Machine Learning Models for Malware Detection and Classification, Hands-on with Malware Datasets, Machine Learning for Network Traffic Classification, Predictive Modeling, Real-time Analysis Techniques, Building a Predictive Model for Network Attack Classification."
+      },
+      {
+        "no": 4,
+        "text": "Securing the Consumer Web: Monetizing the Consumer Web, Data Abuse and Preventive Measures, Machine Learning for Abuse Detection, Case Studies and Applications."
+      },
+      {
+        "no": 5,
+        "text": "Production Systems in Machine Learning for Network Security: Maturity and Scalability of ML Systems, Data Quality and Model Quality, Performance Metrics, Security and Reliability in Machine Learning Systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Clarence Chio, David Freeman, Machine Learning and Security, O'Reilly Media."
+      },
+      {
+        "no": 2,
+        "book": "Sumeet Dua, Xian Du, Data Mining and Machine Learning in Cybersecurity, CRC Press."
+      },
+      {
+        "no": 3,
+        "book": "Himanshu Kumar, Learning Resources for Penetration Testing."
+      },
+      {
+        "no": 4,
+        "book": "The Web Application Hacker's Handbook: Finding and Exploiting Security Flaws, 2nd Edition."
+      },
+      {
+        "no": 5,
+        "book": "Prakhar Prasad, Mastering Modern Web Penetration Testing."
+      },
+      {
+        "no": 6,
+        "book": "Charlie Kaufman, Radia Perlman, Mike Speciner, Network Security: Private Communication in a Public World. (listed under 'eBooks:')"
+      },
+      {
+        "no": 7,
+        "book": "Chris Sanders, Practical Packet Analysis: Using Wireshark to Solve Real-World Network Problems. (listed under 'eBooks:')"
+      },
+      {
+        "no": 8,
+        "book": "William Stallings, Network Security Essentials: Applications and Standards. (listed under 'eBooks:')"
+      },
+      {
+        "no": 9,
+        "book": "Machine Learning by Stanford University on Coursera. (listed under 'MOOC/ Video Lectures Available At:')"
+      },
+      {
+        "no": 10,
+        "book": "Deep Learning Specialization by deeplearning.ai on Coursera. (listed under 'MOOC/ Video Lectures Available At:')"
+      },
+      {
+        "no": 11,
+        "book": "Machine Learning with Python by IBM on Coursera. (listed under 'MOOC/ Video Lectures Available At:')"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 6,
+        "book": "Charlie Kaufman, Radia Perlman, Mike Speciner, Network Security: Private Communication in a Public World."
+      },
+      {
+        "no": 7,
+        "book": "Chris Sanders, Practical Packet Analysis: Using Wireshark to Solve Real-World Network Problems."
+      },
+      {
+        "no": 8,
+        "book": "William Stallings, Network Security Essentials: Applications and Standards."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_au_y4_syllabus-cbcs_2019-20.pdf#b2dc3fa57caad0e2 pp.as-drafted; btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Robotics and Automation)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (detailed syllabus ingested 2009-10); btech_au_y4_syllabus-cbcs_2019-20.pdf#b2dc3fa57caad0e2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (P, textbooks); 2009-10: detailed syllabus ingested/verified from btech_au_syllabus_2009-10.pdf (codes+EAU013); 2019-20: detailed syllabus ingested/verified from btech_au_y4_syllabus-cbcs_2019-20.pdf (codes+RME078); 2019-20: scheme-line corroboration from btech_me-ind_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); RME078 ownership recorded per the 2019-20 print (code-reassigned RME078: owned by robotics-and-automation; name identity -> automation-and-robotics | TIER2 ove); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: PRINT-CONTENT-MISMATCH | Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.18: printed subject 'KAD073 Robotics and Automation' but the printed COs and Unit-I..V content are entirely about Machine Learning in Network Security (duplicating KAD075 content) — content mismatch is in the print itself; transcribed verbatim. | p.18 DETAILED SYLLABUS line prints '3 1 0' while Sem-VII scheme table p.2 prints Departmental Elective rows at 3-0-0 with credit 3. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): CONTENT MISMATCH: page heading prints 'KAD073 Robotics and Automation' but the entire CO/unit/book content is Machine Learning & Network Security (duplicates KAD075 Machine Learning & Network Security, p.17 of same PDF); transcribed verbatim as printed | Book 3 prints 'Learning Resources for Penetration Testing' (KAD075 on p.17 prints 'Learning Nessus for Penetration Testing' for the same position) | L-T-P printed '3 1 0' on subject page vs 3-0-0 in Sem-VII scheme table (p.2) for Dept. Elective-IV | Books 6-8 printed under 'eBooks:' and 9-11 under 'MOOC/ Video Lectures Available At:' | Print quirks (btech_au_syllabus_2009-10.pdf): Unit headings printed as 'UNIT - I: BASIC CONCEPTS' etc.; a trailing 'CASE STUDY' block printed after UNIT-V (recorded as unit 6). | Printed typos kept: 'MANUPULATORS', 'UNIT - HI' (III), 'End Effecter', 'problems.Dynamics', 'Asada and Slow time'. | Textbooks on p.36, references items 5-6 on p.37. | Print quirks (btech_au_y4_syllabus-cbcs_2019-20.pdf): Title printed on p15 without a DE-pool heading (the block heading 'DEPARTMENTAL ELECTIVE-4' appears on p13). Code RME078 comes from the DEPARTMENTAL ELECTIVE-4 pool table on the scheme page (p2: 'RME078 Automation & Robotics'); the syllabus page header prints no code. Pool name and syllabus title match exactly. | DE-4 slot scheme row (p2, Sl.No.3): 'DEPTT ELECTIVE COURSE-4', Core Deptt., L-T-P 3-1-0, ESE 70, CT 20, TA 10, Total 100, Credit 4 — marks/credit recorded from this printed slot row. | Unit headings print with irregular hyphen/space placement: 'UNIT- I:', 'UNIT- II:', 'UNIT- III:', 'UNIT -IV:', 'UNIT- V:' (p15); body text recorded verbatim. | Book list printed under combined heading 'Books and References:' (p15); recorded under textbooks. | Print artifacts kept verbatim: 'CoifetChirroza' run-together (book 1), 'Nagrajan' (book 4), book 7 appears truncated in print: 'Robotic Engineering - An Integrated Approach : Richard D. Klafter Thomas A.' (co-author surname not printed). | No course outcomes, K-levels, objectives, eligibility or prerequisites printed in this document. | Print quirks (btech_me-ind_y4_syllabus-cbcs_2019-20.pdf): Detailed syllabus heading (p.18) prints no code; code RME078 from the DEPARTMENTAL ELECTIVE-4 list (p.2). | Elective pool (p.2) prints name 'Automation & Robotics' vs detailed heading 'AUTOMATION AND ROBOTICS' (p.18) — same subject. | Print line-join artifacts kept verbatim: 'ofAutomation', 'andlimitations', 'feeding,Analysis', 'modelproduction', 'Machiningcentres', 'Lawsof', 'Source.Robot', 'manipulatorkinematics', 'homogeneoustransformations', 'robotarm', 'drives,Mechanical', 'toRotary', 'Drivesystem', 'andgripper', 'offlineprogramming', 'loading/unloading,Processing', 'automation,Limitation', 'operation.Robot'. | Book 7 print kept verbatim: 'Robotic Engineering - An Integrated Approach : Richard D. Klafter Thomas A.' (co-author 'Thomas A.' truncated in print); book 1 'CoifetChirroza' (Coiffet/Chirouza); book 4 'Nagrajan' (Nagarajan) — all sic. | Combined 'Books and References:' list (pp.18-19, books 1-4 on p.18, 5-8 on p.19) recorded under textbooks. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64, btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf, btech_au_y4_syllabus-cbcs_2019-20.pdf#b2dc3fa57caad0e2) — no printed scheme row recoverable",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

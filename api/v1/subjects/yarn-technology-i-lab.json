@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S3075",
+    "subject_id": "yarn-technology-i-lab",
+    "subject": "Yarn Technology I Lab",
+    "subject_name_print": "YARN TECHNOLOGY LAB I",
+    "primary_code": "KCT351",
+    "all_codes": [
+      "KCT351",
+      "RCT351"
+    ],
+    "code_history_all": "KCT351 (2019-20, sem-3) -> RCT351 (2017-18) - codes printed with detailed syllabus in btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 25,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To learn mixing and blending of cotton fibres.\", \"2. To study the process of removal of impurities.\", \"3. To learn lap formation mechanism.\", \"4. To study the carding actions.\", \"5. To learn principle of drafting and sliver formation mechanism.\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the process of mixing and blending in Mixing Bale Opener."
+      },
+      {
+        "no": 2,
+        "text": "Understand the mixing, cleaning and lap formation mechanism in blow room."
+      },
+      {
+        "no": 3,
+        "text": "Understand the mechanism of sliver formation and different drive systems in the carding machine and blowroom machine."
+      },
+      {
+        "no": 4,
+        "text": "Do calculations related to all above process and understand the machine parameters."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Mixing and blending of cotton in MBO."
+      },
+      {
+        "no": 2,
+        "exp": "Opening, cleaning and lap formation mechanism in the blowroom line."
+      },
+      {
+        "no": 3,
+        "exp": "Various parts and sequence of material in the modern blowroom line."
+      },
+      {
+        "no": 4,
+        "exp": "Various parts and sequence of material in the carding machine."
+      },
+      {
+        "no": 5,
+        "exp": "Various parts and sequence of material in the laboratory drawframe."
+      },
+      {
+        "no": 6,
+        "exp": "Determine tension draft, total draft and production in the carding machine."
+      },
+      {
+        "no": 7,
+        "exp": "Gearing systems in the drawframe"
+      },
+      {
+        "no": 8,
+        "exp": "Production calculation in the blow room."
+      },
+      {
+        "no": 9,
+        "exp": "Draft calculation in drawframe."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted; btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted (YARN TECHNOLOGY LAB I)",
+    "source_history": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted (first ingestion 2019-20); btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf (codes+RCT351); B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'Carpet & Textile Technology' under 'B. TECH. SECOND YEAR' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y2_model-curriculum_2019-20.pdf): course code not printed on detailed syllabus page; code KCT351 from Semester III scheme table (p.2) | detailed page prints 'Lab 1:- YARN TECHNOLOGY LAB I (L:T:P::0:0:3) Credits = 4' conflicting with scheme table row (L-T-P 0-0-2, Credits 1); scheme values used | scheme table CT/TA/Total columns printed blank for lab rows; PS 25 and PE 25, Total 50 | name printed 'YARN TECHNOLOGY LAB I' on detailed page vs 'Yarn Technology I Lab' in scheme table | Print quirks (btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf): Printed heading 'RCT351: YARN TECHNOLOGY-I LAB'. Lab content printed as unnumbered prose under section headings BLOW ROOM / CARDING / DRAWFRAME; experiment numbering assigned in extraction order (not printed). No COs/objectives printed. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

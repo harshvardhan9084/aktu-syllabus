@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2983",
+    "subject_id": "value-engineering",
+    "subject": "Value Engineering",
+    "subject_name_print": "VALUE ENGINEERING",
+    "primary_code": "RMI051",
+    "all_codes": [
+      "RMI051"
+    ],
+    "code_history_all": "RMI051 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO VALUE ANALYSIS: Definition of Value, Value Analysis, Value Engineering, Value management, Value Analysis versus Value Engineering, Value Analysis versus Traditional cost reduction techniques, uses, applications, advantages and limitations of Value analysis. Symptoms to apply value analysis, Coaching of Champion concept. TYPE OF VALUES: Reasons for unnecessary cost of product, Peeling cost Onion concept, unsuspected areas responsible for higher cost, Value Analysis Zone, attractive features of value analysis. Meaning of Value, types of value & their effect in cost reduction. Value analysis procedure by simulation. Detailed case studies of simple products."
+      },
+      {
+        "no": 2,
+        "text": "FUNCTIONAL COST AND ITS EVALUATION: Meaning of Function and Functional cost, Rules for functional definition, Types of functions, primary and secondary functions using verb and noun, Function evaluation process, Methods of function evaluation. Evaluation of function by comparison, Evaluation of Interacting functions, Evaluation of function from available data, matrix technique, MISS technique, Numerical evaluation of functional relationships and casestudies. PROBLEM SETTING & SOLVING SYSTEM: A problem solvable stated is half solved, Steps in problem setting system, Identification, Separation and Grouping of functions. Case studies. PROBLEM SETTING & SOLVING SYSTEM: Goods system contains everything the task requires. Various steps in problem solving, casestudies."
+      },
+      {
+        "no": 3,
+        "text": "VALUE ENGINEERING JOB PLAN: Meaning and Importance of Value Engineering Job plan. Phases of job plan proposed by different value engineering experts, Information phase, Analysis phase, Creative phase, Judgement phase, Development planning phase, and case studies. Cost reduction programs, criteria for cost reduction program, Value analysis change proposal. VALUE ENGINEERING TECHNIQUES: Result Accelerators or New Value Engineering Techniques, Listing, Role of techniques in Value Engineering, Details with Case examples for each of theTechniques."
+      },
+      {
+        "no": 4,
+        "text": "ADVANCED VALUE ANALYSIS TECHNIQUES: Functional analysis system technique and case studies, Value Analysis of Management Practice (VAMP), steps involved in VAMP, application of VAMP to Government, University, College, Hospitals, School Problems etc., (service type problems)."
+      },
+      {
+        "no": 5,
+        "text": "TOTAL VALUE ENGINEERING: Concepts, need, methodology and benefits. APPLICATION OF VALUE ANALYSIS: Application of Value analysis in the field of Accounting, Appearance Design, Cost reduction, Engineering, manufacturing, Management, Purchasing, Quality Control, Sales, marketing, Material Management Etc., Comparison of approach of Value analysis & other management techniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Techniques of Value Analysis and Engineering – Lawrence D. Miles - McGraw Hill Book Company - 2ndEdn."
+      },
+      {
+        "no": 2,
+        "book": "Value engineering for Cost Reduction and Product Improvement – M.S. Vittal - Systems Consultancy Services – Edn.1993"
+      },
+      {
+        "no": 3,
+        "book": "Value Management, Value Engineering and Cost Reduction – Edward D Heller - Addison Wesley Publishing Company-1971."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Value Analysis for Better Management – Warren J Ridge – American Management Association - Edn1969"
+      },
+      {
+        "no": 2,
+        "book": "Getting More at Less Cost (The Value Engineering Way) – G.Jagannathan - Tata Mcgraw Hill Pub. Comp - Edn1995."
+      },
+      {
+        "no": 3,
+        "book": "Value Engineering – Arther E Mudge - McGraw Hill Book Comp.-Edn1981."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (VALUE ENGINEERING)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): unit headings printed 'UNIT – 1' (Arabic numeral), 'UNIT – II', 'UNIT – III', 'UNIT-IV', 'UNIT-V' | sub-heading 'PROBLEM SETTING & SOLVING SYSTEM' printed twice in Unit-II | extraction joins kept verbatim: 'casestudies', 'theTechniques'",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

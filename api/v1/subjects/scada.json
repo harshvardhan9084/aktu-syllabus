@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2636",
+    "subject_id": "scada",
+    "subject": "SCADA",
+    "subject_name_print": "SCADA",
+    "primary_code": "NEE-044",
+    "all_codes": [
+      "NEE-044"
+    ],
+    "code_history_all": "NEE-044 (, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I: SCADA: \nPurpose and necessity, general structure, data acquisition, transmission & monitoring. general \npower system hierarchical Structure. \nOverview of the methods of data acquisition systems, commonly acquired data, transducers, RTUs, \ndata concentrators, various communication channels- cables, telephone lines, power line carrier, \nmicrowaves, fiber optical channels and satellites."
+      },
+      {
+        "no": 2,
+        "text": "UNIT II: Supervisory and Control Functions: \nData acquisitions, status indications, majored values, energy values, monitoring alarm and event          \napplication processing. Control Function: ON/ OFF control of lines, transformers, capacitors and \napplications in process in industry - valve, opening, closing etc. \nRegulatory functions: Set points and feed back loops, time tagged data, disturbance data collection \nand analysis. Calculation and report preparation."
+      },
+      {
+        "no": 3,
+        "text": "UNIT III: MAN- Machine Communication: \nOperator consoles and VDUs, displays, operator dialogues, alarm and event loggers, mimic \ndiagrams, report and printing facilities."
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV: Data basis- SCADA, EMS and network data basis. \nSCADA system structure - local system, communication system and central system. Configuration-\nNON-redundant- single processor, redundant dual processor. multicontrol centers, system \nconfiguration. \nPerformance considerations: real time operation system requirements, modularization of software \nprogramming languages."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Torsten Cergrell, \" Power System Control Technology\", Prentice Hall International."
+      },
+      {
+        "no": 2,
+        "book": "George L Kusic \"Computer Aided Power System Analysis\", Prentice Hall of India,"
+      },
+      {
+        "no": 3,
+        "book": "A. J. Wood and B. Woolenberg, \"Power Generation Operation and Control\", John Wiley & Sons."
+      },
+      {
+        "no": 4,
+        "book": "Sunil S Rao, \"Switchgear Protection & Control System\" Khanna Publishers 11th Edition."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (SCADA)",
+    "source_history": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ee_y4_syllabus.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_y4_syllabus.pdf): L T P line has excessive leading spaces | UNIT II contains 'majored values' (likely typo for 'measured values') printed verbatim | UNIT IV contains 'NON-redundant' with unusual capitalization | UNIT IV contains 'multicontrol centers' (likely typo for 'multi control centers') | Textbook 2 has double comma after 'Analysis', | Textbook 4 lacks comma between title and publisher",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

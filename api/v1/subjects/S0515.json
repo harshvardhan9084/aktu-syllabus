@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0515",
+    "subject_id": "cmos-digital-design-lab",
+    "subject": "CMOS DIGITAL DESIGN LAB",
+    "subject_name_print": "CMOS DIGITAL DESIGN LAB",
+    "primary_code": "BEC653A",
+    "all_codes": [
+      "BEC653A"
+    ],
+    "code_history_all": "BEC653A ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the static and dynamic behavior of MOSFETs (Metal Oxide Semiconductor\nField Effect Transistors) and the secondary effects of the MOS transistor model."
+      },
+      {
+        "no": 2,
+        "text": "To be aware about the trends in semiconductor technology, and how it impacts scaling and\nits effect on device density, speed and power consumption."
+      },
+      {
+        "no": 3,
+        "text": "To understand MOS transistor as a switch and its capacitance."
+      },
+      {
+        "no": 4,
+        "text": "Student will be able to design digital systems using MOS circuits (Static and Switching\ncharacteristics of inverters)"
+      },
+      {
+        "no": 5,
+        "text": "Understand the concept behind ASIC (Application Specific Integrated Circuits) design and\nthe different implementation approaches used in industry."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Design and analyze the parameters of CMOS inverter using simulation."
+      },
+      {
+        "no": 2,
+        "exp": "Design and Simulate 4-bit adder in structural and behavioral modeling VHDL."
+      },
+      {
+        "no": 3,
+        "exp": "Design and Simulate State machine using VHDL."
+      },
+      {
+        "no": 4,
+        "exp": "Design and Simulate ALU using Packages and user defined datatype."
+      },
+      {
+        "no": 5,
+        "exp": "Design and Simulate Linear Feedback Shift Register"
+      },
+      {
+        "no": 6,
+        "exp": "Design and simulate any combinational circuit using domino CMOS logic."
+      },
+      {
+        "no": 7,
+        "exp": "Design and simulate 2:1 mux using CMOS transmission gate."
+      },
+      {
+        "no": 8,
+        "exp": "Design and simulate decade counter using VHDL."
+      },
+      {
+        "no": 9,
+        "exp": "Design and simulate ripple counter using VHDL."
+      },
+      {
+        "no": 10,
+        "exp": "Design and simulate shift register using VHDL."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (CMOS DIGITAL DESIGN LAB)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ",
+    "notes": "Print quirks (): Code printed as 'BEC-653A' with hyphens; requested code 'BEC653A' without hyphens | Course name 'CMOS DIGITAL DESIGN LAB' appears after code 'BEC-653A' in print | Semester not explicitly stated; page header indicates V & VI semester scheme | Marks breakdown not printed in extracted text | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

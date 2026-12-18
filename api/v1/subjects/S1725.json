@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S1725",
+    "subject_id": "it-skills-2",
+    "subject": "IT SKILLS-2",
+    "subject_name_print": "IT SKILLS-2 | detailed-doc print: IT SKILLS -2",
+    "primary_code": "BMBAB209",
+    "all_codes": [
+      "BMBAB209",
+      "BMBA253",
+      "BMB251",
+      "BMLS251"
+    ],
+    "code_history_all": "BMBAB209 (2024-25) -> BMBA253 (2024-25) - codes printed with detailed syllabus in mba_business-analytics_y1_syllabus_2024-25.pdf -> BMB251 (2024-25) - codes printed with detailed syllabus in mba_common_y1_syllabus_2024-25.pdf -> BMLS251 (2024-25) - codes printed with detailed syllabus in mba_logistics-scm_y1_syllabus-rev_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To develop pivot table and understand the validating & auditing techniques\", \"To understand different charting techniques in MS Excel\", \"To understand different formatting techniques in MS Excel\"]",
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "CO1. To gain knowledge of pivot table and understand\nthe validating & auditing techniques"
+      },
+      {
+        "no": 2,
+        "text": "CO2. Learn to use different charting techniques in MS\nExcel"
+      },
+      {
+        "no": 3,
+        "text": "CO3. Learn to use different formatting techniques in\nMS Excel"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K6\"]",
+    "units_count": 2,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Pivot Table: Developing Pivot Table, Analyzing data using goal seek and solver, Scenarios\nCreate named scenarios. Show, edit, delete scenarios, Creating a scenario summary report.\nValidating and Auditing: Set, edit validation criteria for data entry in a cell range like: whole\nnumber, decimal, list, date, time, Trace precedent, dependent cells. Identify cells with missing\ndependents. Creating applications in Spreadsheet and Macros."
+      },
+      {
+        "no": 2,
+        "text": "Creating and formatting Charts: Understanding chart types, column chart, bar chart, line chart,\npie chart, XY Scatter chart, Area chart, surface chart, bubble chart. Create a combined chart\nlike: column and line, column and area. Change the chart type for a defined data series, Add,\ndelete a data series in a chart, Re-position chart title, legend, data labels. Change scale of value\naxis: minimum, maximum number to display, major interval. Change display units on value axis\nwithout changing data source: hundreds, thousands, millions. Format columns, bars, pie slices,\nplot area, chart area to display an image."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Excel Data Analysis: Modeling and Simulation, Hector Guerrero (Springer )"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_agribusiness_y1_syllabus_2024-25.pdf#14bd41dca13e5d66 pp.as-drafted; mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted; mba_common_y1_syllabus_2024-25.pdf#17a3130db8e730f0 pp.as-drafted; mba_logistics-scm_y1_syllabus-rev_2024-25.pdf#3466b96968049cd9 pp.as-drafted",
+    "source_scheme_line": "mba_agribusiness_y1_syllabus_2024-25.pdf#14bd41dca13e5d66 pp.as-drafted (IT SKILLS-2)",
+    "source_history": "mba_agribusiness_y1_syllabus_2024-25.pdf#14bd41dca13e5d66 pp.as-drafted (first ingestion 2024-25); mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted (detailed syllabus ingested 2024-25); mba_common_y1_syllabus_2024-25.pdf#17a3130db8e730f0 pp.as-drafted (detailed syllabus ingested 2024-25); mba_logistics-scm_y1_syllabus-rev_2024-25.pdf#3466b96968049cd9 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mba_agribusiness_y1_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from mba_business-analytics_y1_syllabus_2024-25.pdf (unit1, unit2, co1, co2, co3, refbooks, objectives, kls...); 2024-25: detailed syllabus ingested/verified from mba_common_y1_syllabus_2024-25.pdf (unit1, unit2, refbooks, kls, codes+BMB251); 2024-25: detailed syllabus ingested/verified from mba_logistics-scm_y1_syllabus-rev_2024-25.pdf (unit1, unit2, objectives, name_print, codes+BMLS251); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (mba_agribusiness_y1_syllabus_2024-25.pdf): Course outcome table is jumbled: S.No. 1,2,3 appear before CO1, CO2, CO3, and Bloom's Taxonomy levels are listed as five entries (Knowledge (K2), Applying (K4), Synthesizing ( K6), Applying (K4), Knowledge (K2)) for three COs; likely mapping is CO1->K2, CO2->K4, CO3->K6, but extra entries are ambiguous. | Unit II heading says '15 Hours' while overall lab work is stated as '20 Hours'. | Unit headings include parentheses and spaces: 'Unit I ( Lab work on spreadsheet )' and 'Unit II ( Lab work on spreadsheet) 15 Hours'. | Print quirks (mba_business-analytics_y1_syllabus_2024-25.pdf): Course outcome table is broken; Bloom's taxonomy levels appear as a separate list, possibly misaligned. | Extra Bloom's taxonomy levels appear after CO3. | Hours mentioned: 20 Hours total, 15 Hours for Unit II. | Print quirks (mba_common_y1_syllabus_2024-25.pdf): Course outcome table has 5 Bloom's taxonomy entries for 3 COs; extra entries 'Applying (K4)' and 'Knowledge (K2)' appear after CO3. | Unit II heading includes '15 Hours' which may be a duration label. | Text contains stray spaces before punctuation: 'XY Scatter chart ,', 'Simulation , Hector'. | CO text lines are broken across lines unexpectedly. | The reference book line has a trailing space before closing parenthesis. | Print quirks (mba_logistics-scm_y1_syllabus-rev_2024-25.pdf): Broken CO table: Bloom's taxonomy lists 5 levels for 3 COs; mapping unclear. | Unit II heading includes stray '15 Hours'. | Stray 'Lab work 20 Hours' at top. | Odd spacing and line breaks in CO texts. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_found_no_header at mba_agribusiness_y1_syllabus_2024-25.pdf#14bd41dca13e5d66 p.3; mba_agribusiness_y1_syllabus_2024-25.pdf#14bd41dca13e5d66 p.38",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

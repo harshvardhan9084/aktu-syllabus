@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0463",
+    "subject_id": "cdma-and-ofdm-for-multiuser-communication",
+    "subject": "CDMA and OFDM for multiuser communication",
+    "subject_name_print": "CDMA AND OFDM FOR MULTIUSER COMMUNICATION",
+    "primary_code": "BAC-054",
+    "all_codes": [
+      "BAC-054"
+    ],
+    "code_history_all": "BAC-054 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of OFDM."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the performance of OFDM with frequency/timing errors and Adaptive modulation."
+      },
+      {
+        "no": 3,
+        "text": "Estimate the channel and understand detection techniques."
+      },
+      {
+        "no": 4,
+        "text": "Understand the principle of CDMA."
+      },
+      {
+        "no": 5,
+        "text": "Analyze the performance of OFDM & MC-CDMA."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of OFDM: Principles of QAM-OFDM-Modulation by DFT-Transmission via bandlimited channels, Generalized Nyquist Criterion-Basic OFDM Implementations-Cyclic OFDM Symbol Extension, OFDM Bandwidth Efficiency-Choice of the OFDM Modulation. OFDM system performance over AWGN channels-OFDM transmission over UMTS type channel Inter-subcarrier Interference cancellation"
+      },
+      {
+        "no": 2,
+        "text": "OFDM Synchronization and Modulation: Performance with frequency and timing errors-Synchronization Algorithms-Synchronization using pilots. Motivations for Adaptive modulation -Adaptive techniques-channel quality estimation-parameter adaptation-Signaling the AOFDM parameters. Multiuser AOFDM-Adaptive transceiver architecture-Simulation results with perfect channel knowledge-Pilot-based channel parameter estimation."
+      },
+      {
+        "no": 3,
+        "text": "Channel Estimation and Detection for Multiuser OFDM System: Channel Estimation: LS Error Decision-Directed Channel Estimation-Derivation of the LS Estimator, Frequency Domain Parallel Interference Cancellation Aided DDCE-The Recursive Channel Estimator. Detection Techniques: Linear Detection Techniques-Least-Squares error Detector-Minimum Mean Square Error Detector. Non-Linear Detection Techniques-Standard SIC, MSIC and its Derivatives, PIC Detection."
+      },
+      {
+        "no": 4,
+        "text": "Principles of Code Division Multiple Access: Spread spectrum technique – Direct sequence and frequency hopping spread spectrum communication system – PN codes and Walsh codes – Rake receiver – Capacity – Effects of loading, sectorization and voice activity – Power control – Hand off – Link structure – Forward link – Pilot, synchronization, paging and traffic channels – Reverse Link – access and traffic channel."
+      },
+      {
+        "no": 5,
+        "text": "OFDM Vs MC-CDMA Systems: Amalgamating DS-CDMA and OFDM-Multicarrier CDMA-MC-CDMA Performance in Synchronous environments. Adaptive modulation for OFDM and MC-CDMA-System description - General model five mode AQAM-Seven-Mode Adaptive Star-QAM-Five mode APSK-Ten-mode AQAM."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "L.Hanzo, M.Munster, B.J.Choi and T.Keller, “OFDM and MC-CDMA for Broadband Multi-User Communications, WLANs and Broadcasting”, John Wiley & Sons, 2003."
+      },
+      {
+        "no": 2,
+        "book": "Rohling, Hermann (Editor), “OFDM Concepts for Future Communications”, Springer, 2011."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Ahmad RS Bahai, Burton R.Saltzberg and Mustafa Erge, “Multicarrier Digital Communications: Theory and Applications of OFDM”, Springer Newyork, 2004."
+      },
+      {
+        "no": 2,
+        "book": "Samuel C Yang, “CDMA RF System Engineering”, Artech House, 1998."
+      },
+      {
+        "no": 3,
+        "book": "Richard Van Nee and Ramjee Prasad, “OFDM for wireless Multimedia Communication”, Artech House, 2000."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (CDMA AND OFDM FOR MULTIUSER COMMUNICATION)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Page header prints '3 CREDITS' in capitals (other pages print '3 Credits') — verbatim | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

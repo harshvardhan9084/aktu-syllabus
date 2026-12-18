@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0900",
+    "subject_id": "distributed-computing-system",
+    "subject": "Distributed Computing System",
+    "subject_name_print": "Distributed Computing System",
+    "primary_code": "KAI079",
+    "all_codes": [
+      "KAI079"
+    ],
+    "code_history_all": "KAI079 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define the characterization of Distributed Systems, Theoretical Foundation for Distributed System and Concepts in Message Passing Systems."
+      },
+      {
+        "no": 2,
+        "text": "Explain the Distributed Mutual Exclusion and Distributed Deadlock Detection."
+      },
+      {
+        "no": 3,
+        "text": "Apply the Agreement Protocols and Distributed Resource Management."
+      },
+      {
+        "no": 4,
+        "text": "Analyze the Failure Recovery in Distributed Systems and Fault Tolerance."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the Transactions and Concurrency Control, Distributed Transactions and Replication"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K3\", \"K4\", \"K2\", \"K1\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Characterization of Distributed Systems: Introduction, Examples of distributed Systems, Resource sharing and the Web Challenges. Architectural models, Fundamental Models. TheoreticalFoundation for Distributed System: Limitation of Distributed system, absence of global clock, shared memory, Logical clocks,Lamport’s & vectors logical clocks. Concepts in Message Passing Systems: causal order, total order, total causal order, Techniques for Message Ordering, Causal ordering of messages, global state, termination detection."
+      },
+      {
+        "no": 2,
+        "text": "Distributed Mutual Exclusion: Classification of distributed mutual exclusion, requirement of mutual exclusion theorem, Token based and non token based algorithms, performance metric for distributed mutual exclusion algorithms. Distributed Deadlock Detection: system model, resource Vs communication deadlocks, deadlock prevention, avoidance, detection & resolution, centralized dead lock detection, distributed dead lock detection, path pushing algorithms, edge chasing algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Agreement Protocols: Introduction, System models, classification of Agreement Problem, Byzantine agreement problem, Consensus problem, Interactive consistency Problem, Solution to Byzantine Agreement problem, Application of Agreement problem, Atomic Commit in Distributed Database system. Distributed Resource Management: Issues in distributed File Systems,Mechanism for building distributed file systems, Design issues in Distributed Shared Memory, Algorithm for Implementation of Distributed Shared Memory."
+      },
+      {
+        "no": 4,
+        "text": "Failure Recovery in Distributed Systems: Concepts in Backward and Forward recovery, Recovery in Concurrent systems, Obtaining consistent Checkpoints, Recovery in Distributed Database Systems. Fault Tolerance: Issues in Fault Tolerance, Commit Protocols, Voting protocols, Dynamic voting protocols"
+      },
+      {
+        "no": 5,
+        "text": "Transactions and Concurrency Control: Transactions, Nested transactions, Locks, Optimistic Concurrency control, Timestamp ordering, Comparison of methods for concurrency control. Distributed Transactions: Flat and nested distributed transactions, Atomic Commit protocols, Concurrency control in distributed transactions, Distributed deadlocks, Transaction recovery. Replication: System model and group communication, Fault - tolerant services, highly available services, Transactions with replicated data."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Singhal&Shivaratri, \"Advanced Concept in Operating Systems\", McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna,Gehrke,” Database Management Systems”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Vijay K.Garg Elements of Distributed Computing, Wiley"
+      },
+      {
+        "no": 4,
+        "book": "Coulouris, Dollimore, Kindberg, \"Distributed System: Concepts and Design”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Tanenbaum, Steen,” Distributed Systems”, PHI"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted",
+    "source_scheme_line": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (Distributed Computing System)",
+    "source_history": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ml_y4_syllabus_2024-25.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Print typos kept: 'TheoreticalFoundation' (missing space), 'Singhal&Shivaratri', 'clocks ,Lamport’s', 'File Systems,Mechanism' (missing space), 'Compuitng', 'Tenanuanbaum' | CO 5 text ends without trailing punctuation as printed | Books 4-5 printed in one run-on line ('Pearson Education 5. Tenanuanbaum') — split at the printed '5.' numbering | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Compuitng, Tenanuanbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

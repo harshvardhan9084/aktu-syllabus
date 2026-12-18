@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0976",
+    "subject_id": "electrical-standards-and-engineering-practices",
+    "subject": "Electrical Standards and Engineering Practices",
+    "subject_name_print": "ELECTRICAL STANDARDS AND ENGINEERING PRACTICES | detailed-doc print: BEE054: ELECTRICAL STANDARDS AND ENGINEERING PRACTICES",
+    "primary_code": "KEE054",
+    "all_codes": [
+      "KEE054",
+      "BEE054"
+    ],
+    "code_history_all": "KEE054 (2020-21, sem-5) -> BEE054 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Electrical Machines and Power System",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Interpret different National & International Electrical Standards in practice"
+      },
+      {
+        "no": 2,
+        "text": "Understand Indian standards for cables, lighting and motors."
+      },
+      {
+        "no": 3,
+        "text": "Understand Indian standards of transformers, LV & HV switchgears"
+      },
+      {
+        "no": 4,
+        "text": "Demonstrate the basic guidelines for National codes and design practices"
+      },
+      {
+        "no": 5,
+        "text": "Select the size and type of transformer, cable & switchgear for electrical applications."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Different Electrical standards & codes, overview of Indian Standards and International Standards (IS, IEC, IEEE, NEMA and Building codes etc.). General engineering design practices, selection of voltage level, role of electrical studies and design calculations (load flow, fault level calculation, earthing and lightning calculation, voltage drop) in distribution system planning. Feasibility study, thermal and electrical resistivity of soil, Study of electrical drawings/layouts and cost estimation."
+      },
+      {
+        "no": 2,
+        "text": "Overview of IS standards for cables (IS-7098 IS-8130, IS-10810, IS-1554, IS-1255), IS standards for lighting (IS-3646, IS-10322, IS-6665) and IS standards for motors (IS-325, IS-900, IS-2253, IS-4029, IS-15999) - basic terminologies, type test and routine tests. Efficiency class of motors as per IS/IEC standard."
+      },
+      {
+        "no": 3,
+        "text": "Transformer types, overview of IS standards for transformer (IS-2026, IS-6600 IS-10028, IS-11171), IS standards for LV & HV switchgears (IS-8623, IS/IEC-60898, IS/IEC-62271, IS-3427, IS-9920, IS-12729) - basic terminologies, type test and routine tests, substation automation (IEC-61850). Instrument transformers (CT & PT), Instrument safety factor, VA burden, knee point voltage and accuracy classes."
+      },
+      {
+        "no": 4,
+        "text": "Overview of National electrical code, National Building Code of India, Cable types, installation practices, de- rating factors and bonding methods, Earthing and lightning protection system, touch and step potentials, Hazardous area classification, electrical equipments for different hazardous zones."
+      },
+      {
+        "no": 5,
+        "text": "Load estimation, sizing and selection of transformers, cables and switchgears, CEA Regulations 2010 and amendments, safety and installation guidelines."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Robert Alonzo, “Electrical Codes, Standards, Recommended Practices and Regulations 1st Edition”, Elsevier Inc."
+      },
+      {
+        "no": 2,
+        "book": "Mohamed A El-Sharkawi, “Electric safety: practice and standards”, CRC Press."
+      },
+      {
+        "no": 3,
+        "book": "Central Electricity Authority Regulations and Amendments."
+      },
+      {
+        "no": 4,
+        "book": "Alexander Apostolov, IEC 61850: Digitizing the Electric Power Grid, Artech, 2022."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (ELECTRICAL STANDARDS AND ENGINEERING PRACTICES)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): No Text Books section printed for this subject (only 'Reference Books:'). | Unit-IV heading printed at the bottom of p.34 with its body on p.35 (cross-page unit, joined). | Printed forms kept verbatim: 'IS-7098 IS-8130' (no comma after IS-7098, Unit-II), 'IS-6600 IS-10028' (no comma, Unit-III), 'de-rating' hyphenated across the p.34/35 break. | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): No Text Books section printed; only 'Reference Books:'. | Unit-IV header printed at bottom of p.34 with body on p.35 (page split). | Unit-IV prints 'de- rating factors' with line-break hyphen — kept verbatim. | Member subject of elective pool row 'BEE051- BEE054 Departmental Elective-I' (p.2). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2891",
+    "subject_id": "theory-of-elasticity",
+    "subject": "Theory of Elasticity",
+    "subject_name_print": "THEORY OF ELASTICITY",
+    "primary_code": "RME088",
+    "all_codes": [
+      "RME088"
+    ],
+    "code_history_all": "RME088 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Equations of Elasticity: Definition of Stress and Strain: Stress – Strain Relationships – Equations of Equilibrium, Compatibility Equations, Boundary Conditions, Saint Venant’sprinciple – Principal Stresses, Stress Ellipsoid – Stress Invariants."
+      },
+      {
+        "no": 2,
+        "text": "Plane Stress and Plane Strain Problems: Airy’s Stress Function, Bi-Harmonic Equations, Polynomial Solutions, Simple Two-Dimensional Problems in Cartesian Coordinates Like Bending of Cantilever and Simply Supported Beams."
+      },
+      {
+        "no": 3,
+        "text": "Polar Coordinates: Equations of Equilibrium, Strain – Displacement Relations, Stress – Strain Relations, Airy’s Stress Function, Axis – Symmetric Problems, Introduction toDunder’s Table, Curved Beam Analysis, Lame’s, Kirsch, Michell’s And Boussinesque Problems – Rotating Discs."
+      },
+      {
+        "no": 4,
+        "text": "Torsion: Navier’s Theory, St. Venant’s Theory, Prandtl’s Theory on Torsion, Semi- Inverse Method and Applications to Shafts of Circular, Elliptical, Equilateral Triangular and Rectangular Sections. Membrane Analogy."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Theory of Plates and Shells: Classical Plate Theory – Assumptions – Governing Equations – Boundary conditions – Navier’s Method of Solution for Simply Supported Rectangular Plates Levy’s Method of Solution forRectangular Plates Under Different Boundary Conditions."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Wang, C. T., “Applied Elasticity”, McGraw – Hill Co., New York, 1993."
+      },
+      {
+        "no": 2,
+        "book": "Sokolnikoff, I. S., “Mathematical Theory of Elasticity”, McGraw – Hill, New York, 1978."
+      },
+      {
+        "no": 3,
+        "book": "Volterra & J.H. Caines, “Advanced Strength of Materials”, Prentice Hall, New Jersey, 1991."
+      },
+      {
+        "no": 4,
+        "book": "Barber, J. R., “Elasticity”, Kluwer Academic Publishers, 2004."
+      },
+      {
+        "no": 5,
+        "book": "Theory of elasticity by S.Timoshenko."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted; btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (THEORY OF ELASTICITY)",
+    "source_history": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (first ingestion 2019-20); btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_me-ind_y4_syllabus-cbcs_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_me_y4_syllabus-cbcs_2019-20.pdf (unit1, unit5, T, P); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: equation_graphics_not_in_text_layer | Print quirks (btech_me-ind_y4_syllabus-cbcs_2019-20.pdf): Detailed syllabus heading (p.29) prints no code; code RME088 from the DEPARTMENTAL ELECTIVE-6 list (p.2). | UNIT-III (after 'Polar Coordinates:') and UNIT-IV (after 'Torsion:') print multi-line blank gaps in the text layer — equation/figure graphics visible in the PDF print did not extract; page image not renderable in sub-agent context, so the dropped graphic content is recorded here and only the extracted text transcribed verbatim (RULES §6 print-quirk evidence). | Print line-join artifacts kept verbatim: 'toDunder’s Table', 'forRectangular'; Unit-V prints 'Plates   Levy’s' (wide gap, missing separator) — kept verbatim. | Print typos kept verbatim: 'Boussinesque' (Boussinesq), 'Lame’s' (Lamé), 'Volterra & J.H. Caines' (book 3, Cain as commonly printed). | Print quirks (btech_me_y4_syllabus-cbcs_2019-20.pdf): No COs/K-levels, objectives or prerequisites printed in this document (printed blank). | DE-6 pool table prints 'Theory of Elasticity.' with a trailing period — kept in pool record. | Unit headings print without dash: 'UNIT I:' .. 'UNIT V:' — kept as printed. | Unit-III/Unit-IV contain blank-line blocks in the text layer (verified: page has zero embedded images, no dropped equation graphics); Unit-V prints 'Plates Levy's' with no period between the two methods — verbatim, whitespace normalized. | Unit-I prints 'Saint Venant’sprinciple' and Unit-III 'Introduction toDunder’s Table' glued — verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

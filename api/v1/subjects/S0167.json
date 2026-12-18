@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0167",
+    "subject_id": "analytical-techniques-lab",
+    "subject": "Analytical Techniques Lab",
+    "subject_name_print": "Analytical Techniques Lab",
+    "primary_code": "EBT-554",
+    "all_codes": [
+      "EBT-554"
+    ],
+    "code_history_all": "EBT-554 (2009-10, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Exp1   Introduction to quality control. Use concepts of accuracy and precision."
+      },
+      {
+        "no": 2,
+        "exp": "Exp2   compute component of given percentage solution, molarity solution, PRN, PPS solution and stock solution."
+      },
+      {
+        "no": 3,
+        "exp": "Exp3   pH meter : -    List uses of pH meter, measurement, detailed diagram of pH electrod and reference electrode (combined electrod also), find pH of a solution giving detailed account of pH meter operation, troubleshouting. -    Preparation of solution using pH meter. -    Demonstration of the effect of the solution"
+      },
+      {
+        "no": 4,
+        "exp": "Exp4   Spectroscopy :         -    To determine maximum absorption spectra of mixtures (potassium dichromate and potassium permanganate) solution."
+      },
+      {
+        "no": 5,
+        "exp": "Exp5   Centrifugation :             -    Measure components and working of centrifuges, solving g and RPM of centrifuge with respect to various heads. rotors             -    Isolation of cellular organelles by differential centrifugation"
+      },
+      {
+        "no": 6,
+        "exp": "Exp6   Chromatography :             -    Solvent-solvent extraction of plant pigmnets,             -   Use of paper chromatography for separation of plant pigments             -    Use of thin-layer chromatography for amino acid (TLC)             -    Demonstration of Ion-exchange chromatography             -    Demonstration of Gel-exclusion chromatography"
+      },
+      {
+        "no": 7,
+        "exp": "Exp7   Electrophoresis: Electrophoresis of protein by SDS-PAGE"
+      },
+      {
+        "no": 8,
+        "exp": "Exp-8  Demonstration of Sterilization of solution by filteration"
+      },
+      {
+        "no": 9,
+        "exp": "Exp-9 PCR"
+      },
+      {
+        "no": 10,
+        "exp": "Exp-10Demonstration of Dialysis"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Analytical Techniques Lab)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): No L-T-P printed in the subject body (scheme Sem-V row prints 0-0-3, used here). Experiment numbering printed inconsistently: 'Exp1'..'Exp7', then 'Exp-8', 'Exp-9', 'Exp-10' with no space in 'Exp-10Demonstration' - kept verbatim. Typos kept: 'electrod', 'troubleshouting', 'pigmnets', 'filteration', 'PRN, PPS solution'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

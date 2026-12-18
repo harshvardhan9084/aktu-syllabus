@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0383",
+    "subject_id": "blockchain-architecture-design",
+    "subject": "Blockchain Architecture Design",
+    "subject_name_print": "Blockchain Architecture Design | detailed-doc print: BAI071\nBlockchain Architecture Design",
+    "primary_code": "BAI071",
+    "all_codes": [
+      "BAI071",
+      "KCS714",
+      "BCS063",
+      "BCS063H",
+      "BCS-063H",
+      "RCS076",
+      "KIT062",
+      "KIT061"
+    ],
+    "code_history_all": "BAI071 (2025-26, sem-7) -> KCS714 (2024-25) - codes printed with detailed syllabus in btech_ai-ml_y4_syllabus_2024-25.pdf -> BCS063 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> BCS063H + BCS-063H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS076 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> KIT062 + KIT061 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the basic understanding of Blockchain architecture along with its primitives."
+      },
+      {
+        "no": 2,
+        "text": "Explain the requirements for basic protocol along with scalability aspects."
+      },
+      {
+        "no": 3,
+        "text": "Design and deploy the consensus process using frontend and backend."
+      },
+      {
+        "no": 4,
+        "text": "Apply Blockchain techniques for different use cases like Finance, Trade/Supply and Government activities."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Blockchain: Digital Money to Distributed Ledgers, Design Primitives: Protocols, Security, Consensus, Permissions, Privacy. Blockchain Architecture and Design: Basic crypto primitives: Hash, Signature,) Hashchain to Blockchain, Basic consensus mechanisms"
+      },
+      {
+        "no": 2,
+        "text": "Consensus: Requirements for the consensus protocols, Proof of Work (PoW), Scalability aspects of Blockchain consensus protocols Permissioned Blockchains:Design goals, Consensus protocols for Permissioned Blockchains"
+      },
+      {
+        "no": 3,
+        "text": "Hyperledger Fabric (A): Decomposing the consensus process, Hyperledger fabric components, Chaincode Design and Implementation Hyperledger Fabric (B): Beyond Chaincode: fabric SDK and Front End (b) Hyperledger composer tool"
+      },
+      {
+        "no": 4,
+        "text": "Use case 1 : Blockchain in Financial Software and Systems (FSS): (i) Settlements, (ii) KYC, (iii) Capital markets, (iv) Insurance Use case 2: Blockchain in trade/supply chain: (i) Provenance of goods, visibility, trade/supply chain finance, invoice management, discounting, etc"
+      },
+      {
+        "no": 5,
+        "text": "Use case 3: Blockchain for Government: (i) Digital identity, land records and other kinds of record keeping between government entities, (ii) public distribution system, social welfare systems Blockchain Cryptography, Privacy and Security on Blockchain"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mastering Bitcoin: Unlocking Digital Cryptocurrencies, by Andreas Antonopoulos"
+      },
+      {
+        "no": 2,
+        "book": "Blockchain by Melanie Swa, O’Reilly"
+      },
+      {
+        "no": 3,
+        "book": "Hyperledger Fabric - https://www.hyperledger.org/projects/fabric"
+      },
+      {
+        "no": 4,
+        "book": "Zero to Blockchain - An IBM Redbooks course, by Bob Dill, David Smits - https://www.redbooks.ibm.com/Redbooks.nsf/RedbookAbstracts/crse0401.html"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted; btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (Blockchain Architecture Design)",
+    "source_history": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (first ingestion 2025-26); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ai-ds_y4_syllabus_2025-26.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (codes+KCS714); 2025-26: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, T, P); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (codes+BCS063); 2024-25: scheme-line corroboration from btech_csd_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_csd_y4_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2025-26: scheme-line corroboration from btech_cse-ai_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); 2025-26: scheme-line corroboration from btech_cse-aiml_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_cse-ds_y4_syllabus_2025-26.pdf (name_print); 2024-25: scheme-line corroboration from btech_cse-iot_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (codes+BCS063H,BCS-063H); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS076); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_csit-ce-it_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT062,KIT061); 2024-25: scheme-line corroboration from btech_electrical-computer_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_electronics-computer_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: elective-credit-marks-from-scheme-slot-row-B**07* | Print quirks (btech_ai-ds_y4_syllabus_2025-26.pdf): p.7 Unit I prints stray ')' after 'Signature,': 'Hash, Signature,) Hashchain to Blockchain' — kept verbatim. | p.7 textbook 4 printed with each word separated across lines/extra spacing ('Zero to Blockchain - An IBM Redbooks course, by Bob Dill, David Smits - https://...'); joined word-wise, text verbatim. | Textbook 2 prints 'Melanie Swa' (for Swan) — kept verbatim. | Only 4 COs printed (no CO 5 row). | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Only four COs printed (CO 1-4) | Print typos kept: 'Mstering Bitcoin', 'Melanie Swa', 'Signature,)' stray bracket, 'Hashchain', 'Blockchains:Design' | Textbooks 3-4 are URL references printed as-is; book 4 URL printed across many short line fragments (joined) | Print quirks (btech_ai-ml_y4_syllabus_2025-26.pdf): Unit-I prints stray ')' in 'Hash, Signature,) Hashchain to Blockchain' — kept verbatim (text layer and page parse agree). | Unit-II prints 'Permissioned Blockchains:Design goals' (missing space) — kept verbatim. | Only four COs printed (CO 1–CO 4); no CO 5. | Text book 2 prints 'Melanie Swa' (sic) — kept verbatim. | Text book 4 printed with single-word-per-line justification; words rejoined with single spaces. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Only four course outcomes (CO 1..CO 4) are printed - all transcribed; no CO 5. | Unit-I prints a stray closing parenthesis: 'Basic crypto primitives: Hash, Signature,) Hashchain to Blockchain' - kept verbatim (page 30). | Unit-II prints 'Permissioned Blockchains:Design goals' (missing space) - kept verbatim. | Book 1 prints 'Mstering Bitcoin' (Mastering), book 2 'Melanie Swa' (Swan); book 4 is heavily line-broken in the text layer (one word per line) - reassembled with single spaces from the visible print. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): This subject prints only four course outcomes (CO1-CO4). | Unit-I prints stray closing parenthesis 'Signature,)' — kept verbatim. | Book 1 prints 'Mstering Bitcoin' (typo for Mastering) — kept verbatim. | Book 2 prints 'Melanie Swa' (as printed) — kept verbatim. | Book 4 title tokens were spread across the text layer's column layout ('Zero to Blockchain - An IBM Redbooks course, by Bob Dill, David Smits -' + URL); joined with single spaces. | Semester-VI scheme table (p.3) pools this code under 'Departmental Elective-III'. | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Only four COs printed (CO 1–CO 4); no CO 5 row printed for this subject (verified on page image OCR). | Subject heading prints 'Block chain Architecture Design' (space in 'Block chain'); p.3 pool list prints 'Blockchain Architecture Design'. | Unit I prints stray close-parenthesis: 'Hash, Signature,) Hashchain to Blockchain' — kept verbatim (verified on page image OCR). | Unit II prints 'Blockchains:Design goals' without space after colon ('Permissioned Blockchains:Design goals') — kept verbatim. | Textbook 1 prints 'Mstering Bitcoin' (for Mastering); textbook 2 prints 'Melanie Swa' (for Swan) — kept verbatim. | Textbook 4 URL wrapped across two lines in print; rejoined without space as 'https://www.redbooks.ibm.com/Redbooks.nsf/RedbookAbstracts/crse0401.html'. | Print quirks (btech_cse-ai_y4_syllabus_2025-26.pdf): Only 4 COs printed (no CO 5 row in the CO table). | Unit-I prints a stray ')' after 'Signature,' — 'Hash, Signature,) Hashchain to Blockchain'. | Unit-II prints 'Permissioned Blockchains:Design goals' (missing space after colon, as printed). | Textbook 2 prints 'Blockchain by Melanie Swa, O’Reilly' ('Melanie Swa' as printed). | Textbook 4 is printed with wide justification spacing ('Zero to Blockchain - An IBM Redbooks course, by Bob Dill, David Smits - https://...'); joined with single spaces. | Print quirks (btech_cse-aiml_y4_syllabus_2025-26.pdf): Only four COs printed (CO 1-CO 4); no fifth CO printed | Unit I prints 'Hash, Signature,) Hashchain' — stray ')' ",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

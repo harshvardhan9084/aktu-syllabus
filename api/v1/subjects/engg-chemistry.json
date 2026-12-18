@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S1043",
+    "subject_id": "engg-chemistry",
+    "subject": "Engg. Chemistry",
+    "subject_name_print": "Engg. Chemistry | detailed-doc print: NAG-102: Engg. Chemistry | detailed-doc print: Engg. Chemistry",
+    "primary_code": "EAG-103",
+    "all_codes": [
+      "EAG-103",
+      "NAG-102"
+    ],
+    "code_history_all": "EAG-103 (2008-09, sem-1) -> NAG-102 (2013-14) - codes printed with detailed syllabus in btech_ag_syllabus_2013-14.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2008-09",
+    "first_introduced_session": "2008-09",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Water: Temporary and Permanent hardness,Disadvantage of hard water, scale and sludge formation in boilers, boiler corrosion. Chemical fuels: classification of fuels, calorific values, Advantages of solid, liquid and gaseous fuels"
+      },
+      {
+        "no": 2,
+        "text": "Corrosion: causes, types and method of prevention pitting and stress corrosion. Lubricants: properties, mechanism classification and tests. Viscosity and viscosity index Flash and Fire point, Cloud Point and Pour Point"
+      },
+      {
+        "no": 3,
+        "text": "Polymers: Types of Polymerization, properties, use and methods for the determination of molecular weight of polymers Electro chemistry: specific molecular and equivalent conductivity, determination of conductivity, E.M.F and it's measurements. Polarization and Over voltages"
+      },
+      {
+        "no": 4,
+        "text": "chemical kinetics: order and molecularity of reaction, first and second order reaction.Derivation of equation for first order and second order reaction, Determination of order of reaction. Energy of activation and Arrbenus equation. Numerical of first and second order reactions."
+      },
+      {
+        "no": 5,
+        "text": "Food Chemistry: Principles of food chemistry, Introduction to lipids, Proteins, Carbohydrates, Vitamins, Minerals Preservators, Colouring and Flavoringand reagents of food. Enzymes and their use."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Organic Chemistry, Finar,L.L : Addison –Wesley Longman, Limited,2004"
+      },
+      {
+        "no": 2,
+        "book": "Advance organic Chemistry, by Cotton,F.A. Wilkinson G., Murrillo, C A . and Bochmann Wiley, ehichester,1999"
+      },
+      {
+        "no": 3,
+        "book": "Elements of Physical Chemistry, Glasstonne, Samuel B. ELBS, 2005"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Text Book of Polymer Science by F.W.Billmeyer, John Wiley & Sons, 1994"
+      },
+      {
+        "no": 2,
+        "book": "Corrosion Engineering by M.G. Fontana, McGraw Hill Publications."
+      },
+      {
+        "no": 3,
+        "book": "Inorganic Chemistry (I.D. Lee)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted; btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920 pp.as-drafted; btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted",
+    "source_scheme_line": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (Engg. Chemistry)",
+    "source_history": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (first ingestion 2008-09); btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920 pp.as-drafted (detailed syllabus ingested 2013-14); btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from btech_ag_evaluation-scheme_2008-09.pdf; 2013-14: detailed syllabus ingested/verified from btech_ag_syllabus_2013-14.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); 2008-09: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2008-09.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, refbooks, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_syllabus_2013-14.pdf): Reference section printed as 'Reference Material:' | Unit sub-rows '1a.', '2.a', '3.a' printed with blank topic cells; content printed under '1b.', '2b.', '3.b.' (p.7) | Print typos kept verbatim: 'Chemical Kinatics', 'Arrbenus equation', 'Minerals Preservators', 'Cengage Lerening' | Print quirks (btech_ag_y4_syllabus_2008-09.pdf): Detail page (p.6) header prints 'EAG-103 ENGG. CHEMISTRY'; unit headers printed as 'Unit-1'..'Unit-5' (numerals). | Printed typos kept verbatim: 'Arrbenus equation', 'Addision –Wesley', 'ehichester', 'Glasstonne', 'Preservators', 'Flavoringand', 'it's measurements'. | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

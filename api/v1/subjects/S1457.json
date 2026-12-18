@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1457",
+    "subject_id": "heat-transfer-and-operation",
+    "subject": "Heat Transfer and Operation",
+    "subject_name_print": "HEAT TRANSFER AND OPERATION",
+    "primary_code": "REV077",
+    "all_codes": [
+      "REV077"
+    ],
+    "code_history_all": "REV077 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Conduction convection & radiation. General laws of heat transfer. Fourier's law, Thermal Conductivity – its variation with temperature & Pressure and its relationship with electrical conductivity. Heat transfer through composite walls and cylinders. Unsteady state heat transfer through some important shapes. Different types of insulating materials, general properties & application of insulators."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Natural convection: Natural convection from vertical plates & horizontal cylinders. Forced convection: In laminar flow - Heat transfer in plate & tubes. In turbulent flow - Empirical equations for individual coefficients: inside tubes, outside tubes, outside bundle of tubes, flow past spheres. Significance of Prandtl No., Nusselt No., Grashof No., Graetz No. & Peclet No. Correction for tube length. Corrections for heating and cooling the fluid. Various analogies between heat & momentum transfer."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Radiation: Radiation laws like Stefan Boltzmann’s law, Kirchhoff’s law, Wien’s law, Plank's law etc. Black body, Grey body. Transmissivity, Absorptivity, Reflectivity, Emissivity of black bodies and gray bodies. Application of thermal radiation: Radiation Transfer between surfaces. Radiation through semi transparent materials"
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Heat transfer with phase change: Boiling of liquids, Pool boiling curve, different types of pool boiling, condensation of vapor, film wise & drop wise condensation, weighted LMTD & Overall Heat transfer Coefficient for desuperheating & sub cooling. Evaporation: Performance of tubular evaporator. Individual & overall Coefficients, Capacity & economy of evaporators. Boiling point elevation, Durhing’s rule, Effect of liquid head & friction on pressure drop, Types of evaporators, Multiple effect evaporators. Vapor recompression, Thermal recompression & mechanical recompression."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Heat Exchange equipments: Double pipe heat exchangers. Individual and overall heat transfer coefficient, LMTD, Variable overall Heat transfer coefficient, fouling factors, Shell & tube heat exchangers, LMTD correction factors, Extended surface heat exchangers, Fin efficiency and fin effectiveness ."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "“Heat Transmission”, W. H. McAdams, McGraw Hill, 3rd Edition."
+      },
+      {
+        "no": 2,
+        "book": "“Process Heat Transfer”, D. Q. Kern, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "“Unit Operations of Chemical Engineering”, McCabe W L, Smith J C, Harriott P, 7th Ed. McGraw Hill, 2005."
+      },
+      {
+        "no": 4,
+        "book": "“Heat Transfer”, J. P. Holman, McGraw Hill, Tenth Edition"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted",
+    "source_scheme_line": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (HEAT TRANSFER AND OPERATION)",
+    "source_history": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_env_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_env_y4_syllabus-cbcs_2019-20.pdf): Printed code 'REV-077' on syllabus page (p.10); scheme table (p.2) prints 'REV077' under 'Elective -4' (Core Deptt., 3---1---0, 70/20/10/100, credit 4). | Subject name mismatch between scheme table ('Heat transfer and operations') and detailed page ('HEAT TRANSFER AND OPERATION') — both printed, kept verbatim. | Printed typos kept verbatim: 'Durhing’s rule', 'Plank's law', trailing 'effectiveness .' (Unit-V). | No COs/K-levels printed in this document.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

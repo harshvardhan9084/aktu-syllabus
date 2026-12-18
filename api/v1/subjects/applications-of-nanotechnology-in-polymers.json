@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S0191",
+    "subject_id": "applications-of-nanotechnology-in-polymers",
+    "subject": "Applications of Nanotechnology in Polymers",
+    "subject_name_print": "APPLICATIONS OF NANOTECHNOLOGY IN POLYMERS",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Importance and emergence of nanotechnology, Size dependence of properties, crystal structure, energy bands, insulators, semiconductors and conductors, gaps of semiconductors, Fermi surfaces, localized particles."
+      },
+      {
+        "no": 2,
+        "text": "Improvements in solar energy conversion and storage; better energy efficient lighting; stronger and newer materials to improve energy transportation efficiency; use of low-energy chemical pathways to break down toxic substances for remediation and restoration; Device applications, Use in hydrogen Storage and Production, Fuel Cells, Battery, Carbon Nanotubes for energy storage."
+      },
+      {
+        "no": 3,
+        "text": "Polymeric Nanoelectronics, Molecular Electronics Components, Concepts of Nano polymer based switches and complex molecular devices, Molecular rectifying diode switches, Polymeric nanophotonic, Photonic Properties of Nanomaterials; Photon Absorption, Emission & Scattering, Band gap of Nanoscale Semiconductors, Laser & uses of Quantum Dots, Lasers based on Quantum Confinement Near Field Light, Optical Tweezers, Photonic Crystals, Semiconductor nanowires, Basics of Nanoelectronics& Nano computer architectures."
+      },
+      {
+        "no": 4,
+        "text": "Nano polymers in Medicines, Nanomedicine, Molecular design using biological selection, DNA and protein based nanocircuitry, Neurons for network formation, DNA based nanomechanical devices, Drug Delivery."
+      },
+      {
+        "no": 5,
+        "text": "Therapeutic action of nanoparticles and nanodevices, Targeted, Nontargeted delivery, Controlled drug release; exploiting novel delivery routes using nanoparticles; gene therapy using nanoparticles."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Organic and Inorganic Nanostructures/ Nabok/ Artech House, 2005."
+      },
+      {
+        "no": 2,
+        "book": "Nanoscience: Nanotechnologies and Nanophysics/ Dupas, Houdy, Lahmani/ Springer-Verlag Berlin Heidelberg,2007."
+      },
+      {
+        "no": 3,
+        "book": "Nanostructured Materials and Nanotechnology/ H.S. Nalwa/ Academic Press, 2002."
+      },
+      {
+        "no": 4,
+        "book": "A Textbook of Nanoscience and Nanotechnology/ Pradeep/ Tata McGraw Hill Education Pvt. Ltd. 2012."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_y4_syllabus-cbcs_2019-20.pdf#0cbe0cde1dcf85fa pp.as-drafted",
+    "source_scheme_line": "btech_plastic_y4_syllabus-cbcs_2019-20.pdf#0cbe0cde1dcf85fa pp.as-drafted (APPLICATIONS OF NANOTECHNOLOGY IN POLYMERS)",
+    "source_history": "btech_plastic_y4_syllabus-cbcs_2019-20.pdf#0cbe0cde1dcf85fa pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_plastic_y4_syllabus-cbcs_2019-20.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_plastic_y4_syllabus-cbcs_2019-20.pdf): NO CODE PRINTED: the detailed-syllabus page (p.25) prints no subject code, and the printed DEPARTMENTAL ELECTIVE-6 pool table (p.3) lists RPL085-RPL088 with names duplicating the DE-4 pool that do NOT match the printed DE-6 syllabus headings — code left blank per zero-guessing rule (see doc-level flag). | Print typos kept verbatim: 'Nanoelectronics& Nano computer architectures' (missing space, Unit-III), 'Polymeric nanophotonic' (sic), 'Heidelberg ,2007' / 'Press , 2002' (stray spaces before commas); book titles separated by slashes '/' in the print. | No course outcomes (COs), K-levels, objectives, eligibility or prerequisites printed in this document. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "data": {
+    "rr_id": "S0865",
+    "subject_id": "digital-image-processing-mca",
+    "subject": "Digital Image Processing",
+    "subject_name_print": "Digital Image Processing",
+    "primary_code": "NBC-901",
+    "all_codes": [
+      "NBC-901",
+      "KCA025",
+      "BMC025",
+      "RCA-E34"
+    ],
+    "code_history_all": "NBC-901 (2016-17, sem-9) -> KCA025 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC025 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> RCA-E34 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the basic concepts of two-dimensional signal acquisition, sampling, \nquantization and color model."
+      },
+      {
+        "no": 2,
+        "text": "Apply image processing techniques for image enhancement in both the spatial \nand frequency domains."
+      },
+      {
+        "no": 3,
+        "text": "Apply and compare image restoration techniques in both spatial and frequency \ndomain."
+      },
+      {
+        "no": 4,
+        "text": "Compare edge based and region based segmentation algorithms for ROI \nextraction."
+      },
+      {
+        "no": 5,
+        "text": "Explain compression techniques and descriptors for image processing."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital Image Fundamentals: Steps in Digital Image Processing – Components \n– Elements of Visual Perception – Image Sensing and Acquisition – Image \nSampling and Quantization – Relationships between pixels – Color image \nfundamentals – RGB, HSI models, Two-dimensional mathematical \npreliminaries, 2D transforms – DFT, DCT."
+      },
+      {
+        "no": 2,
+        "text": "Image Enhancement: Spatial Domain: Gray level transformations – Histogram \nprocessing – Basics of Spatial Filtering–Smoothing and Sharpening Spatial \nFiltering, Frequency Domain: Introduction to Fourier Transform– Smoothing \nand Sharpening frequency domain filters – Ideal, Butterworth and Gaussian \nfilters, Homomorphic filtering, Color image enhancement."
+      },
+      {
+        "no": 3,
+        "text": "Image Restoration: Image Restoration – degradation model, Properties, Noise \nmodels – Mean Filters – Order Statistics –Adaptive filters – Band reject Filters \n– Band pass Filters – Notch Filters – Optimum Notch Filtering – Inverse \nFiltering – Wiener filtering"
+      },
+      {
+        "no": 4,
+        "text": "Image Segmentation: Edge detection, Edge linking via Hough transform – \nThresholding – Region based segmentation – Region growing – Region splitting \nand merging – Morphological processing- erosion and dilation, Segmentation by \nmorphological watersheds – basic concepts – Dam construction – Watershed \nsegmentation algorithm."
+      },
+      {
+        "no": 5,
+        "text": "Image Compression and Recognition: Need for data compression, Huffman, \nRun Length Encoding, Shift codes, Arithmetic coding, JPEG standard, MPEG. \nBoundary representation, Boundary description, Fourier Descriptor, Regional \nDescriptors – Topological feature, Texture – Patterns and Pattern classes – \nRecognition based on matching."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rafael C. Gonzalez, Richard E. Woods, “Digital Image Processing”, Pearson, Third Edition, \n2010."
+      },
+      {
+        "no": 2,
+        "book": "Anil K. Jain, “Fundamentals of Digital Image Processing”, Pearson, 2002."
+      },
+      {
+        "no": 3,
+        "book": "Kenneth R. Castleman, “Digital Image Processing” Pearson, 2006."
+      },
+      {
+        "no": 4,
+        "book": "D, E. Dudgeon and R M. Mersereau, “Multidimensional Digital Signal Processing”, Prentice \nHall Professional Technical Reference, 1990."
+      },
+      {
+        "no": 5,
+        "book": "William K. Pratt, “Digital Image Processing” John Wiley, New York, 2002."
+      },
+      {
+        "no": 6,
+        "book": "Milan Sonka et al, “Image processing, analysis and machine vision Brookes/Cole”, Vikas \nPublishing House, 2nd edition,1999."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rafael C. Gonzalez, Richard E. Woods, “Digital Image Processing”, Pearson, Third Edition, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Anil K. Jain, “Fundamentals of Digital Image Processing”, Pearson, 2002."
+      },
+      {
+        "no": 3,
+        "book": "Kenneth R. Castleman, “Digital Image Processing” Pearson, 2006."
+      },
+      {
+        "no": 4,
+        "book": "D, E. Dudgeon and R M. Mersereau, “Multidimensional Digital Signal Processing”, Prentice Hall Professional Technical Reference, 1990."
+      },
+      {
+        "no": 5,
+        "book": "William K. Pratt, “Digital Image Processing” John Wiley, New York, 2002."
+      },
+      {
+        "no": 6,
+        "book": "Milan Sonka et al, “Image processing, analysis and machine vision Brookes/Cole”, Vikas Publishing House, 2nd edition,1999."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (Digital Image Processing)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit4, co1, co2, co3, co4, co5...); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (codes+RCA-E34); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Unit V heading is printed as 'UNIT-V Registration' combining unit number with topic. | Textbook 2 wraps across lines: 'John Wiley and / Sons, NY.' | No References section printed; only Text Books. | subject_id 'digital-image-processing' is owned by another course's row; id suffixed to 'digital-image-processing-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:digital-image-processing — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2021-22.pdf): Unit II has 'Spatial Filtering–Smoothing' without space | Unit II has 'Fourier Transform–' without space | CO texts have trailing spaces after the period | Suggested Reading 4 has 'D, E. Dudgeon' with comma after D | Unit numbers are Roman numerals (I-V) | Print quirks (mca_y2_syllabus_2025-26.pdf): Course Outcome ( CO) has an extra space before CO. | The table header 'Proposed Lecture' is split across two lines. | In unit II, 'Filtering–Smoothing' and 'Transform– Smoothing' contain inconsistent spacing. | Book 4 has a comma after 'D' in 'D, E. Dudgeon'. | Book 6 has 'Brookes/Cole' without a comma before it. | Print quirks (mca_y3_syllabus_2018-19.pdf): Header printed as 'REFRENCES:' (misspelled) instead of 'REFERENCES' | 'thareholding' appears twice in Unit V (printed typo for 'thresholding') | 'Gonzalvez' in reference 1 is a printed typo (likely 'Gonzalez') | Unit V has 'Registration:' followed by stray whitespace/blank lines before the content begins | Reference 1 wraps across two lines with 'Pearson' and 'Education.' separated by a line break",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0427",
+    "subject_id": "cad-computer-aided-design-for-electronics-lab",
+    "subject": "CAD (Computer-Aided Design) for Electronics Lab",
+    "subject_name_print": "CAD (COMPUTER-AIDED DESIGN) FOR ELECTRONICS LAB",
+    "primary_code": "BEC653B",
+    "all_codes": [
+      "BEC653B",
+      "BEC-653B"
+    ],
+    "code_history_all": "BEC653B (2025-26, sem-6) / BEC-653B (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design and analyze the performance of different type of inverters."
+      },
+      {
+        "no": 2,
+        "text": "Design and analyze the performance of the basic logic gates using CMOS inverter circuit."
+      },
+      {
+        "no": 3,
+        "text": "Design and analyze the performance of the memory based digital circuits using CMOS inverter circuit."
+      },
+      {
+        "no": 4,
+        "text": "Analyze the performance of the different configuration of MOS amplifier circuits."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "(a) Transient Analysis of BJT inverter using step input. (b) DC Analysis (VTC) of BJT inverter"
+      },
+      {
+        "no": 2,
+        "exp": "(a) Transient Analysis of NMOS inverter using step input. (b) Transient Analysis of NMOS inverter using pulse input. (c) DC Analysis (VTC) of NMOS inverter."
+      },
+      {
+        "no": 3,
+        "exp": "(a) Analysis of CMOS inverter using step input. (b) Transient Analysis of CMOS inverter using step input with parameters. (c) Transient Analysis of CMOS inverter using pulse input. (d) Transient Analysis of CMOS inverter using pulse input with parameters. (e) DC Analysis (VTC) of CMOS inverter with and without parameters."
+      },
+      {
+        "no": 4,
+        "exp": "Transient & DC Analysis of NAND Gate using CMOS inverter."
+      },
+      {
+        "no": 5,
+        "exp": "Transient Analysis of NOR Gate inverter and implementation of XOR gate using NOR gate"
+      },
+      {
+        "no": 6,
+        "exp": "To design and perform transient analysis of D latch using CMOS inverter."
+      },
+      {
+        "no": 7,
+        "exp": "To design and perform the transient analysis of SR latch circuit using CMOS inverter."
+      },
+      {
+        "no": 8,
+        "exp": "To design and perform the transient analysis of CMOS transmission gate."
+      },
+      {
+        "no": 9,
+        "exp": "Analysis of frequency response of Common Source amplifiers."
+      },
+      {
+        "no": 10,
+        "exp": "Analysis of frequency response of Source Follower amplifiers"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; #4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (CAD (COMPUTER-AIDED DESIGN) FOR ELECTRONICS LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Experiment list printed in two parts: 'Part A' (PSPICE Experiments, 10 items) and 'Part B : HDL (using VHDL program module & verilog Module)' with 'VHDL PROGRAMS' sub-header (6 items) — as printed. | p32 footer prints 'Page 30' (misnumbered footer, as printed). | Print quirks (): Part B heading appears as 'Part B :' with a space before colon. | Experiment numbering restarts at 1 in Part B (VHDL programs). | Headings 'PSPICE Experiments:' and 'VHDL PROGRAMS' are printed but are not experiments themselves. | The page header 'Curriculum & Evaluation Scheme (V & VI semester)' and 'Page 32' appear above the subject detail. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

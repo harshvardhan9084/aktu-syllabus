@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0029",
+    "subject_id": "advance-textile-printing-technology-nptel-moocs",
+    "subject": "ADVANCE TEXTILE PRINTING TECHNOLOGY (NPTEL/MOOCS)",
+    "subject_name_print": "ADVANCE TEXTILE PRINTING TECHNOLOGY (NPTEL/MOOCS)",
+    "primary_code": "RCT085",
+    "all_codes": [
+      "RCT085"
+    ],
+    "code_history_all": "RCT085 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (3 RCT085 RCT086 RCT087 DEPTT. ELECTIVE VI* ADVANCE TEXTILE PRINTING TECHNOLOGY (NPTEL/MOOCS) QUALITY CONTROL IN HOME TEX)",
+    "source_history": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH 4th YEAR Carpet & Textile Technology' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '4' from the same cover evidence (repair_b13_branch_scope.py); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf): CBCS print: '(NPTEL/MOOCS)' tag part of the printed subject name | No unit-wise division, no COs, no references printed on p.17 — content is an 8-item bullet topic list | Stray print '324' at the end of p.17 (below the bullet list) — page-number artifact from the source compilation, recorded as a non_subject_row | 2026-10-31T02:09:00+00:00 B13 patch: doc prints no unit-structured detailed syllabus for this row (RCT753: training description paragraph p.13 only; RCT080/RCT085: NPTEL/MOOCS topic bullet list preserved verbatim in draft topics_print); zero-guess forbids inventing units (RULES §6).",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

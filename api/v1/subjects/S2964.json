@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2964",
+    "subject_id": "underground-metal-mining-lab",
+    "subject": "Underground Metal Mining Lab",
+    "subject_name_print": "UNDERGROUND METAL MINING LAB",
+    "primary_code": "BMN-651",
+    "all_codes": [
+      "BMN-651"
+    ],
+    "code_history_all": "BMN-651 (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze and Compare Underground Stoping Methods: Critically compare and contrast various bulk mining methods, such as blast hole stoping, sub-level open stoping, sub-level caving, and block caving, understanding their applicability, advantages, and limitations for different ore body geometries and depths."
+      },
+      {
+        "no": 2,
+        "text": "Design Support-Intensive Mining Systems: Design and explain the principles behind support-intensive stoping methods including cut and fill, square-set stoping, post pillar, shrinkage, and sub-level top slicing, recognizing their suitability for specific ore types (e.g. manganese) and ground conditions."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate Specialized Mining Techniques: Understand the application of leaching techniques in ore mining and identify specialized stoping methods used for gold deposits at greater depths."
+      },
+      {
+        "no": 4,
+        "text": "Address Challenges of Deep Mining: Identify and articulate the unique problems and challenges associated with mining at greater depths, including rock mechanics issues, heat, and logistics."
+      },
+      {
+        "no": 5,
+        "text": "Apply Design Principles to Underground Layouts: Apply design principles to create conceptual layouts for complex underground mining systems, specifically for block caving and sub-level top slicing."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Application of blast hole stoping and its comparison with sub-level open stoping"
+      },
+      {
+        "no": 2,
+        "exp": "Cut and fill methods used in different Indian deposits"
+      },
+      {
+        "no": 3,
+        "exp": "Sub-level caving and block caving methods for deeper deposits."
+      },
+      {
+        "no": 4,
+        "exp": "Square-set stoping for excavation of manganese ore deposit"
+      },
+      {
+        "no": 5,
+        "exp": "Application of leaching technique in ore mining"
+      },
+      {
+        "no": 6,
+        "exp": "Stoping techniques used in excavation of gold deposit at deeper depth"
+      },
+      {
+        "no": 7,
+        "exp": "Design of Post pillar method"
+      },
+      {
+        "no": 8,
+        "exp": "Design of Shrinkage method"
+      },
+      {
+        "no": 9,
+        "exp": "Problem for mining for greater depth."
+      },
+      {
+        "no": 10,
+        "exp": "Design of block caving."
+      },
+      {
+        "no": 11,
+        "exp": "Design Sub level top slicing"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (UNDERGROUND METAL MINING LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. 'List of Experiments:' (11 items) then COs. | Course outcomes print as bullets (no numbers); numbered 1-5 sequentially here. | CO preamble prints 'Course outcomes: Upon successful completion of this course, students will be able to:'. | L-T-P, credit and marks from the VIth-semester course-structure row (p.3): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

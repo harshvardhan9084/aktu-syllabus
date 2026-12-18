@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0786",
+    "subject_id": "departmental-elective-ii",
+    "subject": "Departmental Elective-II",
+    "subject_name_print": "Departmental Elective-II",
+    "primary_code": "BEE055-BEE058",
+    "all_codes": [
+      "BEE055-BEE058"
+    ],
+    "code_history_all": "BEE055-BEE058 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (Departmental Elective-II)",
+    "source_history": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (first ingestion 2024-25); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ee_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (T, P); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: ELECTIVE-POOL-ROW,detailed_syllabus_not_printed | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): elective-pool scheme row; member syllabi ARE detailed in this document: BEE055 Optimization Techniques (pp.36-37), BEE056 Neural Networks & Fuzzy Systems (p.38), BEE057 Digital Signal Processing (pp.39-40), BEE058 Analog & Digital Communication (pp.41-42). | Code printed as wrapped range 'BEE055- BEE058'; recorded as printed range token (pool range exempt per RULES §2). | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): elective-pool scheme row; member syllabi ARE detailed in this document: BEE055 Optimization Techniques (pp.36-37), BEE056 Neural Networks & Fuzzy Systems (p.38), BEE057 Digital Signal Processing (pp.39-40), BEE058 Analog & Digital Communication (pp.41-42). | Code printed as wrapped range 'BEE055- BEE058'; recorded as printed range token (pool range exempt per RULES §2). | Scheme list below the table prints member name 'Neural Networks & Fuzzy System' (singular) while detail header prints 'NEURAL NETWORKS & FUZZY SYSTEMS'.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

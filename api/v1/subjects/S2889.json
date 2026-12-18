@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S2889",
+    "subject_id": "theory-of-computation",
+    "subject": "Theory of Computation",
+    "subject_name_print": "Theory of Computation",
+    "primary_code": "BBC013",
+    "all_codes": [
+      "BBC013"
+    ],
+    "code_history_all": "BBC013 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamentals of automata theory and construct DFA, NFA, and regular expressions for regular languages"
+      },
+      {
+        "no": 2,
+        "text": "Analyze regular languages using pumping lemma and design context-free grammars for context-free languages."
+      },
+      {
+        "no": 3,
+        "text": "Design pushdown automata and relate them with context-free grammars for solving language recognition problems."
+      },
+      {
+        "no": 4,
+        "text": "Explain Turing machines and evaluate computability and decidability of problems."
+      },
+      {
+        "no": 5,
+        "text": "Analyze computational complexity of algorithms and distinguish between tractable and intractable problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Automata and Regular Language: Mathematical preliminaries, Alphabets, Strings, Languages, Deterministic finite Automata (DFA)-Formal Definition, Simplified notation: State transition graph, Transition table, Language of DFA, Nondeterministic finite Automata (NFA), NFA with epsilon transition, Language of NFA, Equivalence of NFA and DFA, Minimization of Finite Automata."
+      },
+      {
+        "no": 2,
+        "text": "Regular Expression Languages and Context-Free Grammars: Regular expression (RE), Definition, Operators of regular expression and their precedence, Algebraic laws for Regular expressions, Kleen’s Theorem, Regular expression to FA, DFA to Regular expression, Arden Theorem, Non Regular Languages, Pumping Lemma for regular Languages, Closure properties of Regular Languages, Decision properties of Regular Languages, FA with output: Moore and Mealy machine, Equivalence of Moore and Mealy Machine, Applications and Limitation of FA."
+      },
+      {
+        "no": 3,
+        "text": "Context free grammar (CFG) and Context Free Languages (CFL): Definition, Examples, Derivation, Derivation trees, Ambiguity in Grammar,  Ambiguous to Unambiguous CFG, Useless symbols, Simplification of CFGs, Normal forms for CFGs: CNF and GNF, Closure proper ties of CFLs, Decision Properties of CFLs: Emptiness, Pumping lemma for CFLs."
+      },
+      {
+        "no": 4,
+        "text": "Pushdown Automata and Context-Free Languages: Push Down Automata (PDA): Description and definition, Instantaneous Description, Language of PDA, Acceptance by Final state, Acceptance by empty stack, Deterministic PDA, Equivalence of PDA and CFG, CFG to PDA and PDA to CFG, Two stack PDA."
+      },
+      {
+        "no": 5,
+        "text": "Turing Machines and Computability: Turing machines (TM): Basic model, definition and representation, Instantaneous Description, Language acceptance by TM, Variants of Turing Machine, TM as Computer of Integer functions, Universal TM, Church’s Thesis, Recursive and recursively enumerable languages, Halting problem, Introduction to Undecidability, Undecidable problems about TMs. Post correspondence problem (PCP), Modified PCP, Introduction to recursive function theory"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Hopcroft, Ullman, “Introduction to Automata Theory, Languages and Computation”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "KLP Mishra and N. Chandrasekaran, “Theory of Computer Science: Automata, Languages and Computation”, PHI Learning Private Limited, Delhi India."
+      },
+      {
+        "no": 3,
+        "book": "Peter Linz, \"An Introduction to Formal Language and Automata\", Narosa Publishing house."
+      },
+      {
+        "no": 4,
+        "book": "YN Singh “Mathematical Foundation of Computer Science”, New Age International."
+      },
+      {
+        "no": 5,
+        "book": "Malviya, AK \"Theory of Computation and Application\", BPaperback Publications ."
+      },
+      {
+        "no": 6,
+        "book": "Papadimitrou, C. and Lewis, CL, “Elements of the Theory of Computation”, Pearson Publication."
+      },
+      {
+        "no": 7,
+        "book": "K. Krithivasan and R. Rama; Introduction to Formal Languages, Automata Theory and Computation; Pearson Education."
+      },
+      {
+        "no": 8,
+        "book": "Harry R. Lewis and Christos H. Papadimitriou, Elements of the theory of Computation, Second Edition, Prentice-Hall of India Pvt. Ltd."
+      },
+      {
+        "no": 9,
+        "book": "Micheal Sipser, “Introduction of the Theory and Computation”, Thomson Learning."
+      },
+      {
+        "no": 10,
+        "book": "Katuri Viswanath, “Introduction to Mathematical Computer Science, An” Universities Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Theory of Computation)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.15: Unit-III prints 'Closure proper ties of CFLs' (misprint); kept verbatim. | p.16: book 5 prints 'BPaperback Publications .' and book 9 'Micheal Sipser, “Introduction of the Theory and Computation”'; typos kept verbatim. | Elective-I pool subject (Sem-V); scheme values from printed 'Elective-I' scheme row (p.2).",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

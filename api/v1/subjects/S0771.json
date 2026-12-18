@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S0771",
+    "subject_id": "database-management-systems-lab-mca",
+    "subject": "Database Management Systems Lab",
+    "subject_name_print": "DATABASE MANAGEMENT SYSTEMS LAB",
+    "primary_code": "BMI452",
+    "all_codes": [
+      "BMI452",
+      "RCAI-651",
+      "KCA252",
+      "RCA-452"
+    ],
+    "code_history_all": "BMI452 (2025-26, sem-4) -> RCAI-651 (2019-20) - codes printed with detailed syllabus in mca-integrated_y3_syllabus-cbcs_2019-20.pdf -> KCA252 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> RCA-452 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "Write SQL commands for DDL, DML and DCL."
+      },
+      {
+        "no": 2,
+        "text": "Write SQL commands to query a database."
+      },
+      {
+        "no": 3,
+        "text": "Write PL/SQL programs for implementing stored procedures, stored functions, cursors, trigger and packages."
+      }
+    ],
+    "co_kls": "[\"K5\", \"K3\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Install oracle/ MYSQL."
+      },
+      {
+        "no": 2,
+        "exp": "Create Entity-Relationship Diagram using case tools."
+      },
+      {
+        "no": 3,
+        "exp": "Write SQL statements Using ORACLE /MYSQL:\na) Write basic SQL SELECT statements.\nb) Restrict and sort data.\nc) Display data from multiple tables.\nd) Aggregate data using group function.\ne) Manipulate data.\nf) Create and manage tables."
+      },
+      {
+        "no": 4,
+        "exp": "Create cursor."
+      },
+      {
+        "no": 5,
+        "exp": "Create procedure and functions."
+      },
+      {
+        "no": 6,
+        "exp": "Create packages and triggers."
+      },
+      {
+        "no": 7,
+        "exp": "Design and implement any one:\na) Payroll Processing System.\nb) Library Information System.\nc) Student Information System."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted; mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (DATABASE MANAGEMENT SYSTEMS LAB)",
+    "source_history": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (first ingestion 2025-26); mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (detailed syllabus ingested 2019-20); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mca-integrated_y2_syllabus_2025-26.pdf; 2019-20: detailed syllabus ingested/verified from mca-integrated_y3_syllabus-cbcs_2019-20.pdf (codes+RCAI-651); 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (codes+KCA252); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-452)",
+    "notes": "Print quirks (mca-integrated_y2_syllabus_2025-26.pdf): CO3 printed without space (as 'CO3' vs 'CO 1', 'CO 2') | Note section indented with extra spaces | 'Install oracle/ MYSQL.' has odd spacing before MYSQL | subject_id 'database-management-systems-lab' is owned by another course's row; id suffixed to 'database-management-systems-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:database-management-systems-lab — kept separate; course boundaries are real. | Print quirks (mca-integrated_y3_syllabus-cbcs_2019-20.pdf): Objective 3 contains sub-items a-f; item f has a leading space before 'f)' | Lab exercises are presented under 'Objectives:' heading rather than as a separate experiments section | Note line: 'The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner.' | Scheme table prints subject name as 'Database Management Systems LAB' (uppercase LAB) while detail page prints 'Database Management Systems Lab' | Print quirks (mca_y1_syllabus_2020-21.pdf): CO1 text references C++ programs, likely erroneously copied from KCA251 Object Oriented Programming Lab | Experiment 3 contains sub-items a-f within its text | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): The detail page lists objectives rather than experiments; the subject is a lab course. | The code appears as 'RCA-452' on the detail page, while the scheme table uses 'RCA452' without hyphen.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

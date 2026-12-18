@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0282",
+    "subject_id": "basic-biochemistry-lab",
+    "subject": "Basic Biochemistry Lab",
+    "subject_name_print": "BASIC BIOCHEMISTRY LAB",
+    "primary_code": "BBI351",
+    "all_codes": [
+      "BBI351"
+    ],
+    "code_history_all": "BBI351 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Recall different carbohydrate tests and their principle."
+      },
+      {
+        "no": 2,
+        "text": "Apply Lowry/Biuret method to determine protein concentration."
+      },
+      {
+        "no": 3,
+        "text": "Analyze separation of amino acids/sugars based on Rf values, estimate concentration of biomolecules"
+      },
+      {
+        "no": 4,
+        "text": "Understand principle of Benedict’s/Fehling’s test and interpret results."
+      },
+      {
+        "no": 5,
+        "text": "Explain the iodine-starch complex formation and interpret the observed color change."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Qualitative test of Carbohydrates"
+      },
+      {
+        "no": 2,
+        "exp": "Qualitative test of protein and amino-acids"
+      },
+      {
+        "no": 3,
+        "exp": "Quantitative Estimation of proteins"
+      },
+      {
+        "no": 4,
+        "exp": "Quantitative Estimation of glucose"
+      },
+      {
+        "no": 5,
+        "exp": "Paper chromatography"
+      },
+      {
+        "no": 6,
+        "exp": "To distinguish reducing sugar from non-reducing sugar"
+      },
+      {
+        "no": 7,
+        "exp": "To distinguish pentose from hexose"
+      },
+      {
+        "no": 8,
+        "exp": "To distinguish ketose from aldose"
+      },
+      {
+        "no": 9,
+        "exp": "To determine the presence of starch by iodine test"
+      },
+      {
+        "no": 10,
+        "exp": "To determine the presence of sucrose by acid base hydrolysis"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (BASIC BIOCHEMISTRY LAB)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.7) prints the code with a space: 'BBI 351'; scheme table (p.2) prints 'BBI351'. | Scheme row (p.2) prints L0 T0 P2, PS=50, PE=50, Total=100, Credit=1 (CT/TA/Sessional-Total printed blank); column mapping verified from PDF word coordinates. | No L-T-P line or unit/lecture texts printed for the lab — page prints 'DETAILED SYLLABUS / LIST OF EXPERIMENTS' only. | Printed note kept verbatim: 'Note: The instructor may add/delete/modify/tune experiments; (*2 can be demonstration)'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

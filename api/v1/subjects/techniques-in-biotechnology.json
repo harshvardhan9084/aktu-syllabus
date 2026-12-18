@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2823",
+    "subject_id": "techniques-in-biotechnology",
+    "subject": "Techniques in Biotechnology",
+    "subject_name_print": "Techniques in Biotechnology",
+    "primary_code": "KBT301",
+    "all_codes": [
+      "KBT301"
+    ],
+    "code_history_all": "KBT301 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Light microscopy, Bright & Dark Field microscopy, Fluorescence microscopy, Phase Contrast microscopy, Electron microscopy: TEM and SEM, Atomic force microscopy and con focal scanning laser microscopy. Differential interference contrast microscopy"
+      },
+      {
+        "no": 2,
+        "text": "Principle and Operations of Chromatography, Thin layer chromatography, Ion Exchange Chromatography, High Performance Liquid Chromatography (HPLC), Gas Liquid Chromatography (GLC), Gel Filtration Chromatography, Affinity Chromatography."
+      },
+      {
+        "no": 3,
+        "text": "Electromagnetic radiation and spectrum,Atomic absorption and Atomic emission spectroscopy,Principle, working and applications of UV-VIS, NMR, ESR and IR spectrometer, Principle and applications of Mass Spectroscopy, Circular Dichorism (CD) principles, Principle and applications of Positron Emission Tomography(PET), Basics of X-Ray  diffraction analysis and their application in biotechnology ."
+      },
+      {
+        "no": 4,
+        "text": "Theory of Electrophoresis, Factors affecting the migration of substances Gel electrophoresis, PAGE, SDS-PAGE, Agarose Electrophoresis of Nucleic Acid, Isoelectric Focusing of Protein Pulse Gel Electrophoresis and Western Blotting. Theory of centrifugation and sedimentation. Types of centrifuges, Preparative and analytical centrifugation; Density gradient centrifugation. Application of centrifugation for preparative and analytical purpose."
+      },
+      {
+        "no": 5,
+        "text": "Principles of 3-D printing, 3-D Bioprinting of tissues, organs and bacteria.Ideal material properties for bioprinting, Biosensors: Principles and definition, characteristics of Ideal biosensors, Biochemical components of biosensors:Enzyme based biocatalyst sensors, Bioaffinity systems, Immunosensors. Principle and working of Flow Cytometry and cell sorter."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Wilson, K, Walker, J., Principles and Techniques of Practical Biochemistry. 5th Ed. - Cambridge University Press,. Cambridge 1999."
+      },
+      {
+        "no": 2,
+        "book": "Sabari Ghosal&Anupama Sharma Awasthi.  Fundamentals of Bioanalytical Techniques and Instrumentation, PHI learning Second edition (2018)"
+      },
+      {
+        "no": 3,
+        "book": "Bioanalytical Techniques by A. Shourie and  S S Chapadgaonkar. TERI Press. 2015"
+      },
+      {
+        "no": 4,
+        "book": "Immunoassay and Other Bioanalytical Techniques.Jeanette M. van Emon. CRC press. 2006"
+      },
+      {
+        "no": 5,
+        "book": "3D Bioprinting in Regenerative Engineering: Principles and Applications, Ali Khademhosseini &Gulden Camci-Unal, CRC Press (2018)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (Techniques in Biotechnology)",
+    "source_history": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bt_y2_model-curriculum_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_y2_model-curriculum_2019-20.pdf): Syllabus page p.4 header prints 'L T 3 1' (matches scheme table 3-1-0, credit 4). | All 5 books printed under single combined heading 'Text Books and Reference Books' (p.4) — not separated into textbook vs reference lists; kept in textbooks. | Text-layer print artifacts kept verbatim (p.4): 'con focal' split word; Unit-III run-ons 'spectrum,Atomic', 'spectroscopy,Principle', 'Tomography(PET)'; 'X-Ray  diffraction' double space; 'biotechnology .' space before period; 'UNIT IVTheory' label run-on (unit-4 body starts 'Theory of Electrophoresis'). | W10c probe: no_header_above at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.2 | W10c2 probe: no_header_above at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.None | W10f probe: code_found_no_header at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.2",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

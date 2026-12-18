@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0567",
+    "subject_id": "computational-fluid-dynamics",
+    "subject": "Computational Fluid Dynamics",
+    "subject_name_print": "COMPUTATIONAL FLUID DYNAMICS",
+    "primary_code": "BAE074",
+    "all_codes": [
+      "BAE074",
+      "BME062",
+      "RME077",
+      "RCE075",
+      "BCH051",
+      "NCH011",
+      "RCH051",
+      "ECH022",
+      "KCH051",
+      "NME-033",
+      "EPL022",
+      "RPL061",
+      "NAE‐063"
+    ],
+    "code_history_all": "BAE074 (2025-26, sem-7) -> BME062 (2024-25) - codes printed with detailed syllabus in btech_au_y3_syllabus_2024-25.pdf -> RME077 (2019-20) - codes printed with detailed syllabus in btech_au_y4_syllabus-cbcs_2019-20.pdf -> RCE075 (2019-20) - codes printed with detailed syllabus in btech_ce_y4_syllabus-cbcs_2019-20.pdf -> BCH051 (2024-25) - codes printed with detailed syllabus in btech_che_s5-6_syllabus_2024-25.pdf -> NCH011 (2015-16) - codes printed with detailed syllabus in btech_che_syllabus_2015-16.pdf -> RCH051 (2018-19) - codes printed with detailed syllabus in btech_che_syllabus_2018-19.pdf -> ECH022 (2009-10) - codes printed with detailed syllabus in btech_che_y2-4_syllabus_2009-10.pdf -> KCH051 (2020-21) - codes printed with detailed syllabus in btech_che_y3_syllabus_2020-21.pdf -> NME-033 (2016-17) - codes printed with detailed syllabus in btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf; BME055 printed on this 2024-25 scheme for this subject — code stays owned by turbo-machines per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner) -> EPL022 (2009-10) - codes printed with detailed syllabus in btech_plastic_syllabus_2009-10.pdf -> RPL061 (2018-19) - codes printed with detailed syllabus in btech_plastic_syllabus_2018-19.pdf -> NAE‐063 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the governing equations of fluid flow and their mathematical classification."
+      },
+      {
+        "no": 2,
+        "text": "Apply numerical methods to discretize and solve fluid dynamics problems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the stability, consistency, and convergence of finite difference schemes."
+      },
+      {
+        "no": 4,
+        "text": "Understand finite volume methods and grid generation techniques for CFD applications."
+      },
+      {
+        "no": 5,
+        "text": "Implement iterative solvers and algorithms like SIMPLE for fluid flow simulations."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-1: Introduction to CFD and Governing Equations\n8 Hours\nPrinciples of conservation: Continuity, Navier-Stokes, and Energy equations. Structure of conservation equations. Classification of partial differential equations and their physical interpretation. Approximate solutions: error minimization, variational principles, and weighted residual methods."
+      },
+      {
+        "no": 2,
+        "text": "Unit-2: Numerical Methods and Discretization\n8 Hours\nPrinciples of conservation: Continuity, Navier-Stokes, and Energy equations. Structure of conservation equations. Classification of partial differential equations and their physical interpretation. Approximate solutions: error minimization, variational principles, and weighted residual methods."
+      },
+      {
+        "no": 3,
+        "text": "Unit-3: Finite Volume Methods and Grid Techniques\n8 Hours\nIntegral form equations, numerical fluxes at cell faces, upwind methods, flux vector and flux difference splitting, shock capturing methods. Role of CFD in design. Explicit and implicit methods. Grid types and stability analysis in time-dependent problems."
+      },
+      {
+        "no": 4,
+        "text": "Unit-4: Stability Analysis and Discretization Schemes\n8 Hours\nLAX equivalence theorem. Stability analysis of parabolic and hyperbolic equations using FTCS, CTCS, FTFS, FTBS, and Leapfrog schemes. Finite volume discretization of 2-D unsteady diffusion problems."
+      },
+      {
+        "no": 5,
+        "text": "Unit-5: Solvers and Advanced Topics\n8 Hours\nSolving linear algebraic systems: elimination, iterative and gradient-based methods. Finite volume discretization of convection-diffusion equations. Navier-Stokes equation approaches: stream function-vorticity and primitive variable. SIMPLE and SIMPLER algorithms. Unstructured grid formulation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "H. Versteeg and W. Malalasekera, An Introduction to Computational Fluid Dynamics: The Finite Volume Method, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "John D. Anderson Jr., Computational Fluid Dynamics: The Basics with Applications, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "T. J. Chung, Computational Fluid Dynamics, Cambridge University Press."
+      },
+      {
+        "no": 4,
+        "book": "Charles Hirsch, Numerical Computation of Internal and External Flows, Vol. I & II, Wiley."
+      },
+      {
+        "no": 5,
+        "book": "P. Niyogi, S. K. Chakraborty, and M. K. Laha, Introduction to Computational Fluid Dynamics, Pearson Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus_2025-26.pdf#f203b50ecf038f52 pp.as-drafted; btech_au_y3_syllabus_2024-25.pdf#791e1e692a29bd76 pp.as-drafted; btech_au_y4_syllabus-cbcs_2019-20.pdf#b2dc3fa57caad0e2 pp.as-drafted; btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted; btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted; btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted; btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted; btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted; btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_me-ind_y3_evaluation-scheme_2024-25.pdf#9c81bf6940829c7d pp.as-drafted; btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted; btech_me_y3_scheme_2024-25.pdf#6c00370d9f7d0ba5 pp.as-drafted; btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted; btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted; btech_plastic_syllabus_2018-19.pdf#df2392d3a5902d2a pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus_2025-26.pdf#f203b50ecf038f52 pp.as-drafted (COMPUTATIONAL FLUID DYNAMICS)",
+    "source_history": "btech_ae_y4_syllabus_2025-26.pdf#f203b50ecf038f52 pp.as-drafted (first ingestion 2025-26); btech_au_y3_syllabus_2024-25.pdf#791e1e692a29bd76 pp.as-drafted (detailed syllabus ingested 2024-25); btech_au_y4_syllabus-cbcs_2019-20.pdf#b2dc3fa57caad0e2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (detailed syllabus ingested 2019-20); btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (detailed syllabus ingested 2024-25); btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (detailed syllabus ingested 2015-16); btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (detailed syllabus ingested 2018-19); btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (detailed syllabus ingested 2009-10); btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted (detailed syllabus ingested 2020-21); btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (detailed syllabus ingested 2016-17); btech_me-ind_y3_evaluation-scheme_2024-25.pdf#9c81bf6940829c7d pp.as-drafted (detailed syllabus ingested 2024-25); btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (detailed syllabus ingested 2019-20); btech_me_y3_scheme_2024-25.pdf#6c00370d9f7d0ba5 pp.as-drafted (detailed syllabus ingested 2024-25); btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted (detailed syllabus ingested 2019-20); btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (detailed syllabus ingested 2009-10); btech_plastic_syllabus_2018-19.pdf#df2392d3a5902d2a pp.as-drafted (detailed syllabus ingested 2018-19); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ae_y4_syllabus_2025-26.pdf; 2024-25: detailed syllabus ingested/verified from btech_au_y3_syllabus_2024-25.pdf (codes+BME062); 2019-20: detailed syllabus ingested/verified from btech_au_y4_syllabus-cbcs_2019-20.pdf (codes+RME077); 2019-20: detailed syllabus ingested/verified from btech_ce_y4_syllabus-cbcs_2019-20.pdf (codes+RCE075); 2024-25: detailed syllabus ingested/verified from btech_che_s5-6_syllabus_2024-25.pdf (codes+BCH051); 2015-16: detailed syllabus ingested/verified from btech_che_syllabus_2015-16.pdf (codes+NCH011); 2018-19: detailed syllabus ingested/verified from btech_che_syllabus_2018-19.pdf (codes+RCH051); 2009-10: detailed syllabus ingested/verified from btech_che_y2-4_syllabus_2009-10.pdf (codes+ECH022); 2020-21: detailed syllabus ingested/verified from btech_che_y3_syllabus_2020-21.pdf (codes+KCH051); 2016-17: detailed syllabus ingested/verified from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf (codes+NME-033); 2024-25: scheme-line corroboration from btech_me-ind_y3_evaluation-scheme_2024-25.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_me-ind_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); BME055 2024-25 scheme print recorded as narrative; ownership stays with turbo-machines; 2024-25: scheme-line corroboration from btech_me_y3_scheme_2024-25.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_me_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_plastic_syllabus_2009-10.pdf (codes+EPL022); 2018-19: detailed syllabus ingested/verified from btech_plastic_syllabus_2018-19.pdf (codes+RPL061); : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE‐063); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ae_y4_syllabus_2025-26.pdf): Single combined 'Textbook and References:' list printed; no separate reference-books list in print. | Printed Unit-2 text is identical to Unit-1 text (verified as two distinct blocks on the page; transcribed verbatim). | CO labels printed hyphenated as 'CO-1'..'CO-5' (other pages print 'CO1'..'CO5'). | p.3 DE table prints subject name as 'Computational Fluid Mechanics' while this subject page prints 'COMPUTATIONAL FLUID DYNAMICS'. | Listed in p.2 scheme as wildcard code 'BAE07*' (Departmental Elective-IV); mapped via p.3 DE table (Specialization-4). | Print quirks (btech_au_y3_syllabus_2024-25.pdf): CO5 text duplicates CO1 in print ('Understand the classification of PDEs, governing equations') — transcribed verbatim. | Reference book entries 5 and 6 each merge two distinct book titles in print — transcribed as printed. | Unit header hour markers print with inconsistent spacing ('(12- Hours)') and Unicode hyphens (Unit‐1) — verbatim. | Verbatim typo retained: 'Isoperimetricelements' (unit 4), 'Navier– stokes' (unit 1). | Print quirks (btech_au_y4_syllabus-cbcs_2019-20.pdf): Title printed on p14 without a DE-pool heading (the block heading 'DEPARTMENTAL ELECTIVE-4' appears on p13). Code RME077 comes from the DEPARTMENTAL ELECTIVE-4 pool table on the scheme page (p2: 'RME077 Computational Fluid Dynamics'); the syllabus page header prints no code. Pool name and syllabus title match exactly. | DE-4 slot scheme row (p2, Sl.No.3): 'DEPTT ELECTIVE COURSE-4', Core Deptt., L-T-P 3-1-0, ESE 70, CT 20, TA 10, Total 100, Credit 4 — marks/credit recorded from this printed slot row. | Unit headings print with irregular hyphen/space placement: 'UNIT- I:', 'UNIT -II:', 'UNIT- III:', 'UNIT -IV:', 'UNIT- V:' (p14); body text recorded verbatim. | Book list printed under combined heading 'Books and References:' (p14); recorded under textbooks. | Print typos kept verbatim: 'Tayers& Francis' (book 2), 'Jaluriaans Torrance' (book 3), 'Mc Graw Hill' (book 4), 'Crank. Nicolson' (Unit-III), missing sentence break 'Turbulent–Kinetic Energy Equations Mathematical behaviour of PDEs on CFD' (Unit-I). | No course outcomes, K-levels, objectives, eligibility or prerequisites printed in this document. | Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.2 row: Elective -4 pool member | RCE075 | Computational Fluid Dynamics | Core Deptt. | 3---1---0 | 70 | 20 | 10 | 100 | 4 | only a single book list printed under heading 'REFERENCES:'; recorded under reference_books; no Text Books section | print typos kept verbatim: 'Malalsekera W.', 'with Applications,McGraw-Hill' (missing space), 'Taylor &Francis', 'duct ,Calculation' spacing | Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): Closing remark line printed truncated without stop: 'Remark: Basic computational fluid dynamics software recommended for practice of problem'. | Unit lecture hours non-uniform (5/3/15/9/8). | CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | Print quirks (btech_che_syllabus_2015-16.pdf): Books printed under a single heading “Books:” (no separate reference list); recorded under textbooks | Unit-2 prints “k-e model” in text layer (k-ε model with epsilon glyph likely in print) | Unit-4 prints “On e-dimensional” (space inside ‘One’) and “heat conduction .” space before period | Book 6 prints “Computation Flow Modeling” (sic, Computational) and “Ranade V. V,” spacing | Print quirks (btech_che_syllabus_2018-19.pdf): detail header prints code with space 'RCH 051'; scheme pool row prints range 'RCH051-054'; normalized codes[0]='RCH051' | marks/credit taken from the shared Deptt Elective Course-1 pool row (individual elective rows print no separate marks) | books heading prints 'Books:' and spans pp.8-9 (items 5-6 on p.9) | 'The k-e model' printed (likely k-ε); 'On e-dimensional' spacing artifact — kept verbatim | Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Books list heade",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

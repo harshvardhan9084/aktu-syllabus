@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S0042",
+    "subject_id": "advanced-computer-networks",
+    "subject": "ADVANCED COMPUTER NETWORKS",
+    "subject_name_print": "ADVANCED COMPUTER NETWORKS",
+    "primary_code": "MCA505(1)",
+    "all_codes": [
+      "MCA505(1)"
+    ],
+    "code_history_all": "MCA505(1) (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Overview of computer network, seven-layer architecture, TCP/IP suite of protocol, etc. Mac\nprotocols for high-speed LANS, MANs & WIRELESS LANs. (For example, FDDI, DQDB, HIPPI,\nGigabit Ethernet, Wireless Ethernet etc.) \nFast access technologies. (For example, ADSL, Cable Modem, etc.)"
+      },
+      {
+        "no": 2,
+        "text": "IPv6: why IPv6, basic protocol, extension & option, support for QoS, security, etc, neighbor discovery,\nauto-configuration, routing. Change to other protocols. Application programming interface for IPv6. 6bone."
+      },
+      {
+        "no": 3,
+        "text": "Mobility in network. Mobile. Security related issues. \nIP Multicasting. Multicasting routing protocols, address assignments, session discovery, etc."
+      },
+      {
+        "no": 4,
+        "text": "TCP extensions for high-speed networks, transaction-oriented application, other new option in TCP."
+      },
+      {
+        "no": 5,
+        "text": "Network security at various layers. Secure-HTTP, SSL, ESP, Authentication header, Key distribution\nprotocols. Digital signatures, digital certificates."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "W. R. Stevens, “TCP/IP illustrated, Volume 1: The protocols”, Addison Wesley 1994."
+      },
+      {
+        "no": 2,
+        "book": "G. R. Wright. “TCP/IP illustrated, Volume 2: The implementation”, Addison Wesley 1995"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (ADVANCED COMPUTER NETWORKS)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): LTP values not printed for this subject; they appear after the next subject's content. | References are labeled 'References:' rather than 'Textbooks'. | Unit headings are 'Unit 1:' etc., with a colon. | The code is printed as 'MCA 505(1)' with a space. | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_really_absent (cited docs full text layer, token-concat locator)",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

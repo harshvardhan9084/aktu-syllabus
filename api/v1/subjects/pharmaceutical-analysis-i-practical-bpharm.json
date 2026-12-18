@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S2168",
+    "subject_id": "pharmaceutical-analysis-i-practical-bpharm",
+    "subject": "Pharmaceutical Analysis I (Practical)",
+    "subject_name_print": "BP108P. PHARMACEUTICAL ANALYSIS (Practical)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP108P (2017-18, sem-1) - BP108P slot print owned by healthcare-psychology-and-communication-skills-practical per the 2026-27 era scheme (primary-code claimant, newest session (B06-prep rule 2/3)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 0,
+    "T": 0,
+    "P": 4,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 5,
+      "sessional_total": 15,
+      "ese_te_pe": 35,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Vogel’s Textbook of Quantitative Chemical Analysis- by Mendhanm J., Denny R.C., Barnes J.D., Thomas M, Jeffery G.H., Pearson Education Asia."
+      },
+      {
+        "no": 2,
+        "book": "A Text Book of Pharmaceutical Analysis- by Conners K.A., Wiley Inter-science."
+      },
+      {
+        "no": 3,
+        "book": "Practical Pharmaceutical Chemistry- by Beckett A.H., and Stenlake J.B., Vol. I & II. Athlone Press, University of London."
+      },
+      {
+        "no": 4,
+        "book": "British Pharmacopoeia, Her Majesty’s Stationary Office, University Press, Cambridge."
+      },
+      {
+        "no": 5,
+        "book": "Quantitative Analysis- by Alexeyev V. CBS Publishers & Distributors, New Delhi."
+      },
+      {
+        "no": 6,
+        "book": "The Pharmacopoeia of India, The Controller of Publications, Delhi."
+      },
+      {
+        "no": 7,
+        "book": "Inorganic Pharmaceutical Chemistry- by P. Gundu Rao."
+      },
+      {
+        "no": 8,
+        "book": "Textbook of Pharmaceutical Chemistry- by Bentley and Driver's."
+      },
+      {
+        "no": 9,
+        "book": "Analytical Chemistry Principles- by John H. Kennedy."
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": "I",
+        "exp": "Limit Test of the following: (1) Chloride (2) Sulphate (3) Iron (4) Arsenic"
+      },
+      {
+        "no": "II",
+        "exp": "Preparation and standardization of: (1) Sodium hydroxide (2) Sulphuric acid (3) Sodium thiosulfate (4) Potassium permanganate (5) Ceric ammonium sulphate"
+      },
+      {
+        "no": "III",
+        "exp": "Assay of the following compounds along with Standardization of Titrant: (1) Ammonium chloride by acid base titration. (2) Ferrous sulphate by Cerimetry. (3) Copper sulphate by Iodometry. (4) Calcium gluconate by complexometry. (5) Hydrogen peroxide by Permanganometry. (6) Sodium benzoate by non-aqueous titration. (7) Sodium Chloride by precipitation titration."
+      },
+      {
+        "no": "IV",
+        "exp": "Determination of Normality by electro-analytical methods: (1) Conductometric titration of strong acid against strong base. (2) Conductometric titration of strong acid and weak acid against strong base. (3) Potentiometric titration of strong acid against strong base."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted",
+    "source_scheme_line": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (BP108P. PHARMACEUTICAL ANALYSIS (Practical))",
+    "source_history": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (first ingestion 2017-18); bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from bpharm_y1_syllabus_2017-18.pdf; 2017-18: detailed syllabus ingested/verified from bpharm_y1_syllabus_2017-18.pdf (L, T); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP108P dropped to narrative (owner: healthcare-psychology-and-communication-skills-practical)",
+    "notes": "Print quirks (bpharm_y1_syllabus_2017-18.pdf): Detailed heading prints 'PHARMACEUTICAL ANALYSIS (Practical)' without the 'I' shown in the scheme row ('Pharmaceutical Analysis I – Practical'). Book 1 prints 'Mendhanm J.' (sic). | code-reuse: printed code(s) BP108P also owner-row(s) healthcare-psychology-and-communication-skills-practical (Healthcare Psychology and Communication ); pharmaceutical-analysis (PHARMACEUTICAL ANALYSIS) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse)",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

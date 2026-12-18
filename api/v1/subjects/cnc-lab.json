@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0517",
+    "subject_id": "cnc-lab",
+    "subject": "CNC Lab",
+    "subject_name_print": "CNC Lab | detailed-doc print: NMT-752 : CNC Lab",
+    "primary_code": "EMT-752",
+    "all_codes": [
+      "EMT-752",
+      "EMT752",
+      "NMT-752"
+    ],
+    "code_history_all": "EMT-752 (2010-11, sem-7) / EMT752 (2010-11, sem-7) -> NMT-752 (2016-17) - codes printed with detailed syllabus in btech_mfg-tech_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write and execution of manual programming using ISO codes for machining of simple machine parts."
+      },
+      {
+        "no": 2,
+        "exp": "Write and execution of part Programme using G codes & M codes for Turning & Taper turning."
+      },
+      {
+        "no": 3,
+        "exp": "Write and execution of part Programme using G codes & M codes for Thread cutting operation."
+      },
+      {
+        "no": 4,
+        "exp": "Part programming using canned cycle for various machining operations."
+      },
+      {
+        "no": 5,
+        "exp": "Writing a part programming (In word address & in APT) for a job for drilling operation (point to point) and running the on NC machine"
+      },
+      {
+        "no": 6,
+        "exp": "Writing a part programming (In word address & in APT) for a job for milling operation (contouring) and running the on NC machine."
+      },
+      {
+        "no": 7,
+        "exp": "Simulation of various machining operations using CAM packages."
+      },
+      {
+        "no": 8,
+        "exp": "Experiment on study of system device such has motors feed back devices."
+      },
+      {
+        "no": 9,
+        "exp": "Experiment on Study of various sensors used in factory."
+      },
+      {
+        "no": 10,
+        "exp": "Study & Experiment on measuring capabilities of CMM."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (CNC Lab)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf; 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (L, T, name_print, codes+NMT-752)",
+    "notes": "flags: needs_review: EMT-752 L-T-P conflict p.4 (0-0-2) vs p.13 (0-0-3); scheme row recorded, visible prints conflict | Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): LTP CONFLICT: p.4 scheme row prints 0-0-2 (credit 1) but p.13 subject page prints 'L T P 0 0 3' — scheme values recorded; both prints preserved | p.13 code printed 'EMT752' (unhyphenated); p.4 scheme row prints 'EMT-752 CNC Lab' | p.13 printed-typos kept verbatim: 'Write and execution', 'running the on NC machine', 'such has motors feed back devices' | Print quirks (btech_mfg-tech_y4_syllabus_2016-17.pdf): Printed typos kept verbatim: 'Write and execution', 'running the on NC machine', 'such has motors feed back devices'. | No course outcomes/K-levels, objectives, eligibility, prerequisites, units or books printed for this subject.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

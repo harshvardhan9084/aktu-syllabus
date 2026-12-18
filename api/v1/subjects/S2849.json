@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S2849",
+    "subject_id": "text-analytics",
+    "subject": "Text Analytics",
+    "subject_name_print": "Text Analytics",
+    "primary_code": "KDS073",
+    "all_codes": [
+      "KDS073"
+    ],
+    "code_history_all": "KDS073 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Engage in continuous reflective learning in the context of technology and scientific advancement."
+      },
+      {
+        "no": 2,
+        "text": "To learn understand the use of text analytics and Processing"
+      },
+      {
+        "no": 3,
+        "text": "To understand the role of Text mining modeling using NLTK"
+      },
+      {
+        "no": 4,
+        "text": "To Introduce Speech Production And Related Parameters Of Speech."
+      },
+      {
+        "no": 5,
+        "text": "To Show The Computation And Use Of Techniques Such As Short Time Fourier Transform, Linear Predictive Coefficients And Other Coefficients In The Analysis Of Speech."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K3\", \"K3/K4\", \"K2/K3\", \"K2/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introductory overview of Text Mining,  Introductory Thoughts, Data Mining vs. Text Mining,Text Mining and Text Characteristics, Predictive Text Analytics,Text Mining Problems,Prediction & Evaluation"
+      },
+      {
+        "no": 2,
+        "text": "Text mining modeling using NLTK, Text Corpus, Sentence Tokenization, Word Tokenization, Removing special Characters, Expanding contractions, Removing Stopwords, Correcting words: repeated characters, Stemming & lemmatization,Part of Speech Tagging."
+      },
+      {
+        "no": 3,
+        "text": "Feature Extraction, Bag of words model, TF-IDF model, Text classification problem, Building a classifier using support vector machine."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to natural language processing (NLP) Linguistics Essentials. Foundations of text processing: tokenization, stemming, stopwords, lemmatization, part-of-speech tagging, syntactic parsing."
+      },
+      {
+        "no": 5,
+        "text": "Word Level Analysis : Unsmoothed N-grams, Evaluating N-grams, Smoothing, Interpolation and Backoff – Word Classes, Part-of-Speech Tagging, Rule-based, Stochastic and Transformation-based tagging, Issues in PoS tagging – Hidden Markov and Maximum Entropy models."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Fundamentals of Predictive Text Mining by Sholom M. Weiss, Nitin Indurkhya, & Tong Zhang (2010/2015)"
+      },
+      {
+        "no": 2,
+        "book": "Text Analytics with Python: A Practical Real-World Approach to Gaining Actionable Insights from Your Data by Dipanjan Sarkar (2016)"
+      },
+      {
+        "no": 3,
+        "book": "Daniel Jurafsky, James H. Martin―Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics and Speech, Pearson Publication, 2014."
+      },
+      {
+        "no": 4,
+        "book": "Steven Bird, Ewan Klein and Edward Loper, ―Natural Language Processing with Python, First Edition, OReilly Media, 2009."
+      },
+      {
+        "no": 5,
+        "book": "Lawrence Rabiner And Biing-Hwang Juang, “Fundamentals Of Speech Recognition”, Pearson Education, 2003."
+      },
+      {
+        "no": 6,
+        "book": "Daniel Jurafsky And James H Martin, “Speech And Language Processing – An Introduction To Natural Language Processing, Computational Linguistics, And Speech Recognition”, Pearson Education, 2002."
+      },
+      {
+        "no": 7,
+        "book": "Frederick Jelinek, “Statistical Methods Of Speech Recognition”, MIT Press, 1997."
+      },
+      {
+        "no": 8,
+        "book": "Breck Baldwin, ―Language Processing with Java and LingPipe Cookbook, Atlantic Publisher, 2015."
+      },
+      {
+        "no": 9,
+        "book": "Richard M Reese, ―Natural Language Processing with Java, OReilly Media, 2015."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Text Analytics)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: PRINT-CO-MISMATCH | Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.7 CO4/CO5 duplicate KCS072's speech-related COs (print copy-paste artifact); transcribed verbatim. | p.7 Unit-V: line-end hyphen 'Transformation- based' reconstructed as 'Transformation-based' (hyphen wrap).",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

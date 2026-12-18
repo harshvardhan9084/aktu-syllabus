@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2497",
+    "subject_id": "programming-with-matlab",
+    "subject": "Programming with MATLAB",
+    "subject_name_print": "PROGRAMMING WITH MATLAB",
+    "primary_code": "RCAI-502",
+    "all_codes": [
+      "RCAI-502"
+    ],
+    "code_history_all": "RCAI-502 (2019-20, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 \nIntroduction:Features, basics of MATLAB, MATLAB workspace, MATLAB desktop, Creating and running \nscripting M-files, MATLAB as a calculator, Variables, Comments, Complex numbers, Arithmetic operations with \nscalars, Floating-point arithmetic, Mathematical functions, Elementary math built-in functions, Commands for \nmanaging variables, Relational and Logical operations, Applications in problem solving."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II \nArrays and Matrices : One dimensional array, Array addressing and indexing, Array manipulation, Array sorting, \nConstruction and manipulation of multi-dimensional arrays, Built-in functions for handling arrays, Matrix \nmanipulation, Array and matrix operations,. \nCharacter strings: String construction, string manipulation and string functions."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III \nControl Flow: Theif, if-else construction, switch-case construction, for loop, while loop, nested loops. try-catch \nblock. \nFunctions: Function construction, Rules for constructing functions, Input-output arguments, Executing functions, \nSub-functions, Nested functions, Function handles and anonymous functions, Command line functions, Using a \nfunction file."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV \nTwo-dimensional graphics: Basic plots, plot function, Style options, Multiple plots, Multiple figures, Overlay plots, \nSpecialized 2-D plots.  \nThree-dimensional graphics: Line plots, mesh plots, Surface plots, Contour plots, Changing viewpoints, Specialized \n3-D plots."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V \nApplications: Linear algebra- solving linear system, Finding Eigen values and Eigen vectors; Polynomials- roots, \naddition, multiplication, division, curve fitting; data analysis; Differentiation, Integration, Solving differential \nequations."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "PratapR. “Getting Started with MATLAB- A Quick Introduction for Scientists and Engineers”, Oxford \nUniversity Press."
+      },
+      {
+        "no": 2,
+        "book": "Dukkipati R.V., “MATLAB- An Introduction with Applications”, New Age International Publishers."
+      },
+      {
+        "no": 3,
+        "book": "HanselmanD. and LittlefieldB. “Mastering MATLAB 8”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Gilat A., “MATLAB: An Introduction with Applications”, John Wiley & Sons."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (PROGRAMMING WITH MATLAB)",
+    "source_history": "mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from mca-integrated_y3_syllabus-cbcs_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (mca-integrated_y3_syllabus-cbcs_2019-20.pdf): Title 'PROGRAMMING' has a double M (typo). | Unit headings inconsistent: 'UNIT-1' vs 'UNIT-II', 'UNIT-III', etc. | 'Theif' missing space (should be 'The if'). | 'Array and matrix operations,.' has comma before period. | 'Introduction:Features' missing space after colon. | 'MATLAB desktop ,' has space before comma. | 'try-catch block.' has a period at the end.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

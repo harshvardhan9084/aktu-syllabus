@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2708",
+    "subject_id": "soil-mechanics-lab",
+    "subject": "Soil Mechanics Lab",
+    "subject_name_print": "[KAG- 353] SOIL MECHANICS LAB",
+    "primary_code": "KAG353",
+    "all_codes": [
+      "KAG353",
+      "RCE357",
+      "NAG-451",
+      "EAG-452"
+    ],
+    "code_history_all": "KAG353 (2019-20, sem-3) -> RCE357 (2017-18) - codes printed with detailed syllabus in btech_ag_y2_scheme-syllabus_2017-18.pdf -> NAG-451 + NAG-453 (2014-15) - codes printed with detailed syllabus in btech_ag_y2_syllabus_2014-15.pdf -> EAG-452 (2009-10) - codes printed with detailed syllabus in btech_ag_y3-4_syllabus_2009-10.pdf; NAG453 re-assigned by AKTU to Theory of Machines Lab per the 2014-15 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct experiments determine the water content and specific gravity of the soil."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the grain size distribution in soil."
+      },
+      {
+        "no": 3,
+        "text": "Perform experiment illustrating consistency of soil."
+      },
+      {
+        "no": 4,
+        "text": "Experiments enables to determine the permeability of the given soil specimen."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of water content of soil."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of specific gravity of soil."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of field density of soil by core cutter method."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of field density by sand replacement method."
+      },
+      {
+        "no": 5,
+        "exp": "Grain size analysis by sieving (Dry sieve analysis)."
+      },
+      {
+        "no": 6,
+        "exp": "Grain size analysis by hydrometer method."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of shrinkage limit."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of permeability by constant head method."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of permeability by variable head method."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted; btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted; btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted; btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG- 353] SOIL MECHANICS LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20); btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (detailed syllabus ingested 2017-18); btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (detailed syllabus ingested 2014-15); btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_ag_y2_scheme-syllabus_2017-18.pdf (codes+RCE357); 2014-15: detailed syllabus ingested/verified from btech_ag_y2_syllabus_2014-15.pdf (codes+NAG-451,NAG-453); 2009-10: detailed syllabus ingested/verified from btech_ag_y3-4_syllabus_2009-10.pdf (codes+EAG-452); NAG453 ownership transferred to theory-of-machines-lab per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed as part of the KAG303 syllabus (p.8) under the heading '[KAG- 353] SOIL MECHANICS LAB' — code printed with a dash-space ('KAG- 353'); kept verbatim in name_print, structured code uses the scheme-table token KAG353. | NAME MISMATCH: scheme row (p.2 Sem-III Sl.8) prints name 'Soil Mechanics and Engineering Mechanics Lab' while the detail heading prints 'SOIL MECHANICS LAB' — both prints kept; structured name from the detail heading. | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl. | Books printed under 'Suggested Reading:'; typos kept verbatim ('Welley Easters', 'Soil Science.1998.'). | Scheme row prints L-T-P 0-0-2, CT 25, TA 25, Total 50, Credit 1; no End-Semester marks printed (blank cells). | No objectives or prerequisites printed for the lab. | Print quirks (btech_ag_y2_scheme-syllabus_2017-18.pdf): Lab subject: detail page (p.9) prints an experiment list only; no units, COs, objectives or books printed. | Printed oddity: experiments 10–19 are applied-mechanics style exercises (forces, couples, centroids, 'Co-planer' spellings) printed under Soil Mechanics Lab — transcribed verbatim, not corrected. | Print quirks (btech_ag_y2_syllabus_2014-15.pdf): CODE MISMATCH (both printed forms kept in codes): the subject's own detail heading (p.11) prints 'NAG-451: Soil Mechanics Lab', while the Semester-IV scheme table row 8 (p.3) prints 'NAG-453 Soil Mechanics Lab'. | Note: scheme p.3 also assigns code NAG-453 to this lab while the detail heading (p.12) uses NAG-453 for Theory of Machines Lab — a printed intra-document code conflict (flagged at document level). | The 'Text Books:' block (p.11) printed after this lab's list ('Soil Mechanics, B. C. Punmia; Laxmi Publication (P) Ltd. New Delhi') is attached to paired theory subject NAG-403. | W3: no K-levels in any cited doc's text layer (deterministic scan + mercury-3 REX zero-null verdict, 2026-11-09) — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "KLS_MISSING;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

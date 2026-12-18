@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0338",
+    "subject_id": "bioelectricity",
+    "subject": "BIOELECTRICITY",
+    "subject_name_print": "EBM 012 BIOELECTRICITY | detailed-doc print: BIOELECTRICITY",
+    "primary_code": "EBM-012",
+    "all_codes": [
+      "EBM-012",
+      "RBM062",
+      "RBM-062"
+    ],
+    "code_history_all": "EBM-012 (2011-12, sem-6) -> RBM062 + RBM-062 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Bioelectricity generation at the cellular & sub cellular level. Different biopotentials and their characteristics."
+      },
+      {
+        "no": 2,
+        "text": "Nernst Equation: Derivations and its significance. Refractory Period Characteristics of Stimulus. Strength-Duration relationship. Electrical equivalent circuit of Axon. Membrane time and space constants."
+      },
+      {
+        "no": 3,
+        "text": "Hodgkin-Huxley formulation, Membrane conductance, Nerve conduction, membrane properties from current voltage relations, Models of squid axon. Propagation of impulses in unmyelinated and myelinated nerve fiber. Electrical properties of receptors. Intensity- frequency relationship. Electrical properties of synaptic junctions - EPSP and IPSP."
+      },
+      {
+        "no": 4,
+        "text": "Characteristics of Action potentials at SA Node, Atria, A V Node, Purkinje fibers and Ventricles. ECG Complexes. 12 lead ECG. Standard leads of Einthoven. Pericardial leads and Augmented limb leads. Relationship between unipolar extremity leads and standard Bipolar leads. Electrical activity of skeletal muscles, Motor unit potentials, neuromuscular transmission, EMG wave form."
+      },
+      {
+        "no": 5,
+        "text": "Biopotential electrodes: classification & characteristics. Electrode-Electrolyte Interface, Equivalent Circuit Properties of Needle & Micro Electrodes, Electrodes for Surgery, Physiotherapy & Analytical instruments."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Robert Plonsey and Roger Barr, Bioelectricity, McGraw Hill, 1986."
+      },
+      {
+        "no": 2,
+        "book": "John Webster. Medical Instrumentation.- Application and Design. John Wiley and Sons. Inc., New York. Third edition 2003."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "L.A Geddes, Principles of Applied Biomedical Instrumentation, John Willy & Sons, 1989."
+      },
+      {
+        "no": 2,
+        "book": "Plonsey Robert and Flemming David G. Bioelectrical phenomena, McGraw Hill, 1969."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 012 BIOELECTRICITY)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; EBM012 ownership recorded per the 2011-12 print (code-reassigned EBM012: owned by rehabilitation-engineering (2010-11); collapsed-name similarity 0.36 < 0.84 =); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (unit3, P, credit, sessional_ct, sessional_total, ese_te_pe, total_marks, name_print...)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Elective I pool subject (scheme p.5); no L-T-P printed on the syllabus page - ltp/marks/credit taken from the printed 'Elective I' scheme row (3 1 0 | 15 10 25 | 50 | 75 | 3). | Printed typos kept verbatim: 'A V Node', 'John Willy & Sons', 'L.A Geddes', 'Medical Instrumentation.-'. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Code prints 'RBM-062' (with dash) in the Sem VI scheme table and elective list, 'RBM062' on the syllabus page; both printed forms recorded. | Reference book 1 prints 'John Willy & Sons' as printed.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

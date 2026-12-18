@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2512",
+    "subject_id": "project-management-entrepreneurship",
+    "subject": "PROJECT MANAGEMENT & ENTREPRENEURSHIP",
+    "subject_name_print": "PROJECT MANAGEMENT & ENTREPRENEURSHIP",
+    "primary_code": "KHU702",
+    "all_codes": [
+      "KHU702",
+      "KHU802"
+    ],
+    "code_history_all": "KHU702 (2021-22, sem-7) / KHU802 (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Entrepreneurship: Entrepreneurship: need, scope, Entrepreneurial competencies & traits, Factors affecting entrepreneurial development, Entrepreneurial motivation (Mc Clellend’s Achievement motivation theory), conceptual model of entrepreneurship, entrepreneur vs. intrapreneur; Classification of entrepreneurs; Entrepreneurial Development Programmes"
+      },
+      {
+        "no": 2,
+        "text": "Entrepreneurial Idea and Innovation: Introduction to Innovation, Entrepreneurial Idea Generation and Identifying Business Opportunities, Management skills for Entrepreneurs and managing for Value Creation, Creating and Sustaining Enterprising Model & Organizational Effectiveness"
+      },
+      {
+        "no": 3,
+        "text": "Project Management: Project management: meaning, scope & importance, role of project manager; project life-cycle Project appraisal: Preparation of a real time project feasibility report containing Technical appraisal,; Environmental appraisal, Market appraisal (including market survey for forecasting future demand and sales) and Managerial appraisal."
+      },
+      {
+        "no": 4,
+        "text": "Project Financing: Project cost estimation & working capital requirements, sources of funds, capital budgeting, Risk & uncertainty in project evaluation, preparation of projected financial statements viz. Projected balance sheet, projected income statement, projected funds & cash flow statements, Preparation of detailed project report, Project finance."
+      },
+      {
+        "no": 5,
+        "text": "Social Entrepreneurship: Social Sector Perspectives and Social Entrepreneurship, Social Entrepreneurship Opportunities and Successful Models, Social Innovations and Sustainability, Marketing Management for Social Ventures, Risk Management in Social Enterprises, Legal Framework for Social Ventures."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Innovation and Entrepreneurship by Drucker, P.F.; Harper and Row"
+      },
+      {
+        "no": 2,
+        "book": "Business, Entrepreneurship and Management: Rao, V.S.P. ;Vikas"
+      },
+      {
+        "no": 3,
+        "book": "Entrepreneurship: Roy Rajeev; OUP."
+      },
+      {
+        "no": 4,
+        "book": "Text Book of Project Management: Gopalkrishnan, P. and Ramamoorthy, V.E.; McMillan"
+      },
+      {
+        "no": 5,
+        "book": "Project Management for Engineering, Business and Technology: Nicholas, J.M., and Steyn, H.; PHI"
+      },
+      {
+        "no": 6,
+        "book": "Project Management: The Managerial Process: Gray, C.F., Larson, E.W. and Desai, G.V.; MGH"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted",
+    "source_scheme_line": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (PROJECT MANAGEMENT & ENTREPRENEURSHIP)",
+    "source_history": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_common_y4_hsmc-courses_2021-22.pdf; KHU702 ownership recorded per the 2021-22 print (TIE code identity across rows | SLOT-CODE-TRANSFER override APPEND: B17 HSMC slot-code transfer: the 2021-22 H); KHU802 ownership recorded per the 2021-22 print (TIE code identity across rows | SLOT-CODE-TRANSFER override APPEND: B17 HSMC slot-code transfer: the 2021-22 H); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_common_y4_hsmc-courses_2021-22.pdf): Codes printed as dual pair 'KHU702/KHU802' (VII/VIII-semester offering); list page header prints 'B.Tech. VII Semester (2021-22)'. | No COs, no course objectives printed for this subject; no marks/evaluation scheme printed in document. | Unit I typos kept verbatim: 'need, scope ,' (space before comma), '(Mc Clellend’s Achievement motivation theory)', 'conceptual model of entrepreneurship ,'. | Unit III printed stray punctuation 'Technical appraisal,;' kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S2999",
+    "subject_id": "voice-over-ip",
+    "subject": "Voice Over IP",
+    "subject_name_print": "REC086   VOICE OVER IP | detailed-doc print: VOICE OVER IP",
+    "primary_code": "REC086",
+    "all_codes": [
+      "REC086",
+      "NEC 033",
+      "RIC072",
+      "NEC-033/NIC-033"
+    ],
+    "code_history_all": "REC086 (2019-20, sem-8) -> NEC 033 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> RIC072 (2019-20) - codes printed with detailed syllabus in btech_ei_y4_syllabus-cbcs_2019-20.pdf -> NEC-033/NIC-033 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"COURSE OBJECTIVE: Students undergoing this course are expected to :\", \"1. Understand the basic principle of VoIP.\", \"2. Understand the different signaling protocols.\", \"3. Learn about how to improve the quality of service (VoIP).\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the characteristics of the Call signaling systems."
+      },
+      {
+        "no": 2,
+        "text": "Design SIP Architecture."
+      },
+      {
+        "no": 3,
+        "text": "Model and estimate media gateways."
+      },
+      {
+        "no": 4,
+        "text": "Understand the network synchronization and management."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the quality of service the need for QoS."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Carrier-Grade, VoIP, VoIP Challenges, Overview of the IP Protocol Suite, The Internet Protocol, IP Version 6, IP Multicast, The Transmission Control Protocol, The User Datagram Protocol, The Stream Control Transmission Protocol, The Real-Time Transport Protocol, The RTP Control Protocol, Security and Performance Optimization. Speech-Coding Techniques A Little about Speech, Audio, and Music, Voice Sampling, Voice Quality, Types of Speech Coders, Waveform Coders, Analysis-by-Synthesis Codecs, G.722–Wideband Audio"
+      },
+      {
+        "no": 2,
+        "text": "Signalling Protocols: H.323: Multimedia Conferencing over IP The H.323 Architecture, RAS Signalling, Call Signalling, Call Scenarios, H.245 Control Signalling, Conference Calls, Securing an H.323 Network. The Session Initiation Protocol The SIP Architecture, Overview of SIP Messaging Syntax, Examples of SIP Message Sequences, Redirect and Proxy Servers, The Session Description Protocol, Usage of SDP with SIP, SIP Extensions and Enhancements, Usage of SIP for Features and Services, Interworking."
+      },
+      {
+        "no": 3,
+        "text": "Distributed Gateways and the Softswitch Architecture Separation of Media and Call Control, Softswitch Architecture, Protocol Requirements for Controlling Media Gateways, Protocols for Controlling Media Gateways, MGCP, MEGACOP/H.248.1."
+      },
+      {
+        "no": 4,
+        "text": "VoIP and SS7 The SS7 Protocol Suite, SS7 Network Architecture, ISUP, Performance Requirements for SS7, SIGTRAN, Interworking SS7 and VoIP Architectures"
+      },
+      {
+        "no": 5,
+        "text": "Quality of Service The Need for QoS, Overview of QoS Solutions, The Resource Reservation Protocol, DiffServ, Multiprotocol Label Switching, Combining QoS Solutions."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Richard Swale, Daniel Collins,“ Carrier-Grade VoIP”, McGraw-Hill Education 3rd Edition,2014."
+      },
+      {
+        "no": 2,
+        "book": "Olivier Hersent, Jean Pierre Petit, David Gurle, “IP Telephony – Deploying Voice Over IP Protocols”, John Wiley & Sons Ltd, 2005"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (REC086   VOICE OVER IP)",
+    "source_history": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (first ingestion 2019-20); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ece_y4_syllabus-rev_2019-20.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 033); 2019-20: detailed syllabus ingested/verified from btech_ei_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit5, co1, co5, T, P, textbooks...); : detailed syllabus ingested/verified from  (codes+NEC-033/NIC-033); : scheme-line corroboration from  (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17_2.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): textbook 1 prints 'Collins,“ Carrier-Grade VoIP”, ... 3rdEdition,2014.' (sic spacing); textbook 2 prints 'Over-IPProtocols' (sic) | CO5 prints 'that  need for QoS' (sic) | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-III option 3 (elective list p.3: 'Voice Over IP'). | Marks/credit from pool scheme row 'NEC 03* Departmental Elective-III' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | No Reference Books section printed (only 'Text Books:' with 2 entries). | Heading printed with wide spacing 'NEC 033   VOICE OVER IP'. Unit-V printed with leading space ' Quality of Service'. | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Textbook 1 prints 'Daniel Collins,“ Carrier-Grade VoIP”' with comma-adjacent-quote spacing (verbatim). | Only 3 objectives printed (no items 4-5). | No reference books printed for this subject. | Departmental Elective-III pool subject (p.2 list). | Print quirks (): Code printed with spaces: 'NEC 033/NIC-033' | Unit headings are Roman numerals (I–V) | Leading space before 'Speech-Coding Techniques' in Unit I | Leading space before 'Quality of Service' in Unit V | Possible typo: 'MEGACOP/H.248.1.' (likely MEGACO) | Textbook entries have inconsistent spacing | Lecture counts are separate from unit text | Print quirks (): Printed code appears as 'NEC 033/NIC-033' on detail page but as 'NEC-033/NIC-033' in elective list; request code was 'NEC 033/NIC-' missing trailing '033'. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y4_syllabus_2016-17.pdf): Code printed with spaces: 'NEC 033/NIC-033' | Unit headings are Roman numerals (I–V) | Leading space before 'Speech-Coding Techniques' in Unit I | Leading space before 'Quality of Service' in Unit V | Possible typo: 'MEGACOP/H.248.1.' (likely MEGACO) | Textbook entries have inconsistent spacing | Lecture counts are separate from unit text | Print quirks (btech_y4_syllabus_2016-17_2.pdf): Printed code appears as 'NEC 033/NIC-033' on detail page but as 'NEC-033/NIC-033' in elective list; request code was 'NEC 033/NIC-' missing trailing '033'. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

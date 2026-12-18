@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0324",
+    "subject_id": "bio-medical-sensors-instrumentation",
+    "subject": "BIO-MEDICAL SENSORS & INSTRUMENTATION",
+    "subject_name_print": "BIO-MEDICAL SENSORS & INSTRUMENTATION",
+    "primary_code": "BEC-052",
+    "all_codes": [
+      "BEC-052"
+    ],
+    "code_history_all": "BEC-052 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basics of measurement system."
+      },
+      {
+        "no": 2,
+        "text": "Differentiate and analyse the biomedical signal sources"
+      },
+      {
+        "no": 3,
+        "text": "Elucidate cardiovascular system and related measurements"
+      },
+      {
+        "no": 4,
+        "text": "Exhibit the knowledge of working principle and applications of the respiratory and nervous related \nmeasurements."
+      },
+      {
+        "no": 5,
+        "text": "Measure the parameters non-invasive diagnostic."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Generalized configurations, functional descriptions, and performance characteristics of \nmeasuring instruments: General concepts and terminology of measurement systems, \ntransducer classification, general input-output configuration, static and dynamic characteristics \nof a measurement system, Statistical analysis of measurement data. Standards \nand Calibration."
+      },
+      {
+        "no": 2,
+        "text": "Introduction of Bio-medical Instrumentation, Sources of Bioelectric Potentials and \nElectrodes: Introduction to man-instrument system, components of the man-instrument \nsystem, Physiological system of the body, Problems encountered in measuring a living \nsystem. Resting and action potentials, Propagation of action potentials, bioelectric potentials, \nBio potential electrodes, Biochemical transducers. Review of transducers."
+      },
+      {
+        "no": 3,
+        "text": "Cardiovascular System and Measurements: The heart and cardiovascular system, ECG, \nblood pressure and its measurement, respiration and pulse rate, characteristics and \nmeasurement of blood flow meter, cardiac output, plethysmography, pacemaker, defibrillators, \nheart sounds and its measurement."
+      },
+      {
+        "no": 4,
+        "text": "Respiratory and Neuro-muscular System: The physiology of the respiratory system, test \nand instrument for the mechanics of breathing, the somatic nervous system, EEG, EMG and \nGSR."
+      },
+      {
+        "no": 5,
+        "text": "Measurement and Recording of Non-invasive Diagnostic Instrumentation, Patient Care \nand Electrical Safety: Principle of ultrasonic measurement, ultrasonic, thermography, \nelements of intensive care monitoring, X-ray, CT – Scan and MRI, tonometer, dialysis, \ndiathermy, Shock hazards from electrical equipment."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Cromwell, L. and Weibell, F.J. and Pfeiffer, E.A., Biomedical Instrumentation and Measurement, Dorling Kingsley (2006) 2nd ed."
+      },
+      {
+        "no": 2,
+        "book": "Carr, J.J. and Brown, J.M., Introduction to Biomedical Equipment Technology, Prentice Hall (2000) 4th ed."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Geddes, L.A., and Baker, L.E., Principles of Applied Biomedical Instrumentation, Wiley Inter-Science (1989) 3rd ed."
+      },
+      {
+        "no": 2,
+        "book": "Khandpur, R.S., Handbook of Biomedical Instrumentation, McGraw Hill (2003) 2nd ed."
+      },
+      {
+        "no": 3,
+        "book": "Webster, J.G., Medical Instrumentation Application and Design, John Wiley (2007) 3rd ed."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (BIO-MEDICAL SENSORS & INSTRUMENTATION)",
+    "source_history": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (first ingestion 2024-25); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ece_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co4, T, P...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.9) prints code as 'BEC- 052' (hyphen split across lines). | Books header printed as 'Textbooks' (single word) for this subject; others print 'Text Books'. | Textbook 1 prints 'Dorling Kingsley' (sic, Dorling Kindersley). | CO intro differs: 'Course Outcomes: At the end of this course students will be able to:' | Print quirks (btech_y3_syllabus_2024-25.pdf): Code printed as 'BEC-' and '052' on separate lines in the table; interpreted as BEC052. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

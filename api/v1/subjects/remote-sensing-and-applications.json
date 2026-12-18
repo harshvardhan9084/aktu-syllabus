@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2580",
+    "subject_id": "remote-sensing-and-applications",
+    "subject": "Remote Sensing and Applications",
+    "subject_name_print": "REMOTE SENSING AND APPLICATIONS",
+    "primary_code": "BAC-052",
+    "all_codes": [
+      "BAC-052"
+    ],
+    "code_history_all": "BAC-052 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental principles and applications of remote sensing in engineering contexts."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate proficiency in applying image processing techniques to interpret remote sensing data."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate and select appropriate remote sensing systems for specific engineering challenges."
+      },
+      {
+        "no": 4,
+        "text": "Design remote sensing systems tailored to meet specific engineering requirements."
+      },
+      {
+        "no": 5,
+        "text": "Assess the impact of emerging trends in remote sensing technologies on engineering applications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Satellite Communication and Remote Sensing Applications Introduction to Satellite Communication includes types of satellites such as geostationary and polar-orbiting, orbit selection and coverage, data transmission and reception, and the role of ground stations for remote sensing."
+      },
+      {
+        "no": 2,
+        "text": "Applications & Methods of Satellite Remote Sensing: Agriculture, crop monitoring, urban planning, Defence applications, health and medical uses, disaster management and climate studies for atmospheric research and forecasting. Various Methods of Data acquisition for remote sensing."
+      },
+      {
+        "no": 3,
+        "text": "Camera Technologies for Satellite Remote Sensing: Camera resolution, type of resolution, image bandwidth, Image data volume, size of the optic, aperture for light revelation, field of view (FOV), radiometric resolution, pixel pitch, focal length, types of lenses, and optical payloads for satellite imagery, brief study of camera sensors used in the satellite payload available in literature."
+      },
+      {
+        "no": 4,
+        "text": "Image Processing and Interpretation in Remote Sensing Basics of Digital Image Processing, Preprocessing Techniques (Radiometric and Geometric Corrections), Image Enhancement and Classification (Supervised & Unsupervised), Introduction to GIS (Geographic Information System)"
+      },
+      {
+        "no": 5,
+        "text": "Emerging Trends and Practical Applications of Remote Sensing Hands-on Project: Analysing Satellite Images Using Open-Source Tools (QGIS, Google Earth Engine) Case Studies: Identifying Land Use, Vegetation Mapping, and Climate Monitoring using NOAA/ Landsat etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Remote Sensing and Image Interpretation,7ed (An Indian Adaptation), Thomas Lillesand, Ralph W. Kiefer, Dr. P. K. Champati Ray, Wiley, 2022"
+      },
+      {
+        "no": 2,
+        "book": "Principle of Remote Sensing, Wim H. Bakker, et al., ITC Educational Textbooks, 2001"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Space Optical Remote Sensing, Jiasheng Tao, Springer, 2023."
+      },
+      {
+        "no": 2,
+        "book": "Introduction to Remote Sensing, Sixth Edition, James B. Campbell, Randolph H. Wynne, and Valerie A. Thomas, 2022"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (REMOTE SENSING AND APPLICATIONS)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): p.12 header prints code as 'BAC' / '052' stacked on two lines without hyphen (scheme table prints 'BAC-052') | p.12 unit-table header prints 'Topic' (singular) unlike other pages' 'Topics' | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

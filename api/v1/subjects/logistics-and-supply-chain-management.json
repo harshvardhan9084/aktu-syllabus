@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S1759",
+    "subject_id": "logistics-and-supply-chain-management",
+    "subject": "Logistics and Supply Chain Management",
+    "subject_name_print": "LOGISTICS AND SUPPLY CHAIN MANAGEMENT",
+    "primary_code": "RFT072",
+    "all_codes": [
+      "RFT072",
+      "EMT-043",
+      "NMT-043"
+    ],
+    "code_history_all": "RFT072 (2019-20, sem-7) -> EMT-043 (2010-11) - codes printed with detailed syllabus in btech_mfg-tech_syllabus_2010-11.pdf -> NMT-043 (2016-17) - codes printed with detailed syllabus in btech_mfg-tech_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction. Logistics and supply chain management - Scope, Significance and Drivers; Basic Model - Primary and Secondary Activities; Role and Challenges of Logistics and supply chain management in food industry."
+      },
+      {
+        "no": 2,
+        "text": "Demand Forecasting And Warehousing Demand and supply management, Forecasting techniques, Strategic planning for material sourcing, Outsourcing strategies, Warehouse strategies, Inventory models and control techniques"
+      },
+      {
+        "no": 3,
+        "text": "Distribution And Transportation .Various sources of distribution channels, Distribution models, 3PL and 4PL, Distribution network planning, Modes of transportation, Design of transshipment, Containerization."
+      },
+      {
+        "no": 4,
+        "text": "Packaging And Information Technology,Applications of Packaging in logistics, Types of packaging and packaging materials, Export & import packaging and labeling details, Reverse Supply Chain, Information Technology and the Supply Chain ( ERP, Bar-coding, RFID, GPS, E-Procurement)."
+      },
+      {
+        "no": 5,
+        "text": "Global LSCM And Performance Analysis,  Export and import procedure and Documentation, Customer relationship management in LSCM, Performance metrics in Supply Chain, Challenges in SCM."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D K Agarwal, Logistics and supply chain management, Macmillan Publishers India Ltd. (2003), Eighth Impressions, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Sunil Chopra and Peter Meindi, Supply chain management Pearson Education publishers, 2010."
+      },
+      {
+        "no": 3,
+        "book": "David Taylor and David Brunt, Manufacturing Operations and Supply chain Management, Vikas Thomson Learning publishers, 2009."
+      },
+      {
+        "no": 4,
+        "book": "Amit Sinha and Herbert Kotzab, Supply Chain Management, Tata McGraw Hill, 2011."
+      },
+      {
+        "no": 5,
+        "book": "Surendra M. Gupta, Reverse Supply Chains: Issues and Analysis, CRC Press, 2013."
+      },
+      {
+        "no": 6,
+        "book": "David Blanchard, Supply Chain Management Best Practices, Wiley Publications, 2010."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted; btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted",
+    "source_scheme_line": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted (LOGISTICS AND SUPPLY CHAIN MANAGEMENT)",
+    "source_history": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted (first ingestion 2019-20); btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (detailed syllabus ingested 2010-11); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ft_y4_syllabus-cbcs_2019-20.pdf; 2010-11: detailed syllabus ingested/verified from btech_mfg-tech_syllabus_2010-11.pdf (codes+EMT-043); 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (codes+NMT-043); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ft_y4_syllabus-cbcs_2019-20.pdf): Unit-V heading prints 'Global Lscm And Performance Analysis' ('Lscm' typo) and run-in unit headings without separators ('Demand Forecasting And Warehousing Demand and supply management', 'Distribution And Transportation .Various', 'Packaging And Information Technology ,Applications') — verbatim. | Textbook 2 prints 'Peter Meindi' (likely Meindl) — verbatim. | Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.22-23 title and Unit-I printed TWICE: 'EMT-043 / LOGISTICS AND SUPPLY CHAIN MANAGEMENT / Unit-I Introduction to Logistics...' appears at foot of p.22 and repeats at head of p.23 before Unit-II — verbatim duplication in print, transcribed once | p.22-23 no L-T-P printed on subject page; L-T-P 3-1-0, credit 4 and marks 30/20/50/100/150 recorded from p.4 'Departmental Elective-IV' scheme row | p.4 elective list prints 'EMT-043 Logistics & Supply Chain management' | p.23 printed-typos kept verbatim: 'Oneration Management' (for Operations), 'Kraiewski' | Print quirks (btech_mfg-tech_y4_syllabus_2016-17.pdf): No per-unit lecture-hour numbers printed for this subject (all other DE subjects print them). | Books heading prints 'Books and Reference' (singular); list stored under textbooks. | Printed typos kept verbatim: 'Kraiewski& P. Ritzman', 'supplier interface.Measures', Unit-III third block prints 'Logistic in The Utilization...'. | No course outcomes/K-levels, objectives, eligibility or prerequisites printed for this subject. | W12a (owner directive D2 2026-11-13): noted typo(s) Lscm FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

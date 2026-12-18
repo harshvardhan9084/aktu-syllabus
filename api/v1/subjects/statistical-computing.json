@@ -1,0 +1,210 @@
+{
+  "data": {
+    "rr_id": "S2740",
+    "subject_id": "statistical-computing",
+    "subject": "Statistical Computing",
+    "subject_name_print": "Statistical Computing (BCS051) | detailed-doc print: Statistical Computing (BCS051H) | detailed-doc print: Statistical Computing (BCS051) | detailed-doc print: BCS051: Statistical Computing",
+    "primary_code": "BCS051",
+    "all_codes": [
+      "BCS051",
+      "BCS051H",
+      "BCS-051H",
+      "KIT051"
+    ],
+    "code_history_all": "BCS051 (2024-25, sem-5) -> BCS051H + BCS-051H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KIT051 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and apply the probability distributions, random number generation and density estimations to perform analysis of various kinds of data."
+      },
+      {
+        "no": 2,
+        "text": "Understand and manipulate data, design and perform simple Monte Carlo experiments, and be able to use resampling methods."
+      },
+      {
+        "no": 3,
+        "text": "Perform statistical analysis on variety of data."
+      },
+      {
+        "no": 4,
+        "text": "Perform appropriate statistical tests using R and visualize the outcome."
+      },
+      {
+        "no": 5,
+        "text": "Discuss the results obtained from their analyses after creating customized graphical and numerical summaries."
+      }
+    ],
+    "co_kls": "[\"K2/K4/K6\", \"K5/K6\", \"K2/K5\", \"K2/K4\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Descriptive Statistics: Diagrammatic representation of data, measures of central tendency, measures of dispersion, measures of skewness and kurtosis, correlation, inference procedure for correlation coefficient, bivariate correlation, multiple correlations, linear regression and its inference procedure, multiple regression. Probability: Measures of probability, conditional probability, independent event, Bayes’ theorem, random variable, discrete and continuous probability distributions, expectation and variance, markov inequality, chebyshev’s inequality, central limit theorem."
+      },
+      {
+        "no": 2,
+        "text": "Inferential Statistics: Sampling & Confidence Interval, Inference & Significance. Estimation and Hypothesis Testing, Goodness of fit, Test of Independence, Permutations and Randomization Test, t- test/z-test (one sample, independent, paired), ANOVA, chi-square. Linear Methods for Regression Analysis: multiple regression analysis, orthogonalization by Householder transformations (QR); singular value decomposition (SVD); linear dimension reduction using principal component analysis (PCA)."
+      },
+      {
+        "no": 3,
+        "text": "Pseudo-Random Numbers: Random number generation, Inverse-transform, acceptance-rejection, transformations, multivariate probability calculations. Monte Carlo Integration: Simulation and Monte Carlo integration, variance reduction, Monte Carlo hypothesis testing, antithetic variables/control variates, importance sampling, stratified sampling Markov chain Monte Carlo (McMC): Markov chains; Metropolis-Hastings algorithm, Gibbs sampling; convergence"
+      },
+      {
+        "no": 4,
+        "text": "Resampling Methods: Cross-validation, Bootstrapping, Jackknife resampling, percentile confidence intervals, permutation tests Density Estimation: Univariate density estimation, kernel smoothing, multivariate density estimation Numerical Methods: Root finding; more on numerical integration; numerical maximization/minimization; constrained and unconstrained optimization; EM (Expectation-Maximization) algorithm; simplex algorithm"
+      },
+      {
+        "no": 5,
+        "text": "Introduction to R programming: History of R programming, starting and ending R, R as a scientific calculator, handling package, workspace, inspecting variables, operators and expressions inR, data objects and types, vectors, matrices and arrays, lists and data frames, built-in and user-defined functions, strings and factors, flow control and loops, advanced looping, date and times. Using R for statistical analysis: Importing data files, exporting data, outputting results, exporting graphs, graphics in R, interactively adding information of plot, performing data analysis tasks. R commands for descriptive statistics, data aggregation, representation of multivariate data, code factorization and optimization, statistical libraries in R."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "S.C. Gupta & V.K. Kapoor, “Fundamentals of Mathematical Statistics”, Sultan Chand & Sons"
+      },
+      {
+        "no": 2,
+        "book": "Sheldon M. Ross, “Introduction to Probability and Statistics for Engineers and Scientists”, Academic Press."
+      },
+      {
+        "no": 3,
+        "book": "Dudewicz, E.J., Mishra, S.N., “Modern Mathematical Statistics”, Willy"
+      },
+      {
+        "no": 4,
+        "book": "Purohit S. G., Gore S. D., Deshmukh S. K., “Statistics using R, Narosa"
+      },
+      {
+        "no": 5,
+        "book": "Rizzo, M. L., “Statistical Computing with R”, Boca Raton, FL: Chapman & Hall/CRC Press"
+      },
+      {
+        "no": 6,
+        "book": "Norman Matloff, The Art of R programming, William"
+      },
+      {
+        "no": 7,
+        "book": "Dalgaard, Peter, “Introductory statistics with R”, Springer Science & Business Media"
+      },
+      {
+        "no": 8,
+        "book": "M. D. Ugarte, A. F. Militino, A. T. Arnholt, “Probability and Statistics with R”, CRC Press"
+      },
+      {
+        "no": 9,
+        "book": "Kundu, D. and Basu, A., “Statistical computing – existing methods and recent developments”, Narosa"
+      },
+      {
+        "no": 10,
+        "book": "Gentle, James E., Härdle, Wolfgang Karl, Mori, Yuich, “Handbook of Computational Statistics”, Springer"
+      },
+      {
+        "no": 11,
+        "book": "Givens and Hoeting, “Computational Statistics”, Wiley Series in Prob. and Statistics"
+      },
+      {
+        "no": 12,
+        "book": "Michael J. Crawley “The R Book”, John Wiley and Sons."
+      },
+      {
+        "no": 13,
+        "book": "Richard Cotton, “Learning R”, O’Reilly"
+      },
+      {
+        "no": 14,
+        "book": "Brain S. Everitt, “A Handbook of Statistical Analysis Using R”, Second Edition, LLC"
+      },
+      {
+        "no": 15,
+        "book": "Randall E. Schumacker, “Learning Statistics Using R”, Sage."
+      },
+      {
+        "no": 16,
+        "book": "Jared P. Lander, “R for Everyone” Addison Wesley."
+      },
+      {
+        "no": 17,
+        "book": "Monahan, J.F., “Numerical methods of statistics”, Cambridge University Press."
+      },
+      {
+        "no": 18,
+        "book": "Robert, C. and Casella, G., “Introducing Monte Carlo Methods with R”, Springer Verlag, New York."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (Statistical Computing (BCS051))",
+    "source_history": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (first ingestion 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ce-cst-cse_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit4, T, P, name_print, codes+BCS051H,BCS-051H); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT051); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit3, unit4, co1, co2, co3, co4, co5, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Only a 'References:' list is printed (pp.8-9); no 'Text books:' list - textbooks left empty rather than invented. | TEXT-LAYER DROP (RULES §6): PyMuPDF dropped the printed line 'R commands for descriptive statistics, data aggregation, representation of multivariate data, code' from Unit-V overflow on page 9; recovered from page image (visible print authoritative) and merged into unit 5 verbatim. | Unit-V prints 'expressions inR' (missing space) and 'R as a scientific calculator , handling package' (space before comma) - kept verbatim. | Reference 3 prints 'Willy' (Wiley), ref 6 'Normal Maltoff' and trailing 'William' - kept verbatim. | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Books printed under heading “References:” only (no separate Text books list). | Print typos kept verbatim: “inR” (Unit V), “Willy” (Wiley), “Normal Maltoff”, “William”, “Yuich”, “Brain S. Everitt”, unclosed quote in ref 4 (“Statistics using R, Narosa). | Elective code printed dashed in the elective list (BCS-051H, p.4) but without dash in the subject heading and scheme table (BCS051H); both forms recorded in codes. | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Book list printed under heading 'References:' only (no separate Text books section) | Typos kept verbatim: 'Willy' (book 3), 'Normal Maltoff' (book 6), 'Mori, Yuich' (book 10), 'Brain S. Everitt' (book 14), book 4 missing closing quote ('“Statistics using R, Narosa') | Unit-V prints 'inR' and 'calculator ,' spacing as printed | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Marks/credit from the 'Departmental Elective' slot row of the SEMESTER-V scheme table (p.2): 3-0-0, CT 30, TA 20, Total 50, End Sem 100, Total 150, Credit 3 (elective pages do not print their own marks). | Unit-V spans pp.7-8: second paragraph ('Using R for statistical analysis: ... statistical libraries in R.') printed on p.8 as continuation of Unit-V row. | No 'Text books' section printed — only 'References:' (18 items) — verbatim heading. | Printed typo kept verbatim: 'Willy' (ref 3), 'Normal Maltoff' (ref 6), 'Mori, Yuich' (ref 10), 'Brain S. Everitt' (ref 14), ref 4 prints unclosed quote: '“Statistics using R, Narosa'. | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Department Elective-II slot (p.2 S.No.5): scheme prints L-T-P 3 0 0, 3 credits; syllabus page (p.20) prints 'DETAILED SYLLABUS 3-0-0'. | Units printed in a table ('Unit | Topic | Proposed Lecture'), each unit Proposed Lecture 08; lectures_per_unit=8 from print. | Only a 'References:' section is printed (no separate Text Books section); the 18 entries are stored under reference_books. | Reference 3 print: 'Willy' (for Wiley) — kept verbatim. | Reference 4 print: '“Statistics using R, Narosa' — missing closing quote, kept verbatim. | Reference 6 print: 'Normal Maltoff, The Art of R programming, William' (for Norman Matloff; publisher truncated) — kept verbatim. | Reference 10 print: 'Mori, Yuich' (for Yuichi) — kept verbatim. | Reference 14 print: 'Brain S. Everitt' (for Brian) — kept verbatim. | Unit 5 print: 'expressions inR' — missing space, kept verbatim. | CO table header row prints 'Course Outcome ( CO)' and preamble 'At the end of course , the student will be able to:' — stray spaces kept as printed. | W9a2 probe: print_garbled @ reference_books_structured[13] at btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 p.8 — source print itself ends abruptly (print-faithful storage) | W12a (owner directive D2 2026-11-13): noted typo(s) Normal Maltoff FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010117",
+        "branch": "Computer Science & Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

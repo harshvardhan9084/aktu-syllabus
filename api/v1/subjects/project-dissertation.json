@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S2506",
+    "subject_id": "project-dissertation",
+    "subject": "Project ( Dissertation)",
+    "subject_name_print": "EFT-753: PROJECT  [scheme row prints 'Project ( Dissertation)']",
+    "primary_code": "EFT753",
+    "all_codes": [
+      "EFT753"
+    ],
+    "code_history_all": "EFT753 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": "-",
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": "-",
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted",
+    "source_scheme_line": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (EFT-753: PROJECT  [scheme row prints 'Project ( Dissertation)'])",
+    "source_history": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ft_syllabus-rev_2009-10.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Scheme row name prints 'Project ( Dissertation)' (space before 'Dissertation)'); detail heading prints 'EFT-753: PROJECT'. | Scheme row CT and ESE cells print '-' (dash) with TA 50 / Total 50 and Subject Total 50; dashes transcribed verbatim. | Scheme row (p.6): '10 EFT 753 Project ( Dissertation) 0 0 3 - 50 50 - 50 2'. | sessional/prose row: the document prints a heading + prose description only; no unitwise detailed syllabus is printed anywhere in the document (recorded B17/B24 detailed_syllabus_prose class; zero-guess forbids inventing units) — patch-b26 verify remedy",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

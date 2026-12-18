@@ -1,0 +1,163 @@
+{
+  "data": {
+    "rr_id": "S0762",
+    "subject_id": "data-warehousing-and-data-mining",
+    "subject": "Data Warehousing and Data Mining",
+    "subject_name_print": "Data Warehousing and Data Mining | detailed-doc print: Data Warehousing and Data Mining (BCS058) | detailed-doc print: Data Warehousing and Data Mining (BCS058) | detailed-doc print: DATA WAREHOUSING & DATA MINING | detailed-doc print: DATA WAREHOUSI",
+    "primary_code": "KAI075",
+    "all_codes": [
+      "KAI075",
+      "BCS058",
+      "NCS066",
+      "BCS058H",
+      "BCS-058H",
+      "ECS075",
+      "KOE093",
+      "BOE095"
+    ],
+    "code_history_all": "KAI075 (2024-25, sem-7) -> BCS058 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> NCS066 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS058H + BCS-058H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> ECS075 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> KOE093 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE095 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Be familiar with mathematical foundations of data mining tools.."
+      },
+      {
+        "no": 2,
+        "text": "Understand and implement classical models and algorithms in data warehouses and data mining"
+      },
+      {
+        "no": 3,
+        "text": "Characterize the kinds of patterns that can be discovered by association rule mining, classification and clustering."
+      },
+      {
+        "no": 4,
+        "text": "Master data mining techniques in various applications like social, scientific and environmental context."
+      },
+      {
+        "no": 5,
+        "text": "Develop skill in selecting the appropriate data mining algorithm for solving practical problems."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K3\", \"K1/K2\", \"K3\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "I\nData Warehousing: Overview, Definition, Data Warehousing \nComponents, Building a Data Warehouse, Warehouse \nDatabase, Mapping the Data Warehouse to a Multiprocessor \nArchitecture, Difference between Database System and Data \nWarehouse, Multi Dimensional Data Model, Data Cubes, \nStars, Snow Flakes, Fact Constellations, Concept.  \n08"
+      },
+      {
+        "no": 2,
+        "text": "II\nData Warehouse Process and Technology: Warehousing \nStrategy, Warehouse /management and Support Processes, \nWarehouse Planning and Implementation, Hardware and \nOperating Systems for Data Warehousing, Client/Server \nComputing Model & Data Warehousing. Parallel Processors \n& Cluster Systems, Distributed DBMS implementations, \nWarehousing Software, Warehouse Schema Design  \n08"
+      },
+      {
+        "no": 3,
+        "text": "III\nData \nMining: \nOverview, \nMotivation, \nDefinition \n& \nFunctionalities, Data Processing, Form of Data Pre-\nprocessing, Data Cleaning: Missing Values, Noisy Data, \n(Binning, Clustering, Regression, Computer and Human \ninspection), Inconsistent Data, Data Integration and \nTransformation. Data Reduction:-Data Cube Aggregation, \nDimensionality reduction, Data Compression, Numerosity \nReduction, Discretization and Concept hierarchy generation, \nDecision Tree  \n08"
+      },
+      {
+        "no": 4,
+        "text": "IV\nClassification: Definition, Data Generalization, Analytical \nCharacterization, Analysis of attribute relevance, Mining \nClass comparisons, Statistical measures in large Databases, \nStatistical-Based Algorithms, Distance-Based Algorithms, \nDecision Tree-Based  \nAlgorithms.   \nClustering: Introduction, Similarity and Distance Measures, \nHierarchical \nand \nPartitional \nAlgorithms. \nHierarchical \nClustering- CURE and Chameleon. Density Based Methods \nDBSCAN, OPTICS. Grid Based Methods- STING, CLIQUE. \nModel Based Method – Statistical Approach, Association \nrules: Introduction, Large Item sets, Basic Algorithms, \nParallel and Distributed Algorithms, Neural Network \napproach.  \n08"
+      },
+      {
+        "no": 5,
+        "text": "V\nData Visualization and Overall Perspective: Aggregation, \nHistorical information, Query Facility, OLAP function and \nTools. OLAP Servers, ROLAP, MOLAP, HOLAP, Data Mining \ninterface, Security, Backup and Recovery, Tuning Data \nWarehouse, \nTesting \nData \nWarehouse. \nWarehousing \napplications and Recent Trends: Types of Warehousing \nApplications, Web Mining, Spatial Mining and Temporal \nMining.  \n08"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Alex Berson, Stephen J. Smith “Data Warehousing, Data-Mining & OLAP”, TMH"
+      },
+      {
+        "no": 2,
+        "book": "Mark Humphries, Michael W. Hawkins, Michelle C. Dy, “ Data Warehousing: Architecture and Implementation”, Pearson"
+      },
+      {
+        "no": 3,
+        "book": "Margaret H. Dunham, S. Sridhar,”Data Mining:Introductory and Advanced Topics” Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "Arun K. Pujari, “Data Mining Techniques” Universities Press"
+      },
+      {
+        "no": 5,
+        "book": "Pieter Adriaans, Dolf Zantinge, “Data-Mining”, Pearson Education"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Alex Berson, Stephen J. Smith “Data Warehousing, Data-Mining & OLAP”, McGrawHil."
+      },
+      {
+        "no": 2,
+        "book": "Mark Humphries, Michael W. Hawkins, Michelle C. Dy, “Data Warehousing: Architecture and Implementation”, Pearson Education.."
+      },
+      {
+        "no": 3,
+        "book": "I. Singh, “Data Mining and Warehousing”, Khanna Publishing House."
+      },
+      {
+        "no": 4,
+        "book": "Margaret H. Dunham, S. Sridhar,”Data Mining:Introductory and Advanced Topics” Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Data Warehousing and Data Mining)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (unit4, T, P); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, name_print, codes+BCS058); BCS058 ownership recorded per the 2024-25 print (code-reassigned BCS058: owned by data-warehouse-and-data-mining; name identity -> data-warehousing-and-data-mi); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co3, co4...); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit1, unit5, T, credit, textbooks, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit4, T, credit, kls, name_print); BCS058 ownership recorded per the 2024-25 print (code-reassigned BCS058: owned by data-warehousing-and-data-mining; name identity -> data-warehouse-and-data-mi); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS066); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co3, co4...); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS075); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (codes+KOE093); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, T, refbooks, session=2025-26...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.10 CO1 printed with double period 'tools..' — kept verbatim. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): CO 1 ends with double period 'tools..' as printed | Unit 1 ends 'Fact Constellations, Concept' (incomplete word 'Concept' as printed) and unit 2 ends with trailing comma 'Warehouse Schema Design,', as printed | Print spacing kept: 'Warehouse /management', 'Data Reduction:-Data Cube Aggregation', 'Clustering- CURE', 'Method –Statistical Approach' | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): CO-1 text prints trailing double period 'tools..' and CO header reads 'At the end of course , the student will be able to understand' - kept verbatim; KL cells print 'K1 , K2' with spaced comma. | Unit-II ends with trailing comma 'Warehouse Schema Design,' - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): CO 1 ends with double period 'tools..' — kept verbatim. | CO lead-in prints 'At the end of course , the student will be able to understand' (extra trailing word) — kept verbatim. | Departmental Elective-II list (p.3) prints the name as 'Data Warehousing & Data Mining' while the syllabus page (p.16) prints 'Data Warehousing and Data Mining (BCS058)'. | Semester-V scheme table (p.2) pools this code under 'Departmental Elective-II'. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Unit-IV print typos kept verbatim: 'Decision Tree-BasedAlgorithms', 'CURE andChameleon' | CO2/CO3/CO4 printed without trailing full stops; kept verbatim | DE-I list on p.3 prints 'BCS058 – Data Warehouse & Data Mining' (singular 'Warehouse') vs heading 'DATA WAREHOUSING & DATA MINING' | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Detail heading prints 'DATA WAREHOUSING & DATA MINING' while the elective pool list prints 'Data Warehouse & Data Mining' — name taken from the pool list, both kept. | Detail page prints 'DETAILED SYLLABUS 3-0-0' while its scheme row prints 3-1-0 — L-T-P recorded from the scheme row. | CO K-levels print inconsistently: 'K1 , K2' (space before comma) on CO1 vs 'K1,K2' (no spaces) on CO3/CO5 — kept verbatim. | Run-together tokens kept verbatim: 'Decision Tree-BasedAlgorithms' and 'CURE andChameleon' (Unit-IV), 'Historicalinformation' (Unit-V); Unit-III ends '...Discretization and Concept hierarchy generation, Decision Tree' (truncated phrase as printed); Unit-II prints 'Warehouse /management' with stray space. | Unit-III ends with 'Decision Tree' and no closing period (as printed). | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): Unit-IV prints 'CURE andChameleon' (missing space); Unit-V prints 'Historicalinformation' (missing space); Unit-III prints 'Data Reduction:-Data Cube Aggregation'. | Unit-II prints 'Warehouse /management' (printed spacing). | Print quirks (btech_cse_syllabus_2015-16.pdf): Page header prints 'Data warehousing & Data Mining' (lowercase 'w') while the elective pool prints 'Data Warehousing & Data Mining'. | The unit-table header cell 'Unit' is printed split as 'Un'/'it' on two lines (p.19). | The fifth topic block ('Data Visualization and Overall Perspective...') is printed WITHOUT a unit numeral ('V' missing); the Proposed Lectures '8' aligns to this block. | The DE-II scheme row (p.3 row 5) prints no course code — marks/credit taken from that printed row. | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): CO header prints “At the end of course , the student will be able to understand”; CO1 text ends with double period “tools..”; KL spacing “K1 , K2” — all kept verbatim. | Elective list (p.4) prints the name as “Data Warehousing & Data Mining” while the subject heading prints “Data Warehousing and Data Mining”; heading form used as name, list form recorded here. | Elective code printed dashed in elective list (BCS-058H, p.4) vs undashed in heading (BCS058H); both recorded. | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Unit-I ends with the dangling word 'Concept' as printed (print | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64, btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf, btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac) — no printed scheme row recoverable",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

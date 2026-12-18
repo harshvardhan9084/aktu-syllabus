@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S2550",
+    "subject_id": "quantum-computing-mca",
+    "subject": "Quantum Computing",
+    "subject_name_print": "QUANTUM COMPUTING | detailed-doc print: Quantum Computing | detailed-doc print: Quantum Computing",
+    "primary_code": "NBC-9055",
+    "all_codes": [
+      "NBC-9055",
+      "KCA055",
+      "BMC055"
+    ],
+    "code_history_all": "NBC-9055 (2016-17, sem-9) -> KCA055 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC055 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Distinguish problems of different computational complexity and explain why certain problems are rendered tractable by quantum computation with reference to the relevant concepts in quantum theory."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate an understanding of a quantum computing algorithm by simulating it on a classical computer, and state some of the practical challenges in building a quantum computer."
+      },
+      {
+        "no": 3,
+        "text": "Contribute to a medium-scale application program as part of a co-operative team, making use of appropriate collaborative development tools (such as version control systems)."
+      },
+      {
+        "no": 4,
+        "text": "Produce code and documentation that is comprehensible to a group of different programmers and present the theoretical background and results of a project in written and verbal form."
+      },
+      {
+        "no": 5,
+        "text": "Apply knowledge, skills, and understanding in executing a defined project of research, development, or investigation and in identifying and implementing relevant outcomes."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamental Concepts: Global Perspectives, Quantum Bits, Quantum Computation, Quantum Algorithms, Quantum Information, Postulates of Quantum Mechanisms."
+      },
+      {
+        "no": 2,
+        "text": "Quantum Computation: Quantum Circuits – Quantum algorithms, Single Orbit operations, Control Operations, Measurement, Universal Quantum Gates, Simulation of Quantum Systems, Quantum Fourier transform, Phase estimation, Applications, Quantum search algorithms – Quantum counting – Speeding up the solution of NP – complete problems – Quantum Search for an unstructured database."
+      },
+      {
+        "no": 3,
+        "text": "Quantum Computers: Guiding Principles, Conditions for Quantum Computation, Harmonic Oscillator Quantum Computer, Optical Photon Quantum Computer – Optical cavity Quantum electrodynamics, Ion traps, Nuclear Magnetic resonance"
+      },
+      {
+        "no": 4,
+        "text": "Quantum Information: Quantum noise and Quantum Operations – Classical Noise and Markov Processes, Quantum Operations, Examples of Quantum noise and Quantum Operations – Applications of Quantum operations, Limitations of the Quantum operations formalism, Distance Measures for Quantum information."
+      },
+      {
+        "no": 5,
+        "text": "Quantum Error Correction: Introduction, Shor code, Theory of Quantum Error – Correction, Constructing Quantum Codes, Stabilizer codes, Fault – Tolerant Quantum Computation, Entropy and information – Shannon Entropy, Basic properties of Entropy, Von Neumann, Strong Sub Additivity, Data Compression, Entanglement as a physical resource ."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Micheal A. Nielsen. &Issac L. Chiang, “Quantum Computation and Quantum Information”, Cambridge University Press, Fint South Asian edition, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Eleanor G. Rieffel, Wolfgang H. Polak, “Quantum Computing - A Gentle Introduction” (Scientific and Engineering Computation) Paperback – Import, 3 Oct 2014"
+      },
+      {
+        "no": 3,
+        "book": "Computing since Democritus by Scott Aaronson"
+      },
+      {
+        "no": 4,
+        "book": "Computer Science: An Introduction by N. DavidMermin"
+      },
+      {
+        "no": 5,
+        "book": "Yanofsky's and Mannucci, Quantum Computing for Computer Scientists."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (QUANTUM COMPUTING)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Author name printed as 'Micheal A. Nielsen. &Issac L. Chiang' (typo) | 'Fint South Asian edition' likely intended as 'First South Asian edition' | Unit V heading 'QUANTUM ERROR CORRECTION' has a dash in 'Error –Correction' | Unit IV heading 'QUANTUM INFORMATIONS' misspelled (should be INFORMATION) | Unit II 'Single Orbit operations' possibly intended as 'Single Qubit operations' | Unit V 'Von Neumann' appears without a period after 'Von' | Unit V 'Strong Sub Additivity' capitalization as printed | subject_id 'quantum-computing' is owned by another course's row; id suffixed to 'quantum-computing-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:quantum-computing — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2021-22.pdf): CO numbers are split across lines in the original print (CO \\n 1 \\n ...) | Typo: 'Single Orbit operations' (likely intended 'Single Qubit operations') | Typo: 'Fint South Asian edition' (likely intended 'First South Asian edition') | Typo: 'N. DavidMermin' (missing space) | Typo: 'Micheal A. Nielsen' (spelling of Michael) | Typo: '&Issac L. Chiang' (should be 'and Isaac L. Chuang') | Textbooks 3, 4, 5 are printed on the same line in the source | Print quirks (mca_y2_syllabus_2025-26.pdf): Textbook list items 4 and 5 are merged on the same line in the print: '4. Computer Science: An Introduction by N. DavidMermin 5. Yanofsky's and Mannucci, Quantum Computing for Computer Scientists.' | Printed typo: 'Micheal' for 'Michael' in textbook 1 | Printed typo: 'Issac' for 'Isaac' in textbook 1 | Printed typo: 'Fint' for 'First' in textbook 1 | Printed typo: 'DavidMermin' for 'David Mermin' in textbook 4 | CO numbers are printed on separate lines from CO text in the table | Unit V has a trailing space before the period: 'physical resource .' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

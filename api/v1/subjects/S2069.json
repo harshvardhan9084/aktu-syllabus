@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S2069",
+    "subject_id": "numerical-technique-lab",
+    "subject": "Numerical Technique Lab",
+    "subject_name_print": "NUMERICAL TECHNIQUE LAB",
+    "primary_code": "NEE-353",
+    "all_codes": [
+      "NEE-353"
+    ],
+    "code_history_all": "NEE-353 (2014-15, sem-3) -> EEE-351 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf; EEE351 re-assigned by AKTU to Numerical Techniques Lab per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Solution of linear equations for under damped and over damped cases."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of eigen values and eigenvectors of a square matrix."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of roots of a polynomial."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of polynomial using method of least square curve fitting."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of polynomial fit, analyzing residuals, exponential fit and error bounds from the given data."
+      },
+      {
+        "no": 6,
+        "exp": "Solution of differential equations using 4th order Runge-Kutta method."
+      },
+      {
+        "no": 7,
+        "exp": "Solution of differential equation using revised Euler method."
+      },
+      {
+        "no": 8,
+        "exp": "Solution of difference equations."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of time response of an R-L-C circuit."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (NUMERICAL TECHNIQUE LAB)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-351); EEE351 ownership transferred to numerical-techniques-lab per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): experiments printed as S/W Based Experiments using MATLAB or Equivalent software (printed line kept in notes_print) | Print quirks (btech_ee_syllabus_2009-10.pdf): Printed note: 'Note: Minimum seven experiments out of the following list: MATLAB Based Experiments'. | Section header 'Text/Reference Books:' combines both book classes; item 10 of the experiment list is a printed college-add note. | Scheme table prints 'Numerical Techniques Lab'; detailed header prints 'NUMERICAL TECHNIQUE LAB'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

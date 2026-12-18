@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S1761",
+    "subject_id": "low-power-vlsi-design",
+    "subject": "LOW POWER VLSI DESIGN",
+    "subject_name_print": "LOW POWER VLSI DESIGN",
+    "primary_code": "BVL-052",
+    "all_codes": [
+      "BVL-052"
+    ],
+    "code_history_all": "BVL-052 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Able to understand basics of Power Dissipation."
+      },
+      {
+        "no": 2,
+        "text": "Able to learn low power circuit design"
+      },
+      {
+        "no": 3,
+        "text": "Able to learn circuit level optimization."
+      },
+      {
+        "no": 4,
+        "text": "Able to acquire knowledge on SRAM."
+      },
+      {
+        "no": 5,
+        "text": "Able to design low power circuit at submicron level."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "POWER DISSIPATION IN CMOS: Sources of power dissipation – Physics of \npower dissipation in MOSFET devices: The MIS structure, long channel MOSFET, \nSubmicron MOSFET, gate induced drain leakage– Power dissipation in CMOS: \nshort circuit dissipation, dynamic dissipation, load capacitance– Low power VLSI \ndesign: Limits – principles of low power design."
+      },
+      {
+        "no": 2,
+        "text": "DESIGN OF LOW POWER CIRCUITS: Transistor and Gate Sizing: Sizing an \nInverter Chain, Transistor and Gate Sizing for Dynamic Power Reduction, \nTransistor Sizing for Leakage Power Reduction - Network Restructuring and \nReorganization: Transistor Network Restructuring, Transistor Network \nPartitioning and Reorganization - Special Latches and Flip-flops: Self-gating Flip-\nflop, Varieties of Boolean Functions, Adjustable Device Threshold Voltage."
+      },
+      {
+        "no": 3,
+        "text": "SYNTHESIS FOR LOW POWER: Behavioral Level Transforms, Logic Level \nOptimization for Low power, Circuit Level Optimization"
+      },
+      {
+        "no": 4,
+        "text": "LOW POWER STATIC RAM ARCHITECTURES:  Organization of a static RAM, MOS \nStatic RAM Memory cell, Banked organization of SRAMs, Reducing voltage \nswings on bit lines, Reducing power in write driver circuits, Reducing power in \nsense amplifier circuits, method for achieving low core voltages from a single \nsupply."
+      },
+      {
+        "no": 5,
+        "text": "DESIGN AND TEST OF LOW VOLTAGE CMOS CIRCUITS:  Circuit Design style, \nLeakage current in deep submicrometer transistors, Deep submicrometer \ndevice design issues, Low voltage circuit design techniques, Designing deep \nsubmicrometer ICs with elevated intrinsic leakage, multiple supply voltages."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. Roy and S. C. Prasad, Low Power CMOS VLSI Circuit Design, John Wiley and Sons, 3 rd Edition, 2009."
+      },
+      {
+        "no": 2,
+        "book": "Jan Rabaey, Low Power Design Essentials, Springer Publications, 1 st Edition, 2009."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Chandrakasan and R. Brodersen, Low-Power CMOS Design, IEEE Press, 1 st Edition, 1995."
+      },
+      {
+        "no": 2,
+        "book": "Chandrakasan, Bowhill, and Fox, Design of High-Performance Microprocessors, IEEE Press, 1st Edition, 2000."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (LOW POWER VLSI DESIGN)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json",
+    "notes": "W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: print_category -> departmental-elective at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.2 | W10c2 reaudit: KEEP (departmental-elective) sub-header departmental-elective governs inside one table (no column-header/semester break/intervening header between header and code) at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.2",
+    "quality_flags": "kls_not_printed;corrected_W10C_CATEGORY;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

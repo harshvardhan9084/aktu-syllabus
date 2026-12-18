@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S1301",
+    "subject_id": "food-microbiology-lab",
+    "subject": "FOOD MICROBIOLOGY LAB",
+    "subject_name_print": "FOOD MICROBIOLOGY LAB",
+    "primary_code": "KFT352",
+    "all_codes": [
+      "KFT352",
+      "RFT351",
+      "NFT-352"
+    ],
+    "code_history_all": "KFT352 (2019-20, sem-3) -> RFT351 (2017-18) - codes printed with detailed syllabus in btech_ft_y2_scheme-syllabus_2017-18.pdf -> NFT-352 (2015-16) - codes printed with detailed syllabus in btech_ft_y2_syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"This is aimed to provide a hands-on opportunity for the students to practice and observe the principles of food microbiology. Students will familiarize themselves with the techniques used to research, regulate, prevent, and control the microorganisms found in food and understand the function of beneficial microorganisms during the food manufacturing process.\"]",
+    "co_count": 2,
+    "co": [
+      {
+        "no": 1,
+        "text": "Obtain a good understanding of the microscope, microbial stains and culture media used in microbiology."
+      },
+      {
+        "no": 2,
+        "text": "Obtain knowledge on how different processing, storage and environmental conditions affect microbial changes in food systems and how to adjust these conditions to improve or minimize microbial deterioration of foods systems"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Microscope its parts and utility in identification and differentiation of various microorganisms as bacteria, yeast and mold."
+      },
+      {
+        "no": 2,
+        "exp": "Familiarization with common techniques for handling pure culture serial dilution, Inoculation, slide preparation incubation,counting etc."
+      },
+      {
+        "no": 3,
+        "exp": "Micrometry and determination of size of different microbes."
+      },
+      {
+        "no": 4,
+        "exp": "Simple and differential staining of microorganisms and their examination."
+      },
+      {
+        "no": 5,
+        "exp": "Direct total, viable, and non-viable count of microorganisms in milk."
+      },
+      {
+        "no": 6,
+        "exp": "Preparation and sterilization of media and glass ware for microbial counts."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of Standard Plate Count (SPC) in natural and/or processed foods."
+      },
+      {
+        "no": 8,
+        "exp": "Microbiological examination of some selected natural and processed foods.."
+      },
+      {
+        "no": 9,
+        "exp": "Microbiological examination of potable water: Total and coliform count."
+      },
+      {
+        "no": 10,
+        "exp": "Enumeration of coliform organism in some selected processed foods"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_y2_model-curriculum_2019-20.pdf#d50ea38d1e2b1f8d pp.as-drafted; btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted; btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted",
+    "source_scheme_line": "btech_ft_y2_model-curriculum_2019-20.pdf#d50ea38d1e2b1f8d pp.as-drafted (FOOD MICROBIOLOGY LAB)",
+    "source_history": "btech_ft_y2_model-curriculum_2019-20.pdf#d50ea38d1e2b1f8d pp.as-drafted (first ingestion 2019-20); btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ft_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_ft_y2_scheme-syllabus_2017-18.pdf (codes+RFT351); 2015-16: detailed syllabus ingested/verified from btech_ft_y2_syllabus_2015-16.pdf (codes+NFT-352); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ft_y2_model-curriculum_2019-20.pdf): CO1 prints a space before the comma ('microscope ,'); CO2 ends 'foods systems' and has no trailing period. | Experiment 2 prints 'incubation,counting' (no space after comma). | Experiment 8 ends with a double period ('foods..'); experiment 10 has no trailing period. | Header prints 'EXAMINATION DURATION: 2Hrs.' (no space) and 'SUBJECT CODE:KFT  352' (double space inside code). | Print quirks (btech_ft_y2_scheme-syllabus_2017-18.pdf): Scheme row (p.2): '9. RFT351 Food Microbiology Lab 0-0-2 50 30 20 100 1'. | Lab book list is headed 'Reference Books:' (other labs in this document head theirs 'Text Books:') — transcribed into reference_books per print. | Reference Book 1 prints 'Banawart GJ.' (sic) — kept verbatim. | Print quirks (btech_ft_y2_syllabus_2015-16.pdf): Lab subject: no units printed; 10 printed experiments; books printed under 'Reference Books:'. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

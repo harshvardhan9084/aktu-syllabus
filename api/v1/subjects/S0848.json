@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0848",
+    "subject_id": "digital-communication",
+    "subject": "Digital Communication",
+    "subject_name_print": "DIGITAL COMMUNICATION",
+    "primary_code": "BEC601",
+    "all_codes": [
+      "BEC601",
+      "BEC-601",
+      "EEC 601",
+      "NEC 602",
+      "KEC-601",
+      "REC602",
+      "EEC-049",
+      "KECZ-601"
+    ],
+    "code_history_all": "BEC601 (2025-26, sem-6) / BEC-601 (2025-26, sem-6) -> EEC 601 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf -> NEC 602 (2016-17) - codes printed with detailed syllabus in btech_ece_syllabus_2016-17.pdf -> KEC-601 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC602 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> EEC-049 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> KECZ-601 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To formulate basic statistics involved in communication theory."
+      },
+      {
+        "no": 2,
+        "text": "To demonstrate the concepts involved in digital communication."
+      },
+      {
+        "no": 3,
+        "text": "To explain the concepts of digital modulation schemes."
+      },
+      {
+        "no": 4,
+        "text": "To analyze the performance of digital communication systems."
+      },
+      {
+        "no": 5,
+        "text": "To apply the concept of information theory in digital systems."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Random Variables: Concept of Probability, Random variables, Statistical averages, Random process, Power Spectral Density & Autocorrelation Function of Random Processes, Gaussian Random Process."
+      },
+      {
+        "no": 2,
+        "text": "Digital Communication Basics: Introduction to Digital communication systems, PSD of Line Coding schemes, Pulse shaping, Scrambling, Eye diagram, Gram-Schmidt orthogonalization scheme."
+      },
+      {
+        "no": 3,
+        "text": "Digital Modulation: Modulation and Demodulation of Digital modulation schemes- ASK, FSK, PSK, DPSK, QPSK. Constellation diagram, Introduction to M-ary communication."
+      },
+      {
+        "no": 4,
+        "text": "Digital Receiver: Optimum threshold detection, Concept of Matched Filters, BER analysis of BASK, BFSK, BPSK, Introduction of Spread spectrum communication (DS-SS, FH-SS)."
+      },
+      {
+        "no": 5,
+        "text": "Information Theory: Measure of information-information, entropy, mutual information, mutual entropy, Source encoding (Shannon-Fano, Huffman), Shannon’s channel capacity theorem, Introduction to error correction and detection, Linear block codes, Cyclic codes (systematic, non-systematic), Convolution coding and decoding."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.P. Lathi, “Modern Digital and Analog communication Systems”, 4th Edition, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "John G. Proakis, “Digital Communications”, 5th Edition, TMH."
+      },
+      {
+        "no": 3,
+        "book": "H. Taub, D L Schilling, Gautam Saha, “Principles of Communication”, 4th Edition, TMH."
+      },
+      {
+        "no": 4,
+        "book": "Singh & Saprae, Communication Systems, 3th Edition, TMH."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Simon Haykin, “Communication Systems”, 5th Edition, Wiley India."
+      },
+      {
+        "no": 2,
+        "book": "(Schaum's Outline Series) H P HSU & D Mitra, “Analog and Digital Communications”, TMH, 3rd Edition."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (DIGITAL COMMUNICATION)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC 601); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (codes+NEC 602); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-601); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (codes+REC602); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEC-049); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-601); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Prints 'Singh & Saprae' and '3th Edition' — as printed. | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.5) prints 'Digital communication' (singular); detail header (p.23) prints 'DIGITAL COMMUNICATIONS'. | Unit-V chapter ref prints '14.1-4.4' (likely meant 14.1-14.4) — verbatim; also 'systematic cycle codes' (usually cyclic) and 'convolution codes' — verbatim. | Text book prints 'B.P. Lathi ... 4th Edition' while EEC 502 reference prints the same title as '3rd Edition' — each kept as printed. | Print quirks (btech_ece_syllabus_2016-17.pdf): Reference book 3 prints 'TataMcGraw-Hill' jammed without space (as printed). | Unit III ends with a trailing comma in print; Unit IV ends without period (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): Unit 3 ends with a trailing comma in print; unit 4 ends without a period. | Unit 1 prints 'quadrature modulation techniques.(QPSK and MSK),M-ary' spacing as printed. | Ref book 3 prints 'TataMcGraw-Hill' without space; ref book 2 mixed quote glyphs ('...' straight open, '”' close). | Print quirks (btech_ece_syllabus_2020-21.pdf): CO lead prints '...will demonstrate the ability:' (missing 'to' before the colon). | Verbatim typos kept: '3th Edition' (Book 4), 'Singh & Sapray' (Book 4), 'Random  Processes' double space joined. | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Lecture counts print with a leading zero ('08') for every unit — transcribed verbatim. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.20) prints code as 'BEC- 601' (hyphen split across lines). | CO intro printed as 'Course Outcomes: At the end of this course students will demonstrate the ability:' (missing 'to', as printed). | Textbook 3 prints '4th Edition,TMH' (no space after comma); Textbook 4 prints '3th Edition' (sic). | Print quirks (btech_ee_syllabus_2009-10.pdf): L-T-P cell prints run-on '310' (for 3 1 0). | Text Book entry printed without a number (recorded no: null); header prints 'Text Book:' (singular). | Printed typos kept: 'InformationRate', 'Variables Length Code Words', 'Prefix Doing', 'Reciver', '& & Non-Coherent', 'Orthgonalization', 'Noize Channel', 'T1 toT4', 'Prinicples', 'McGrw-Hill', 'Prokis J.J', 'Analaog', 'Comminication', 'Charkrabarti', 'NRZ &RZ &RZ Types', 'Line Coding and its Properties and its Properties'. | Elective-IV pool (p8); Semester VII scheme slot 'Departmental Elective-IV' (EEE-041- EEE-044); printed under section header 'ELECTIVE-IV' (p49). | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Text book 4 prints 'Singh & Sapray' and '3th Edition' (sic) — verbatim. | CO header prints '...demonstrate the ability:' (no trailing 'to') — verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "data": {
+    "rr_id": "S1859",
+    "subject_id": "mathematical-foundation-of-computer-science",
+    "subject": "MATHEMATICAL FOUNDATION OF COMPUTER SCIENCE",
+    "subject_name_print": "MATHEMATICAL FOUNDATION OF COMPUTER SCIENCE",
+    "primary_code": "MCA101",
+    "all_codes": [
+      "MCA101"
+    ],
+    "code_history_all": "MCA101 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Relation: Type and compositions of relations, Pictorial representation of relations, Closures of relations, \nEquivalence relations, Partial ordering relation. \nFunction: Types, Composition of function, Recursively defined function \nMathematical Induction: Piano’s axioms, Mathematical Induction  \nDiscrete Numeric Functions and Generating functions \nSimple Recurrence relation with constant coefficients, Linear recurrence relation without constant \ncoefficients, Asymptotic Behavior of functions \nAlgebraic Structures:  Properties, Semi group, Monoid, Group, Abelian group, properties of group, \nSubgroup, Cyclic group, Cosets, Permutation groups, Homomorphism,  Isomorphism and Automorphism \nof groups."
+      },
+      {
+        "no": 2,
+        "text": "Propositional Logic: Preposition, First order logic, Basic logical operations, Tautologies, Contradictions, \nAlgebra of Proposition, Logical implication, Logical equivalence, Normal forms, Inference Theory, \nPredicates and quantifiers, Posets, Hasse Diagram, Lattices: Introduction, Ordered set, Hasse diagram of \npartially ordered set, Consistent enumeration, Isomorphic ordered set, Well ordered set, Lattices, Properties \nof lattices, Bounded lattices, Distributive lattices, and Complemented lattices."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to defining language, Kleene Closure, Arithmetic expressions, Chomsky Hierarchy, Regular \nexpressions, Generalized Transition graph."
+      },
+      {
+        "no": 4,
+        "text": "Conversion of regular expression to Finite Automata, NFA, DFA, Conversion of NFA to DFA, Optimizing \nDFA, FA with output: Moore machine, Mealy machine, Conversions."
+      },
+      {
+        "no": 5,
+        "text": "Non-regular language: Pumping Lemma, Myhill Nerode Theorem, Pushdown Automata, and Introduction \nto Turing Machine and its elementary applications to recognition of a language and computation of \nfunctions."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Lipschutz, Seymour,  “Discrete Mathematics”, TMH"
+      },
+      {
+        "no": 2,
+        "book": "Tremblay, J.P & R. Manohar, “Discrete Mathematical Structure with Application to Computer Science”, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Kenneth H. Rosen, ” Discrete Mathematics and its applications”, TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (MATHEMATICAL FOUNDATION OF COMPUTER SCIENCE)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; W1(AUTH_TYPO_liptschutz): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_trembley): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "flags: Course stated as MBA in request but code MCA; subject appears in MCA syllabus. | Print quirks (mba_electives_2004-05_2.pdf): Unit numbering inconsistent: 'Unit-I' vs 'Unit –II' (en dash). | Typo 'Piano’s axioms' (likely Peano). | Double spaces after colons in 'Algebraic Structures:  Properties' and 'Homomorphism,  Isomorphism'. | Odd quote in reference 3: '” Discrete Mathematics and its applications”'. | Trailing '---' after L T P line in source text. | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W10c probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.1 | W10c2 probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.None | W10f probe: code_found_no_header at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.1",
+    "quality_flags": "corrected_AUTH_TYPO_liptschutz;corrected_AUTH_TYPO_trembley;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

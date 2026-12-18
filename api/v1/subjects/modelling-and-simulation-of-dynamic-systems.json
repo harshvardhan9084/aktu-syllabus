@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S1994",
+    "subject_id": "modelling-and-simulation-of-dynamic-systems",
+    "subject": "Modelling and Simulation of Dynamic Systems",
+    "subject_name_print": "Modelling and Simulation of Dynamic Systems | detailed-doc print: MODELLING AND SIMULATION OF DYNAMIC SYSTEMS | detailed-doc print: MODELLING AND SIMULATION OF DYNAMIC SYSTEMS | detailed-doc print: MODELLING AND SIMULATION OF DYNAMIC SYSTEMS | detail",
+    "primary_code": "ROE071",
+    "all_codes": [
+      "ROE071",
+      "KOE096",
+      "BOE098"
+    ],
+    "code_history_all": "ROE071 (2019-20, sem-7) -> KOE096 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE098 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Define, describe and apply basic concepts related to modeling and simulation.\", \"Use conservation laws and constitutive relationships and other physical relations to model mechanical, electrical and flow systems, and combinations of these.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define, describe and apply basic concepts related to modeling and simulation."
+      },
+      {
+        "no": 2,
+        "text": "Construct bond graphs for the type of systems mentioned above, simplify and analyze the bond graph according to causality conflicts."
+      },
+      {
+        "no": 3,
+        "text": "Use conservation laws and constitutive relationships and other physical relations to model mechanical, electrical and flow systems."
+      },
+      {
+        "no": 4,
+        "text": "Find dynamic response and transfer function using various tools for system modeling."
+      },
+      {
+        "no": 5,
+        "text": "Model and simulate mechanical and electrical systems using the computer tools Simulink."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to modeling and simulation: Introduction to \nmodeling, Examples of models, modeling of dynamic \nsystem, Introduction to simulation, MATLAB as a \nsimulation \ntool, \nBond \ngraph \nmodeling, \ncausality, \ngeneration of system equations."
+      },
+      {
+        "no": 2,
+        "text": "Bond graph modeling of dynamic system: Methods of \ndrawing bond graph model- Mechanical systems & \nElectrical \nsystems, \nsome \nbasic \nsystem \nmodels- \nMechanical \nsystems, \nThermal \nsystems, \nhydraulic \nsystems, pneumatic systems and electrical systems."
+      },
+      {
+        "no": 3,
+        "text": "System models of combined systems: Linearity and non \nlinearity in systems combined rotary and translatory \nsystem, electro mechanical system, hydro- mechanical \nsystem."
+      },
+      {
+        "no": 4,
+        "text": "Dynamic Response and System Transfer Function: \nDynamic response of 1st order system and 2nd order \nsystem, performance measures for 2nd order system, \nsystem transfer function, transfer function of 1st and 2nd \norder system Block diagram algebra, signal flow diagram, \nstate variable formulation, frequency response and bode \nplots."
+      },
+      {
+        "no": 5,
+        "text": "Simulation and simulation applications: Simulation \nusing SIMULINK, examples of simulation problems- \nsimple \nand \nthe \ncompound \npendulum, \nplanner \nmechanisms, validation and verification of the simulation \nmodel, \nparameter \nestimation \nmethods, \nsystem \nidentifications, introduction to optimization."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Zeigler B.P. Praehofer. H. and Kim I.G. \"Theory of modeling and simulation\",\n2nd Edition. Academic press 2000."
+      },
+      {
+        "no": 2,
+        "book": "Robert L. Woods, Kent L. Lawrence, “Modeling and simulation of dynamic\nsystems”, Person, 1997."
+      },
+      {
+        "no": 3,
+        "book": "Brown, Forbes T. “Engineering System Dynamics”, New York, NY: CRC, 2001.\nISBN: 9780824706166."
+      },
+      {
+        "no": 4,
+        "book": "Pratab.R \" Getting started with MATLAB\" Oxford university Press 2009."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Zeigler B.P. Praehofer. H. and Kim I.G. \"Theory of modeling and simulation\", 2nd Edition. Academic press 2000"
+      },
+      {
+        "no": 2,
+        "book": "Robert L. Woods, Kent L. Lawrence, “Modeling and simulation of dynamic systems”, Person, 1997."
+      },
+      {
+        "no": 3,
+        "book": "Brown, Forbes T. “Engineering System Dynamics”, New York, NY: CRC, 2001. ISBN: 9780824706166."
+      },
+      {
+        "no": 4,
+        "book": "Pratab.R \" Getting started with MATLAB\" Oxford university Press 2009 ."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted; #cff8a21a7f52052f pp.as-drafted; btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted (Modelling and Simulation of Dynamic Systems)",
+    "source_history": "btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted (first ingestion 2019-20); #cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested ); btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested 2020-21); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_open-electives_2019-20.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_y4_open-electives_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co2, co3, lpu...); 2020-21: detailed syllabus ingested/verified from btech_y4_open-electives_2020-21.pdf (session=2020-21, name_print); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, session=2025-26, name_print...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: unit_ocr_recovered_no_text_layer | Print quirks (btech_open-electives_2019-20.pdf): Syllabus page (p.14) prints only the title — no subject code and no L-T-P printed; code 'ROE071' taken from the p.2 pool list. | Unit labels print as 'Unit 1-' … 'Unit 5-' (Arabic numerals) unlike the 'Unit-I' style of the other subjects in this document. | Course Outcomes lead-in prints: 'On completion of this course, students will be able to'; bullet glyphs print as 'x' (Wingdings bullet). | Reference list header prints 'Reference:' (singular). | Reference 1 prints 'Zeigler B.P. Praehofer. H. and Kim I.G.' (stray periods) and ends 'Academic press 2000' without a closing period. | Reference 2 prints publisher 'Person' (sic). | Reference 4 prints 'Pratab.R' (sic), straight quotes with a leading space inside the title ('\" Getting started with MATLAB\"'), 'Oxford university Press' (lowercase u), and a stray final period on its own line after '2009'. | Title prints 'Modelling' (double-l) while the unit text and COs print 'modeling' (single-l). | Unit-5 prints 'planner mechanisms' (sic). | Unit-3 and Unit-5 end with a comma in print; Unit-4 prints 'system Block diagram algebra' without a comma. | pages 14-21 shift-encoded cmap (glyph-to-unicode offset +0x1D class; e.g. '0RGHOOLQJDQG6LPXODWLRQ' prints 'Modelling and Simulation'): the linear text layer does not represent the visible print; units/COs/books transcribed by mechanical decode validated on anchors (AUC-001, RVE 301/401, ROE074, clean duplicates p.11/p.12); visible print attested on page images p.14 and p.19 by the main agent (RULES §6) — patch-b32 verify remedy, v12/v13 recorded class | Print quirks (): Unit topics contain hyphens at line breaks (e.g., 'model-', 'systems-', 'problems-', 'hydro- mechanical'). | Unit 4 has a missing comma: 'system Block diagram algebra'. | Textbook 4 has a stray space: 'Pratab.R \" Getting started with MATLAB\"'. | Course objective line ends with a hyphen: 'expected to-'. | Print quirks (btech_y4_open-electives_2020-21.pdf): Unit topics contain hyphens at line breaks (e.g., 'model-', 'systems-', 'problems-', 'hydro- mechanical'). | Unit 4 has a missing comma: 'system Block diagram algebra'. | Textbook 4 has a stray space: 'Pratab.R \" Getting started with MATLAB\"'. | Course objective line ends with a hyphen: 'expected to-'. | Print quirks (btech_y4s8_open-elective-3-4-list_2021-22.pdf): Unit V title has line breaks: 'Simulation\nand\nsimulation\napplications:' | Unit IV missing comma before 'Block diagram algebra' | Textbook 4 has stray quote: 'Pratab.R \" Getting started with MATLAB\"' | Unit II uses ampersand '&' | No credit information printed | Print quirks (btech_y4s8_open-elective-3-4-list_2025-26.pdf): Unit topics contain unusual line breaks, e.g., 'simulation \ntool,' and 'Bond \ngraph'. | Textbook 2 lists publisher as 'Person' (likely typo for 'Pearson'). | Textbook 4 author printed as 'Pratab.R' (likely 'Pratap R'). | Subject name uses 'MODELLING' with double L. | Header 'Proposed \nLecture' is split across lines. | Each unit shows '08' as proposed lecture count.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

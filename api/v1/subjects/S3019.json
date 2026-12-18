@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S3019",
+    "subject_id": "water-supply-and-treatment-lab",
+    "subject": "Water Supply and Treatment Lab",
+    "subject_name_print": "NEN 451: Water Supply and Treatment Lab | detailed-doc print: Water Supply and Treatment Lab (L-T-P  0-0-2) Credit – 1 | detailed-doc print: REV451: WATER SUPPLY AND TREATMENT LAB",
+    "primary_code": "NEN-451",
+    "all_codes": [
+      "NEN-451",
+      "KNE452",
+      "REV451"
+    ],
+    "code_history_all": "NEN-451 (2014-15, sem-4) -> KNE452 (2019-20) - codes printed with detailed syllabus in btech_env_y2_model-curriculum_2019-20.pdf -> REV451 (2017-18) - codes printed with detailed syllabus in btech_env_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Sawyer, McCarty and Parkin: Chemistry for Environmental Engineering."
+      },
+      {
+        "no": 2,
+        "book": "Mathur: Water and Wastewater Testing."
+      },
+      {
+        "no": 3,
+        "book": "Standard Methods for the Examination of Water and Wastewater, A.P.H.A., New York."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Sampling Techniques."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of pH, conductivity."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of colour, turbidity."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of total solids, total dissolved solids, total suspended solids and volatile solids."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of hardness, chloride."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of alkalinity, acidity."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of iron, sulphate."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of fluoride, nitrate."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of sulphate."
+      },
+      {
+        "no": 10,
+        "exp": "Determination of fluoride."
+      },
+      {
+        "no": 11,
+        "exp": "Jar test for coagulation studies."
+      },
+      {
+        "no": 12,
+        "exp": "Application of laboratory and pilot plant scale units for evaluation of design criteria of: a) Settling analysis studies. b) Water treatment by slow sand filter / rapid gravity filter."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2014-15.pdf#bf7c400a47cff23f pp.as-drafted; btech_env_y2_model-curriculum_2019-20.pdf#c49f2650dbd0203b pp.as-drafted; btech_env_y2_scheme-syllabus_2017-18.pdf#90e8d156a80db8ea pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2014-15.pdf#bf7c400a47cff23f pp.as-drafted (NEN 451: Water Supply and Treatment Lab)",
+    "source_history": "btech_env_syllabus_2014-15.pdf#bf7c400a47cff23f pp.as-drafted (first ingestion 2014-15); btech_env_y2_model-curriculum_2019-20.pdf#c49f2650dbd0203b pp.as-drafted (detailed syllabus ingested 2019-20); btech_env_y2_scheme-syllabus_2017-18.pdf#90e8d156a80db8ea pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_env_syllabus_2014-15.pdf; 2019-20: detailed syllabus ingested/verified from btech_env_y2_model-curriculum_2019-20.pdf (L, T, P, experiments, name_print, codes+KNE452); 2017-18: detailed syllabus ingested/verified from btech_env_y2_scheme-syllabus_2017-18.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, refbooks, experiments, name_print...)",
+    "notes": "Print quirks (btech_env_syllabus_2014-15.pdf): Exps 7-10 print duplicate determinations ('sulphate' in 7 and 9; 'fluoride' in 8 and 10) — printed as-is, kept verbatim. | Exp 1 lacks full stop as printed. | Print quirks (btech_env_y2_model-curriculum_2019-20.pdf): Scheme row (p.2) prints 'Water Supply & Treatment  Lab'; detail heading (p.13) prints 'Water Supply and Treatment Lab' — both recorded. | Printed heading 'References:' (3 items) recorded under reference_books. | Printed list DUPLICATES determinations: item 7 'Determination of iron, sulphate.' vs item 9 'Determination of sulphate.' and item 8 'Determination of fluoride, nitrate.' vs item 10 'Determination of fluoride.' — kept verbatim, not deduplicated. | Experiment 12 is a multi-line printed item ('…design criteria of: / Settling analysis studies. / Water treatment by slow sand filter / rapid gravity filter.') joined into one entry. | No course outcomes or units printed for this lab. | Print quirks (btech_env_y2_scheme-syllabus_2017-18.pdf): Scheme table (p.3) prints name 'Water Supply & Treatment Lab'; lab header (p.11) prints 'WATER SUPPLY AND TREATMENT LAB'. | Exp 9 'Determination of sulphate.' repeats sulphate already in exp 7 and exp 10 'Determination of fluoride.' repeats fluoride already in exp 8 — printed as such; kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

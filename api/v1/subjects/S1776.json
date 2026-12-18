@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1776",
+    "subject_id": "machine-learning-mca",
+    "subject": "Machine Learning",
+    "subject_name_print": "Machine Learning",
+    "primary_code": "BMC054",
+    "all_codes": [
+      "BMC054"
+    ],
+    "code_history_all": "BMC054 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course , the student will be able:\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the need for machine learning for various problem solving"
+      },
+      {
+        "no": 2,
+        "text": "To understand a wide variety of learning algorithms and how to evaluate \nmodels generated from data"
+      },
+      {
+        "no": 3,
+        "text": "To understand the latest trends in machine learning"
+      },
+      {
+        "no": 4,
+        "text": "To design appropriate machine learning algorithms and apply the algorithms to \na real-world problems"
+      },
+      {
+        "no": 5,
+        "text": "To optimize the models learned and report on the expected accuracy that can \nbe achieved by applying the models"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K1\", \"K3\", \"K1\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION – Learning, Types of Learning, Well defined learning \nproblems, Designing a Learning System, History of ML, Introduction of Machine \nLearning Approaches – (Artificial Neural Network, Clustering, Reinforcement \nLearning, Decision Tree Learning, Bayesian networks, Support Vector Machine, \nGenetic Algorithm), Issues in Machine Learning and Data Science Vs Machine \nLearning;"
+      },
+      {
+        "no": 2,
+        "text": "REGRESSION: Linear Regression and Logistic Regression \nBAYESIAN LEARNING - Bayes theorem, Concept learning, Bayes Optimal \nClassifier, Naïve Bayes classifier, Bayesian belief networks, EM algorithm. \nSUPPORT VECTOR MACHINE: Introduction, Types of support vector kernel \n– (Linear kernel, polynomial kernel,and Gaussiankernel), Hyperplane – (Decision \nsurface), Properties of SVM, and Issues in SVM."
+      },
+      {
+        "no": 3,
+        "text": "DECISION TREE LEARNING - Decision tree learning algorithm, Inductive \nbias, Inductive inference with decision trees, Entropy and information theory, \nInformation gain, ID-3 Algorithm, Issues in Decision tree learning. \nINSTANCE-BASED LEARNING – k-Nearest Neighbour Learning, Locally \nWeighted Regression, Radial basis function networks, Case-based learning."
+      },
+      {
+        "no": 4,
+        "text": "ARTIFICIAL NEURAL NETWORKS – Perceptron’s, Multilayer perceptron, \nGradient descent and the Delta rule, Multilayer networks, Derivation of \nBackpropagation Algorithm, Generalization, Unsupervised Learning – SOM \nAlgorithm and its variant; \nDEEP LEARNING - Introduction,concept of convolutional neural network, \nTypes of layers – (Convolutional Layers, Activation function, pooling, fully \nconnected), Concept of Convolution (1D and 2D) layers, Training of network, \nCase study of CNN for eg on Diabetic Retinopathy, Building a smart speaker, \nSelf-deriving car etc."
+      },
+      {
+        "no": 5,
+        "text": "REINFORCEMENT LEARNING–Introduction to Reinforcement Learning, \nLearning Task,Example of Reinforcement Learning in Practice, Learning Models \nfor Reinforcement – (Markov Decision process, Q Learning - Q Learning function, \nQ Learning Algorithm ), Application of Reinforcement Learning,Introduction to \nDeep Q Learning. \nGENETIC \nALGORITHMS: \nIntroduction, \nComponents, \nGA \ncycle of \nreproduction, Crossover, Mutation, Genetic Programming, Models of Evolution \nand Learning, Applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tom M. Mitchell, ―Machine Learning, McGraw-Hill Education (India) Private Limited, 2013."
+      },
+      {
+        "no": 2,
+        "book": "Ethem Alpaydin, ―Introduction to Machine Learning (Adaptive Computation and Machine Learning), \nMIT Press 2004."
+      },
+      {
+        "no": 3,
+        "book": "Stephen Marsland, ―Machine Learning: An Algorithmic Perspective, CRC Press, 2009."
+      },
+      {
+        "no": 4,
+        "book": "Bishop, C., Pattern Recognition and Machine Learning. Berlin: Springer-Verlag."
+      },
+      {
+        "no": 5,
+        "book": "M. Gopal, “Applied Machine Learning”, McGraw Hill Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (Machine Learning)",
+    "source_history": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mca_y2_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y2_syllabus_2025-26.pdf): Gaussiankernel printed without space in Unit II | Introduction,concept printed without space in Unit IV | REINFORCEMENT LEARNING–Introduction missing space before dash in Unit V | Learning Task,Example missing space in Unit V | Application of Reinforcement Learning,Introduction missing space in Unit V | Perceptron’s has odd apostrophe-s-s typography in Unit IV | Unit V text spans pages 49-50 with GENETIC ALGORITHMS section on page 50 | CO header reads 'At the end of course , the student will be able:' with space before comma and missing 'to' after 'able' | Course Outcome header printed as 'Course Outcome ( CO)' with space before closing parenthesis | subject_id 'machine-learning' is owned by another course's row; id suffixed to 'machine-learning-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:machine-learning — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

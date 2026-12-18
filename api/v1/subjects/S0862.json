@@ -1,0 +1,160 @@
+{
+  "data": {
+    "rr_id": "S0862",
+    "subject_id": "digital-image-processing",
+    "subject": "Digital Image Processing",
+    "subject_name_print": "Digital Image Processing | detailed-doc print: REC072 DIGITAL IMAGE PROCESSING | detailed-doc print: NEC 032 DIGITAL IMAGE PROCESSING | detailed-doc print: DIGITAL IMAGE PROCESSING | detailed-doc print: DIGITAL IMAGE PROCESSING | detailed-doc print: ",
+    "primary_code": "NCS-801",
+    "all_codes": [
+      "NCS-801",
+      "KEC-071",
+      "KEC071",
+      "REC072",
+      "EEC 022",
+      "NEC 032",
+      "REE087",
+      "ECS-702",
+      "EIT-081"
+    ],
+    "code_history_all": "NCS-801 (2016-17, sem-8) -> KEC-071 + KEC071 (2021-22) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rcode_2021-22.pdf -> REC072 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 022 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 032 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> REE087 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf -> ECS-702 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> EIT-081 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To study the image fundamentals and mathematical transforms necessary for image processing.\", \"To study the image enhancement techniques\", \"To study image restoration procedures.\", \"To study the image compression procedures.\", \"To study the image segmentation and representation techniques\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the need for image transforms and their properties"
+      },
+      {
+        "no": 2,
+        "text": "Choose  appropriate  technique  for image enhancement  both in spatial and frequency  Domains."
+      },
+      {
+        "no": 3,
+        "text": "Identify causes for image degradation and apply restoration techniques."
+      },
+      {
+        "no": 4,
+        "text": "Compare the image compression techniques in spatial and frequency domains."
+      },
+      {
+        "no": 5,
+        "text": "Select feature extraction techniques for image analysis and recognition."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction and Fundamentals 10 Motivation and Perspective, Applications, Components of Image Processing System, Element of Visual Perception, A Simple Image Model, Sampling and Quantization. Image Enhancement in Frequency Domain Fourier Transform and the Frequency Domain, Basis of Filtering in Frequency Domain, Filters – Low-pass, High-pass; Correspondence Between Filtering in Spatial and Frequency Domain; Smoothing Frequency Domain Filters – Gaussian Lowpass Filters; Sharpening Frequency Domain Filters – Gaussian Highpass Filters; Homomorphic Filtering."
+      },
+      {
+        "no": 2,
+        "text": "10 Image Enhancement in Spatial Domain Introduction; Basic Gray Level Functions – Piecewise-Linear Transformation Functions: Contrast Stretching; Histogram Specification; Histogram Equalization; Local Enhancement; Enhancement using Arithmetic/Logic Operations – Image Subtraction, Image Averaging; Basics of Spatial Filtering; Smoothing - Mean filter, Ordered Statistic Filter; Sharpening – The Laplacian."
+      },
+      {
+        "no": 3,
+        "text": "Image Restoration 10 A Model of Restoration Process, Noise Models, Restoration in the presence of Noise only-Spatial Filtering – Mean Filters: Arithmetic Mean filter, Geometric Mean Filter, Order Statistic Filters – Median Filter, Max and Min filters; Periodic Noise Reduction by Frequency Domain Filtering – Bandpass Filters; Minimum Mean-square Error Restoration."
+      },
+      {
+        "no": 4,
+        "text": "10 Morphological Image Processing Introduction, Logic Operations involving Binary Images, Dilation and Erosion, Opening and Closing, Morphological Algorithms – Boundary Extraction, Region Filling, Extraction of Connected Components, Convex Hull, Thinning, Thickening"
+      },
+      {
+        "no": 5,
+        "text": "Registration 5 Introduction, Geometric Transformation – Plane to Plane transformation, Mapping, Stereo Imaging – Algorithms to Establish Correspondence, Algorithms to Recover Depth Segmentation Introduction, Region Extraction, Pixel-Based Approach, Multi-level Thresholding, Local Thresholding, Region-based Approach, Edge and Line Detection: Edge Detection, Edge Operators, Pattern Fitting Approach, Edge Linking and Edge Following, Edge Elements Extraction by Thresholding, Edge Detector Performance, Line Detection, Corner Detection."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Digital Image Processing 2nd Edition, Rafael C. Gonzalvez and Richard E. Woods. Published by: Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Digital Image Processing and Computer Vision, R.J. Schalkoff. Published by: John Wiley and Sons, NY."
+      },
+      {
+        "no": 3,
+        "book": "Fundamentals of Digital Image Processing, A.K. Jain. Published by Prentice Hall, Upper Saddle River, NJ."
+      },
+      {
+        "no": 4,
+        "book": "Sonka, Digital Image Processing and Computer Vision, Cengage Learning"
+      },
+      {
+        "no": 5,
+        "book": "Gonzalez and Woods, Digital Image Processing, Addison Wesley."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "Rosenfeld and Kak, “Digital Picture Processing” vol.I&vol.II, Academic,1982"
+      },
+      {
+        "no": 4,
+        "book": "Ballard and Brown, “Computer Vision”, Prentice Hall, 1982"
+      },
+      {
+        "no": 5,
+        "book": "WayneNiblack, “An Introduction to Digital Image Processing”, Prentice"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (Digital Image Processing)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (detailed syllabus ingested 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2021-22: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rcode_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (unit1, unit2, unit3, unit4, co1, co2, co3, co4...); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 022); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (unit3, unit4, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks...); 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, textbooks...); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, name_print); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-702); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-081); W9a(W9a/BOOK_TRUNC_HEAL): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): footer_print: 'TOTAL: 45 PERIODS'. | Unit hours printed trailing the first body line ('Introduction and Fundamentals 10', 'Image Restoration 10', 'Registration 5') or on heading lines ('UNIT-II 10', 'UNIT-IV 10'); recorded in lectures_per_unit; digits kept verbatim in body where printed there. | Unit-V carries two topic blocks in print ('Registration' and 'Segmentation'); kept verbatim under unit 5. | Printed typo 'Gonzalvez' (Gonzalez) in reference book 1. | Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): scheme-row-only marks: marks taken from VII-sem scheme row 2 'KEC-071-074 Department Elective –IV' (CT 30, TA 20, Total 50, TE 100, End Sem Total 150, Credits 3); no per-subject marks table printed on subject page | code printed 'KEC-071' on subject page; mapping table on p.2 prints 'KEC071' without dash — both forms recorded | no K-levels printed for COs in this document | no prerequisites/objectives/eligibility printed | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): textbook 1 prints 'UsingMATLAB' (sic); textbook 5 prints mismatched quotes ‘’Fundamentals...” (sic) | unit IV continues across page break pp.11-12 ('Lossy' / 'compression algorithms, Image and video compression standards') | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester/credit/marks not printed on the syllabus page (printed scheme table on p.2 covers SEMESTER-VIII rows only) | subject_type from printed list header 'Elective – II' (p.3) | unit rows printed as 'I & II', III, IV, V — the first table row combines Units I and II (recorded under units key '1&2') with a single LECTURES value 8 | per-unit LECTURES column prints 8 for every row | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-III option 2 (elective list p.3). | Marks/credit from pool scheme row 'NEC 03* Departmental Elective-III' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | No Reference Books section printed (only 'Text Books:' with 4 entries). | Printed artifacts kept verbatim: mismatched quote marks in book entries 2-4 (‘‘Digital Image’’, ‘’Fundamentals), 'biological Aspect' (lowercase b), 'Homomorphism filtering' (likely Homomorphic). | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): detail p.26: large blank vertical gaps printed between unit headings and unit text (13 vector rules on page, no hidden text; text layer complete) | stray print '[60]' inside Unit-I text verbatim; print typos verbatim: 'sterio', 'Walsh-Hadmard', 'Ganzalez', 'AnilK.Jain', 'WayneNiblack', 'vol.I&vol.II', 'Academic,1982' | reference header prints 'References:'; numbering continues 3-5; book 5 ends 'Prentice' (publisher truncated as printed) | marks not printed on detail page; no COs/objectives printed | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.24; elective pool COURSE-6 row 3 (p.3); scheme slot row 3: ESE 70, CT 20, TA 10, Total 100, Credit 3 | printed artifact '[60]' inside Unit-I text kept verbatim; printed spellings kept: 'sterio', 'Walsh-Hadmard', 'Unit-I:Image:', 'Ganzalez', 'AnilK.Jain', 'WayneNiblack' | reference book 5 truncated in print: ends at 'Prentice' (no 'Hall' printed) | reference books continue textbook numbering (printed 3-5) under heading 'References:' | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   45 PERIODS'. | Hour counts: I=10, II=10, III=10, IV=10, V=5. | Unit-V carries two topic blocks ('Registration' and 'Segmentation') as printed. | Typos verbatim: 'Gonzalvez', book 3 ends 'Upper Saddle' (truncated, no City-state). | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective V' (p.2). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Page 49 also contains content from a preceding subject (Soft Computing) which was excluded per instructions. | Only Units I and II are printed fo | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a BOOK_TRUNC verbatim backfill",
+    "quality_flags": "kls_not_printed;corrected_W9a/BOOK_TRUNC_HEAL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

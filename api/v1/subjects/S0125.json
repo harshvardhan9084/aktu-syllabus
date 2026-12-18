@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0125",
+    "subject_id": "aircraft-instruments-lab",
+    "subject": "Aircraft Instruments Lab",
+    "subject_name_print": "Aircraft Instruments Lab",
+    "primary_code": "KAE552",
+    "all_codes": [
+      "KAE552",
+      "RAE551",
+      "BAE552"
+    ],
+    "code_history_all": "KAE552 (2020-21, sem-5) -> RAE551 (2018-19) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2018-19.pdf -> BAE552 (2024-25) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "Lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concept of RF emission, microwave emission and electrostatic discharge."
+      },
+      {
+        "no": 2,
+        "text": "Apply the concept to Measure the electrical quantities by application of measuring equipment."
+      },
+      {
+        "no": 3,
+        "text": "Understand the different types of antenna used for communication and navigation equipment."
+      },
+      {
+        "no": 4,
+        "text": "Apply minimizing interference in radio instrument by means of screening and shielding."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Design electronic and digital circuits and combinational logic circuits."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Safety precaution associated with radio equipment hazards: high voltage, RF emission and microwave emissions, Electrostatic discharge, etc."
+      },
+      {
+        "no": 2,
+        "exp": "Wiring and cabling demonstration and practice in radio circuits."
+      },
+      {
+        "no": 3,
+        "exp": "AVO meter, Megger and bonding testers: demonstration and practice."
+      },
+      {
+        "no": 4,
+        "exp": "Soft and hard soldering practices."
+      },
+      {
+        "no": 5,
+        "exp": "Identification and inspection of antenna: external wire aerials, blade and rod aerials:"
+      },
+      {
+        "no": 6,
+        "exp": "D/F loops and suppressed aerials viewing on A/C and inspection for physical condition. Aerial masts, static discharger’s etc. inspection and servicing."
+      },
+      {
+        "no": 7,
+        "exp": "To demonstrate Modulation and demodulation."
+      },
+      {
+        "no": 8,
+        "exp": "To study of Interference (filtering and shielding) Troubleshooting Practices."
+      },
+      {
+        "no": 9,
+        "exp": "Familiarization with different types of transmission lines"
+      },
+      {
+        "no": 10,
+        "exp": "Familiarization with logic gates function."
+      },
+      {
+        "no": 11,
+        "exp": "To study the function of encoder with logic gates."
+      },
+      {
+        "no": 12,
+        "exp": "To study the function of decoder with logic gates."
+      },
+      {
+        "no": 13,
+        "exp": "Familiarization with engine indicating and crew alerting system (EICAS) used in aircraft."
+      },
+      {
+        "no": 14,
+        "exp": "Familiarization with electronic flight instrument system used (EFIS) used in aircraft."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted; btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (8 KAE 552 Aircraft Instrument Lab 0 0 2 25 25 50 1)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2018-19: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2018-19.pdf (codes+RAE551); 2024-25: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2024-25.pdf (co1, co2, L, T, sessional_ta, sessional_total, ese_te_pe, total_marks...)",
+    "notes": "Print quirks (btech_ae_syllabus_2020-21.pdf): Credit line prints \"Credit‐1\" (dash form) instead of \"Credits: 1\". | Scheme row name prints \"Aircraft Instrument Lab\" while the subject page prints \"Aircraft Instruments Lab\". | Scheme row prints sessional CT/TA/Total blank; PS=25, PE=25, Total 50. | Print quirks (btech_ae_y3_syllabus_2018-19.pdf): syllabus page prints \"RAE- 551: AIRCRAFT INSTRUMENTS\" without the word \"Lab\"; scheme table (p2) prints subject name \"Aircraft Instruments Lab\" | printed note: \"Minimum 10 out of following such Experiments (or such Experiments)\" | print preserved verbatim: \"static discharger's etc. inspection and servicing\", \"Super heterodyne alignment\" | Print quirks (btech_ae_y3_syllabus_2024-25.pdf): locator: pp.11 | Lab subject: no unit breakdown printed; experiments list printed instead; units left empty. | Subject page prints 'Credit-1' (hyphen form, not 'Credits: 1'). | Scheme table (p.2) prints subject name 'Aircraft Instrument Lab' (singular); subject page prints 'Aircraft Instruments Lab'. | Printed list preamble: 'Minimum 10 out of following experiments (or such experiments):'. | Printed typos kept verbatim: exp 5 ends with a colon '...blade and rod aerials:', 'static discharger’s etc.', 'To study of Interference (filtering and shielding) Troubleshooting Practices.', 'electronic flight instrument system used (EFIS) used in aircraft.'",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

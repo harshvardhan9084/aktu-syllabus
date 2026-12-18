@@ -1,0 +1,184 @@
+{
+  "data": {
+    "rr_id": "S2489",
+    "subject_id": "programming-for-problem-solving",
+    "subject": "Programming for Problem Solving",
+    "subject_name_print": "Programming for Problem Solving | detailed-doc print: PROGRAMMING FOR PROBLEM SOLVING | detailed-doc print: PROGRAMMING FOR PROBLEM SOLVING | detailed-doc print: Programming for Problem Solving | detailed-doc print: Programming for Problem Solving | ",
+    "primary_code": "KCS101",
+    "all_codes": [
+      "KCS101",
+      "KCS201",
+      "KCS-101T",
+      "KCS-201T",
+      "BCS101",
+      "BCS201",
+      "KCS151PH",
+      "KCS251PH",
+      "KCS101TH",
+      "KCS201TH"
+    ],
+    "code_history_all": "KCS101 (2018-19, sem-1) -> KCS201 (2018-19) - codes printed with detailed syllabus in btech_ag_syllabus-aicte_2018-19.pdf -> KCS-101T + KCS-201T (2020-21) - codes printed with detailed syllabus in btech_ag_y1_model-curriculum_2020-21.pdf -> BCS101 + BCS201 (2022-23) - codes printed with detailed syllabus in btech_ag_y1_syllabus_2022-23.pdf -> KCS151PH + KCS251PH () - codes printed with detailed syllabus in  -> KCS101TH + KCS201TH () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To develop simple algorithms for arithmetic and logical problems."
+      },
+      {
+        "no": 2,
+        "text": "To translate the algorithms to programs & execution (in C language)."
+      },
+      {
+        "no": 3,
+        "text": "To implement conditional branching, iteration and recursion."
+      },
+      {
+        "no": 4,
+        "text": "To decompose a problem into functions and synthesize a complete program using divide and conquer approach."
+      },
+      {
+        "no": 5,
+        "text": "To use arrays, pointers and structures to develop algorithms and programs."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Programming: Introduction to components of a computer system: Memory, processor, I/O Devices, storage, operating system, Concept of assembler, compiler, interpreter, loader and linker. Idea of Algorithm: Representation of Algorithm, Flowchart, Pseudo code with examples, From algorithms to programs, source code. Programming Basics: Structure of C program: writing and executing the first C program, Syntax and logical errors in compilation, object and executable code. Components of C language: Standard I/O in C, Fundamental data types, Variables and memory locations, Storage classes."
+      },
+      {
+        "no": 2,
+        "text": "Arithmetic expressions & Conditional Branching: Arithmetic expressions and precedence: Operators and expression using numeric and relational operators,  mixed  operands,  type  conversion,  logical  operators,  bit  operations,  assignment operator, operator precedence and associatively. Conditional Branching: Applying if and switch statements, nesting if and else, use of break and default with switch."
+      },
+      {
+        "no": 3,
+        "text": "Loops & Functions: Iteration and loops: use of while, do while and for loops, multiple loop variables, use of break and continue statements. Functions: Introduction, types of functions, functions with array, passing parameters to functions, call by value, call by reference, recursive functions."
+      },
+      {
+        "no": 4,
+        "text": "Arrays & Basic Algorithms: Arrays: Array notation and representation, manipulating array elements, using multi dimensional arrays. Character arrays and strings, Structure, union, enumerated data types, Array of structures, Passing arrays to functions. Basic Algorithms: Searching &Basic Sorting Algorithms (Bubble, Insertion and Selection), Finding roots of equations, Notion of order of complexity."
+      },
+      {
+        "no": 5,
+        "text": "Pointer& File Handling: Pointers: Introduction, declaration, applications, Introduction to dynamic memory allocation (malloc, calloc, realloc, free), Use of pointers in self-referential structures, notion of linked list (no implementation) File  handling: File  I/O  functions,  Standard  C  preprocessors,  defining  and  calling  macros, command-line arguments."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Schum‟s Outline of Programming with  C by Byron Gottfried, McGraw-Hill"
+      },
+      {
+        "no": 2,
+        "book": "The C programming by Kernighan Brain W. and Ritchie Dennis M., Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Computer Basics and C Programming by V.Rajaraman, PHI Learning Pvt. Limited, 2015."
+      },
+      {
+        "no": 4,
+        "book": "Computer Concepts and Programming in C, R.S. Salaria, Khanna Publishing House"
+      },
+      {
+        "no": 5,
+        "book": "Computer Concepts and Programming in C, E Balaguruswami, McGraw Hill"
+      },
+      {
+        "no": 6,
+        "book": "Computer Science- A Structured Programming Approach Using C, by Behrouz A. Forouzan, Richard F. Gilberg, Thomson, Third Edition, Cengage Learning - 2007."
+      },
+      {
+        "no": 7,
+        "book": "Let Us C By Yashwant P. Kanetkar."
+      },
+      {
+        "no": 8,
+        "book": "Problem Solving and Program Design in C, by Jeri R. Hanly, Elliot B. Koffman, Pearson Addison-Wesley, 2006."
+      },
+      {
+        "no": 9,
+        "book": "Programming in C by Kochan Stephen G. Pearson Education – 2015."
+      },
+      {
+        "no": 10,
+        "book": "Computer Concepts and Programming in C by D.S. Yadav and Rajeev Khanna, New Age International Publication."
+      },
+      {
+        "no": 11,
+        "book": "Computer Concepts and Programming by Anami, Angadi and Manvi, PHI Publication."
+      },
+      {
+        "no": 12,
+        "book": "Computer Concepts and Programming in C by Vikas Gupta, Wiley India Publication"
+      },
+      {
+        "no": 13,
+        "book": "Computer Fundamentals and Programming in C. Reema Thareja, Oxford Publication"
+      },
+      {
+        "no": 14,
+        "book": "Problem Solving and Programming in C, R.S. Salaria, Khanna Publishing House."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": "B. Tech. First Year (All Branches except Agriculture Engineering and Biotechnology)",
+    "source_syllabus": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted; btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted; btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted; btech_bt_syllabus-aicte_2018-19.pdf#7ddb3baa8918a1d1 pp.as-drafted; btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted; btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted; btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted; btech_common_syllabus-aicte_2018-19.pdf#b686fd84fcbe5544 pp.as-drafted; btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted; #51a3878e6071208c pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (Programming for Problem Solving)",
+    "source_history": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (first ingestion 2018-19); btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted (detailed syllabus ingested 2020-21); btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted (detailed syllabus ingested 2022-23); btech_bt_syllabus-aicte_2018-19.pdf#7ddb3baa8918a1d1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted (detailed syllabus ingested 2020-21); btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted (detailed syllabus ingested 2022-23); btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted (detailed syllabus ingested 2022-23); btech_common_syllabus-aicte_2018-19.pdf#b686fd84fcbe5544 pp.as-drafted (detailed syllabus ingested 2018-19); btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted (detailed syllabus ingested 2020-21); #51a3878e6071208c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ag_syllabus-aicte_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_ag_syllabus-aicte_2018-19.pdf (unit1, unit4, unit5, codes+KCS201); 2020-21: detailed syllabus ingested/verified from btech_ag_y1_model-curriculum_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2022-23: detailed syllabus ingested/verified from btech_ag_y1_syllabus_2022-23.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus-aicte_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus-aicte_2018-19.pdf (unit5, name_print); 2020-21: detailed syllabus ingested/verified from btech_bt_y1_model-curriculum_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2022-23: detailed syllabus ingested/verified from btech_bt_y1_syllabus_2022-23.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2022-23: detailed syllabus ingested/verified from btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf (unit1, unit2, unit4, unit5, eligibility, name_print); 2018-19: detailed syllabus ingested/verified from btech_common_syllabus-aicte_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_common_syllabus-aicte_2018-19.pdf (unit4, name_print); 2020-21: detailed syllabus ingested/verified from btech_common_y1_model-curriculum_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); : detailed syllabus ingested/verified from  (codes+KCS151PH,KCS251PH); : detailed syllabus ingested/verified from  (codes+KCS101TH,KCS201TH); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ag_syllabus-aicte_2018-19.pdf): Scheme row prints combined 'KEE101/ KCS101 Basic Electrical Engineering/Programming for Problem Solving' (p.2); code KCS101 attributed by printed order correspondence (Programming for Problem Solving second); no code printed on the syllabus page itself (p.21). | Scheme row is combined with Basic Electrical Engineering and covers both practicals (P=2); L-T-P/credit/marks recorded are the printed row values shared with Basic Electrical Engineering. | Printed typos/run-ons preserved verbatim: 'Schum’s Outline' (for Schaum’s), 'precedence:Operators', 'Pointers:Introduction', 'File handling:File', 'Searching &Basic', 'E Balaguruswami', 'New AgeInternational', 'ReemaThareja'. | Print quirks (btech_ag_syllabus-aicte_2018-19.pdf): Semester-II section (pp.40-41) is a verbatim reprint of the Semester-I Programming for Problem Solving syllabus (minor spacing variants: 'multi-dimensional' vs 'multi dimensional', 'Module – 5:(Pointer & File Handling)'). | Scheme row prints combined 'KEE201/ KCS201 Basic Electrical Engineering/Programming for Problem Solving' (p.2); code KCS201 attributed by printed order correspondence (Programming for Problem Solving second); no code printed on the syllabus page itself (p.40). | Scheme row is combined with Basic Electrical Engineering and covers both practicals (P=2); L-T-P/credit/marks recorded are the printed row values shared with Basic Electrical Engineering. | Printed typos preserved verbatim: 'Schum’s Outline' (for Schaum’s), 'precedence:Operators', 'Pointers:Introduction', 'File handling:File', 'Searching &Basic', 'E Balaguruswami', 'New AgeInternational', 'ReemaThareja'. | Print quirks (btech_ag_y1_model-curriculum_2020-21.pdf): Page header prints two codes 'KCS-101T KCS-201T'; AG scheme table lists KCS101T (Sem I) only. | Textbook 1 prints 'Schum's Outline of Programming with C' (for Schaum's) — verbatim. | Unit V heading prints 'Pointer& File Handling' (missing space) — verbatim. | Print quirks (btech_ag_y1_syllabus_2022-23.pdf): Only 'Text Books' section printed (12 books; no Reference Books). | K-level legend printed (p18): 'K1- Remember, K2- Understand, K3- Apply, K4- Analyze , K5- Evaluate , K6- Create'. | Printed typos kept verbatim: 'Operator precedence and Associatively' (Unit-2), 'Basic of searching and Sorting Algorithms' (Unit-4), 'E Balaguruswami' (TB 4). | Unit headings printed as 'Unit -1:', 'Unit-2:' etc. without unit titles. | Dual-semester subject: BCS101 offered in Sem-I, BCS201 in Sem-II (evaluation scheme pp.2-3); semester field reflects BCS101. | Print quirks (btech_bt_syllabus-aicte_2018-19.pdf): printed run-ons kept verbatim: 'precedence:Operators', 'Pointers:Introduction', 'Searching &Basic', '( Pointer& File Handling)', 'V.Rajaraman ,', 'ReemaThareja', 'AgeInternational' | textbook 1 prints 'Schum‟s Outline of Programming with C' (Schaum‟s misspelt in print) - verbatim | scheme row (p.2) is slashed 'KEE101/ KCS101  Basic Electrical Engineering/Programming for Problem Solving' (L3-T1-P2, Total 200, Cr 5); lab folded into the row | Print quirks (btech_bt_syllabus-aicte_2018-19.pdf): Sem-II section repeats the Semester-I print nearly verbatim; Module-5 heading prints '(Pointer & File Handling )' vs Sem-I '( Pointer& File Handling)' | scheme row (p.2) is slashed 'KEE201/ KCS201  Basic Electrical Engineering/Programming for Problem Solving' (L3-T1-P2, Total 200, Cr 5) | Print quirks (btech_bt_y1_model-curriculum_2020-21.pdf): Subject page prints dual codes 'KCS-101T / KCS-201T'; only KCS101T appears in the BT Semester I scheme table; KCS-201T not in any BT scheme table. | Unit V heading prints 'Pointer& File Handling' (missing space, as printed); CO preamble 'At the end of this course students will be able to:'. | Text book 1 prints 'Schum’s Outline' (typo for Schaum's — as printed). | Text Books list runs 14 items across PDF pp.24-25. | Course Outcomes printed as plain numbered list without Bloom's K-levels. | Print quirks ( | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

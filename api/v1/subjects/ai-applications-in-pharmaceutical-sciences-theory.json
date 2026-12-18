@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0108",
+    "subject_id": "ai-applications-in-pharmaceutical-sciences-theory",
+    "subject": "AI applications in Pharmaceutical Sciences (Theory)",
+    "subject_name_print": "AI applications in Pharmaceutical Sciences (Theory)",
+    "primary_code": "BP604T",
+    "all_codes": [
+      "BP604T"
+    ],
+    "code_history_all": "BP604T (2026-27, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Introduce applications of artificial intelligence and machine learning across major pharmaceutical disciplines.\", \"2. Understand the structured data in natural products, medicinal chemistry, formulation science, and manufacturing\", \"3. Interpret regression and classification models in drug discovery, product performance, and quality monitoring.\", \"4. Build awareness of predictive modeling for pharmaceutical decision-making.\", \"5. Understand multivariate analysis in pharmaceutical analytical techniques.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain how pharmaceutical data from various domains can be structured for machine learning applications."
+      },
+      {
+        "no": 2,
+        "text": "Interpret regression and classification models used in natural products and medicinal chemistry."
+      },
+      {
+        "no": 3,
+        "text": "Analyze predictive modeling approaches in formulation, release, and stability studies."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate AI applications in manufacturing process monitoring and quality prediction."
+      },
+      {
+        "no": 5,
+        "text": "Assess analytical modeling and chemometric applications in pharmaceutical quality control."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 6, '2': 6, '4': 6, '5': 6}",
+    "units": [
+      {
+        "no": 1,
+        "text": "AI in Natural Products & Pharmacognostic Data Modeling Overview of ML applications in natural products: Representation of crude drug data (morphological, microscopic, phytochemical, chromatographic features) Structuring herbal datasets for predictive modeling Classification models for authentication of crude drugs (authentic vs adulterated) Regression models for prediction of secondary metabolite yield Application of AI in phytochemical screening and prioritization Herb-drug interaction prediction using database-driven approaches Limitations of predictive modeling in natural products."
+      },
+      {
+        "no": 2,
+        "text": "AI in Medicinal & Pharmaceutical Chemistry Overview of the role of AI applications in pharmaceutical chemistry with focus on drug discovery concepts: Conversion of molecular structures into numerical descriptors (MW, logP, HBD/HBA, TPSA) Structured chemical datasets and QSAR modeling Regression and classification models for predicting biological Virtual screening and lead optimization concepts Limitations of ML models and importance of chemical reasoning"
+      },
+      {
+        "no": 3,
+        "text": "AI in Drug Product Design & Performance Prediction Overview of AI models across formulation development stages, with emphasis on the applications and limitations: Overview of dosage form development and formulation variables Machine learning in formulation optimization and excipient selection Regression modeling for solubility and bioavailability enhancement Time-concentration modeling for drug release interpretation Stability study design and modeling degradation trends Shelf-life estimation using regression-based approaches Practical limitations of extrapolation in formulation science (6 Hours)"
+      },
+      {
+        "no": 4,
+        "text": "AI in Process Monitoring & Production Systems Overview of introduces multivariate analysis in pharmaceutical analytical techniques with focus on the different models and their applications: Digital data acquisition in pharmaceutical production Critical Quality Attributes (CQAs) and Critical Process Parameters (CPPs) Correlation analysis for identifying process variability Logistic regression models for batch pass/fail prediction Feature importance in process monitoring, predictive maintenance concepts. Ethical and regulatory considerations in automated decision-making, and limitations of predictive models in manufacturing environments."
+      },
+      {
+        "no": 5,
+        "text": "AI in Pharmaceutical Analysis & Chemometrics Overview of multivariate analysis in pharmaceutical analytical techniques with focus on the different models and their applications: Introduction to chemometrics and multivariate analytical data Spectroscopic data modeling (UV/IR interpretation) Regression analysis in quantitative pharmaceutical analysis Chromatographic peak modeling and interpretation Classification models for genuine vs counterfeit detection Handling noise and variability in analytical datasets Limitations of AI models in analytical decision-making"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bakeev, K. A. Process Analytical Technology: Spectroscopic Tools and Implementation Strategies for the Chemical and Pharmaceutical Industries. Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Brown, N. Artificial Intelligence in Drug Discovery. Royal Society of Chemistry."
+      },
+      {
+        "no": 3,
+        "book": "Chavda, V., et al. Bioinformatics Tools for Pharmaceutical Drug Product Development."
+      },
+      {
+        "no": 4,
+        "book": "Gibson, M. Pharmaceutical Preformulation and Formulation. CRC Press."
+      },
+      {
+        "no": 5,
+        "book": "Hanessian, S. Natural Products in Medicinal Chemistry. Wiley."
+      },
+      {
+        "no": 6,
+        "book": "Pais, A., et al. Artificial Intelligence for Drug Product Lifecycle Applications."
+      },
+      {
+        "no": 7,
+        "book": "Schlindwein, W. S. and Gibson, M. Pharmaceutical Quality by Design: A Practical Approach. Wiley."
+      },
+      {
+        "no": 8,
+        "book": "World Health Organization. Quality Assurance of Pharmaceuticals: A Compendium of Guidelines and Related Materials. WHO Press"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted; bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y3_syllabus_2019-20.pdf#5e5626f1c4b36e7e pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP604T | AI Applications in Pharmaceutical Sciences (Theory) | 2 | 10 | 10 | 1 Hr | 20 | 30 | 1.5 Hr | 50 | 2)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_y3_syllabus_2019-20.pdf#5e5626f1c4b36e7e pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2019-20: scheme-line corroboration from bpharm_y1-4_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from bpharm_y3_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (bpharm_y3_syllabus_2019-20.pdf): p.30-31: printed book list splits one entry across numbered lines 8/9 ('...By Malcolm Rowland and' / 'Thomas, N. Tozen, Lea and Febiger, Philadelphia, 1995.') — kept verbatim as two entries | Printed typos 'mainetnance', 'settins', 'Inernational', 'Glbaldi', 'Pennsylvnia', 'though GIT' — kept verbatim | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

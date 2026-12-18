@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S0535",
+    "subject_id": "communication-lab",
+    "subject": "Communication Lab",
+    "subject_name_print": "NEC-659 COMMUNICATION LAB | detailed-doc print: Communication Lab | detailed-doc print: COMMUNICATION LAB",
+    "primary_code": "NEC-659",
+    "all_codes": [
+      "NEC-659",
+      "RIC-654",
+      "RIC654",
+      "EEC659"
+    ],
+    "code_history_all": "NEC-659 (2016-17, sem-6) -> RIC-654 + RIC654 (2018-19) - codes printed with detailed syllabus in btech_ei_y3_scheme-syllabus_2018-19.pdf -> EEC659 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 50,
+      "sessional_total": 60,
+      "ese_te_pe": 50,
+      "total_marks": 110
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "With the help of Fourier series, i. To construct a triangular wave with the help of Fundamental Frequency and its Harmonic component, ii. To construct a Square wave with the help of Fundamental Frequency and its Harmonic component."
+      },
+      {
+        "no": 2,
+        "exp": "Amplitude Modulation & Demodulation i. To generate amplitude modulated wave and determine the percentage modulation, ii.To demodulate the modulated wave using envelope detector."
+      },
+      {
+        "no": 3,
+        "exp": "To study DSB-SC and SSB modulation & determine power in side bands."
+      },
+      {
+        "no": 4,
+        "exp": "Frequency Modulation & Demodulation i. To study frequency modulation and determine its modulation factor ii. To demodulate a Frequency Modulated signal using FM detector"
+      },
+      {
+        "no": 5,
+        "exp": "To study Pulse Amplitude Modulation, Pulse Width Modulation and Pulse Position Modulation."
+      },
+      {
+        "no": 6,
+        "exp": "To study and verify the sampling theorem and reconstruction of sampled wave form."
+      },
+      {
+        "no": 7,
+        "exp": "Study of Pulse code modulation (PCM) and its demodulation."
+      },
+      {
+        "no": 8,
+        "exp": "To verify the operation of Time Division Multiplexing."
+      },
+      {
+        "no": 9,
+        "exp": "To study of Amplitude shift keying modulator and demodulator."
+      },
+      {
+        "no": 10,
+        "exp": "To study of Frequency shift keying modulator and demodulator."
+      },
+      {
+        "no": 11,
+        "exp": "To study of Phase shift keying modulator and demodulator"
+      },
+      {
+        "no": 12,
+        "exp": "Design and implement a Transmitter and receiver for the corresponding modulation system."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NEC-659 COMMUNICATION LAB)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (L, T, experiments, name_print); 2018-19: detailed syllabus ingested/verified from btech_ei_y3_scheme-syllabus_2018-19.pdf (sessional_ta, ese_te_pe, total_marks, experiments, name_print, codes+RIC-654,RIC654); : detailed syllabus ingested/verified from  (codes+EEC659); EEC659 ownership recorded per the  print (code-reassigned EEC659: owned by analog-digital-communication-lab; name identity -> communication-lab)",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Experiments 1-4 begin on p.15; experiment 4's heading and its sub-items i./ii. fall across the p.15→p.16 page break. | No 'Note:' line is printed after the experiment list (unlike most other labs). | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): No 'List of Experiments:' header printed (p.24); item 2 prints 'ii.To' without space. | Print quirks (): scheme-row extraction empty | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1, btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d, btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

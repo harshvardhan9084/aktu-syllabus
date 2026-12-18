@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0193",
+    "subject_id": "applied-biostatistics-and-data-analytics-for-pharmaceutical-",
+    "subject": "Applied Biostatistics and Data Analytics for Pharmaceutical Sciences (Theory)",
+    "subject_name_print": "Applied Biostatistics and Data Analytics for Pharmaceutical Sciences (Theory)",
+    "primary_code": "BP201T",
+    "all_codes": [
+      "BP201T"
+    ],
+    "code_history_all": "BP201T (2026-27, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Explain fundamental statistical concepts relevant to pharmaceutical sciences.\", \"2. Develop the ability to interpret clinical and experimental data scientifically.\", \"3. Apply statistical methods for analyzing pharmaceutical and biomedical data.\", \"4. Demonstrate the use of Python-based tools for statistical analysis and data handling.\", \"5. Recognize the role of statistical analysis in evidence-based decision making and machine learning applications in healthcare.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify pharmaceutical data using appropriate descriptive statistics."
+      },
+      {
+        "no": 2,
+        "text": "Apply probability concepts and statistical distributions in clinical and pharmaceutical contexts."
+      },
+      {
+        "no": 3,
+        "text": "Perform sampling and hypothesis testing for decision-making in research."
+      },
+      {
+        "no": 4,
+        "text": "Analyze correlation and regression relationships in pharmaceutical datasets."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate statistical analysis using Python and interpret outputs appropriately."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "6",
+    "units": [
+      {
+        "no": 1,
+        "text": "Descriptive Statistics Types of data in pharmaceutical sciences (nominal, ordinal, interval, ratio) Sources of data in pharmacy: clinical trials, pharmacovigilance, quality control, PK studies Measures of central tendency: mean, median, mode, their calculation and interpretation Measures of dispersion (range, variance, standard deviation) and their interpretation using pharmaceutical data Skewness and understanding distribution shape in biological measurements Perform descriptive statistical analysis using Python libraries such as NumPy and Pandas, with focus on Interpretation of results"
+      },
+      {
+        "no": 2,
+        "text": "Probability & Statistical Distributions in Healthcare Basic probability concepts and laws (addition and multiplication rules), conditional probability and its interpretation Bayes' theorem and its application in clinical decision-making Concept of random variables (discrete and continuous) Normal distribution and its importance in biological and pharmaceutical measurements, Binomial distribution demonstrating applications in clinical trial outcomes Poisson distribution for modeling rare events such as adverse drug reactions Graphical visualization of these probability distributions using Python"
+      },
+      {
+        "no": 3,
+        "text": "Sampling & Statistical Inference Population versus sample, sampling techniques used in clinical research, Sampling error and bias Conceptual understanding of the Central Limit Theorem Confidence intervals and their interpretation Hypothesis testing framework (null and alternative hypotheses) Type I and Type II errors, p-value and statistical significance Demonstration, calculation and interpretation of these parameters using python with pharmaceutical data"
+      },
+      {
+        "no": 4,
+        "text": "Basics of Correlation & Regression Conceptual understanding of the following concepts with emphasis on their interpretation-correlation and Pearson correlation coefficients Interpretation of positive and negative correlations Scatter plots and trend visualization using pharmaceutical data such as dose-response relationships Simple linear regression concept, interpretation of regression coefficients Introduction to odds ratio and its application in clinical risk analysis"
+      },
+      {
+        "no": 5,
+        "text": "Statistical Analysis Using Python Case based learning Demonstration of descriptive statistics, correlation analysis and linear regression using Python libraries- SciPy / Statsmodels / Scikit-learn on pharmaceutical datasets Interpretation of the output summaries and p-values Preparation of statistical reports"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Lane, D.M., Introduction to Statistics. Houston: Rice University. Available at: https://onlinestatbook.com/2/index.html"
+      },
+      {
+        "no": 2,
+        "book": "Walters, S.J., Campbell, M.J. and Machin, D., Medical Statistics: A Textbook for the Health Sciences. Hoboken, NJ: Wiley-Blackwell."
+      },
+      {
+        "no": 3,
+        "book": "Rowe, P., Essential Statistics for the Pharmaceutical Sciences. London: Pharmaceutical Press."
+      },
+      {
+        "no": 4,
+        "book": "Bolton, S. and Bon, C., Pharmaceutical Statistics: Practical and Clinical Applications. New York: Informa Healthcare."
+      },
+      {
+        "no": 5,
+        "book": "De Muth, J.E., Basic Statistics and Pharmaceutical Statistical Applications. Boca Raton, FL: CRC Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted; bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP201T | Applied Biostatistics and Data Analytics for Pharmaceutical Sciences (Theory) | 2 | 10 | 10 | 1 Hr | 20 | 30 | )",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (detailed syllabus ingested 2017-18); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2019-20: scheme-line corroboration from bpharm_y1-4_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from bpharm_y1_syllabus_2017-18.pdf (no field changes; provenance/history extended); 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (bpharm_y1-4_syllabus_2019-20.pdf): Unit headings print mixed styles 'Unit-I'/'Unit II' (no hyphen on II); kept verbatim. | Print quirks (bpharm_y1_syllabus_2017-18.pdf): Unit III heading prints 'Unit III' with '10 hours' on the following line after the 'Respiratory system' bullet. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

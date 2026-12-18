@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S2577",
+    "subject_id": "remedial-biology-practical",
+    "subject": "Remedial Biology (Practical)",
+    "subject_name_print": "BP112RBP. REMEDIAL BIOLOGY (Practical)",
+    "primary_code": "BP112RBP",
+    "all_codes": [
+      "BP112RBP"
+    ],
+    "code_history_all": "BP112RBP (2017-18, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 0,
+      "total_marks": 25
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Practical Human Anatomy and Physiology. by S.R. Kale and R.R. Kale."
+      },
+      {
+        "no": 2,
+        "book": "A Manual of Pharmaceutical Biology Practical by S.B. Gokhale, C.K. Kokate and S.P. Shriwastava."
+      },
+      {
+        "no": 3,
+        "book": "Biology Practical Manual According to National Core Curriculum .Biology Forum of Karnataka. Prof. M.J.H. Shafi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to experiments in biology: a) Study of Microscope. b) Section cutting techniques. c) Mounting and staining. d) Permanent slide preparation."
+      },
+      {
+        "no": 2,
+        "exp": "Study of cell and its inclusions."
+      },
+      {
+        "no": 3,
+        "exp": "Study of Stem, Root, Leaf, seed, fruit, flower and their modifications."
+      },
+      {
+        "no": 4,
+        "exp": "Detailed study of frog by using computer models."
+      },
+      {
+        "no": 5,
+        "exp": "Microscopic study and identification of tissues pertinent to Stem, Root. Leaf, seed, fruit and flower"
+      },
+      {
+        "no": 6,
+        "exp": "Identification of bones."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of blood group."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of blood pressure."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of tidal volume."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted",
+    "source_scheme_line": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (BP112RBP. REMEDIAL BIOLOGY (Practical))",
+    "source_history": "bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (first ingestion 2017-18); bpharm_y1_syllabus_2017-18.pdf#2a058fb8112db1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from bpharm_y1_syllabus_2017-18.pdf; 2017-18: detailed syllabus ingested/verified from bpharm_y1_syllabus_2017-18.pdf (L, T, ese_te_pe); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (bpharm_y1_syllabus_2017-18.pdf): '30 Hours' is printed below the experiment list (unusual placement) — kept verbatim. | No 'Recommended Books' section; only 'Reference Books' printed. | Item 5 prints 'Stem, Root. Leaf' (stray full stop) — verbatim. | code-reuse: printed code(s) BP112RBP also owner-row(s) remedial-biology (REMEDIAL BIOLOGY) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse)",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

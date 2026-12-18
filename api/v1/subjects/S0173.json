@@ -1,0 +1,109 @@
+{
+  "data": {
+    "rr_id": "S0173",
+    "subject_id": "anatomy-physiology-lab",
+    "subject": "ANATOMY & PHYSIOLOGY LAB",
+    "subject_name_print": "EBM 451 ANATOMY & PHYSIOLOGY LAB",
+    "primary_code": "EBM-451",
+    "all_codes": [
+      "EBM-451"
+    ],
+    "code_history_all": "EBM-451 (2011-12, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Identification of fixed histological slides – nerve tissues (cerebellum, cerebral cortex, neurons, spinal cord, nodes of Ranvier, corneal cell space), renal tissues, blood vessels (artery & vein), skin, tongue, liver."
+      },
+      {
+        "no": 2,
+        "exp": "Hemoglobin estimation"
+      },
+      {
+        "no": 3,
+        "exp": "Determination of blood pressure"
+      },
+      {
+        "no": 4,
+        "exp": "Coagulation and bleeding time, sedimentation rate of RBCs"
+      },
+      {
+        "no": 5,
+        "exp": "Blood film making & identification of different blood corpuscle."
+      },
+      {
+        "no": 6,
+        "exp": "ECG wave identification"
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of Total Count of RBC & WBC & Differential Count of WBC."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of Blood Group (ABO; Rh)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 451 ANATOMY & PHYSIOLOGY LAB)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): No Objective line printed for this lab (unlike EEC-351/352/353/451) - omitted as printed blank.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

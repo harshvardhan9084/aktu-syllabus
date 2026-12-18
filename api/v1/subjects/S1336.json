@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S1336",
+    "subject_id": "fuel-cell-technology",
+    "subject": "Fuel Cell Technology",
+    "subject_name_print": "RCH077: Fuel Cell Technology (3:1:0)",
+    "primary_code": "RCH077",
+    "all_codes": [
+      "RCH077"
+    ],
+    "code_history_all": "RCH077 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction Basic principles - classifications - heat of reactions - enthalpy of formation of substances - Gibbs free energy of substances - Efficiency - power - heat due to entropy change and internal ohmic heating."
+      },
+      {
+        "no": 2,
+        "text": "Fuel cell charge and mass transport Nernst equation and open circuit potential - pressure and temperature effect - Stoichiometric coefficients and reactants utilization - Mass flow rate calculation - voltage and current in parallel and serial connection."
+      },
+      {
+        "no": 3,
+        "text": "Polarization Over potentials and polarizations - Activation polarization - Tafel equation and exchange current density. Ionic conductivity - catalysts - Temperature and humidification effect - electro-osmotic Drag effect."
+      },
+      {
+        "no": 4,
+        "text": "Fuel Cell stacks PEM Fuel cell stacks - Rate of mass transfer of reactants and products - water management - current collections and gas removal - Bipolar plates - flow distribution - Heat and water removal from the stack."
+      },
+      {
+        "no": 5,
+        "text": "Designing Fuel cell systems analyze: Energy systems - power - Train or Drive - Train Analysis - PEMFC powered Bus - Flow Sheet and conceptual Design-Detailed Engineering Designs."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "James Larminie, J., Dicks, A. (2003), Fuel Cell Systems Explained, 2nd Edition, John Wiley & Sons Inc., New Jersey, ISBN: 9780470848579."
+      },
+      {
+        "no": 2,
+        "book": "Ryan O’Hayre, Suk-Won Cha, Colella, W., Prinz, F. B. (2009), Fuel Cell Fundamentals, Wiley, New Jersey,ISBN: 9780470258439."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Gregor Hoogers, (2003), Fuel Cell Technology Handbook, CRC Press, New Jersey, ISBN: 9780849308772."
+      },
+      {
+        "no": 2,
+        "book": "Revankar, S., Majumdar, P. (2014), Fuel Cells Principles Design and Analysis, CRC Press, New Delhi, ISBN: 9781420089684."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted",
+    "source_scheme_line": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (RCH077: Fuel Cell Technology (3:1:0))",
+    "source_history": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_che_y4_syllabus_2019-20.pdf",
+    "notes": "Print quirks (btech_che_y4_syllabus_2019-20.pdf): Unit titles (\"Introduction\", \"Fuel cell charge and mass transport\", \"Polarization\", \"Fuel Cell stacks\", \"Designing\") print as standalone lines separated by large vertical whitespace (layout artifact); joined into the unit text with single spaces. Unit III body breaks across pp.12-13.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

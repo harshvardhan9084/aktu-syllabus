@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1942",
+    "subject_id": "microprocessors-lab",
+    "subject": "Microprocessors Lab",
+    "subject_name_print": "NEC-553 MICROPROCESSORS LAB | detailed-doc print: Microprocessors Lab | detailed-doc print: NEC 553: Microprocessors Lab | detailed-doc print: Microprocessors Lab",
+    "primary_code": "NEC-553",
+    "all_codes": [
+      "NEC-553"
+    ],
+    "code_history_all": "NEC-553 (2016-17, sem-5) -> EEC 553 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf; EEC553 re-assigned by AKTU to Microprocessor Lab per the  scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a program using 8085/ 8086 Microprocessor for Decimal, Hexadecimal addition and subtraction of two Numbers."
+      },
+      {
+        "no": 2,
+        "exp": "Write a program using 8085/ 8086 Microprocessor for addition and subtraction of two BCD numbers."
+      },
+      {
+        "no": 3,
+        "exp": "To perform multiplication and division of two 8 bit numbers using 8085/ 8086."
+      },
+      {
+        "no": 4,
+        "exp": "To find the largest and smallest number in an array of data using 8085/8086 instruction set."
+      },
+      {
+        "no": 5,
+        "exp": "To write a program to arrange an array of data in ascending and descending order using 8085/ 8086."
+      },
+      {
+        "no": 6,
+        "exp": "To convert given Hexadecimal number into its equivalent ASCII number and vice versa using 8085/ 8086 instruction set."
+      },
+      {
+        "no": 7,
+        "exp": "To write a program to initiate 8251 and to check the transmission and reception of character."
+      },
+      {
+        "no": 8,
+        "exp": "To interface 8253 programmable interval timer to 8085/ 8086 and verify the operation of 8253 in six different modes."
+      },
+      {
+        "no": 9,
+        "exp": "To interface DAC with 8085/ 8086 to demonstrate the generation of square, saw tooth and triangular wave."
+      },
+      {
+        "no": 10,
+        "exp": "Serial communication between two 8085/8086 through RS-232 C port."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NEC-553 MICROPROCESSORS LAB)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (L, T, name_print); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC 553); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (name_print); EEC553 ownership transferred to microprocessor-lab per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.4) prints 'Microprocessors Lab'; detail header (p.21) prints 'MICROPROCESSOR LAB' (singular). | Printed note after item 10: 'Note :-In addition, Institutes may include two more experiments based on the expertise.' | No objective line printed for this lab. | Print quirks (btech_ece_syllabus_2016-17.pdf): Detail header prints 'NEC 553: Microprocessors Lab' (with colon). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.10 detail heading prints 'NEC 553: Microprocessors Lab' with a colon after the code. | Printed note at end: 'Note:-In addition, Institutes may include two more experiments based on the expertise.' | Spacing as printed: '8085/ 8086' (space after slash) in most items, '8085/8086' without space in items 4 and 10; 'RS-232 C' kept.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

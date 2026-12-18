@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0516",
+    "subject_id": "cmos-digital-design-techniques",
+    "subject": "CMOS DIGITAL DESIGN TECHNIQUES",
+    "subject_name_print": "CMOS DIGITAL DESIGN TECHNIQUES",
+    "primary_code": "BEC-063",
+    "all_codes": [
+      "BEC-063"
+    ],
+    "code_history_all": "BEC-063 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the static and dynamic behavior of MOSFETs (Metal Oxide Semiconductor Field Effect Transistors) and the secondary effects of the MOS transistor model."
+      },
+      {
+        "no": 2,
+        "text": "To be aware about the trends in semiconductor technology, and how it impacts scaling and its effect on device density, speed and power consumption."
+      },
+      {
+        "no": 3,
+        "text": "To understand MOS transistor as a switch and its capacitance."
+      },
+      {
+        "no": 4,
+        "text": "Student will be able to design digital systems using MOS circuits (Static and Switching characteristics of inverters)"
+      },
+      {
+        "no": 5,
+        "text": "Understand the concept behind ASIC (Application Specific Integrated Circuits) design and the different implementation approaches used in industry."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 8, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "VLSI design flow, VLSI design style, introduction to the basic fabrication processes (wafer preparation, oxidation, diffusion, etching, metallization and lithography, etc.), Fabrication process Flow: basic Steps, the CMOS n-well Process. Metal oxide semiconductor (MOS) structure, Types of MOSFET: Enhancement and Depletion. Structure and operation of MOS transistor."
+      },
+      {
+        "no": 2,
+        "text": "Threshold voltage equation and energy band diagram of MOSFET, controlling of threshold voltage, MOSFET current – Voltage Characteristics. Transconductance, Drain conduction. Aspect ratio, process parameters, second order effects, MOS small signal and Large signal model, MOS capacitances. Stick diagram rules for nMOS and CMOS technology, lambda based and micron-based design rules. Layout design for CMOS inverter"
+      },
+      {
+        "no": 3,
+        "text": "Analysis of different types of inverter circuit, CMOS inverter, transfer characteristic, calculation of propagation delay, rise time, fall time, noise margin and power dissipation for CMOS Inverter. Effect of threshold voltage and supply voltage on Delay and power dissipation. Limitations of CMOS in NANO scale circuit design."
+      },
+      {
+        "no": 4,
+        "text": "CMOS logic, Complex Logic Circuits, pseudo NMOS logic, pass transistor logic, Transmission Gate logic and Dynamic logic circuit design. Designing of Combinational logic circuit using CMOS and analysis of various design parameters."
+      },
+      {
+        "no": 5,
+        "text": "Sequential MOS Logic circuits, SR Latched circuits, clocked latch and Flip Flop Circuits, CMOS D latch and Edge Triggered Flip Flop, Design of the Schmitt trigger circuit, Dynamic random access and Static random access memory cell design and analysis, Sense amplifier and row and column decoder circuit."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Sung-mo Kang and Yusuf Leblebici, CMOS Digital Integrated Circuit analysis and Design, Tata McGraw-Hill, 3/e."
+      },
+      {
+        "no": 2,
+        "book": "R. Jacob Baker, Harry W. Li and David E. Boyce, CMOS Circuit design, layout and Simulation, PHI, IEEE press, Series Edition,"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Yuan Taur and Tak H. Ning, Fundamentals of Modern VLSI Devices, Cambridge university Press, Special Edition, 1998"
+      },
+      {
+        "no": 2,
+        "book": "Neil H.E. Weste and Kamran Esharhian, Principal of CMOS VLSI design, PHI, 2/e"
+      },
+      {
+        "no": 3,
+        "book": "Jan M. Rabaey, Digital Integrated Circuit, PHI, 2/e"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; #4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (CMOS DIGITAL DESIGN TECHNIQUES)",
+    "source_history": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (first ingestion 2024-25); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ece_y3_syllabus_2024-25.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.25) prints code as 'BEC- 063' (hyphen split across lines). | Textbook 2 ends with a trailing comma: 'PHI, IEEE press, Series Edition,' — as printed. | Reference 2 prints 'Kamran Esharhian' (sic, Eshraghian) and 'Principal of CMOS VLSI design' (sic, Principles); Reference 1 prints 'Cambridge university Press' (lowercase u, as printed). | Unit II ends without a full stop ('Layout design for CMOS inverter') — as printed. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

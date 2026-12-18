@@ -1,0 +1,125 @@
+{
+  "data": {
+    "rr_id": "S2711",
+    "subject_id": "solid-mechanics-lab",
+    "subject": "Solid Mechanics Lab",
+    "subject_name_print": "SOLID MECHANICS LAB (L-T-P  0-0-2) Credit – 1",
+    "primary_code": "KCE452",
+    "all_codes": [
+      "KCE452"
+    ],
+    "code_history_all": "KCE452 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Tension test on Mild Steel"
+      },
+      {
+        "no": 2,
+        "exp": "Bending tests on simply supported beam and Cantilever beam."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of torsion and deflection,"
+      },
+      {
+        "no": 4,
+        "exp": "Measurement of forces on supports in statically determinate beam,"
+      },
+      {
+        "no": 5,
+        "exp": "Determination of shear forces in beams,"
+      },
+      {
+        "no": 6,
+        "exp": "Determination of bending moments in beams,"
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of deflections in statically determinate beam."
+      },
+      {
+        "no": 8,
+        "exp": "To determine Flexural Rigidity (EI) of a given beam"
+      },
+      {
+        "no": 9,
+        "exp": "To find deflection of curved members."
+      },
+      {
+        "no": 10,
+        "exp": "To find Critical load in Struts with different end conditions."
+      },
+      {
+        "no": 11,
+        "exp": "Hardness Test (Brinnel’s and Rockwell)"
+      },
+      {
+        "no": 12,
+        "exp": "Impact test ( Charpy and IZOD)"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y2_model-curriculum_2019-20.pdf#7d57955ee5a52da0 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y2_model-curriculum_2019-20.pdf#7d57955ee5a52da0 pp.as-drafted (SOLID MECHANICS LAB (L-T-P  0-0-2) Credit – 1)",
+    "source_history": "btech_ce_y2_model-curriculum_2019-20.pdf#7d57955ee5a52da0 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ce_y2_model-curriculum_2019-20.pdf",
+    "notes": "Print quirks (btech_ce_y2_model-curriculum_2019-20.pdf): No subject code is printed on the syllabus page (p18); code KCE452 taken from the printed scheme table (p2, SEMESTER - IV row 7). | Syllabus page prints no semester label; semester 4 assigned from the printed scheme table placement (SEMESTER - IV, p2). | No Course Outcomes or books printed for this lab; printed note 'Students will perform minimum 10 experiments from the following:' recorded in experiments_note_print. | Printed typos kept verbatim: item 11 'Brinnel’s and Rockwell' (sic); item 12 'Impact test ( Charpy and IZOD)' (space after opening parenthesis); items 3-6 end with commas as printed. | Marks: only PS (25) and Total (50) are printed for this row; sessional CT/TA/Total and TE/PE cells printed blank and omitted.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

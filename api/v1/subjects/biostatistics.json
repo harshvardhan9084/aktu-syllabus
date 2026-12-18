@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0374",
+    "subject_id": "biostatistics",
+    "subject": "Biostatistics",
+    "subject_name_print": "Biostatistics",
+    "primary_code": "BBI064",
+    "all_codes": [
+      "BBI064"
+    ],
+    "code_history_all": "BBI064 (2026-27, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain fundamental statistical concepts including data types, central tendency, and dispersion."
+      },
+      {
+        "no": 2,
+        "text": "Apply probability theory and probability distributions to model biological events."
+      },
+      {
+        "no": 3,
+        "text": "Apply statistical inference and hypothesis testing to biological data."
+      },
+      {
+        "no": 4,
+        "text": "Apply regression, survival analysis, and multivariate techniques to biological datasets."
+      },
+      {
+        "no": 5,
+        "text": "Use statistical software and data visualization tools to interpret biological data."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "FUNDAMENTAL STATISTICAL CONCEPTS: Data Types: Nominal, Ordinal, Interval, Ratio; Measures of Central Tendency: Mean, Median, Mode; Measures of Dispersion: Range, Variance, Standard Deviation; Application in Bioinformatics: Central tendency and dispersion in gene expression data, clinical trials, etc."
+      },
+      {
+        "no": 2,
+        "text": "PROBABILITY AND PROBABILITY DISTRIBUTIONS: Basic Probability Theory: Conditional probability, Bayes' theorem; Probability Distributions: Normal, Binomial, Poisson, and Exponential distributions; Applications: Using probability distributions in modeling biological events (e.g. mutation rates, genetic inheritance patterns)."
+      },
+      {
+        "no": 3,
+        "text": "STATISTICAL INFERENCE AND HYPOTHESIS TESTING: Hypothesis Testing Basics: Null and Alternative Hypothesis, Type I and Type II errors, p-value interpretation; Tests: t-tests (one-sample, independent two sample, paired), Chi-square test, One-Way and Two-Way ANOVA; Applications: Testing differences in gene expression between treatments, patient groups, or populations."
+      },
+      {
+        "no": 4,
+        "text": "ADVANCED DATA ANALYSIS TECHNIQUES: Regression Analysis: Simple linear regression, Multiple regression; Survival Analysis: Kaplan-Meier curves, Cox Proportional-Hazards model; Multivariate Analysis: Principal Component Analysis (PCA), Cluster Analysis; Applications: Gene expression predictions using regression, survival analysis in clinical trials, and clustering genes with similar expression patterns."
+      },
+      {
+        "no": 5,
+        "text": "STATISTICAL SOFTWARE AND DATA VISUALIZATION: Statistical Software: Introduction to R, SPSS, and Python for bioinformatics data analysis; Data Visualization: Creating effective plots (histograms, box plots, scatter plots) and interpreting results; Application: Visualizing and interpreting gene expression data, clinical trial results."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Wayne W. Daniel, Chad L. Cross, “Biostatistics: A Foundation for Analysis in the Health Sciences”, 10th edition, Wiley, 2013."
+      },
+      {
+        "no": 2,
+        "book": "S. N. Gupta, “Fundamentals of Biostatistics”, 5th edition, Himalaya Publishing House, 2015."
+      },
+      {
+        "no": 3,
+        "book": "Dr. B. K. Mahajan, “Biostatistics and Research Methodology”, 1st edition, Jaypee Brothers Medical Publishers, 2016."
+      },
+      {
+        "no": 4,
+        "book": "Dr. S. K. Srivastava, A. Bhardwaj, “Biostatistics – A Practical Approach”, 1st edition, Global Vision Publishing House, 2010."
+      },
+      {
+        "no": 5,
+        "book": "Marcello Pagano, Kimberlee Gauvreau, “Principles of Biostatistics”, 2nd edition, Brooks/Cole, 2000."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-VI scheme row 'BBI061-BBI064 Departmental Elective-III' (p.4). | Detailed syllabus (p.41) prints 'L-T-P: 3-1-0' while the pooled DE-III scheme row (p.4) prints L=3, T=0, P=0 — internal print discrepancy; detailed-syllabus L-T-P recorded. | Detailed-syllabus locator: pp.41-42.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

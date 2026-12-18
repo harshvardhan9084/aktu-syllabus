@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1461",
+    "subject_id": "heat-treatment-of-metals",
+    "subject": "Heat Treatment of Metals",
+    "subject_name_print": "Heat Treatment of Metals",
+    "primary_code": "EMT-053",
+    "all_codes": [
+      "EMT-053"
+    ],
+    "code_history_all": "EMT-053 (2010-11, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "1.  Introduction : Objective & advantages of heat treatment of metals . \n           02 Hrs\n2. Fundamentals of Heat Treatment : Binary phased diagram, iron carbon equilibrium diagram, heat treatment technology, heat treatment of cast iron, heat treatment of non ferrous metals. Heat treating of steel. \n\n\n04 Hrs"
+      },
+      {
+        "no": 2,
+        "text": "3. Heat Treatment of Steel : Principles of heat treating of steels, quantitative prediction of transformation hardening in steels, stress-relief heat treating of steel, normalizing of steel, annealing of steel, continuous annealing of steel, quenching of steel, tempering of steel, mar tempering of steel, austempering of steel, induction heat treating of steel, cold treating and cryogenic treatment of steel,  heat treating of ultra high strength steels. Heat treating maraging steels, heat-treating of powder metallurgy steels, thermo mechanical processing of steels.  \n\n\n\n\n10 Hrs"
+      },
+      {
+        "no": 3,
+        "text": "4. Heat Treating Equipment : Types of heat treating furnaces salt bath equipment, fluidized-bed equipment, heat treating in vacccum furnaces and auxiliary equipment, heat resistant material for furnace parts trays and fixtures. Enery-efficient furnace design and operation - like batch type, box muffle, and salt bath furnace.  \n\n08 Hrs"
+      },
+      {
+        "no": 4,
+        "text": "5. Surface Hardening of Steel : Introduction of surface hardening of steels, flame hardening, laser surface hardening, electron beam surface hardening, gas carburizing, pack carburizing, liquid carburizing and cyaniding, vacuum, carburizing, plasma (Ion) nit riding, gaseous and plasma nitro carburizing, bronzing (Bronizing), thermo-reactive, deposition/diffusion process, methods of measuring case depth.\n\n\n10 Hrs"
+      },
+      {
+        "no": 5,
+        "text": "6. Process and Quality Control Considerations : Temperature control, furnace and atmospheres, furnace atmosphere control, control of surface carbon contents in heat treating of steel. Evaluation of carbon control in processed parts. Defects and distraction in heat-treated parts. Statistical process control of heat-treated parts, statistical process control heat-treating operations. Computerized properties prediction and technology planning in heat treatment of steel. Furnace Safety.  \n\n\n08 Hrs"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Zakheror, “Heat Treatment of Metals”, MIR Publications."
+      },
+      {
+        "no": 2,
+        "book": "Y.Lakhtin, “Physical Metallurgical and Heat Treatment”, MIR Publications."
+      },
+      {
+        "no": 3,
+        "book": "Donald Schark & W.R.Varney, “Physical Metallurgical for Engineering”, East West Publication."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (Heat Treatment of Metals)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.27 subject page prints 'EMT-053' then 'Heat Treatment of Metals' (no L-T-P printed); p.5 'Department Elective-V' scheme row prints 'EMT-053 Heat Treatment of Metals' 3-1-0 marks 30/20/50/100/150 | p.5 Sem-VIII scheme table prints no Credits column values; credit omitted (printed blank) | p.27 printed-typos kept verbatim: 'vacccum furnaces', 'Enery-efficient furnace design', 'plasma (Ion) nit riding', 'bronzing (Bronizing)', 'thermo-reactive, deposition/diffusion process', 'Defects and distraction'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

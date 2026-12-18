@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2663",
+    "subject_id": "signal-system-lab",
+    "subject": "Signal System Lab",
+    "subject_name_print": "Signal System Lab | detailed-doc print: SIGNAL SYSTEM LAB",
+    "primary_code": "KEC453",
+    "all_codes": [
+      "KEC453",
+      "BEC453"
+    ],
+    "code_history_all": "KEC453 (2020-21, E&C sem-4; the scheme table's SN-7 row misprints the code as 'KEC452' - a duplicate of SN-6 - while the detailed-syllabus heading (p.14) prints KEC453, which is adopted here) -> BEC453 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2020-21 E&C scheme (K-era pattern): labs print no sessional cells; End Semester PS 25 + TE 25, total 50.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basics operation of MATLAB."
+      },
+      {
+        "no": 2,
+        "text": "Analysis the time domain and frequency domain signals."
+      },
+      {
+        "no": 3,
+        "text": "Implement the concept of Fourier series and Fourier transforms."
+      },
+      {
+        "no": 4,
+        "text": "Find the stability of system using pole-zero diagrams and bode diagram."
+      },
+      {
+        "no": 5,
+        "text": "Design frequency response of the system."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to MATLAB a. To define and use variables and functions in MATLAB. b. To define and use Vectors and Matrices in MATLAB. c. To study various MATLAB arithmetic operators and mathematical functions. d. To create and use m-files."
+      },
+      {
+        "no": 2,
+        "exp": "Basic plotting of signals a. To study various MATLAB commands for creating two- and three-dimensional plots. b. Write a MATLAB program to plot the following continuous time and discrete time signals. i. Step Function ii. Impulse Function iii. Exponential Function iv. Ramp Function v. Sine Function"
+      },
+      {
+        "no": 3,
+        "exp": "Time and Amplitude transformations Write a MATLAB program to perform amplitude-scaling, time-scaling and time-shifting on a given signal."
+      },
+      {
+        "no": 4,
+        "exp": "Convolution of given signals Write a MATLAB program to obtain linear convolution of the given sequences."
+      },
+      {
+        "no": 5,
+        "exp": "Autocorrelation and Cross-correlation a. Write a MATLAB program to compute autocorrelation of a sequence x(n) and verify the property. b. Write a MATLAB program to compute cross-correlation of sequences x(n) and y(n) and verify the property."
+      },
+      {
+        "no": 6,
+        "exp": "Fourier Series and Gibbs Phenomenon a. To calculate Fourier series coefficients associated with Square Wave. b. To Sum the first 10 terms and plot the Fourier series as a function of time. c. To Sum the first 50 terms and plot the Fourier series as a function of time."
+      },
+      {
+        "no": 7,
+        "exp": "Calculating transforms using MATLAB a. Calculate and plot Fourier transform of a given signal. b. Calculate and plot Z-transform of a given signal."
+      },
+      {
+        "no": 8,
+        "exp": "Impulse response and Step response of a given system a. Write a MATLAB program to find the impulse response and step response of a system form its difference equation. b. Compute and plot the response of a given system to a given input."
+      },
+      {
+        "no": 9,
+        "exp": "Pole-zero diagram and bode diagram a. Write a MATLAB program to find pole-zero diagram, bode diagram of a given system from the given system function. b. Write a MATLAB program to find, bode diagram of a given system from the given system function."
+      },
+      {
+        "no": 10,
+        "exp": "Frequency response of a system Write a MATLAB program to plot magnitude and phase response of a given system."
+      },
+      {
+        "no": 11,
+        "exp": "Checking linearity/non-linearity of a system using SIMULINK a. Build a system that amplifies a sine wave by a factor of two. b. Test the linearity of this system using SIMULINK."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 pp.14-15 (11 MATLAB experiments + 5 COs); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted; btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted",
+    "source_scheme_line": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.2 (sem-IV table) SN-7 (0-0-2 / 1 cr / 50; code misprinted there as KEC452)",
+    "source_history": "First appearance: B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 (only authorized doc printing this subject); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "2020-21: detailed syllabus ingested/verified from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (experiments); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2020-21: scheme-line corroboration from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_bme_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (sessional_ta, sessional_total, ese_te_pe, total_marks, experiments, name_print, codes+BEC453); 2019-20: scheme-line corroboration from btech_ece-ei_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended)",
+    "notes": "Experiment list is hierarchical in the print (items 1,2,5,6,7,8,9,11 carry lettered sub-parts a/b/c..., item 2(b) carries roman i-v); encoded inline in each item's text. Print spellings kept: 'form its difference equation' (for 'from'), 'Analysis the time domain' (for 'Analyse'), 'basics operation' (for 'basic operation'). | Print quirks (B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf): Header (p.14) prints bare '1' without the word 'Credits' (other labs print '1 Credits') — kept verbatim. | p.2 lower scheme table (Sr.7) prints code 'KEC452' for this lab (duplicate of Sr.6); detail page prints KEC453. Duplicate print documented in quirks; KEC452 not added to codes[] to preserve code idempotency. | Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Heading prints 'Signal System Lab'; text layer renders 'Signal  System Lab' with a double space but page geometry shows a normal single-space gap; single space used. | Print typos kept verbatim: experiment 8a 'of a system form its difference equation' ('form' for 'from'); experiment 9b 'to find, bode diagram' (stray comma); CO 1 'the basics operation of MATLAB'; CO 2 'Analysis the time domain and frequency domain signals'. | Experiments carry printed sub-items (a., b., c., d., i.-v.) spanning pp.15-16; preserved with line breaks. | Lab marks columns printed as PS=25, PE=25, Total=50 with CT/TA/Total/TE cells blank; draft marks keys use printed column names sessional_ps/ese_pe. | Course outcomes printed without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Experiment list spans pp.15-16; course outcomes are printed on p.16. | Experiment 8a prints 'a system form its difference equation' (sic; 'form' for 'from') — kept verbatim. | Experiment 9b prints 'to find, bode diagram' — kept verbatim. | CO-1 prints 'Understand the basics operation of MATLAB.' and CO-2 prints 'Analysis the time domain and frequency domain signals.' — kept verbatim. | Lab scheme row prints '50 50 50 100 1': coordinate decode = CT blank, TA=50, CT+TA=50, TE/PE=50, Total=100, Cr=1 (CT+TA header x-range overlaps the 'Sessional (SW) (TS/PS)' header in the printed table). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): No unit-wise theory; only 'SUGGESTIVE LIST OF EXPERIMENTS' printed; experiment list spans pages 15-16 (COs printed on page 16). | Experiment 8a prints 'a system form its difference equation' ('form' as printed). | Experiment 9b prints 'to find, bode diagram' (comma after 'find'); experiment 9a prints 'find pole-zero diagram, bode diagram'. | Experiments carry nested sub-items (a., b., i.-v.) printed on separate lines; joined with single spaces here. | No K-levels printed against COs in this document. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

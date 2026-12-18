@@ -1,0 +1,98 @@
+{
+  "data": {
+    "rr_id": "S1872",
+    "subject_id": "maths-v-engineering-science-course",
+    "subject": "Maths V/Engineering Science Course",
+    "subject_name_print": "Maths V/Engineering Science Course",
+    "primary_code": "KAS404",
+    "all_codes": [
+      "KAS404",
+      "KOE041-48"
+    ],
+    "code_history_all": "KAS404 (2019-20, sem-4) / KOE041-48 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Integral Transforms: Fourier integral, Fourier Transform, Complex Fourier transform, Inverse Transforms, Convolution Theorems (without proof), Fourier sine and cosine transform, Applications of Fourier transform to simple one dimensional heat equations, wave equations and Laplace equations, Z-Transform and its application to solve difference equation."
+      },
+      {
+        "no": 2,
+        "text": "Probability Distributions: Review of probability Random variable, Probability mass function, Probability Density Function, Binomial distribution, Poisson distribution, Normal distribution and their applications."
+      },
+      {
+        "no": 3,
+        "text": "Numerical Techniques: Zeroes of transcendental and polynomial equations, Bisection method, Regula-falsi method, Newton-Raphson method, Rate of convergence of above methods. Interpolation: Finite differences, Newton’s forward and backward interpolation. Lagrange’s and Newton’s divided difference formula for unequal intervals."
+      },
+      {
+        "no": 4,
+        "text": "Tests of Hypothesis and ANOVA: Hypothesis tests, Level of significance, critical region, Student’s t-test, Chi-square test, (χ2 – test), F-test, one way and two way analysis of variance."
+      },
+      {
+        "no": 5,
+        "text": "Design and Quality control: Principles of experimental design and analysis, completely randomized design, Randomized block design, Latin square design, Statistical quality control, Types of quality control, Control chart for variables, and Control chart for attributes."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted; #4d50ef74c8dfe029 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (Maths V/Engineering Science Course)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20); #4d50ef74c8dfe029 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; : detailed syllabus ingested/verified from  (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, backfill-unit5, units_count=5, has_det=TRUE); KAS404 ownership recorded per the  print (code-reassigned KAS404: owned by maths-v-engineering-science-course; name identity -> mathematics-v | TIER2 ov); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): scheme-only row: no unit/CO detail printed in document (RULES §7 scheme-only evidence). | 'KOE041-48' is a printed pool-range code; kept verbatim, not expanded. | Print row begins 'KAS404/ KOE041-48' (space after slash); subject name printed with a leading space (' Maths V/Engineering Science Course') — whitespace artifact trimmed. | Scheme row prints blank PS/PE cells; CT 30, TA 20, Total 50, TE 100, End Sem Total 150, Credit 4. | Print quirks (): Fourier Transform , — space before comma in Module I | design ,statistical — space before comma in objectives | 3—1—0 — em dashes used in L-T-P scheme | Module lecture counts printed in parentheses after module names: (8), (9), (9), (10), (9) | χ2 appears with inconsistent spacing/formatting across document | subject code cell prints the dual slot KAS304/KAS404 as one cell (scheme heading KAS-304/404, BioTech sem-III / Ag-Engg sem-IV offering of the same Mathematics-V course); atomic codes split per §7 convention, slash print preserved here | b36 draft-side strip (same-session keep-published class, recorded B32 project-management/B30 cad-cam rulings): the printed subject code cell is the dual slot 'KAS304/KAS404' (B.Tech BioTechnology sem-III / Agriculture Engineering sem-IV offering of the SAME Mathematics-V course, 2019-20 AICTE model). KAS304's published owner is engineering-science-course-maths-v (2019-20 scheme-row print, same session) — an equal-session print never steals a code from its published owner, so only KAS404 (published owner maths-v-engineering-science-course) is claimed by this update; the KAS304 print is preserved here and recorded as narrative on both rows; owner reconciliation open item: the two 2019-20 slot rows (engineering-science-course-maths-v / maths-v-engineering-science-course) may be converged by the owner.",
+    "quality_flags": "TYPE_RAW;corrected_PUNCT_ARTIFACT;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

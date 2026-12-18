@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1696",
+    "subject_id": "introduction-to-radar-systems",
+    "subject": "INTRODUCTION TO RADAR SYSTEMS",
+    "subject_name_print": "INTRODUCTION TO RADAR SYSTEMS",
+    "primary_code": "EEC 035",
+    "all_codes": [
+      "EEC 035"
+    ],
+    "code_history_all": "EEC 035 (2011-12, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Radar: Basic Radar, The Simply Form of the Radar Equations, Radar Block Diagram, Radar Frequencies, Applications of Radar. The Radar Equation: Detection of Signals in Noise, Receiver Noise and the Signal-to-Noise Ratio, Probabilities of Detection and False Alarm, Integration of Radar Pulses, Radar Cross Section of Targets, Radar Cross-Section of Targets, Radar Cross-Section Fluctuations, Transmitter Power, Pulse Repetition Frequency, Antenna Parameters, System Losses, Problems"
+      },
+      {
+        "no": 2,
+        "text": "MTI and Pulse Doppler Radar: Introduction to Doppler and MTI Radar, Delay-Line Cancelers, Staggered Pulse Repetition Frequencies, Doppler Filter Banks, Digital MTI Processing, Moving Target Detector, Limitations to MTI Performance."
+      },
+      {
+        "no": 3,
+        "text": "Tracking Radar: Tracking with Radar, Mono pulse Tracking, Conical Scan and Sequential Lobing, Limitations to tracking Accuracy, Low-Angle Tracking, Tracking in Range, Other Tracking Radar Topics, Comparison of Trackers, Automatic Tracking with Surveillance Radars(ADT)"
+      },
+      {
+        "no": 4,
+        "text": "Detection of Signals in Noise: Introduction, Detection Criteria, Detectors, Automatic Detection, Integrators, Constant-False-Alarm Rate Receivers."
+      },
+      {
+        "no": 5,
+        "text": "Information from Radar Signals: Basic Radar Measurements, Theoretical Accuracy of Radar Measurements, Ambiguity Diagram, Pulse Compression, Target Recognition, Land Clutter, Sea Clutter, Weather Clutter"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Merrill I. Skolnik “ Introduction to Radar Systems” Third Edition."
+      },
+      {
+        "no": 2,
+        "book": "J.C. Toomay, Paul J. Hannen “ Principles of Radar” Third Edition."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (INTRODUCTION TO RADAR SYSTEMS)",
+    "source_history": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ece_y4_syllabus_2011-12.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '2. EEC 03* Departmental Elective-III 3 1 0 30 20 50 100 150 4' (p.2) via the 'Elective – III' list (p.3) | subject_type from printed 'Elective – III' list (p.3); p.3 list prints name as 'Introduction to RADAR systems' | per-unit LECTURES column prints 8 for every unit | both books printed under the single combined heading 'Text/ Reference Books:' | printed typos/oddities kept verbatim: 'The Simply Form of the Radar Equations', duplicated phrase 'Radar Cross Section of Targets, Radar Cross-Section of Targets', book quote spacing '“ Introduction to Radar Systems”' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

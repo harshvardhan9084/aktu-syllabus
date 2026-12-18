@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0864",
+    "subject_id": "digital-image-processing-lab-mca",
+    "subject": "DIGITAL IMAGE PROCESSING-LAB",
+    "subject_name_print": "DIGITAL IMAGE PROCESSING-LAB",
+    "primary_code": "NBC-951",
+    "all_codes": [
+      "NBC-951"
+    ],
+    "code_history_all": "NBC-951 (2016-17, sem-9)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (DIGITAL IMAGE PROCESSING-LAB)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | subject_id 'digital-image-processing-lab' is owned by another course's row; id suffixed to 'digital-image-processing-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:digital-image-processing-lab — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

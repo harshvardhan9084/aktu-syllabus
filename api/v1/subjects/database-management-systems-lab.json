@@ -1,0 +1,158 @@
+{
+  "data": {
+    "rr_id": "S0770",
+    "subject_id": "database-management-systems-lab",
+    "subject": "Database Management Systems Lab",
+    "subject_name_print": "DATABASE MANAGEMENT SYSTEMS LAB | detailed-doc print: Database Management Systems Lab (BCS551) | detailed-doc print: BCS551 Database Management Systems Lab | detailed-doc print: DATABASE MANAGEMENT SYSTEMS LAB | detailed-doc print: DATABASE MANAGEMEN",
+    "primary_code": "BCS551",
+    "all_codes": [
+      "BCS551",
+      "BCS551H",
+      "BCS-551H",
+      "RCS-551",
+      "KECZ-553"
+    ],
+    "code_history_all": "KCS551 'Database Management System Lab' (2022-23 CSE-AI, sem-5, 0-0-2, 1 cr) - first print in registry; BCS551 (2024-25 AIML, sem-5 lab slot, 0-0-2, 1 cr) - latest print - KCS551 slot print owned by database-management-system-lab per the 2022-23 era scheme (primary-code claimant, newest session (B06-prep rule 2/3)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest) -> BCS551H + BCS-551H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-551 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KECZ-553 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML lab pattern: End Semester PS 50 + TE 50, total 100, no sessional cells printed, 1 cr.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and apply oracle 11 g products for creating tables, views, indexes, sequences and other database objects."
+      },
+      {
+        "no": 2,
+        "text": "Design and implement a database schema for company data base, banking data base, library information system, payroll processing system, student information system."
+      },
+      {
+        "no": 3,
+        "text": "Write and execute simple and complex queries using DDL, DML, DCL and TCL."
+      },
+      {
+        "no": 4,
+        "text": "Write and execute PL/SQL blocks, procedure functions, packages and triggers, cursors."
+      },
+      {
+        "no": 5,
+        "text": "Enforce entity integrity, referential integrity, key constraints, and domain constraints on database."
+      }
+    ],
+    "co_kls": "[\"K3\", null, null, null, null]",
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Installing oracle/ MYSQL"
+      },
+      {
+        "no": 2,
+        "exp": "Creating Entity-Relationship Diagram using case tools."
+      },
+      {
+        "no": 3,
+        "exp": "Writing SQL statements Using ORACLE /MYSQL: a)Writing basic SQL SELECT statements. b) Restricting and sorting data. c)Displaying data from multiple tables. d)Aggregating data using group function. e)Manipulating data. e)Creating and managing tables."
+      },
+      {
+        "no": 4,
+        "exp": "Normalization"
+      },
+      {
+        "no": 5,
+        "exp": "Creating cursor"
+      },
+      {
+        "no": 6,
+        "exp": "Creating procedure and functions"
+      },
+      {
+        "no": 7,
+        "exp": "Creating packages and triggers"
+      },
+      {
+        "no": 8,
+        "exp": "Design and implementation of payroll processing system"
+      },
+      {
+        "no": 9,
+        "exp": "Design and implementation of Library Information System"
+      },
+      {
+        "no": 10,
+        "exp": "Design and implementation of Student Information System"
+      },
+      {
+        "no": 11,
+        "exp": "Automatic Backup of Files and Recovery of Files"
+      },
+      {
+        "no": 12,
+        "exp": "Mini project (Design & Development of Data and Application ) for following : a) Inventory Control System. b) Material Requirement Processing. c) Hospital Management System. d) Railway Reservation System. e) Personal Information System. f) Web Based User Identification System. g) Timetable Management System. h) Hotel Management System"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.20-21; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-6 (0-0-2 / PS 50 + TE 50 / 100 / 1 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.18-19 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-6 (0-0-2 / PS 25 + TE 25 / 50 / 1 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new lab row (12 printed experiments + printed 'Mapping with Virtual Lab' table).; v6 merge (2024-25 AIML doc): code KCS551 -> BCS551; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2026-10-29T07:06:17+00:00: baseline G2 repair — code KCS551 dropped to narrative (owner: database-management-system-lab); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (experiments, kls); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (co3, experiments, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (co3, experiments, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (ese_te_pe, experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (experiments, name_print); BCS551 ownership recorded per the 2024-25 print (code-reassigned BCS551: owned by database-management-systems-lab; name identity -> database-management-system-); BCS551 ownership recorded per the 2024-25 print (code-reassigned BCS551: owned by database-management-systems-lab; name identity -> database-management-system-); BCS551 ownership recorded per the 2024-25 print (code-reassigned BCS551: owned by database-management-systems-lab; name identity -> database-management-system-); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co3, experiments, kls, name_print, codes+BCS551H,BCS-551H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-551); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, experiments, name_print); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-553); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (name_print); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W9b(W9b/SCHEME_LATEST_PRINT): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Printed numbering quirks kept: two 'e)' sub-items in no.3 and a duplicated 'h)' in no.12. Printed 'Mapping with Virtual Lab' table (Database Management Lab (KCS-551)): Data Definition Language(DDL) Statements: (Create table, Alter table, Drop table); Data Manipulation Language(DML) Statements; Data Query Language(DQL) Statements: (Select statement with operations like Where clause, Order by, Logical operators, Scalar functions and Aggregate functions); Transaction Control Language(TCL) statements: (Commit(make changes permanent), Rollback (undo)); Describe statement: To view the structure of the table created. Printed note: 'The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + tools line '(MySQL , SQL server , Oracle ,MongoDB ,Cubrid ,MariaDBetc)'.; 2024-25 experiment print REPAIRS the 2022-23 double-'e)' in no.3 (now d/e/f); the duplicated 'h) h)' in no.12 STILL prints. 'Mapping with Virtual Lab' table re-printed with the same five rows (DDL / DML / DQL / TCL / Describe). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Lab subject: curriculum-table row prints L-T-P 0-0-2, PS 25, PE 25, Total 50, Credit 1 (CT/TA/Sessional-Total/TE cells printed blank); no L-T-P printed on the subject's own pages. | Experiment 3 prints two 'e)' sub-items ('e)Manipulating data.' and 'e)Creating and managing tables.'); experiment 12 prints 'h) h) Hotel Management System' (duplicate lettering); kept verbatim. | Experiment 12 prints '12.Mini project' (no space after number); kept with space per whitespace-join policy. | A printed 'Note: The Instructor may add/delete/modify/tune experiments...' + open-source-tools suggestion and a 'Database Management Systems Lab (KCS 551): Mapping with Virtual Lab' table print on p.19; recorded verbatim in draft non_subject_rows (kinds lab_note, lab_virtual_lab_mapping). | CO-2 KL prints 'K3, K5, K6' split across lines as printed ('K3, K5, / K6'). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Detailed-syllabus header prints 'KCS 551 DATABASE MANAGEMENT SYSTEMS LAB' while scheme row (p.2) prints 'Database Management System Lab' (name variant recorded). | Experiment 3 sub-list prints letter 'e' twice ('e)Manipulating data.' and 'e)Creating and managing tables.'); experiment 12 sub-item prints 'h) h) Hotel Management System' (doubled letter) - verbatim. | CO-2 KL printed across two lines as 'K3, K5, / K6' (p.21). | A printed table 'Database Management Systems Lab (KCS-551): Mapping with Virtual Lab' follows the note on p.22 - recorded in non_subject_rows. | Lab has no L-T-P print of its own in the detailed syllabus; 0-0-2, PS/PE 25/25, Total 50, Credit 1 recorded from its own printed scheme row (p.2). | Printed note (p.22): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + open-source-tools line - recorded in non_subject_rows. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.22 printed note (verbatim): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner It is also suggested that open source tools should be preferred to conduct the lab (MySQL , SQL server , Oracle ,MongoDB ,Cubrid ,MariaDBetc)'. | p.22 CO2 KL printed across two lines 'K3, K5, K6'. | Sem-V scheme (p.2) prints name 'Database Management System Lab' while p.22 title prints 'DATABASE MANAGEMENT SYSTEMS LAB' - both print variants recorded. | p.23 carries 'Database Management Systems Lab (BCS551): Mapping with Virtual Lab' table - recorded in non_subject_rows. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Experiment 3 prints two consecutive sub-items labelled 'e)' ('e)Manipulating data. e)Creating and managing tables.') and sub-letters c)/d) run against their text - kept verbatim. | Note prints 'MariaDBetc' (missing space) - kept verbatim. | Curriculum table (p.2) prints subject name 'Database Management System Lab' (singular) while syllabus page (p.1 | W9b scheme adjudication (latest print wins / print-proved extraction error)",
+    "quality_flags": "corrected_KLS_FORMAT_NORMALIZE;kls_partially_printed;w5_scheme_mismatch;corrected_W9b/SCHEME_LATEST_PRINT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

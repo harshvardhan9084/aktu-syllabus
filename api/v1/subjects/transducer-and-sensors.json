@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S2943",
+    "subject_id": "transducer-and-sensors",
+    "subject": "Transducer and Sensors",
+    "subject_name_print": "NIC-502 TRANSDUCERS AND SENSORS | detailed-doc print: Transducer and Sensors",
+    "primary_code": "NIC-502",
+    "all_codes": [
+      "NIC-502",
+      "EIC401"
+    ],
+    "code_history_all": "NIC-502 (2016-17, sem-5) -> EIC401 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Generalized configurations, functional description & performance characteristics of measuring instruments: Functional elements of an instrument; active &passive transducers; analog & digital modes of operation; null & deflection methods; I/O configuration of measuring instruments &instrument system-methods of correction for interfering &modifying inputs. Generalized performance characteristics of Instruments: Static characteristics and static calibration- Meaning of static calibration, measured value versus true value, Some basic statistics least square calibration curves, calibration accuracy versus installed accuracy, Combination of component errors in overall system accuracy calculations, static sensitivity, linearity, threshold, noise floor, resolution, hysteresis and dead space. Scale readability. Span, Generalized static stiffness & input impedance."
+      },
+      {
+        "no": 2,
+        "text": "Motion and Dimensional measurement: Fundamental standards, relative displacements- translational and rotational, Calibration, Resistive potentiometers, differential transformers, variable inductance & variable reluctance pickups, capacitance pickup, Digital displacement transducers, Mechanical fly ball angular velocity sensor, Mechanical revolution counters and timers, tachometer encoder methods, stroboscopic method, translational velocity transducer, eddy current Drag-cup tachometer, velocity sensors."
+      },
+      {
+        "no": 3,
+        "text": "Force, Torque, Shaft power: Standards & calibration; basic methods of force measurement; characteristics of elastic force transducer-Bonded strain gauge, differential transformer, Piezo electric transducer, variable reluctance/FM-oscillator, digital systems. Loading effects; Torque measurement on rotating shafts, shaft power measurement (dynamometers)."
+      },
+      {
+        "no": 4,
+        "text": "Flow measurement: Local flow velocity, magnitude and direction. Flow Visualization. Velocity magnitude from pilot static tube. Velocity direction from yaw tube, dynamic wind vector indicator. Hot-film shock-tube velocity sensor. Laser Doppler anemo-meter; gross volume flow rate: calibration and standards. Constant-area, variable-pressure-drop meters (obstruction meters). Averaging pitot tubes. Constant pressure drop, variable area meters (Rota meters), turbine meters, positive displacement meters. Measurement of Liquid Level: inductive method, capacitive method, ultrasonic method, using gamma rays, using float."
+      },
+      {
+        "no": 5,
+        "text": "Temperature measurement: Standards & calibration; thermal expansion methods-bimetallic thermometers, liquid-in-glass thermometers, pressure thermometers; RTD, termister and thermocouple (comparative study); digital thermometers. Radiation Methods - radiation fundamentals, radiation detectors: thermal and photon, monochromatic brightness radiation thermometers, two color radiation thermometers, black body tipped fiber optic radiation thermometer, Fluor optic temperature measurement, infrared imaging systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. O. Doebelin and D.N. Manik,\"Measurement systems application and design‖, Tata McGraw Hill Publication."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Arun K Ghosh, \"Introduction to Transducers\", PHI Publication."
+      },
+      {
+        "no": 2,
+        "book": "Bela G. Liptak, \"Process Measurement and Analysis, Vol. 1\", CRC Press Publication."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NIC-502 TRANSDUCERS AND SENSORS)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (P, textbooks, name_print); : detailed syllabus ingested/verified from  (codes+EIC401); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Text book list prints a doubled item number '1. 1.' before 'E. O. Doebelin and D.N. Manik' (p.7). | Print typo 'termister' (for thermistor) in unit 5 (p.7). | Print typo 'pilot static tube' (for pitot static tube) in unit 4 (p.6). | Print quirks (): Page break marker '(14)' appears inside Unit I. | Missing opening parenthesis in 'bulk semiconductor sensors  thermistors)'. | Double space in 'junction semiconductor  sensors'. | Lecture counts (e.g., '08', '8') appear after each unit but are not part of topics. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

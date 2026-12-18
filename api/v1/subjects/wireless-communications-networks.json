@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S3048",
+    "subject_id": "wireless-communications-networks",
+    "subject": "Wireless Communications Networks",
+    "subject_name_print": "WIRELESS COMMUNICATIONS NETWORKS",
+    "primary_code": "BAC061",
+    "all_codes": [
+      "BAC061",
+      "BAC-061"
+    ],
+    "code_history_all": "BAC061 (2025-26, sem-6) / BAC-061 (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze the requirements for a given organizational structure and select the most appropriate networking architecture and OSI Model."
+      },
+      {
+        "no": 2,
+        "text": "Analyze and design the topological and routing strategies for an IP based networking infrastructure and explain the working knowledge of computer applications and Network Security."
+      },
+      {
+        "no": 3,
+        "text": "Explain the functioning of wireless communication systems and the evolution of different wireless communication systems and standards."
+      },
+      {
+        "no": 4,
+        "text": "Explain architecture and modulation technique used for wireless communication systems."
+      },
+      {
+        "no": 5,
+        "text": "Analyze the multiple access techniques and evaluate the design challenges and security issues associated with Ad-hoc wireless networks."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "OSI Model, TCP/IP reference model, Understanding of Delay, Loss and Throughput, Networking Devices The Physical Layer: guided transmission media, wireless transmission, the public switched telephone networks, mobile telephone system. Data Link Layer- Design issues, error detection and correction, elementary data link protocols, sliding window protocols, example data link protocols – HDLC, PPP"
+      },
+      {
+        "no": 2,
+        "text": "Network Layer - Virtual and Datagram networks, IP protocol and addressing in the Internet the network layer in the internet (IPv4 and IPv6), Subnetting with IPs, Routing algorithms Transport Layer - Multiplexing and Demultiplexing, UDP, Principles of reliable data transfer, TCP, Congestion control, SIP protocol. Application Layer- Web and HTTP, E-mail, DNS, Socket programming with TCP and UDP. DNS, electronic mail, World Wide Web: architectural overview, dynamic web document and http. Application Layer Protocols, Network Security."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to 1G/2G/3G/4G Terminology: evolution of cellular systems requirements, goals, and vision of the next-generation wireless communication systems Fading, Requirements and Targets for Long Term Evolution (LTE) - Technologies for LTE- 4G Advanced Features and Roadmap Evolutions from LTE to LTEA - Wireless Standards."
+      },
+      {
+        "no": 4,
+        "text": "Small cells: Past, present, and future trends of cellular networks coverage and capacity of small cell networks Interference management, D2D architecture Towards IoT Spectrum sharing. Multicarrier modulation, OFDM, diversity multiplexing trade-off, OFDM system, smart-antenna: beam forming, cognitive radio, software-defined radio, communication relays, spectrum sharing."
+      },
+      {
+        "no": 5,
+        "text": "Contention-free multiple access schemes (FDMA TDMA, CDMA, SDMA, and Hybrid), contention-based multiple access schemes (ALOHA and CSMA), Waveforms, Variable subcarrier spacing, supported transmission numerologies. Design Challenges in Ad-hoc wireless networks, the concept of cross-layer design, security in wireless networks, energy-constrained networks, MANET and WSN."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Computer Networks- A Top-Down approach, Behrouz Forouzan, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "T. S. Rappaport, R. W. Heath Jr. R. C. Daniels, and J. M. Murdock, Millimeter Wave Wireless Communication. Pearson Education, 2015."
+      },
+      {
+        "no": 3,
+        "book": "Andrea Goldsmith, “Wireless Communications”, Cambridge University Press, 2005."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Computer Networks (4th edition), Andrew Tanenbaum, Prentice Hall"
+      },
+      {
+        "no": 2,
+        "book": "Vijay K Garg, “Wireless Communications and Networks”, Morgan Kaufmann Publishers an Imprint of Elsevier, USA 2009 (Indian reprint)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (WIRELESS COMMUNICATIONS NETWORKS)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Subject spans pp.24-25 (units + books on p24; Course Outcomes on p25). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

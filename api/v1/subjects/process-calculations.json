@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S2432",
+    "subject_id": "process-calculations",
+    "subject": "Process Calculations",
+    "subject_name_print": "ECH 301: PROCESS CALCUALTIONS | detailed-doc print: PROCESS CALCULATIONS",
+    "primary_code": null,
+    "all_codes": [
+      "NCH-301"
+    ],
+    "code_history_all": "NCH-301 (2015-16) - codes printed with detailed syllabus in btech_ft_y2_syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Units their dimensions and conversions, Mass and volume relations, Stoichiometric and composition relations, Excess reactants, Degree of completion, Conversion, selectivity and yield. Ideal gas law, Dalton’s Law, Amagat’s Law, and Average molecular weight of gaseous mixtures. Effect of temperature on vapour pressure, Vapour pressure plot (Cox chart), Vapour pressures of miscible and immiscible liquids and solutions, Raoult’s Law and Henry’s Law."
+      },
+      {
+        "no": 2,
+        "text": "Humidity and saturation,Relative Humidity and percent saturation, Dew point, Dry and Wet bulb temperatures, Use of humidity charts for engineering calculations."
+      },
+      {
+        "no": 3,
+        "text": "Stoichiometry & Material Balance Material balances for systems with and without chemical reactions, species and elemental balance, Analysis of systems with by-pass, recycle and purge."
+      },
+      {
+        "no": 4,
+        "text": "Energy Balance Heat capacity of gases, liquids and solutions, Heat of fusion and Vaporisation. Steady state energy balance for systems with and without chemical reactions. Calculations and application of heat of reaction, combustion, formation, neutralisation and solution. Enthalpy-concentration charts. Combustion of solids, liquids and gaseous fuels, Calculation of theoretical and actual flame temperatures."
+      },
+      {
+        "no": 5,
+        "text": "Degrees of freedom in steady state processes, solution of simultaneous material and energy Balance problems using flow sheeting softwares, Unsteady state material and energy balance. Material balance calculations on industrial processes. Material and energy balance calculations using Excel or similar spread sheet software and material balance and energy balance flow sheeting."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Himmelblau,D.M.\"Basic Principles &Calculations in Chemical Engineering\", 6th ed.Prentice Hall (1996)."
+      },
+      {
+        "no": 2,
+        "book": "Felder & Rousseau, R.W. \"Elementary Principles of Chemical Processes \", 3rd edition. John Wiley."
+      },
+      {
+        "no": 3,
+        "book": "Bhatt. B.I. and Vora S.M. \"Stoichiomerty\" IInd edition, Tata McGraw Hill (1984)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 4,
+        "book": "Hougan D. A., Watson K.M. & Ragatz R. A. “Chemical Process Principles” Asia Publishing House"
+      },
+      {
+        "no": 5,
+        "book": "Luben W.L. and Wenzel, L.A. “Chemical Process Analysis Mass and Energy Balance” Prentice Hall"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted; btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted",
+    "source_scheme_line": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (ECH 301: PROCESS CALCUALTIONS)",
+    "source_history": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (first ingestion 2009-10); btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ft_syllabus-rev_2009-10.pdf; 2015-16: detailed syllabus ingested/verified from btech_ft_y2_syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); NCH301 ownership recorded per the 2015-16 print (code-reassigned NCH301: owned by process-calculation; name identity -> process-calculations); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Detail heading typo kept verbatim: 'PROCESS CALCUALTIONS' (scheme p.2 prints 'Process Calculations'). | Printed typos kept verbatim: 'Stoichiomerty', 'Hougan', 'Luben'. | Reference Books printed unnumbered; numbered by print order. | Scheme row (p.2): '5 ECH 301 Process Calculations 3 1 0 30 20 50 100 150 4'. | Code ECH301 prints on this subject in the 2009-10 scheme, but the code is owned by fluid-flow-and-solid-handling from its 2009-10 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.27 < 0.84 = different subject, not a print variant) | Print quirks (btech_ft_y2_syllabus_2015-16.pdf): Printed heading 'Reference Books' runs inline at the end of Text book 3 line ('...Tata McGraw Hill (1984) Reference Books'); items 4-5 follow as reference books without a separate heading line. | Printed typos kept verbatim: 'Stoichiomerty', '&Calculations', 'Hougan', 'Luben W.L.', '1.Himmelblau,D.M.' (no space after full stop).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

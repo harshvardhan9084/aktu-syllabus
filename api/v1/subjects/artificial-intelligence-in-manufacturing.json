@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0238",
+    "subject_id": "artificial-intelligence-in-manufacturing",
+    "subject": "Artificial Intelligence in Manufacturing",
+    "subject_name_print": "ARTIFICIAL INTELLIGENCE IN MANUFACTURING",
+    "primary_code": "EMT-041",
+    "all_codes": [
+      "EMT-041"
+    ],
+    "code_history_all": "EMT-041 (2010-11, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Artificial Intelligence - Definition - Components - Scope - Application Areas; Knowledge - Based Systems (Expert Systems) - Definition - Justification - Structure - Characterization."
+      },
+      {
+        "no": 2,
+        "text": "Knowledge Sources - Expert - Knowledge Acquisition - Knowledge Representation - Knowledge Base - Interference Strategies - Forward and Backward Chaining."
+      },
+      {
+        "no": 3,
+        "text": "Expert System Languages - ES Building Tools or Shells; Typical examples of Shells. Expert System software for manufacturing application in CAD, CAPP, MRP, Adaptive Control."
+      },
+      {
+        "no": 4,
+        "text": "Robotics, Process control, Fault diagnosis, Failure Analysis; Process Selection, GT etc. Linking expert systems to other software such as DBMS, MIS, MDB."
+      },
+      {
+        "no": 5,
+        "text": "Process control and office automation. Case studies of typical applications in tool selection, Process selection, part classification, inventory control, Process Planning etc."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Artificial Intelligent Hand book, Jhon & Andrew Kusiak."
+      },
+      {
+        "no": 2,
+        "book": "Artificial Intelligent, T. Barnold."
+      },
+      {
+        "no": 3,
+        "book": "Introduction to Artificial Manufacturing Export system, Dan. W. Patterson."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (ARTIFICIAL INTELLIGENCE IN MANUFACTURING)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.21 no L-T-P, credits, or unit-hour figures printed on subject page; L-T-P 3-1-0, credit 4 and marks 30/20/50/100/150 recorded from p.4 'Departmental Elective-IV' scheme row | p.21 printed-typos kept verbatim: 'Artificial Intelligent Hand book', 'Jhon & Andrew Kusiak', 'T. Barnold', 'Introduction to Artificial Manufacturing Export system' | p.4 elective list prints 'EMT-041 Artificial Intelligence in Manufacturing'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

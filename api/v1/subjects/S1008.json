@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S1008",
+    "subject_id": "elementary-mathematics-bridge-course-mca",
+    "subject": "Elementary Mathematics Bridge Course",
+    "subject_name_print": "Elementary Mathematics Bridge Course",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concepts of Determinants and Matrices."
+      },
+      {
+        "no": 2,
+        "text": "Describe and interpret the concept of number theory. Understand the \nconcept of set, relation and functions."
+      },
+      {
+        "no": 3,
+        "text": "Understand the concepts of Probability & Statistics."
+      },
+      {
+        "no": 4,
+        "text": "Develop and understanding on concepts of Algebra and Limit &\nContinuity."
+      },
+      {
+        "no": 5,
+        "text": "Understand the various concepts of differentiation and integration."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Determinants: Definition of Determinant, Properties of determinants, Minors, \nCofactors, Product of two determinants. \nMatrices: Introduction to Matrix, Types of Matrices, Addition & Subtraction of\nmatrices, Matrix Multiplication, Inverse of a Matrix, Rank of Matrix, \nDependence of Vectors, Eigen Vectors of a Matrix."
+      },
+      {
+        "no": 2,
+        "text": "Number Theory: Number system, Division algorithm, Factorization \nTheorem, H.C.F. and L.C.M. \nSet Theory: Introduction, Types of Sets, Size of sets and Cardinals, Venn \ndiagrams, Operation on Sets, Ordered pairs and Set Identities. \nRelation: \nDefinition, \nOperations on Relations, \nTypes \nof \nRelation, \nEquivalence Relation. \nFunction: Definition, Types of Function and its Applications."
+      },
+      {
+        "no": 3,
+        "text": "Probability: Introduction to Probability, Sample Space and events, Addition &\nMultiplication Theorem, Bayes theorem. \nStatistics: Definition of Statistics, Classification of Data, Frequency distribution, \nPresentation of data through Histogram, Frequency Curve & Polygon, Computation \nof Arithmetic mean, median and mode for ungrouped data and grouped data."
+      },
+      {
+        "no": 4,
+        "text": "Algebra: Arithmetic, Geometric and Harmonic progressions, Exponential and \nLogarithmic Series, Binomial Theorem, Groups, Types of Groups, Properties of\nGroups. \nLimit & Continuity: Limit at a Point, Properties of Limit, Computation of \nLimits of Various Types of Functions, Continuity at a Point."
+      },
+      {
+        "no": 5,
+        "text": "Differentiation: Derivative, Derivatives of Sum, Differences, Product & \nQuotients, Derivatives of Composite Functions, L-Hospitals Rule, Maxima & \nMinima. \nIntegration: Integral as Limit of Sum, Fundamental Theorem of Calculus\n(without proof.), Indefinite Integrals, Methods of Integration Substitution, By \nParts."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "David M. Burton, “Elementary Number Theory”, Mc Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": ""
+      },
+      {
+        "no": 3,
+        "book": "Kenneth Hoffman and Ray Kunze, “Linear Algebra”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "H.K. Dass, Dr. Rama Verma, “Introduction to Engineering Mathematics –Volume I”, S. Chand Publishing."
+      },
+      {
+        "no": 5,
+        "book": "H.K. Dass, Dr. Rama Verma, “Introduction to Engineering Mathematics-Volume II”, S. Chand Publishing."
+      },
+      {
+        "no": 6,
+        "book": "N.P. Bali, Dr. Manisha Goyal, “A Textbook of Engineering Mathematics – Volume I, Laxmi Publications (P) Ltd."
+      },
+      {
+        "no": 7,
+        "book": "N.P. Bali, Dr. Manisha Goyal, “A Textbook of Engineering Mathematics – Volume II, Laxmi Publications (P) Ltd."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_non-credit-bridge-elementary-maths-syllabus_2024-25.pdf#e92844a695d92432 pp.as-drafted",
+    "source_scheme_line": "mca_non-credit-bridge-elementary-maths-syllabus_2024-25.pdf#e92844a695d92432 pp.as-drafted (Elementary Mathematics Bridge Course)",
+    "source_history": "mca_non-credit-bridge-elementary-maths-syllabus_2024-25.pdf#e92844a695d92432 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mca_non-credit-bridge-elementary-maths-syllabus_2024-25.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: no-code | Print quirks (mca_non-credit-bridge-elementary-maths-syllabus_2024-25.pdf): Page header prints 'BCA-Elementary Mathematics Bridge Course Syllabus' though requested course is MCA | Suggested reading item 2 is blank | CO4 text reads 'Develop and understanding' (likely typo for 'Develop an understanding') | Textbook items 6 and 7 are missing closing curly quotes | Proposed Lecture column shows 08 for each unit | no code printed anywhere in the doc: p.1 prints 'Syllabus (Elementary Mathematics Bridge Course) A Non-Credit subject for Masters of Computer Application (MCA) (Two Years Program)'; the 3-page doc carries no code cell (fulltext code-token scan = zero hits) (no-code evidence class) | subject_id 'elementary-mathematics-bridge-course' is owned by another course's row; id suffixed to 'elementary-mathematics-bridge-course-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:elementary-mathematics-bridge-course — kept separate; course boundaries are real.",
+    "quality_flags": "TYPE_RAW;corrected_KLS_BACKFILL;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S0700",
+    "subject_id": "cryptography-and-its-application",
+    "subject": "Cryptography and its Application",
+    "subject_name_print": "Cryptography and its Application",
+    "primary_code": "BCY401",
+    "all_codes": [
+      "BCY401"
+    ],
+    "code_history_all": "BCY401 (2026-27, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental concepts of cryptography, information security, and cryptographic attacks,"
+      },
+      {
+        "no": 2,
+        "text": "Apply mathematical foundations of cryptography to solve cryptographic problems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the design and working principles of symmetric key cryptographic algorithms and evaluate their modes of operation for secure communication."
+      },
+      {
+        "no": 4,
+        "text": "Analyze asymmetric cryptographic techniques for secure data exchange."
+      },
+      {
+        "no": 5,
+        "text": "Study and appraise different system security mechanism."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Cryptography Information Security Fundamentals, Goals of Cryptography, Plaintext, Ciphertext, Keys. Types of Cryptographic Attacks, Cryptanalysis, Classical Encryption Techniques, Introduction to Steganography."
+      },
+      {
+        "no": 2,
+        "text": "Mathematical Foundation of Cryptography Euclidian, Extended Euclidian Algorithm, Euler’s totient function, Ferment little theorem, Euler’s theorem, Primality Testing, Miller Rabin test, Chinese Remainder theorem, Exponentiation by squaring algorithm, Discrete Logarithm"
+      },
+      {
+        "no": 3,
+        "text": "Symmetric Key Cryptography Block Cipher and Stream Cipher, Product Ciphers, Feistel Structure, Data Encryption Standard, Triple DES, Advanced Encryption Standard, Blowfish, RC4, Modes of Operation"
+      },
+      {
+        "no": 4,
+        "text": "Asymmetric Cryptography Public Key cryptography, Cryptanalysis of RSA Elgamal cryptography, Elliptic Curve cryptography, Key Management and distribution: KDC, Diffie Hellman Key Exchange, User Authentication protocol, Digital Signature, Hash Functions, MD5, SHA-512"
+      },
+      {
+        "no": 5,
+        "text": "Security & Application Security at Application layer, Email Architecture, S/MIME, PGP-Scenarios, key rings, Security at Transport layer, Security at Network layer. Applications of Cryptography in real world."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Stallings W., “Cryptography and Network Security: Principals and Practice”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Frouzan B. A., “Cryptography and Network Security”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Kahate A., “Cryptography and Network Security”, Tata McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted",
+    "source_scheme_line": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (Cryptography and its Application)",
+    "source_history": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cyber-security_y2_syllabus_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): books printed under heading “Suggested Readings:” (3 items) | typos kept verbatim: “Ferment little theorem” (Unit-II), “Principals and Practice” (ref 1), “Frouzan B. A.” (ref 2), “Euclidian” (Unit-II); CO1 text ends with a trailing comma as printed",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010111",
+        "branch": "Cyber Security",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

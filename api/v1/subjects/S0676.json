@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0676",
+    "subject_id": "control-system-ii",
+    "subject": "Control System-II",
+    "subject_name_print": "Control System-II",
+    "primary_code": "KIC076",
+    "all_codes": [
+      "KIC076",
+      "RIC701",
+      "EIC-701",
+      "NIC-701"
+    ],
+    "code_history_all": "KIC076 (2021-22, sem-7) -> RIC701 (2019-20) - codes printed with detailed syllabus in btech_ei_y4_syllabus-cbcs_2019-20.pdf -> EIC-701 (2011-12) - codes printed with detailed syllabus in btech_ic_y4_syllabus_2011-12.pdf -> NIC-701 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the concept of sampling & signal conversion and basics of Z-Transform."
+      },
+      {
+        "no": 2,
+        "text": "Analyse transfer function of system and PID controller."
+      },
+      {
+        "no": 3,
+        "text": "Design state space analysis of sampled data systems."
+      },
+      {
+        "no": 4,
+        "text": "Design digital controls using state space analysis."
+      },
+      {
+        "no": 5,
+        "text": "Analyse the control algorithms using microprocessors."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Sampling and Signal Conversion: Sampled-Data Control Systems, Digital to Analog Conversion, Sample and Hold operations, Sample and Hold Devices, frequency–Domain Characteristic of Zero order Hold. The Z-Transform: Linear Difference equations, The Pulse Response, The Definition of the Z transform, Relationship between the Laplace transform and the Z transform, Relationship between S -plane and the Z-plane, The constant Damping Loci, The constant Frequency Loci, The constant- Damping Ratio Loci, The Inverse Z-Transform, Theorems of the Z- transform, Limitations of the Z-transform, Application of the Z-transform,Stability Analysis, Systems with Dead-Time."
+      },
+      {
+        "no": 2,
+        "text": "Transfer Functions, Block Diagrams, and Signal flow Graphs The Pulse Transfer Function and The Z-Transfer Function, The Pulse Transfer Function of the Zero-Order Hold and the Relation Between G(s) and G(z), Closed loop systems, The Sampled Signal flow Graph, The Modified Z- transfer function, Multirate Discrete Data System. Transform Design of Digital Controls Design of position Servo Design Specifications, Design on the W- plane, Design of the W-plane, the Digital PID Controllers."
+      },
+      {
+        "no": 3,
+        "text": "State Space Analysis of Sampled Data Systems Discrete time state equations. Similarity Transformations, The Cayley-Hamilton Theorem, Realization of Pulse Transfer function, State Equations for sampled Data Systems, Concepts of Controllability and Observability, Liapunov Stability Analysis Systems with Dead time."
+      },
+      {
+        "no": 4,
+        "text": "Design of digital controls using State Space analysis Formulation of the optimal control Problem Optimal State Regulator, Use of State Regulator results, Eigen value Assignment by State feedback, State observers Stochastic optimal State Estimation."
+      },
+      {
+        "no": 5,
+        "text": "Mechanization of Control algorithms Using Micro Processors General Description of Microcontrollers, Digital quantization, Microprocessor based Position Control System."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Gopal, “Digital Control Engineering”, New Age International Publishers."
+      },
+      {
+        "no": 2,
+        "book": "B.C. Kuo,“Digital Control Systems”, Oxford University Press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Venkatesh & Rao, “Control Systems”, Cengage"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted",
+    "source_scheme_line": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (KIC076 Control System-II (Department Elective-II pool line, p.2); VII-sem scheme row: 3. KIC-075-07X Department Elective)",
+    "source_history": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (first ingestion 2021-22); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (detailed syllabus ingested 2011-12); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ei_syllabus_2021-22.pdf; 2019-20: detailed syllabus ingested/verified from btech_ei_y4_syllabus-cbcs_2019-20.pdf (codes+RIC701); 2011-12: detailed syllabus ingested/verified from btech_ic_y4_syllabus_2011-12.pdf (codes+EIC-701); : detailed syllabus ingested/verified from  (codes+NIC-701); : scheme-line corroboration from  (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ei_syllabus_2021-22.pdf): 'Reference Books:' prints TWICE on p.14 — once run-in at the end of Text Books item 2 line ('…Oxford University Press. Reference Books:') and again as the standalone heading line before Reference item 1 — both transcribed. | Book 2 prints run-on 'Kuo,“Digital Control Systems”' (no space after comma) — verbatim. | Unit lecture counts vary: I=10, II=10, III=7, IV=6, V=7 — recorded per unit in unit_lecture_hours. | Unit-I prints hyphen-space forms 'constant- Damping Ratio Loci', 'Z- transform', 'Z-transform ,Stability' — verbatim. | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Scheme table prints name as 'Control System II' (title case) vs heading 'CONTROL SYSTEM II'. | Per-unit lecture counts printed (10/10/7/6/7), not uniform 8. | Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Scheme table (p.1 row 3) prints the name 'Control System II'; the syllabus heading (p.4) prints 'EIC–701 CONTROL SYSTEMS II' (en-dash in code). | Unit-I and Unit-II each print two sub-rows (two topic blocks with separate Text No./Chapter and LECTURES cells); sub-row counts recorded in order in unit_text_chapter_print / unit_lectures_print. | Printed lecture counts sum to 40 (4+6+6+4+7+6+7). 'Application of the Z-transform ,Stability' keeps the printed space-before-comma; 'Design on the W- plane' keeps the printed stray space. | Text Books block is printed above the subject heading (p.4 top); book 2 printed as 'B.C. Kuo ,“Digital Control Systems”' (space before comma). | Print quirks (): Stray lecture count numbers (4, 6, 7) appear after each unit's content; inconsistent placement | Header reads \"Text Book:\" (singular) but lists two textbooks | Irregular spacing and line breaks throughout the text | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Lecture counts printed ambiguously (e.g., '4' and '6' after Unit I); unit texts contain line breaks and extra spaces; subject type not printed; assumed core. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y4_syllabus_2016-17.pdf): Stray lecture count numbers (4, 6, 7) appear after each unit's content; inconsistent placement | Header reads \"Text Book:\" (singular) but lists two textbooks | Irregular spacing and line breaks throughout the text | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y4_syllabus_2016-17_2.pdf): Lecture counts printed ambiguously (e.g., '4' and '6' after Unit I); unit texts contain line breaks and extra spaces; subject type not printed; assumed core. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

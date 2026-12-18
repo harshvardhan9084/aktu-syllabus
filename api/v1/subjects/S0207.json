@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0207",
+    "subject_id": "applied-chemistry-for-soil-water-and-agro-systems",
+    "subject": "Applied Chemistry for Soil, Water and Agro Systems",
+    "subject_name_print": "Applied Chemistry for Soil, Water and Agro Systems",
+    "primary_code": "AAS102H",
+    "all_codes": [
+      "AAS102H",
+      "AAS202H"
+    ],
+    "code_history_all": "AAS102H (2026-27, sem-1) / AAS202H (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the chemical composition of soil and its role in plant nutrition and agricultural productivity\", \"To apply principles of water chemistry to analyze irrigation water quality and its effect on agro systems\", \"To study the chemistry of fertilizers, pesticides, and agrochemicals and their environmental impact\", \"To analyze the chemistry of food processing, preservation, and agro-product quality assessment\", \"To introduce green chemistry, biofertilizers, and sustainable agricultural chemistry for environmental conservation\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand soil chemistry and its relationship to plant nutrition and agricultural productivity"
+      },
+      {
+        "no": 2,
+        "text": "Apply water chemistry principles to assess irrigation water quality and its impact on agro systems"
+      },
+      {
+        "no": 3,
+        "text": "Understand the chemistry of fertilizers and pesticides and evaluate their agronomic and environmental effects"
+      },
+      {
+        "no": 4,
+        "text": "Understand food chemistry principles and apply them to agro-product quality assessment"
+      },
+      {
+        "no": 5,
+        "text": "Apply green chemistry and biofertilizer concepts to promote sustainable agricultural practices"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Soil Chemistry: Introduction to soil and its composition; soil organic matter and humus; soil pH and its effect on nutrient availability; essential plant nutrients (macro and micronutrients); soil fertility, soil colloids, and nutrient retention; soil salinity and its impact on crop growth; basic soil testing, soil pollution, and soil management for sustainable agriculture."
+      },
+      {
+        "no": 2,
+        "text": "Water Chemistry for Agro Systems: Physical and chemical properties of water, hardness (temporary and permanent), alkalinity, dissolved oxygen, BOD, COD, nitrogen cycle in water, phosphorus chemistry, irrigation water quality parameters (SAR, RSC, EC), water treatment for irrigation (coagulation, filtration, chlorination), groundwater chemistry"
+      },
+      {
+        "no": 3,
+        "text": "Agrochemistry: Fertilizers and Pesticides: Classification and chemistry of nitrogenous fertilizers (urea, ammonium nitrate, ammonia), phosphatic fertilizers (superphosphate, DAP), potassic fertilizers, micronutrient fertilizers, slow-release and controlled-release fertilizers, Introduction and classification of pesticides (organochlorines, organophosphates, pyrethroids, herbicides, fungicides), pesticide degradation and persistence, environmental effects of excessive agrochemical use."
+      },
+      {
+        "no": 4,
+        "text": "Food Chemistry and Agro-product Quality: Chemical composition of food (carbohydrates, proteins, fats, vitamins, minerals), food adulteration and detection methods, Maillard reaction and browning, food preservation chemistry (pickling, canning, dehydration, irradiation), antioxidants and preservatives, quality parameters of oils, grains, and dairy products,and basics of food packaging materials."
+      },
+      {
+        "no": 5,
+        "text": "Green and Sustainable Agricultural Chemistry: Green chemistry principles in agriculture, biofertilizers (Rhizobium, Azotobacter), biopesticides (neem, Bacillus thuringiensis), composting and vermicomposting chemistry, phytoremediation, biodegradable mulch films, agro-waste valorization, chemistry of renewable energy from agro-biomass"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Soil Chemistry – Bohn, McNeal, and O'Connor"
+      },
+      {
+        "no": 3,
+        "book": "Agrochemicals: Preparation, Propellants and Packaging – A. Vyas"
+      },
+      {
+        "no": 4,
+        "book": "Food Chemistry – Fennema (Ed.)"
+      },
+      {
+        "no": 5,
+        "book": "Principles of Environmental Chemistry – James E. Girard"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Applied Chemistry for Soil, Water and Agro Systems)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Detail header (p.11) does not print an L-T-P row; L-T-P 3-0-0 taken from the printed Sem-I scheme row 1 (p.2, AAS101H/AAS102H). | Unit 4 print typo kept verbatim: 'dairy products,and basics'. | Weightage cells (20%) interleave mid-prose in text layer (unit 2 page-break 'SAR,'/'RSC'); relocated to weightage_print. | CO-PO Articulation Matrix printed p.13. | Scheme row pairs AAS102H (Sem-I) with AAS101H; detail section covers AAS102H/AAS202H.",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

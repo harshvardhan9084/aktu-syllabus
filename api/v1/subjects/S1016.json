@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rr_id": "S1016",
+    "subject_id": "elements-of-mining-lab",
+    "subject": "Elements of Mining Lab",
+    "subject_name_print": "BMN453 Elements of Mining Lab",
+    "primary_code": "BMN453",
+    "all_codes": [
+      "BMN453"
+    ],
+    "code_history_all": "BMN453 (2024-25, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Mapping of different mineral resources of (i) Uttar Pradesh (ii) India and (iii) world."
+      },
+      {
+        "no": 2,
+        "exp": "Illustration of Mining Terminology"
+      },
+      {
+        "no": 3,
+        "exp": "Various types of fishing tools used in exploratory boring for mineral and oil"
+      },
+      {
+        "no": 4,
+        "exp": "Bore-hole logging and interpretation of bore hole data and numerical problems related to it"
+      },
+      {
+        "no": 5,
+        "exp": "Designing of explosive magazine, Preparation of prospecting scheme."
+      },
+      {
+        "no": 6,
+        "exp": "Study of portable borehole machine, Study of various types of bits used in borehole coring"
+      },
+      {
+        "no": 7,
+        "exp": "To feed the bore hole data in computer software and to take results related with the formation and quantum of mineral resources"
+      },
+      {
+        "no": 8,
+        "exp": "Selection of various types of blasting accessories used in mines"
+      },
+      {
+        "no": 9,
+        "exp": "PMS Plants with various capacities for surface mines"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN8 | BMN453 | Elements of Mining Lab | P | PC | 0 0 2 | CT:- TA:50 CT+TA:50 TE/PE:50 | Total:100 | Cr:1)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (L, T); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_subject,experiments_only_no_units,detailed_experiment_list_printed | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): No 'List of Experiments:' header printed; no units/COs/objectives/books printed for this lab. | Item 7 text flow splits 'formation        and quantum' with wide spacing in the text layer; joined with single space, no words altered.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

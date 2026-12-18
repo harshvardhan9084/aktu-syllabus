@@ -1,0 +1,98 @@
+{
+  "data": {
+    "rr_id": "S0290",
+    "subject_id": "basic-electronics-and-instrumentation",
+    "subject": "Basic Electronics and Instrumentation",
+    "subject_name_print": "Basic Electronics and Instrumentation",
+    "primary_code": "NAG-301",
+    "all_codes": [
+      "NAG-301",
+      "EAG-303"
+    ],
+    "code_history_all": "NAG-301 (2014-15, sem-3) -> EAG-303 (2009-10) - codes printed with detailed syllabus in btech_ag_y3-4_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Semiconductors, p-n junction, V-I characteristics of p-n junction, diode as a circuit element, rectifier, clipper, clamper, capacitive filter,"
+      },
+      {
+        "no": 2,
+        "text": "Bipolar junction transistor: operating point, classification (A, B & C) of amplifier, various biasing methods (fixed, self, potential divider), h-parameter model of a transistor, analysis of small signal, CE amplifier,"
+      },
+      {
+        "no": 3,
+        "text": "Phase shift oscillator, analysis of differential amplifier using transistor, ideal OP-AMP characteristics, linear and non-linear applications of OP-AMP (adder, subtractor, integrator,"
+      },
+      {
+        "no": 4,
+        "text": "Half wave, full wave and bridge rectifier; comparator, differentiator, Zener diode voltage regulator, transistor series regulator, OP-AMP voltage regulators, LVDT"
+      },
+      {
+        "no": 5,
+        "text": "Basic theorem of Boolean algebra, Combinational logic circuits(basic gates, SOP rule and Kmap), D/A converter, successive approximation A/D converter, generalized instrumentation, measurement of displacement, temperature, velocity, force and pressureusing potentiometer, resistance thermometer, thermocouples, bourden tube, LVDT, strain gauge and tacho-generator."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted; btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (Basic Electronics and Instrumentation)",
+    "source_history": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (first ingestion 2014-15); btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ag_y2_syllabus_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ag_y3-4_syllabus_2009-10.pdf (codes+EAG-303)",
+    "notes": "Print quirks (btech_ag_y2_syllabus_2014-15.pdf): Detail heading (p.4) prints 'NAG-301 Basic Electronics and Instrumentation 4(3+1)'; L-T-P 3-1-0 and marks taken from scheme table p.2. | Unit-3 text ends mid-parenthesis '(adder, subtractor, integrator,' exactly as printed (no closing bracket in print). | No textbook/reference list printed for the NAG-301/NAG-351 pair anywhere in the document. | Print typos kept verbatim: 'pressureusing' (p.4 Unit-5), 'bourden tube' (p.4 Unit-5), 'circuits(basic gates' (p.4 Unit-5). | Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Detailed credit print '4(3+1)' (p7). | 'Text Book' heading prints with no entries (p8) - printed blank; no books recorded. | Unit-1 prints 'element,rectifier' (p7); Unit-3 ends mid-list with open parenthesis '(adder, subtractor, integrator,' (p7); Unit-5 prints 'pressureusing', 'Kmap', 'bourden tube' (p7) - all as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

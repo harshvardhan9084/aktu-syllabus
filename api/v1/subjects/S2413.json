@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2413",
+    "subject_id": "principles-of-molecular-genetics",
+    "subject": "Principles of Molecular Genetics",
+    "subject_name_print": "PRINCIPLES OF MOLECULAR GENETICS",
+    "primary_code": "BBI401",
+    "all_codes": [
+      "BBI401"
+    ],
+    "code_history_all": "BBI401 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamental Structure of DNA"
+      },
+      {
+        "no": 2,
+        "text": "Discuss the process of DNA replication & different repair mechanisms."
+      },
+      {
+        "no": 3,
+        "text": "Discuss the process of Gene expression and its regulation, DNA repair and Comprehend mutation and its causes"
+      },
+      {
+        "no": 4,
+        "text": "Understand the basis of inheritance and chromosome organization"
+      },
+      {
+        "no": 5,
+        "text": "Discuss linkage and crossing over mechanism of chromosome"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "STRUCTURE OF NUCLEIC ACID  :Structure of DNA - Different forms of DNA and RNA –  Identification of DNA as genetic material by Griffith–Avery, McLeod and McCarty-Frankel and Singer- Hershey and ChaseMesselson and Stahl experiment."
+      },
+      {
+        "no": 2,
+        "text": "DNA REPLICATION AND MUTATION :  Semi-Conservative replication - replication of DNA in Eukaryotes - molecular basis of Mutation- classification of mutation, DNA Repair mechanism"
+      },
+      {
+        "no": 3,
+        "text": "GENE EXPRESSION AND REGULATION:  Genetic code – transcription- prokaryotes and Eukaryotes- Post transcriptional modification - Translation in prokaryotes and Eukaryotes - Post translational modification-Gene Regulation- Lac operon model"
+      },
+      {
+        "no": 4,
+        "text": "MENDELIAN GENETICS – monohybrid – dihybrid inheritance- multiple alleles- structure and organization of chromosome in prokaryote and Eukaryotes."
+      },
+      {
+        "no": 5,
+        "text": "CROSSING OVER AND LINKAGE: Linkage –types of linkage-crossing over and their types Recombination mapping by two point and three point text cross mapping in bacteria."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Genetics a conceptual approach, 2nd Edition Benjamin A. Pierc WH freeman and, company, New York"
+      },
+      {
+        "no": 2,
+        "book": "Advance Genetics by G.S. Miglani, Narosa Publishing House."
+      },
+      {
+        "no": 3,
+        "book": "Albert B, Bray Denis et al.: Molecular Biology of The Cell, latest ed."
+      },
+      {
+        "no": 4,
+        "book": "Watson, Hopkins, Roberts et al. Molecular Biology of the Gene, 4 th ed."
+      },
+      {
+        "no": 5,
+        "book": "Genetics-Strickberger, 2nd."
+      },
+      {
+        "no": 6,
+        "book": "Baltimore-Molecular Biology of the Cell"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (PRINCIPLES OF MOLECULAR GENETICS)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.10) prints the code with a space: 'BBI 401'; scheme table (p.3) prints 'BBI401'. | Unit I prints 'ChaseMesselson and Stahl' run together (likely 'Chase-Messelson') and 'McCarty-Frankel' (likely 'Fraenkel') — kept verbatim. | Unit V prints 'three point text cross mapping' (likely 'test cross') — kept verbatim. | Textbook 1 prints 'Pierc' (likely 'Pierce') and 'WH freeman and, company' — kept verbatim. | Textbook 4 prints '4 th ed.' with a space — kept verbatim. | Each unit prints 'Proposed Lecture 08'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S3039",
+    "subject_id": "web-technology-lab",
+    "subject": "Web Technology Lab",
+    "subject_name_print": "WEB TECHNOLOGY LAB | detailed-doc print: Web Technology Lab | detailed-doc print: WEB TECHNOLOGY LAB | detailed-doc print: Web Technology Lab | detailed-doc print: Web Technology Lab (BCS552) | detailed-doc print: Web Technology Lab (BCS552) | detail",
+    "primary_code": "KCS652",
+    "all_codes": [
+      "KCS652",
+      "BCS552",
+      "NCS554",
+      "BCS552H",
+      "KIT551"
+    ],
+    "code_history_all": "KCS652 'Web Technology Lab' (2022-23 CSE-AI, sem-6, 0-0-2, 1 cr) - first print in registry -> BCS552 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> NCS554 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS552H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KIT551 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf; RCS653 printed on this 2018-19 scheme for this subject — code stays owned by computer-graphics-lab per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 50,
+      "sessional_ta": 50,
+      "sessional_total": 100,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2022-23 K-era lab pattern: End Semester PS 25 + TE 25, total 50, no sessional cells printed.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understanding fundaments of website development and apply HTL and XML languages for development of websites"
+      },
+      {
+        "no": 2,
+        "text": "Applying CSS in designing and development of responsive website for compatibility of various devices."
+      },
+      {
+        "no": 3,
+        "text": "Understand, analyze and design the role of JavaScript for dynamic web pages."
+      },
+      {
+        "no": 4,
+        "text": "Design and deploy different components using Java Bean, Node.js and database tables using MongoDB and produce various results based on given query."
+      },
+      {
+        "no": 5,
+        "text": "Design and deploy server-side java application called Servlet & JSP tools to catch form data sent from client, process it and store it on database."
+      }
+    ],
+    "co_kls": "[\"K2/K4\", \"K2/K3/K5\", \"K2/K4/K5\", \"K4/K5\", \"K3/K4\"]",
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write HTML program for designing your institute website. Display departmental information of your institute on the website."
+      },
+      {
+        "no": 2,
+        "exp": "Write HTML program to design an entry form for student details/employee information/faculty details."
+      },
+      {
+        "no": 3,
+        "exp": "Develop a responsive website using CSS and HTML. Website may be for tutorial/blogs/commercial website."
+      },
+      {
+        "no": 4,
+        "exp": "Write programs using HTML and Java Script for validation of input data."
+      },
+      {
+        "no": 5,
+        "exp": "Write a program in XML for creation of DTD, which specifies set of rules. Create a style sheet in CSS/ XSL & display the document in internet explorer."
+      },
+      {
+        "no": 6,
+        "exp": "Create a Java Bean for Employee information (EmpID, Name, Salary, Designation and Department)."
+      },
+      {
+        "no": 7,
+        "exp": "Build a command-line utility using Node.js that performs a specific task, such as converting text to uppercase, calculating the factorial of a number, or generating random passwords."
+      },
+      {
+        "no": 8,
+        "exp": "Develop a script that uses MongoDB's aggregation framework to perform operations like grouping, filtering, and sorting. For instance, aggregate user data to find the average age of users in different cities."
+      },
+      {
+        "no": 9,
+        "exp": "Assume four users user1, user2, user3 and user4 having the passwords pwd1, pwd2, pwd3 and pwd4 respectively. Write a servlet for doing the following: Create a Cookie and add these four user id’s and passwords to this Cookie. Read the user id and passwords entered in the Login form and authenticate with the values available in the cookies."
+      },
+      {
+        "no": 10,
+        "exp": "Create a table which should contain at least the following fields: name, password, email-id, phone number Write Servlet/JSP to connect to that database and extract data from the tables and display them. Insert the details of the users who register with the web site, whenever a new user clicks the submit button in the registration page."
+      },
+      {
+        "no": 11,
+        "exp": "Write a JSP which insert the details of the 3 or 4 users who register with the web site by using registration form. Authenticate the user when he submits the login form using the user name and password from the database."
+      },
+      {
+        "no": 12,
+        "exp": "Design and implement a simple shopping cart example with session tracking API."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.34; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-7 (0-0-2 / PS 25 + TE 25 / 50 / 1 cr)",
+    "source_history": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new lab row (11 printed experiments; printed enumeration skips 4 - kept as printed).; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (experiments, kls); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (experiments, name_print); 2026-10-28 repair (RULES §1b, owner directive): BCA 2024-25/2025-26 draft content merged into this BTech row by the 18:30 run was REVERTED to the last clean verified state (commit 613ad63) - course boundaries are real; the BCA subjects are (re-)ingested as separate BCA rows.; course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, total_marks, experiments, kls...); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (name_print); 2022-23: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (co1, co2, co3, co4, co5, total_marks, experiments, kls...); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, ese_te_pe, total_marks, experiments...); 2022-23: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (co1, co2, co3, co4, co5, sessional_total, ese_te_pe, total_marks...); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, ese_te_pe, total_marks, experiments...); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS554); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (name_print, codes+BCS552H); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, name_print); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT551); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); RCS653 2018-19 scheme print recorded as narrative; ownership stays with computer-graphics-lab; 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Preamble: 'This lab is based on the Web Technologies. Some examples are as follows:'. Printed note: 'The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + tools line '( Java , JSP , Bootstrap Firebug , WampServer , MongoDB, etc)'. 'JDDC,ODBC and section tracking API' (for JDBC/session) is a printed typo kept as-is. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Lab subject: curriculum-table row prints L-T-P 0-0-2, PS 25, PE 25, Total 50, Credit 1; no L-T-P printed on the subject's own pages. | The printed experiment list SKIPS number 4 (prints 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12); kept with printed numbers (no renumbering). | Printed typos kept verbatim: 'JDDC,ODBC and section tracking API' (CO-5), 'server site programming'/'server site applications' (CO-4/CO-5), 'JAVA JDVC Socket' (exp 7), embedded '2.' numbering inside exp 9, 'Write a JSP which insert' (exp 11). | A printed 'Note: The Instructor may add/delete/modify/tune experiments...' + '( Java , JSP , Bootstrap Firebug , WampServer , MongoDB, etc)' open-source-tools line follows the list (recorded verbatim in draft non_subject_rows, kind lab_note). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Experiment numbering in print skips '4.' (runs 1,2,3,5,6,7,8,9,10,11,12) - recorded with printed numbers; no experiment 4 is printed (p.36). | Experiment 9 contains an internal enumeration artifact: '...Create a Cookie and add these four user id's and passwords to this Cookie. 2. Read the user id...' - verbatim. | Typos verbatim: 'JDDC,ODBC and section tracking API' (CO-5), 'JAVA JDVC Socket' (experiment 7), 'server site programming' (CO-4). | Lab has no L-T-P print of its own in the detailed syllabus; 0-0-2, PS/PE 25/25, Total 50, Credit 1 recorded from its own printed scheme row (p.3). | Printed note (p.36): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + open-source-tools line '( Java , JSP , Bootstrap Firebug , WampServer , MongoDB, etc)' - recorded in non_subject_rows. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): CO-1 prints 'fundaments' (fundamentals) and 'apply HTL and XML languages' (HTML) - kept verbatim. | Note prints lowercase 'The instructor' (other labs print 'The Instructor') - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): CO 1 prints 'fundaments' and 'HTL' (typos for fundamentals/HTML) — kept verbatim. | Scheme row (p.2) prints L0 T0 P2, marks '50 50 100', Credit 1. | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Experiment serial numbers are printed 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12 — serial 4 skipped as printed (kept verbatim, no renumbering) | CO5 prints 'JDDC,ODBC and section tracking API' (for JDBC/ODBC and session tracking, kept verbatim) | Experiment 7 prints 'Create on ODBC link' and 'JAVA JDVC Socket' (for an ODBC / JDBC, kept verbatim); experiment 9 embeds an internal '2.' step number (kept verbatim) | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Scheme table row prints 'Web Technology lab' (lowercase 'lab'); detail heading prints 'WEB TECHNOLOGY LAB (BCS 552)' with code 'BCS 552' (space) — both as printed. | CO1 prints 'fundaments' (for fundamentals) and 'apply HTL and XML languages' (HTL for HTML) — kept verbatim. | CO2 KL prints 'K2, K3, K5' split across lines in text layer ('K2, K3, / K5') — joined. | Lab note prints 'Bootstrap Firebug' with missing comma between tool names (as printed). | Experiment 7 prints 'calculating' split across lines ('calculating / the factorial') — joined. | Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): Experiment numbering in print skips 4: printed items run 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12 (no item '4') — printed numbers kept verbatim | Experiment 9 embeds '2.' inside the text ('...to this Cookie. 2. Read the user id...') verbatim | CO 5 prints 'JDDC,ODBC and section tracking API' (for JDBC and session trac | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: (0-0-2 / PS 25 + TE 25 / 50 / 1 cr) (provenance-quote) | W10g probe: accepted-print @ total_marks at btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac p.2 newest-print-wins printed[L=0.0 P=2.0 T=0.0 credit=1.0 ese_te_pe=50.0 total_marks=100.0] row=SEMESTER- V | Sl. No. Subject Subject Periods Evaluation Scheme End Semester Total Credit | Codes L T P CT TA ",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_NUMART;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

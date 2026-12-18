@@ -1,0 +1,82 @@
+{
+  "data": {
+    "rr_id": "S2519",
+    "subject_id": "project-work-on-elective",
+    "subject": "PROJECT WORK (On Elective)",
+    "subject_name_print": "BP815PW. PROJECT WORK (On Elective) | detailed-doc print: PROJECT WORK (On Elective) | detailed-doc print: BP815PW. PROJECT WORK (On Elective)",
+    "primary_code": "BP815PW",
+    "all_codes": [
+      "BP815PW",
+      "BP814PW"
+    ],
+    "code_history_all": "BP815PW (2019-20, sem-8) -> BP814PW (2020-21) - codes printed with detailed syllabus in bpharm_y4_syllabus-rev_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 12,
+    "credit": 6,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": "-",
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 1,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "All the students shall undertake a project under the supervision of a teacher and submit a report. The area of the project shall directly relate any one of the elective subjects opted by the student in semester VIII.  The project shall be carried out in group not exceeding 5 in number. The project report shall be submitted in triplicate (typed & bound copy not less than 25 pages)."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted",
+    "source_scheme_line": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (BP815PW. PROJECT WORK (On Elective))",
+    "source_history": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (first ingestion 2019-20); bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted (detailed syllabus ingested 2020-21); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from bpharm_y1-4_syllabus_2019-20.pdf; 2020-21: detailed syllabus ingested/verified from bpharm_y4_syllabus-rev_2020-21.pdf (L, T, P, credit, name_print, codes+BP814PW); 2019-20: detailed syllabus ingested/verified from bpharm_y1-4_syllabus_2019-20.pdf (name_print); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: experiments_only_no_units (practice/training subject: printed course content is PROSE with no Unit-I..V headings; prose keyed verbatim as unit 1 per B03 BVA251 precedent) | Print quirks (bpharm_y1-4_syllabus_2019-20.pdf): no unit headings printed for BP815PW; course-content prose transcribed verbatim from the 2019-20 doc (zero-guess: no unit structure invented) | Print quirks (bpharm_y4_syllabus-rev_2020-21.pdf): No unit breakdown, scope or objectives printed; only a descriptive paragraph (p.45). | Heading prints 'BP814PW PROJECT WORK (On Elective)' without a period after the code (other headings print 'BPxxx.'). | Scheme row prints '-' for all internal-assessment columns; only ESE 150 (4 Hrs) / Total 150 / 6 credits printed.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

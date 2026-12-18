@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S0289",
+    "subject_id": "basic-electronics",
+    "subject": "Basic Electronics",
+    "subject_name_print": "REC308: BASIC ELECTRONICS",
+    "primary_code": "REC308",
+    "all_codes": [
+      "REC308"
+    ],
+    "code_history_all": "REC308 (2017-18, sem-3) -> REC101 + REC201 (2016-17) - codes printed with detailed syllabus in btech_all-branch_y1_scheme_2016-17.pdf; REC101 re-assigned by AKTU to Electronics Engineering per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); REC201 re-assigned by AKTU to Electronics Engineering per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Semiconductors, p-n junction, V-I characteristics of p-n junction, junction breakdown, diode application-rectifier, clipper, clamper, filter."
+      },
+      {
+        "no": 2,
+        "text": "Bipolar junction transistor: introduction, various configuration of BJT, statics characteristics,  operating point,  load line analysis,classification (A, B & C) of amplifier, various Biasing methods (fixed, self, potential divider), FET, MOSFET."
+      },
+      {
+        "no": 3,
+        "text": "OP- AMP, ideal OP-AMP characteristics, linear and non-linear applications of OP-AMP (adder, subtractor, integrator, comparator, differentiator), inverting and non inverting amplifier, OP-AMP voltage regulator."
+      },
+      {
+        "no": 4,
+        "text": "Special diodes – Zener diode, varactor diode. LED, laser physics, semiconductor laser, PIN photodiode, avalanche photodiode, solar cell, photoconductor. Boolen algebra,logic gate,k-map,combinational logic circuit,half adder, full adder, Half subtractor,full subtractor,basic sequential circuits."
+      },
+      {
+        "no": 5,
+        "text": "V\nFundamentals of Communication Engineering: Elements of a Communication System, Need of Modulation, Electromagnetic spectrum and typical applications. Basics of Signal Representation and Analysis, Introduction of various analog modulation techniques, Fundamentals of amplitude modulation, Modulation and Demodulation Techniques of AM. [Lectures: 6]"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted; btech_all-branch_y1_scheme_2016-17.pdf#4f7ec6fc868ac99a pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (REC308: BASIC ELECTRONICS)",
+    "source_history": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (first ingestion 2017-18); btech_all-branch_y1_scheme_2016-17.pdf#4f7ec6fc868ac99a pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ag_y2_scheme-syllabus_2017-18.pdf; 2016-17: detailed syllabus ingested/verified from btech_all-branch_y1_scheme_2016-17.pdf (backfill-unit5, codes+REC101,REC201, units_count=5); REC101 ownership transferred to electronics-engineering per newest printed scheme/syllabus evidence (recorded B3 remedy); REC201 ownership transferred to electronics-engineering per newest printed scheme/syllabus evidence (recorded B3 remedy); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_y2_scheme-syllabus_2017-18.pdf): Prints Unit I–IV only; no Unit V printed. | Book list printed under single label 'Suggested Reading:'. | Typos kept verbatim: 'OP- AMP' (p.8 Unit-III), 'Boolen algebra ,logic gate,k-map,combinational logic circuit ,half adder' spacing/typo (p.8 Unit-IV), 'Shaney A K' (reading 2), 'Sonthosh' and 'Danapath Rai' (reading 5). | No course outcomes, K-levels, objectives or prerequisites printed. | Print quirks (btech_all-branch_y1_scheme_2016-17.pdf): Units printed as Unit/Topics/Lectures table; per-unit lecture counts appended as [Lectures: N] (12/10/6/6/6) | Text Books printed on p.9, Reference Books continue on p.10 | Typos preserved: 'Boylestand', 'Staya brataJit', 'TMH Publication,.', 'Configuration.Collector' (missing space), 'Devices :Light-Emitting' | No course outcomes printed for this subject | Dual-semester: Sem I code REC101 (scheme p.2), Sem II code REC201 (scheme p.3)",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "data": {
+    "rr_id": "S0738",
+    "subject_id": "data-mining-warehousing",
+    "subject": "Data Mining & Warehousing",
+    "subject_name_print": "Data Mining & Warehousing | detailed-doc print: DATA WAREHOUSING& MINING | detailed-doc print: Data Warehousing & Data Mining | detailed-doc print: Data Warehousing & Data Mining",
+    "primary_code": "MCA404(5)",
+    "all_codes": [
+      "MCA404(5)",
+      "RCAI-E12",
+      "RCA-E13",
+      "NMCAE13",
+      "KCA012",
+      "BMC012"
+    ],
+    "code_history_all": "MCA404(5) (2004-05) -> RCAI-E12 (2020-21) - codes printed with detailed syllabus in mca-integrated_y4_syllabus_2020-21.pdf -> RCA-E13 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCAE13 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf -> KCA012 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC012 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate knowledge of Data Warehouse and its components."
+      },
+      {
+        "no": 2,
+        "text": "Discuss the process of Warehouse Planning and Implementation."
+      },
+      {
+        "no": 3,
+        "text": "Discuss and implement various supervised and Non supervised learning algorithms on data."
+      },
+      {
+        "no": 4,
+        "text": "Explain the various process of Data Mining and decide best according to type of data."
+      },
+      {
+        "no": 5,
+        "text": "Explain process of knowledge discovery in database (KDD). Design Data Mining model."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Data Warehousing: Overview, Definition, Data Warehousing Components, Building a Data Warehouse, Warehouse Database, Mapping the Data Warehouse to a Multiprocessor Architecture, Difference between Database System and Data Warehouse, Multi Dimensional Data Model, Data Cubes, Stars, Snow Flakes, Fact Constellations, Concept."
+      },
+      {
+        "no": 2,
+        "text": "Data Warehouse Process and Technology: Warehousing Strategy, Warehouse /management and Support Processes, Warehouse Planning and Implementation, Hardware and Operating Systems for Data Warehousing, Client/Server Computing Model & Data Warehousing. Parallel Processors & Cluster Systems, Distributed DBMS implementations, Warehousing Software, Warehouse Schema Design"
+      },
+      {
+        "no": 3,
+        "text": "Data Mining: Overview, Motivation, Definition & Functionalities, Data Processing, Form of Data Pre-processing, Data Cleaning: Missing Values, Noisy Data, (Binning, Clustering, Regression, Computer and Human inspection), Inconsistent Data, Data Integration and Transformation. Data Reduction:-Data Cube Aggregation, Dimensionality reduction, Data Compression, Numerosity Reduction, Discretization and Concept hierarchy generation, Decision Tree"
+      },
+      {
+        "no": 4,
+        "text": "Classification: Definition, Data Generalization, Analytical Characterization, Analysis of attribute relevance, Mining Class comparisons, Statistical measures in large Databases, Statistical-Based Algorithms, Distance-Based Algorithms, Decision Tree-Based Algorithms. Clustering: Introduction, Similarity and Distance Measures, Hierarchical and Partitional Algorithms. Hierarchical Clustering- CURE and Chameleon. Density Based Methods DBSCAN, OPTICS. Grid Based Methods- STING, CLIQUE. Model Based Method – Statistical Approach, Association rules: Introduction, Large Item sets, Basic Algorithms, Parallel and Distributed Algorithms, Neural Network approach."
+      },
+      {
+        "no": 5,
+        "text": "Data Visualization and Overall Perspective: Aggregation, Historical information, Query Facility, OLAP function and Tools. OLAP Servers, ROLAP, MOLAP, HOLAP, Data Mining interface, Security, Backup and Recovery, Tuning Data Warehouse, Testing Data Warehouse. Warehousing applications and Recent Trends: Types of Warehousing Applications, Web Mining, Spatial Mining and Temporal Mining."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Alex Berson, Stephen J. Smith “Data Warehousing, Data-Mining & OLAP”, TMH."
+      },
+      {
+        "no": 2,
+        "book": "Mark Humphries, Michael W. Hawkins, Michelle C. Dy, “Data Warehousing: Architecture and Implementation”, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "I.Singh, “Data Mining and Warehousing”, Khanna Publishing House."
+      },
+      {
+        "no": 4,
+        "book": "Margaret H. Dunham, S. Sridhar,”Data Mining:Introductory and Advanced Topics” Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Arun K. Pujari, “Data Mining Techniques” Universities Press."
+      },
+      {
+        "no": 6,
+        "book": "Pieter Adriaans, Dolf Zantinge, “Data-Mining”, Pearson Education"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "BersonA. and Smith S. J., “Data Warehousing, Data-Mining & OLAP”, Tata McGraw Hill Education."
+      },
+      {
+        "no": 2,
+        "book": "Navathe E., “Fundamentals of Database Systems”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "DunhamM. H. and Sridhar S., “Data-Mining. Introductory & Advanced Topics”, Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "Adriaans P. and Zantinge D., “DataMining”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Han J. and Kamber M., \"Datamining-Concepts and Techniques\", MK publication."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (Data Mining & Warehousing)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2020-21: detailed syllabus ingested/verified from mca-integrated_y4_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-E13); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCAE13); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co3, co4, sessional_ct...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Reference 3 author name 'Bhavani Thura-is-ingham' appears garbled (likely 'Thuraisingham') | Unit IV contains 'Rule Introduction' which may be a typo for 'Rule Induction' | LTP table appears after the subsequent subject (MCA 405) content, not within this subject's detail | References header is singular ('References:') despite listing six books | Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Unit headings use en-dash 'UNIT–I' instead of hyphen | 'Dss' printed without capitalization (likely DSS) | 'Rule Introduction' likely intended as 'Rule Induction' | Subject name printed as 'DATA WAREHOUSING& MINING' without space before ampersand | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Stray '8' glyphs appear in unit text (e.g., '8 Building', 'Warehouse 8', 'Data 8 Processing', '8 Analysis', 'Historical 8') likely OCR artifacts | 'Numerosity Red' appears truncated (likely 'Numerosity Reduction') | Print quirks (mca_y2_syllabus_2014-15.pdf): Unit-IV text says 'Rule Introduction' which likely intended 'Rule Induction' | Reference 3 author printed as 'Bhavani Thura-is-ingham' (broken rendering of 'Thuraisingham') | Subject name printed in all caps on detail page vs title case in scheme table | Unit headings printed as 'Unit – I' through 'Unit – V' with en-dash | Print quirks (mca_y2_syllabus_2021-22.pdf): Detailed syllabus header prints '4-0-0' but scheme table row shows L=3,T=0,P=0 | Suggested Readings item 4 text runs into item 5 on same line; two items numbered 5 | CO3 and CO4 contain double spaces in printed text | Print quirks (mca_y2_syllabus_2025-26.pdf): Scheme table (page 2) shows L:T:P as 3:0:0 for Elective-1, but detailed syllabus header (page 12) prints 4-0-0 | Suggested readings have duplicate numbering: two entries numbered 5 (items 4 and 5 share a line; a second 5 follows) | CO numbering printed as CO1, CO2, CO3, CO4, CO5 without space between CO and number",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

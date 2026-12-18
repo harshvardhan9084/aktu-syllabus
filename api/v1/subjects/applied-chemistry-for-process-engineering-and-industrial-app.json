@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S0203",
+    "subject_id": "applied-chemistry-for-process-engineering-and-industrial-app",
+    "subject": "Applied Chemistry for Process Engineering and Industrial Applications",
+    "subject_name_print": "Applied Chemistry for Process Engineering and Industrial Applications",
+    "primary_code": "AAS102G",
+    "all_codes": [
+      "AAS102G",
+      "AAS202G"
+    ],
+    "code_history_all": "AAS102G (2026-27, sem-1 & 2) / AAS202G (2026-27, sem-1 & 2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "scheme row cell: BSC (detail header prints no Course Category row)",
+    "program_year": "1",
+    "semester_slots": "1 & 2",
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the chemical principles governing industrial processes including reaction kinetics and thermodynamics\", \"To apply electrochemistry and corrosion science to protect process equipment and materials\", \"To study the chemistry of catalysis, adsorption, and separation processes in chemical industry\", \"To analyze the chemistry of polymers, specialty chemicals, and industrial fluids used in process engineering\", \"To introduce green chemistry, process intensification, and sustainable chemical manufacturing\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand industrial reaction chemistry and apply thermodynamic principles to chemical process analysis"
+      },
+      {
+        "no": 2,
+        "text": "Apply electrochemical principles to analyze corrosion and design protection systems for process equipment"
+      },
+      {
+        "no": 3,
+        "text": "Use catalysis, adsorption, and separation chemistry for industrial process design"
+      },
+      {
+        "no": 4,
+        "text": "Explain the chemistry, properties, and industrial applications of polymers and specialty chemicals."
+      },
+      {
+        "no": 5,
+        "text": "Apply green chemistry principles and process intensification to sustainable chemical manufacturing"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Industrial Reaction Chemistry and Thermodynamics: Introduction to chemical reactions and chemical equilibrium; Le Chatelier's principle; basics of thermodynamics (enthalpy, entropy, Gibbs free energy); rate of reaction and factors affecting reaction rates; Arrhenius equation and activation energy; introduction to industrial chemical processes such as ammonia nitric acid and sulfuric acid manufacture."
+      },
+      {
+        "no": 2,
+        "text": "Electrochemistry and Corrosion in Process Industry: Electrochemical cells and electrode potentials, Nernst equation, electrochemical series, industrial electrolysis (chlor-alkali, electroplating, anodizing), electrochemical corrosion mechanisms, types of corrosion in chemical plants, high-temperature oxidation, passivation, cathodic protection, corrosion monitoring techniques"
+      },
+      {
+        "no": 3,
+        "text": "Catalysis, Adsorption and Separation Chemistry: Homogeneous and heterogeneous catalysis, mechanism and selectivity, industrial catalysts (zeolites, metal oxides, supported metals), catalyst deactivation and regeneration, adsorption isotherms (Langmuir, Freundlich, BET), physical and chemical adsorption, ion exchange, chromatographic separation principles, membrane separation chemistry"
+      },
+      {
+        "no": 4,
+        "text": "Polymer and Specialty Chemical Chemistry: Basics of polymer chemistry; addition and condensation polymerization; properties and applications of common industrial polymers (polyethylene, polypropylene, PVC, nylon, polyester); elastomers and thermosetting polymers; introduction to specialty chemicals including surfactants, lubricants, detergents, plasticizers, dyes, fertilizers, and pharmaceutical intermediates."
+      },
+      {
+        "no": 5,
+        "text": "Green Chemistry and Sustainable Process Engineering: Twelve principles of green chemistry, atom economy, E-factor, process mass intensity, green solvents (water, ionic liquids, supercritical CO2), green reagents and catalysts, flow chemistry and process intensification, waste minimization and valorization, life cycle assessment (LCA), carbon capture and utilization, circular economy in chemical industry"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Chemical Reaction Engineering – Octave Levenspiel"
+      },
+      {
+        "no": 3,
+        "book": "Corrosion Engineering – Fontana and Greene"
+      },
+      {
+        "no": 4,
+        "book": "Polymer Chemistry – Malcolm P. Stevens"
+      },
+      {
+        "no": 5,
+        "book": "Green Chemistry: Theory and Practice – Anastas and Warner"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted",
+    "source_scheme_line": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (Applied Chemistry for Process Engineering and Industrial Applications)",
+    "source_history": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_che_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_che_course-structure_2026-27.pdf): CO-PO Articulation Matrix printed (p.13) — values not transcribed (no field in draft spec). | Detail header omits L-T-P row; L-T-P taken from scheme row (3-0-0). | Scheme row 1 pairs two option subjects (Physics / Applied Chemistry); this subject is the second option (AAS102G/AAS202G). | W9a2 probe: print_garbled @ textbooks_structured[4] at btech_che_course-structure_2026-27.pdf#f256be81a97e517b p.13 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

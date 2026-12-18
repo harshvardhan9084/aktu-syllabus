@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1232",
+    "subject_id": "farm-power-lab",
+    "subject": "Farm Power Lab",
+    "subject_name_print": "Farm Power Lab",
+    "primary_code": "EAG-453",
+    "all_codes": [
+      "EAG-453",
+      "NAG-553"
+    ],
+    "code_history_all": "EAG-453 (2009-10, sem-4) -> NAG-553 (2015-16) - codes printed with detailed syllabus in btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to different systems of an CI engine;"
+      },
+      {
+        "no": 2,
+        "exp": "Engine parts and functions, working principles etc;"
+      },
+      {
+        "no": 3,
+        "exp": "Valve systems – study, construction and adjustments;"
+      },
+      {
+        "no": 4,
+        "exp": "Oil & Fuel - determination of physical properties;"
+      },
+      {
+        "no": 5,
+        "exp": "Air cleaning system;"
+      },
+      {
+        "no": 6,
+        "exp": "Fuel supply system of SI & CI engine;"
+      },
+      {
+        "no": 7,
+        "exp": "Diesel injection system & timing;"
+      },
+      {
+        "no": 8,
+        "exp": "Study Cooling system;"
+      },
+      {
+        "no": 9,
+        "exp": "Performance evaluation of lubricating system."
+      },
+      {
+        "no": 10,
+        "exp": "Engine starting and study of electrical system and Ignition system;"
+      },
+      {
+        "no": 11,
+        "exp": "Visit to engine manufacturer/ assembler/ spare parts agency;"
+      },
+      {
+        "no": 12,
+        "exp": "Servicing of tractor;"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted; btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (Farm Power Lab)",
+    "source_history": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (first ingestion 2009-10); btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ag_y3-4_syllabus_2009-10.pdf; 2015-16: detailed syllabus ingested/verified from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf (L, T, P, experiments, codes+NAG-553)",
+    "notes": "Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Detailed section prints code as 'EAG -453' (p14). | Items 8-11 print sentence fragments split across item numbers: item 8 ends '...thermostat and radiator', item 9 = 'performance evaluation;', item 10 = 'Part load efficiencies & governing; Lubricating system &', item 11 = 'adjustments; Starting and electrical system; Ignition system;' (p14) - transcribed as printed. | Item 1 prints 'an CI engine' (p14); item 12 prints glued 'andengine' (p14) - as printed. | Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Lab heading (p.8) prints no subject code; code NAG-553 taken from the Sem-V scheme table row '9 NAG 553 Farm power 0 0 3 10 10 20 30 50 1' (p.2). | Trailing semicolons printed on most experiment lines — kept verbatim. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

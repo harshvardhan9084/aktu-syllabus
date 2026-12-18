@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S2959",
+    "subject_id": "tunnel-engineering",
+    "subject": "Tunnel Engineering",
+    "subject_name_print": "Tunnel Engineering | detailed-doc print: NCE 044 - Tunnel Engineering",
+    "primary_code": "ECE044",
+    "all_codes": [
+      "ECE044",
+      "NCE044"
+    ],
+    "code_history_all": "ECE044 (2010-11, sem-7) -> NCE044 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3;4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Site investigations, Geotechnical Considerations of tunneling"
+      },
+      {
+        "no": 2,
+        "text": "Design of Tunnels"
+      },
+      {
+        "no": 3,
+        "text": "Construction & Excavation methods, soft ground tunnels, Rock tunnels"
+      },
+      {
+        "no": 4,
+        "text": "Micro tunneling techniques, Tunnel support design"
+      },
+      {
+        "no": 5,
+        "text": "Ventilation of tunnels, tunnel utilities, safety aspects"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tunnel Engineering Handbook by J O Bickel & T R Kuesel"
+      },
+      {
+        "no": 2,
+        "book": "Rock Mechanics Design in Mining & Tunneling by Z T Bieniawski"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (Tunnel Engineering)",
+    "source_history": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (first ingestion 2010-11); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_ce_syllabus_2010-11.pdf; 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (P, lpu, name_print, codes+NCE044); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_syllabus_2010-11.pdf): subject page prints no L-T-P and no marks; values from VII Sem scheme Dept Elective-IV row | unit texts are one-line topic headings (sparse print) | book list under label 'Books :' (2 items) | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): Unit texts are terse topic listings exactly as printed (single line each). | Single list headed 'Books:' (no Text/Reference split). | Scheme row prints NCE044 as the alternative code of the Department Elective-IV slot; pool entry '3 (D) NCE 044 – Tunnel Engineering'. | No COs/K-levels, objectives, eligibility or prerequisites printed.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "3;4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

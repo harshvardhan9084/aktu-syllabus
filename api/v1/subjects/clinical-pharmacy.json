@@ -1,0 +1,98 @@
+{
+  "data": {
+    "rr_id": "S0504",
+    "subject_id": "clinical-pharmacy",
+    "subject": "Clinical Pharmacy",
+    "subject_name_print": "CLINICAL PHARMACY",
+    "primary_code": "RPH-843(C)",
+    "all_codes": [
+      "RPH-843(C)",
+      "BOP485C"
+    ],
+    "code_history_all": "RPH-843(C) (2019-20, sem-8) -> BOP485C () - codes printed with detailed syllabus in bpharm_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to clinical pharmacy: Definition, development and scope of clinical pharmacy. Variability in human response to drugs and influence of disease processes: Drug handling and prescribing in the elderly, infants and children. Drug usage in pregnancy and in breast-feeding women. Prescribing for patients with renal or hepatic disease. Pharmacogenetics: implications for altered or unusual drug handling. Pharmacoepidemiology."
+      },
+      {
+        "no": 2,
+        "text": "Data analysis and compiling: The patient’s case history, communication skills including patient medication history interview, patient counseling. Pharmacoeconomics. Medical writing: Regulatory and educational medical writing. Literature review and meta-analysis: Process, methods and application, research, report and paper/ thesis writing. Pharmacovigilance programme of India (PvPI) and Geneva (UPSALA)."
+      },
+      {
+        "no": 3,
+        "text": "Daily activities of clinical pharmacists: Drug therapy monitoring (medication chart view, clinical review), therapeutic drug monitoring, ward round participation, drug utilization evaluation/ review (DUE)/ (DUR). Quality assurance of clinical pharmacy services."
+      },
+      {
+        "no": 4,
+        "text": "Research design and conduct of clinical trials: Research support including planning and execution of clinical trials. Schedule Y, GLP, GCP and ICH Guidelines, trial master file and ethical requirements. Various phases of clinical trials. Categories of Phase IV studies. Bioavailability (BA) and bioequivalence (BE) studies and the estimation with the help of plasma- concentration profile curve. Statistical analysis plan (SAP) and its importance in clinical research."
+      },
+      {
+        "no": 5,
+        "text": "Data collection and biostatistical analysis: Statistical principles underlying clinical trials, data handling and role of biostatistician. Sample size calculation, types of variables, Type I error and type II errors, application of parametric and non-parametric tests, confidence intervals, outliers. Data analysis with the help of bio-statistical software."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted; bpharm_y4_syllabus.pdf#fecc10d085e3f1fd pp.as-drafted",
+    "source_scheme_line": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted (RPH-843 (A)/(B)/(C)/(D)/(E) | Elective: (A) Computational Methods in Drug Design (B) Good Manufacturing Practices (C) Cl)",
+    "source_history": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted (first ingestion 2019-20); bpharm_y4_syllabus.pdf#fecc10d085e3f1fd pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from bpharm_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from bpharm_y4_syllabus.pdf (codes+BOP485C)",
+    "notes": "flags: elective-pool RPH-843 member (C) | Print quirks (bpharm_y4_syllabus-cbcs_2019-20.pdf): Elective pool member (C) of RPH-843 (see pool flag). | Unit II prints 'Geneva (UPSALA)' (sic) — kept verbatim; Unit IV 'plasma- concentration' spacing kept. | No BOOKS RECOMMENDED in this theory subject's own section; books print under RPH-843(C)P (p.31). | Print quirks (bpharm_y4_syllabus.pdf): PvPI and UPSALA may be typos for PvPI and Uppsala | paper / thesis has a space before slash | bio-statistical uses a hyphen | code variant letter printed parenthesized, verbatim \"BOP-485(C)\" (p.30); normalized to BOP485C draft-side, print kept (B48 paren-variant quirk class)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

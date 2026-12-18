@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0854",
+    "subject_id": "digital-design-with-vhdl",
+    "subject": "Digital Design with VHDL",
+    "subject_name_print": "BEE065:   Digital Design with VHDL | detailed-doc print: BEE065: Digital Design with VHDL",
+    "primary_code": "BEE065",
+    "all_codes": [
+      "BEE065"
+    ],
+    "code_history_all": "BEE065 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Digital Electronics and Circuits and Basic course on Microprocessors",
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the principle of VHDL language and the principles of digital system design"
+      },
+      {
+        "no": 2,
+        "text": "Apply the learned principles of digital system design to design CPU."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the behavior of different combinational and sequential circuits using simulations studies"
+      },
+      {
+        "no": 4,
+        "text": "Design and implement the different components of digital system on the programmable Logical Devices."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit1: Review of Logic Design Fundamentals: Combinational logic, hazards in combinational networks, Mealy and Moore sequential circuit design, sequential circuit timing, setup and hold times."
+      },
+      {
+        "no": 2,
+        "text": "Unit 2: VHDL: Introduction, VHDL terms, code structure, data types, operators and attributes, concurrent and sequential code, variables and signals, subprograms and procedures, packages and libraries, pre-defined attributes. VHDL Description of Combinational Circuits: Multiplexers, decoders, encoders, code converters. VHDL Description of Sequential Circuits: Flip-flops, registers, counters, clock synchronization."
+      },
+      {
+        "no": 3,
+        "text": "Unit 3: Design of Programmable Logic Devices: Read-only memories, programmable logic arrays, programmable array logics, Design of Circuits with Arithmetic Operations: Serial adder, binary multiplier, multiplication of signed numbers, binary divider Design of Memories: VHDL models for memories and buses, simplified bus model, interfacing memory to a microprocessor bus."
+      },
+      {
+        "no": 4,
+        "text": "Unit 4: Design with Programmable Gate Arrays: Introduction of FPGAs, designing with FPGAs and CPLDs. Hardware Testing and Design: Testing combinational logic, testing sequential logic, scan testing."
+      },
+      {
+        "no": 5,
+        "text": "Unit 5: Case Study: Design of UART, design of microcontroller CPU, top-level CPU design, sample"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Pedroni V. A., “Circuit design with VHDL”, Prentice Hall of India Private Limited, 2008"
+      },
+      {
+        "no": 2,
+        "book": "Charles H Roth Jr. Digital Systems Design Using VHDL, PWS Publishing Company, 1998"
+      },
+      {
+        "no": 3,
+        "book": "Mano M. M. and Ciletti M. D., “Digital Design”, 4th Ed., Pearson Education, 2008"
+      },
+      {
+        "no": 4,
+        "book": "Brown S. and Vranesic Z., “Fundamentals of Digital Logic with VHDL Design”, 2nd Ed., Tata McGraw-Hill Publishing Company Limited."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Perry D. L., “VHDL Programming by Example”, 4th Ed., Tata McGraw-Hill Publishing Company Limited, 2008"
+      },
+      {
+        "no": 2,
+        "book": "Wakerly J. F., “Digital Design – Principles and Practices”, 4th Ed., Pearson Education, 2006"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (BEE065:   Digital Design with VHDL)",
+    "source_history": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (first ingestion 2024-25); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ee_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, P, name_print); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Header prints 'BEE065:   Digital Design with VHDL    L-T-P   2-1-0' — L-T-P 2-1-0 printed on detail page while the Semester VI scheme row for DE-III prints 3-0-0; marks/credit taken from the DE-III scheme row. | Course Outcome table printed AFTER Reference Books at the very end of p.50 (unusual order); large blank gap printed on the page between the Pre-requisites line and the KL legend. | Only four COs printed (CO1-CO4). | Unit-5 text ends with trailing word 'sample' as printed (no continuation in document). | Unit headers printed 'Unit1:', 'Unit 2:', 'Unit 3:', 'Unit 4:', 'Unit 5:' — kept verbatim. | CO4 prints 'programmable Logical Devices' — kept verbatim. | Member subject of elective pool row 'BEE06* Departmental Elective-III' (p.3). | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Detail header prints 'L-T-P 2-1-0' beside the title while the DE-III scheme row prints 3-0-0; ltp recorded from the subject's own detail-page print, scheme value kept in scheme_line. Title prints in title case (unlike other uppercase headers). | Only 4 COs printed (no CO5); the CO table prints at the top of p.51 before 'Detailed Syllabus' (linear text extraction listed it last - layout artifact, word coordinates verified). | Unit 5 text ends abruptly with the word 'sample' ('top-level CPU design, sample') at the end of the printed page - kept verbatim. | Unit headings printed as 'Unit1:', 'Unit 2:'..'Unit 5:' - kept as printed. | No experiments/lab list printed for this subject. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

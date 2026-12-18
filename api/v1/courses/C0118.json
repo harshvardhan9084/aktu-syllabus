@@ -6,33 +6,23 @@
     "slug": "master-of-computer-applications-integrated",
     "branch_rows": 3,
     "institute_count": 3,
-    "institutes": [
+    "branch_pair_count": 1,
+    "subject_count": 86,
+    "branches": [
       {
-        "institute_code": "005",
-        "institute_rr_id": "I01003",
-        "institute_name": "RAJA BALWANT SINGH MANAGEMENT TECHNICAL CAMPUS,AGRA",
+        "branch_rr_id": "B011801",
         "branch": "Master of Computer Applications (Integrated)",
-        "branch_rr_id": "B011801"
-      },
-      {
-        "institute_code": "132",
-        "institute_rr_id": "I01367",
-        "institute_name": "GREATER NOIDA INSTITUTE OF TECHNOLOGY (ENGINEERING INSTITUTE),GAUTAM BUDDH NAGAR",
-        "branch": "Master of Computer Applications (Integrated)",
-        "branch_rr_id": "B011801"
-      },
-      {
-        "institute_code": "151",
-        "institute_rr_id": "I01385",
-        "institute_name": "GLOBAL INSTITUTE OF INFORMATION TECHNOLOGY,GAUTAM BUDDH NAGAR",
-        "branch": "Master of Computer Applications (Integrated)",
-        "branch_rr_id": "B011801"
+        "offering_institute_count": 3,
+        "subject_count": 85,
+        "detail": "/api/v1/branches/B011801.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
-    "count": 3
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
   }
 }

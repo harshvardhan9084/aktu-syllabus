@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S1964",
+    "subject_id": "mine-ventilation",
+    "subject": "Mine Ventilation",
+    "subject_name_print": "MINE VENTILATION",
+    "primary_code": "BMN-603",
+    "all_codes": [
+      "BMN-603"
+    ],
+    "code_history_all": "BMN-603 (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the occurrence of mine gases, dusts and methane drainage and be able to develop and explain control strategies."
+      },
+      {
+        "no": 2,
+        "text": "Explain the principles and control of heat and humidity behaviour in underground airways."
+      },
+      {
+        "no": 3,
+        "text": "Outline natural ventilation and explain its application in underground mines."
+      },
+      {
+        "no": 4,
+        "text": "Apply the principles of mine fan selection in order to evaluate the selection and produce improved solutions. COS: Plan, design, and solve problems related to basic underground mine ventilation systems."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 MINE GASES: Composition of mine gases, Their Origin, Property, Occurrence, Physiological Effects and Detection; Different methods of Methane Drainage, methane layering. Monitoring System of Mine gases, Analysis of Mine air."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 HEAT & HUMIDITY: Sources of Heat and Humidity in Mine, their Effects, Cooling Power of Mine Air, Assessment of Comfort Conditions, Air Conditioning of Mines, Surface, Underground and Divided Installations, Spot Coolers."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 MINE ILLUMINATION: Mechanics of airflow through mine opening; Underground lightning from mains, Illumination survey, Flame and electric safety lamps, their examinations, testing and maintenance."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 NATURAL VENTILATION: Natural Ventilation and its Measurements, Applicability conditions, merits and demerits of Natural Ventilation, Thermodynamics of Natural Ventilation, Calculation of NVP."
+      },
+      {
+        "no": 5,
+        "text": "UNIT -5 AUXILIARY VENTILATION: Types of Auxiliary Ventilation: Forcing, Exhaust, Overlap, Reversible and Line Brattices System. Booster Fans, Purpose of Booster Fans, Disadvantage of Booster Fans."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mine Environment and Ventilation By G.B. Misra, Publisher : OUP India (30 March 1989)"
+      },
+      {
+        "no": 2,
+        "book": "Mine Ventilation and Air Conditioning Author(s): Howard L. Hartman, Jan M. Mutmansky, Y. J. Wang, Raja V. Ramani (authors may vary slightly by edition) Publisher: John Wiley & Sons / Wiley-Interscience"
+      },
+      {
+        "no": 3,
+        "book": "Subsurface Ventilation and Environmental Engineering, Author(s): Malcolm J. McPherson, Publisher: Chapman and Hall (later reprinted by Springer)"
+      },
+      {
+        "no": 4,
+        "book": "Fundamentals of Mine Ventilation, Author(s): Robert J. Trent, Publisher: Taylor & Francis (CRC Press)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "H. L. Hartman, Mine Ventilation and Air Conditioning, John Wiley, Paperback edition, 1989."
+      },
+      {
+        "no": 2,
+        "book": "H. L. Hartman, J. M. Mutmansky, R. V. Ramani and Y. J. Wang, Mine Ventilation And Air Conditioning,Wiley-interscience, 3rd Edition, 1997"
+      },
+      {
+        "no": 3,
+        "book": "S. P. Banerjee, Mine Ventilation, Lovely Prakashan, 1st Edition, 2003, M. A. Ramlu, Mine Disaster and Mine Rescue, Oxford &IBH, 1991"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (MINE VENTILATION)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: code-swap: structure table (p.3) pairs BMN-602 with 'Mine Ventilation' while syllabus heading prints BMN-603 (see quirks) | Print quirks (btech_mining_y3_syllabus_2025-26.pdf): CODE CONFLICT with course-structure table: syllabus heading (p.29) prints 'BMN-603 MINE VENTILATION', but the VIth-semester structure table (p.3) prints code BMN-602 against name 'Mine Ventilation'; codes taken from the subject's own syllabus heading (mirror of the BMN-602 Legislation swap). | CO 4 embeds a stray 'COS:' sentence - kept verbatim. | CO preamble prints 'Course Outcome: After the end of the course the student will be able to'. | Printed typos/artifacts kept: 'Underground lightning from mains' (Unit-3, likely 'lighting'), 'Conditioning,Wiley-interscience' (ref 2, missing space), 'Oxford &IBH' (ref 3), '3 rd'→'3rd' (ref 2, kerning). | Text-layer kerning space normalized: 't heir'→'their' (Unit-3). | Reference book entry 3 merges two titles into one printed entry (Banerjee + Ramlu) - kept verbatim. | L-T-P, credit and marks from the VIth-semester course-structure row (p.3). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

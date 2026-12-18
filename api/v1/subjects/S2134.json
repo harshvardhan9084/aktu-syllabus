@@ -1,0 +1,164 @@
+{
+  "data": {
+    "rr_id": "S2134",
+    "subject_id": "optimization-techniques",
+    "subject": "Optimization Techniques",
+    "subject_name_print": "OPTIMIZATION TECHNIQUES | detailed-doc print: BEE055: OPTIMIZATION TECHNIQUES | detailed-doc print: BEE055: OPTIMIZATION TECHNIQUES | detailed-doc print: BEE055: OPTIMIZATION TECHNIQUES",
+    "primary_code": "BCH052",
+    "all_codes": [
+      "BCH052",
+      "RCH052",
+      "KCH052",
+      "KEE055",
+      "BEE055"
+    ],
+    "code_history_all": "BCH052 (2024-25, sem-5) -> RCH052 (2018-19) - codes printed with detailed syllabus in btech_che_syllabus_2018-19.pdf -> KCH052 (2020-21) - codes printed with detailed syllabus in btech_che_y3_syllabus_2020-21.pdf -> KEE055 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEE055 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"To provide fundamental knowledge to optimize a process plant.\", \"To teach the essential features of optimization-related problems.\", \"To teach the fundamentals of linear programming and the principle of optimality.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the importance of optimization techniques in engineering applications"
+      },
+      {
+        "no": 2,
+        "text": "Learn optimization methods for solving linear programming problems"
+      },
+      {
+        "no": 3,
+        "text": "Learn optimization methods for solving nonlinear programming problems"
+      },
+      {
+        "no": 4,
+        "text": "Be aware of the concept of simulation and modern methods of optimization"
+      },
+      {
+        "no": 5,
+        "text": "Apply optimization techniques to electrical engineering problems"
+      },
+      {
+        "no": 6,
+        "text": "Understand algorithms and programming language"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I Introduction to Optimization: Engineering application of Optimization, Statement of an optimization problem, Optimal problem formulation, Classification of optimization problem, Optimum design concepts: Definition of Global and Local optima using basic calculus concepts; Classical Optimization Techniques: Unconstrained Optimization - Single variable optimization, Constrained multivariable optimization with equality constraints - Lagrange multipliers method, Constrained multivariable optimization with inequality constraints - Kuhn-Tucker conditions."
+      },
+      {
+        "no": 2,
+        "text": "Unit II Linear Programming: Standard form of linear programming, Graphical solution, Simplex method, Big-M method, Duality theory, Decomposition principle, Transportation problem using North-West Corner rule and Least cost rule."
+      },
+      {
+        "no": 3,
+        "text": "Unit III Non-Linear Programming: Standard form of non-linear programming, One–Dimensional Minimization Methods - Unimodal function, Dichotomous search, interval halving method; Unconstrained Optimization Techniques - Univariate method, Steepest descent method; Constrained Optimization Techniques - Interior Penalty function method, Exterior penalty function method."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV Simulation: Definition, types of simulation, General process of simulation, advantages & disadvantages of simulation. Project Management Techniques: PERT and CPM Modern methods of Optimization: Genetic algorithm, working principle, fitness function, GA operators – crossover & mutation, comparison of GA with traditional methods."
+      },
+      {
+        "no": 5,
+        "text": "Unit V Case study (algorithm only): Economic load scheduling of power plant (without considering losses), maintenance scheduling of machines in manufacturing industry, fuzzy logic based speed control of DC machines."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S.S.Rao,\"Optimization - Theory and Applications\", Wiley-Eastern Limited."
+      },
+      {
+        "no": 2,
+        "book": "Ronald L. Rardin, \"Optimization in Operations Research\", Pearson Education, 2019"
+      },
+      {
+        "no": 3,
+        "book": "D.E. Goldberg, \"Genetic Algorithm in Search Optimization and Machine Learning \", Addison-Wesley Publication, 1989"
+      },
+      {
+        "no": 4,
+        "book": "Kwang Y. Lee, Mohamed A. El-Sharkawi, “Modern heuristic optimization techniques, Theory and applications to power systems”, Wiley-Interscience"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "David G. Luenberger, \"Introduction of Linear and Non-Linear Programming \", Wesley Publishing Company."
+      },
+      {
+        "no": 2,
+        "book": "Polak,\"Computational methods in Optimization \", Academic Press."
+      },
+      {
+        "no": 3,
+        "book": "Pierre D.A., \"Optimization Theory with Applications\", Wiley Publications."
+      },
+      {
+        "no": 4,
+        "book": "Kalyanmoy deb,\"Optimization for Engineering Design: Algorithms and Examples\", PHI Publication"
+      },
+      {
+        "no": 5,
+        "book": "L.P. Singh, \"Advanced Power System Analysis and Dynamics \", Wiley Eastern Limited."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted; btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted; btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (4 BCH 051-054 Departmental Elective-I 3 0 0 20 10 30 70 100 3)",
+    "source_history": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (first ingestion 2024-25); btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (detailed syllabus ingested 2018-19); btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_che_s5-6_syllabus_2024-25.pdf; 2018-19: detailed syllabus ingested/verified from btech_che_syllabus_2018-19.pdf (codes+RCH052); 2020-21: detailed syllabus ingested/verified from btech_che_y3_syllabus_2020-21.pdf (codes+KCH052); 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (codes+KEE055); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: scheme-line corroboration from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (textbooks, refbooks, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): Detail header prints 'COURSE TITTLE:' (typo for TITLE). | Reference book 6 prints 'Jhon Wiley' (typo). | CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | Print quirks (btech_che_syllabus_2018-19.pdf): scheme-only detail: page 10 prints ONLY the title line 'RCH-052: Optimization Techniques (3:1:0)' — no units, no books, no COs, no experiments are printed for this subject in this document | detail header prints code as 'RCH-052' (hyphenated); normalized codes[0]='RCH052' | Print quirks (btech_che_y3_syllabus_2020-21.pdf): Header prints 'COURSE TITTLE' (sic). | Typos kept verbatim: 'to optimized a process plant' (objective), 'Region climnation methods' (unit II), 'in reference ot the Applications' (unit V), 'Jhon Wiley' (book 7). | Lecture hours: 7 per unit, printed table total 35. | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): The 'Modern methods of Optimization: Genetic algorithm ...' paragraph prints at the top of p.37 before the Unit V heading; it is printed before 'Unit V' and after Unit IV's 'PERT and CPM', so it is recorded inside the Unit-IV text in printed order. | Printed typos kept verbatim: 'Addision-Wesley' (textbook 2), 'Kalyanmoydeb' (ref 4, missing space), 'Introduction of Linear and Non-Linear Programming' (ref 1). | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Unit-IV spans pp.36-37 (page split); text kept verbatim including missing sentence break after 'PERT and CPM'. | Printed typos kept verbatim: 'Addision-Wesley' (TB2), 'Kalyanmoydeb' (RB4, for Kalyanmoy Deb). | Member subject of elective pool row 'BEE055- BEE058 Departmental Elective-II' (p.2). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): DE-II member; 'Modern methods of Optimization: Genetic algorithm...' paragraph printed on p.37 before the Unit V header; joined to Unit IV text. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 5). | Subject code not printed in the detail section; code KEE055 taken from the p.2 DEPARTMENT ELECTIVE - II pool list. | Printed typos kept verbatim: 'Addision-Wesley', 'Kalyanmoydeb', 'Introduction of Linear and Non-Linear Programming', COs printed without trailing periods. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Unit-IV: the 'Modern methods of Optimization: Genetic algorithm...' paragraph is printed between Unit IV and Unit V (page break p.36-37) with no heading of its own; transcribed as part of Unit IV print flow. | Textbook 3 prints 'Addision-Wesley' (sic); reference book 4 prints 'Kalyanmoydeb' (sic) - kept verbatim. | CO1 text ends without full stop - kept verbatim. | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Department Elective-I slot (p.2 S.No.4): scheme prints L-T-P 3 0 0, 3 credits; L-T-P not printed on the syllabus page. | Scheme elective list (p.2) prints '3. BEE055  Optimization Techniques'. | Textbook 3 print: 'Addision-Wesley' (for Addison-Wesley) — kept verbatim. | Reference book 4 print: 'Kalyanmoy deb' — author surname lowercase, kept verbatim. | Unit IV print runs 'PERT and CPM Modern methods of Optimization:' together without a paragraph break — kept verbatim. | Printed header on syllabus page is 'Detailed syllabus:' (lowercase s) unlike other pages. | W9a2 probe: print_garbled @ textbooks_structured[3] at btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 p.37 — source print itself ends abruptly (print-faithful storage) | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

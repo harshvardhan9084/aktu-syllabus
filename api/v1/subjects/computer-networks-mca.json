@@ -1,0 +1,158 @@
+{
+  "data": {
+    "rr_id": "S0631",
+    "subject_id": "computer-networks-mca",
+    "subject": "COMPUTER NETWORKS",
+    "subject_name_print": "COMPUTER NETWORKS | detailed-doc print: Computer Networks",
+    "primary_code": "MCA301",
+    "all_codes": [
+      "MCA301",
+      "BMI503",
+      "RCAI-804",
+      "MCA-414",
+      "RCA402",
+      "RCA-402",
+      "KCA303",
+      "BMC303",
+      "NMCA-511",
+      "NMCAE25*"
+    ],
+    "code_history_all": "MCA301 (2004-05) -> BMI503 (2026-27) - codes printed with detailed syllabus in mca-integrated_y3_syllabus_2026-27.pdf -> RCAI-804 (2020-21) - codes printed with detailed syllabus in mca-integrated_y4_syllabus_2020-21.pdf -> MCA-414 (2009-10) - codes printed with detailed syllabus in mca_y1_scheme-syllabus_2009-10.pdf -> RCA402 + RCA-402 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> KCA303 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC303 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> NMCA-511 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> NMCAE25* (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain basic concepts, OSI reference model, services and role of \neach layer of OSI model and TCP/IP, networks devices and \ntransmission media, Analog and digital data transmission."
+      },
+      {
+        "no": 2,
+        "text": "Apply channel allocation, framing, error and flow control \ntechniques."
+      },
+      {
+        "no": 3,
+        "text": "Describe the functions of Network Layer i.e. Logical addressing, \nsub netting & Routing Mechanism."
+      },
+      {
+        "no": 4,
+        "text": "Explain the different Transport Layer function i.e. Port \naddressing, Connection Management, Error control and Flow \ncontrol mechanism."
+      },
+      {
+        "no": 5,
+        "text": "Explain the functions offered by session and presentation layer \nand their Implementation. Explain the different protocols used at \napplication layer i.e. HTTP, SNMP, SMTP, FTP, TELNET and VPN."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introductory Concepts: Goals and applications of networks, \nCategories of networks, Organization of the Internet, ISP, \nNetwork structure and architecture (layering principles, services, \nprotocols and standards), The OSI reference model, TCP/IP \nprotocol suite, Network devices and components. Physical Layer: \nNetwork topology design, Types of connections, Transmission \nmedia, Signal transmission and encoding, Network performance \nand transmission impairments, Switching techniques and \nmultiplexing."
+      },
+      {
+        "no": 2,
+        "text": "Data Link layer: Framing, Error Detection and Correction, Flow \ncontrol (Elementary Data Link Protocols, Sliding Window \nprotocols). Medium Access Control and Local Area Networks: \nChannel allocation, Multiple access protocols, LAN standards, \nLink layer switches & bridges (learning bridge and spanning tree \nalgorithms)."
+      },
+      {
+        "no": 3,
+        "text": "Network Layer: Point-to-point networks, Logical addressing, \nBasic internetworking (IP, CIDR, ARP, RARP, DHCP, ICMP), \nRouting, forwarding and delivery, Static and dynamic routing, \nRouting algorithms and protocols, Congestion control algorithms, \nIPv6"
+      },
+      {
+        "no": 4,
+        "text": "Transport Layer: Process-to-process delivery, Transport layer \nprotocols (UDP and TCP), Multiplexing, Connection management, \nFlow control and retransmission, Window management, TCP \nCongestion control, Quality of service."
+      },
+      {
+        "no": 5,
+        "text": "Application Layer: Domain Name System, World Wide Web and \nHyper Text Transfer Protocol, Electronic mail, File Transfer \nProtocol, \nRemote \nlogin, \nNetwork \nmanagement, \nData \ncompression, Cryptography – Basic concepts."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Behrouz Forouzan, “Data Communication and Networking”, McGraw \nHill"
+      },
+      {
+        "no": 2,
+        "book": "Andrew Tanenbaum “Computer Networks”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "William Stallings, “Data and Computer Communication”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Kurose and Ross, “Computer Networking- A Top-Down Approach”, \nPearson."
+      },
+      {
+        "no": 5,
+        "book": "Peterson and Davie, “Computer Networks: A Systems Approach”, \nMorgan Kaufmann"
+      },
+      {
+        "no": 6,
+        "book": "W. A. Shay, “Understanding Communications and Networks”, \nCengage Learning."
+      },
+      {
+        "no": 7,
+        "book": "D. Comer, “Computer Networks and Internets”, \nPearson."
+      },
+      {
+        "no": 8,
+        "book": "Behrouz Forouzan, “TCP/IP Protocol Suite”, McGraw Hill"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted; mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (COMPUTER NETWORKS)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (detailed syllabus ingested 2026-27); mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (detailed syllabus ingested 2009-10); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2026-27: detailed syllabus ingested/verified from mca-integrated_y3_syllabus_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from mca-integrated_y4_syllabus_2020-21.pdf (codes+RCAI-804); 2009-10: detailed syllabus ingested/verified from mca_y1_scheme-syllabus_2009-10.pdf (codes+MCA-414); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA402,RCA-402); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (codes+KCA303); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (codes+BMC303); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCA-511); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCAE25*); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Missing LTP row for this subject in the extracted text. | Unit-III has unusual line breaks within words (e.g., 'Point-to Point networks' split across lines). | Extra spaces in 'Hyper  Text Transfer Protocol' and 'High  Level Data Link Control'. | The references list is titled 'References' but treated as textbooks. | subject_id 'computer-networks' is owned by another course's row; id suffixed to 'computer-networks-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:computer-networks, BCA:computer-networks-bca — kept separate; course boundaries are real. | Print quirks (mca-integrated_y3_syllabus_2026-27.pdf): The 'Proposed Lecture' column header in the detailed syllabus table is split across lines as 'Propos\ned' and 'Lectur\ne' due to line wrapping in the PDF. | Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Subject name printed in uppercase on detail page vs title case in scheme table | Unit IV contains a special quote character in 'subscriber‟s' | Print quirks (mca_y1_scheme-syllabus_2009-10.pdf): LTP values (3,1,0) are printed on separate lines within the Unit-I block | Reference 1 contains a stray closing quote after 'Edition' | The subject title is printed in all caps as 'COMPUTER NETWORKS' | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Code printed as 'RCA- 402' (with space) on detail page, but as 'RCA402' in scheme table. | Unit headings have inconsistent punctuation: 'UNIT I-DATA COMMUNICATIONS :-' vs 'UNIT II – DATA LINK LAYER:-'. | Extra blank line before 'References:-'. | Page break after unit V before references. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y2_syllabus_2021-22.pdf): Scheme table lists subject name as 'Computer Network' (singular); detail page uses 'Computer Networks' (plural) | Detail page header shows '3-0-0' but scheme table shows L=3,T=1,P=0 | Print quirks (mca_y2_syllabus_2025-26.pdf): Scheme table (page 2) prints subject name as 'Computer Network'; detail page header (page 8) prints 'Computer Networks' | Detailed syllabus header prints '3-0-0' but scheme table shows L=3, T=1, P=0 | Unit IV content is split across pages 8-9; the lecture count '08' appears mid-unit after 'Process-to-Process Delivery:' on page 8 | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y3_syllabus_2015-16.pdf): Scheme row on page 2 lists code as 'NMCA-511/NMCA-513' combining Computer Network and Dot Net Framework & C#; detail page uses 'NMCA-511' | Unit headings have inconsistent formatting: 'Unit -I', 'Unit-II', 'Unit - III', 'Unit - IV', 'Unit-V' | Typo in Unit-III: 'Point - to Pont Networks' (should be 'Point') | Subject name in scheme row: 'Computer Network / Dot Net Framework & C#*' vs detail page header: 'COMPUTER NETWORK' | Print quirks (mca_y3_syllabus_2015-16.pdf): Subject code printed as NMCAE25* without space in elective list, while other elective codes include spaces (e.g., NMCAE 21) | Detail page header reads: NMCAE25*: COMPUTER NETWORK",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

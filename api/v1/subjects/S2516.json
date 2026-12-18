@@ -1,0 +1,91 @@
+{
+  "data": {
+    "rr_id": "S2516",
+    "subject_id": "project-semester-viii",
+    "subject": "Project (Semester VIII)",
+    "subject_name_print": "PROJECT",
+    "primary_code": "EEE-851",
+    "all_codes": [
+      "EEE-851",
+      "EEN-851",
+      "EEN-801"
+    ],
+    "code_history_all": "EEE-851 (2009-10, sem-8) -> EEN-851 + EEN-801 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 12,
+    "credit": 6,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 100,
+      "sessional_total": 100,
+      "ese_te_pe": 250,
+      "total_marks": 350
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 1,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Students should devote themselves to expedite progress of the project as soon as VIIIth semester starts. They are supposed to finish project work latest by middle of April and submit project report by the end of the April month. The assessment of performance of students should be made at least twice in the semester.  The students should present project using overheads project or power point presentation using in the end semester project examination"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (PROJECT)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (L, T, codes+EEN-851,EEN-801); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Scheme-row-style subject: no unit syllabus printed; the printed paragraph (project guidelines) is recorded verbatim as unit 1 for provenance; detailed header 'EEE – 851:  PROJECT'. | Scheme row cells after L-T-P '0 0 12' print '- 100 100 250 350 8': CT '-', TA 100, sessional TOTAL 100, ESE 250, SUBJECT TOTAL 350, CREDIT 8 (EXAM column blank in print); 100+250=350 arithmetic-consistent. | Distinct from EEE-753 Project (Semester VII) — different code, semester, L-T-P and marks; kept as separate rows. | Print quirks (btech_en_syllabus_2009-10.pdf): Syllabus header prints code ‘EEN – 851: PROJECT’ while the Sem-VIII scheme row prints ‘EEN-801 Project’ — both printed codes recorded. | Name cell of the Sem-VIII scheme and the syllabus header both print ‘Project’/‘PROJECT’ (identical to the Sem-VII EEN-753 Project print); the two rows are distinguished only by code/semester — name qualified ‘(Semester VIII)’ here for catalog uniqueness. | No unit headings printed; the single printed descriptive paragraph is the only syllabus content and is recorded under unit key ‘1’ for preservation. | CT cell printed ‘-’ in the Sem-VIII scheme; TA 100, SESSIONAL TOTAL 100, ESE 250, SUBJECT TOTAL 350 printed. | Print typos kept: ‘overheads project or power point presentation using in the end semester project examination’. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

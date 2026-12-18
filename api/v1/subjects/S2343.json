@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2343",
+    "subject_id": "polymer-science",
+    "subject": "POLYMER SCIENCE",
+    "subject_name_print": "Polymer Science (DE-I lists pp.5/p.32) / EPL 016: POLYMER SCIENCE (syllabus page)",
+    "primary_code": "EPL016",
+    "all_codes": [
+      "EPL016"
+    ],
+    "code_history_all": "EPL016 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Concepts of Polymers Hybridization of orbital – SP3, SP2 and SP types of hybridization in organic compounds; Introduction – Monomer, Polymer and Polymerisation, Functionality Nomenclature of polymers, Classification of Polymers, Types of Copolymers"
+      },
+      {
+        "no": 2,
+        "text": "Polymerisation methods with its Mechanism, Characteristics and uses Addition Polymerisation – Free radical Polymerisation, Ionic Polymerisation – Anionic Polymerisation, Cationic Polymerisation, Co-ordination polymerisation – Condensation Polymerisation – Poly-condensation polymerisation, Poly-addition polymerisation, Ring opening Polymerisation"
+      },
+      {
+        "no": 3,
+        "text": "Molecular Weight And Molecular Weight Distribution Average Molecular Weight, Number Avg. Molecular Weight, Weight Avg. Molecular Weight, Viscosity Avg. Molecular Weight, Degree of Polymerisation and molecular weight, Polydispersity and Molecular Weight Distribution in polymers,   Polymerisation Techniques Bulk Polymerisation, Solution Polymerisation, Suspension Polymerisation, Emulsion Polymerisation"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Polymer Science – V. R. Gowariker"
+      },
+      {
+        "no": 2,
+        "book": "Polymer Science – J. Fried"
+      },
+      {
+        "no": 3,
+        "book": "Principles Of Polymer Systems By Rodrigue"
+      },
+      {
+        "no": 4,
+        "book": "Principles Of Polymer Chemistry By Ravve"
+      },
+      {
+        "no": 5,
+        "book": "Introduction Of Polymer Science  By Georgelias"
+      },
+      {
+        "no": 6,
+        "book": "Polymer Science & Technology By Fried"
+      },
+      {
+        "no": 7,
+        "book": "Kinetics Of Polymer Reaction By  Schrodder"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted",
+    "source_scheme_line": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (Polymer Science (DE-I lists pp.5/p.32) / EPL 016: POLYMER SCIENCE (syllabus page))",
+    "source_history": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_plastic_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: duplicate_unit_headings (Unit V twice),missing_unit_IV_printed | Print quirks (btech_plastic_syllabus_2009-10.pdf): Unit headings print I, II, III, V, V — Unit IV is absent and 'Unit V' is printed TWICE (contents stored under keys 5a and 5b in printed order). | Typos kept verbatim: 'Georgelias', 'Schrodder', 'Rodrigue', stray trailing comma in Unit-III.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

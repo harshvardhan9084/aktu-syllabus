@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S0983",
+    "subject_id": "electronic-circuit-design",
+    "subject": "Electronic Circuit Design",
+    "subject_name_print": "Electronic Circuit Design",
+    "primary_code": "EEC 752",
+    "all_codes": [
+      "EEC 752"
+    ],
+    "code_history_all": "EEC 752 (2011-12)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Universal op-amp based biquad"
+      },
+      {
+        "no": 2,
+        "exp": "Universal OTA biquad"
+      },
+      {
+        "no": 3,
+        "exp": "Amplitude control or stabilization applied to any sinusoidal oscillators"
+      },
+      {
+        "no": 4,
+        "exp": "Op-amp/ OTA based function generator"
+      },
+      {
+        "no": 5,
+        "exp": "Any application of log/antilog circuits"
+      },
+      {
+        "no": 6,
+        "exp": "Any applications of analog multiplier/ divider"
+      },
+      {
+        "no": 7,
+        "exp": "Any digital system design and its hardware implementation using TTL/ CMOS ICs"
+      },
+      {
+        "no": 8,
+        "exp": "Any circuit idea (not studied in the course) using 555 Timer in conjunction with any other ICs"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (Electronic Circuit Design)",
+    "source_history": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ece_y4_syllabus_2011-12.pdf",
+    "notes": "Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | no Unit-I..V table printed; page prints a design-project menu ('The project may include but not restricted to any of the following:') — the 8 printed options are recorded under experiments, the lead paragraph and the 5 mandatory steps under note_print | printed 'but not restricted to' kept verbatim | no L-T-P row printed on the page; semester/credit/marks not printed (printed scheme table on p.2 covers SEMESTER-VIII rows only) | subject_type from printed sentence 'In this practical course students will carry out a design oriented project work'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": null,
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": null,
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

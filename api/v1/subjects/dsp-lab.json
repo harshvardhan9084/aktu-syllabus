@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0920",
+    "subject_id": "dsp-lab",
+    "subject": "DSP Lab",
+    "subject_name_print": "EEC-652 DIGITAL SIGNAL PROCESSING LAB",
+    "primary_code": "EEC-652",
+    "all_codes": [
+      "EEC-652",
+      "EEC 652"
+    ],
+    "code_history_all": "EEC-652 (2009-10, sem-6) / EEC 652 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": "--",
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "With the help of Fourier series, make a square wave from sine wave and cosine waves. Find out coefficient values."
+      },
+      {
+        "no": 2,
+        "exp": "Evaluate 4 point DFT of and IDFT of x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere."
+      },
+      {
+        "no": 3,
+        "exp": "Implement the FIR Filters for 2 KHz cutoff frequency and 2 KHz bandwidth for band pass filter."
+      },
+      {
+        "no": 4,
+        "exp": "Design FIR filter using Fourier series expansion method."
+      },
+      {
+        "no": 5,
+        "exp": "Implement IIR low pass filter for a 4 KHz cutoff frequency and compare it the FIR filter with the same type use chirp as input signal."
+      },
+      {
+        "no": 6,
+        "exp": "Verify Blackman and Hamming windowing techniques for square wave as an input which window will give good results."
+      },
+      {
+        "no": 7,
+        "exp": "Implement the filter functions."
+      },
+      {
+        "no": 8,
+        "exp": "Generate DTMF sequence 1234567890*# and observe its spectrogram."
+      },
+      {
+        "no": 9,
+        "exp": "Generate an Amplitude Modulation having side low frequencies 1200 Hz and 800 Hz. Observe and verify the theoretical FFT characteristics with the observed ones."
+      },
+      {
+        "no": 10,
+        "exp": "Generate Frequency Modulation having carrier frequencies 1 KHz and modulating frequency 200 Hz with the modulation index of 0.7. Observe and verify the theoretical FFT characteristics with the observed ones."
+      },
+      {
+        "no": 11,
+        "exp": "Generate an FSK wave form for transmitting the digital data of the given bit sequence. Predict and verify the FFT for the same one."
+      },
+      {
+        "no": 12,
+        "exp": "To study the circular convolution."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (EEC-652 DIGITAL SIGNAL PROCESSING LAB)",
+    "source_history": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (first ingestion 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ece_syllabus_2009-10.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.5) prints 'DSP Lab'; detail header (p.31) prints 'EEC-652 DIGITAL SIGNAL PROCESSING LAB' (with dash). | Item 5 prints 'compare it the FIR filter' (usually 'with the') — verbatim. | No objective line printed for this lab. | Print quirks (): scheme-row extraction empty",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1074",
+    "subject_id": "engineering-math-ii",
+    "subject": "ENGINEERING MATH-II",
+    "subject_name_print": "ENGINEERING Math -II",
+    "primary_code": "RAG201",
+    "all_codes": [
+      "RAG201"
+    ],
+    "code_history_all": "RAG201 (2016-17, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "9",
+    "units": [
+      {
+        "no": 1,
+        "text": "Matrices:\nDefinition & types matrices.\nElementary transformations.\nRank of a matrix.\nReduction to normal form and triangular form.\nInverse of a matrix.\nConsistency and solution of linear equations.\nEigen values.\nCayley-Hamilton theorem (without proof).\nEigen vectors.\nDiagonalisation of matrices."
+      },
+      {
+        "no": 2,
+        "text": "Functions of Complex variable:\nLimit continuity & differentiability.\nAnalytic function & Cauchy-Riemann equations (Cartesian form).\nHarmonic function.\nConjugate function.\nMilne Thomson method."
+      },
+      {
+        "no": 3,
+        "text": "Vector Calculus:\nDifferentiation of vectors.\nScalar & vector point functions, vector differential operator Del.\nGradient of a scalar function & their geometrical meaning.\nNormal & Directional derivative.\nDivergence of a vector function and their physical interpretation.\nCurl of a vector function & their physical meaning.\nLine integral.\nSurface integral.\nVolume integral- illustrative examples.\nGreen’s theorem (for a plane)\nStoke’s theorem- illustrative examples*.\nGauss’s theorem- illustrative examples*\n\nNote: In case of illustrative examples*, question are not to be set."
+      },
+      {
+        "no": 4,
+        "text": "Fourier series & Partial differential equation:\nPeriodic functions.\nFourier series &Dirichlet’s conditions.\nFourier series of period 2π and Euler’s formulae.\nEven function & odd function.\nHalf range series (Period π).\nFourier series of functions having arbitrary period (Period 2c).\nHalf range, series (arbitrary period).\nIntroduction & formation of partial differentiate equation.\nLinear partial differentiate equation with constant coefficient.\nNon-homogeneous linear equations."
+      },
+      {
+        "no": 5,
+        "text": "Application of partial differential equation:\nIntroduction & Method of separation of variables.\nOne dimensional wave equation (without proof) and problems.\nOne dimensional heat equation (without proof) and problems.\nTwo dimensional steady state heat flow equation (without proof) & problems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "H.K. Dass&RajnishVerma, Higher Engg. Mathematics. S. Chand & Company Ltd., 2012"
+      },
+      {
+        "no": 2,
+        "book": "B.V. Ramana, Higher Engineering Mathematics, Tata McGraw-Hill Publishing Company Ltd. 2008."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "B.S. Grewal, Higher Engineering Mathematics. Khanna Publisher, 2005."
+      },
+      {
+        "no": 2,
+        "book": "E.Kreyszig, Advance Engineering Mathematics. John Wiley & Sons, 2005."
+      },
+      {
+        "no": 3,
+        "book": "Peter V. O’Neil, Advance Engineering Mathematics. Thomson (Cengage) Learning, 2007."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (ENGINEERING Math -II)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf",
+    "notes": "Print quirks (btech_ag_syllabus_2016-17.pdf): Printed note on p.14 'Note: In case of illustrative examples*, question are not to be set.' qualifies Unit-3 starred items; transcribed at end of Unit-3. | Printed typos kept verbatim: 'partial differentiate equation' (for differential), 'Fourier series &Dirichlet’s', 'H.K. Dass&RajnishVerma'. | Book list printed on p.14 before Unit-5 in extraction order (unit table spans pp.13-14).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

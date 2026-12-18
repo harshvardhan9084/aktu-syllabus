@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S0742",
+    "subject_id": "data-structure-and-algorithms",
+    "subject": "Data Structure and Algorithms",
+    "subject_name_print": "Data Structure and Algorithms | detailed-doc print: DATA STRUCTURE & ALGORITHMS",
+    "primary_code": "ECS-508",
+    "all_codes": [
+      "ECS-508",
+      "RCS406"
+    ],
+    "code_history_all": "ECS-508 (2009-10, sem-5) -> RCS406 (2017-18) - codes printed with detailed syllabus in btech_ece_y2_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Abstract Data Types, Sequences as value definitions, Data types in C, Pointers in C, Data Structures and C, Arrays in C, Array as ADT, One Dimensional Array, Implementing one Dimensional Array, Array as parameters, Two Dimensional Array, Structures in C, Implementing Structures, Unions in C, Implementation of unions, Structure Parameters, Allocation of storage and scope of variables, Recursive Definition and Processes: Factorial Function, Fibonacci Sequence, Recursion in C, efficiency of Recursion, Hashing: Hash Function, Open Hashing, Closed Hashing: Linear Probing, Quadratic Probing, Double Hashing, Rehashing, Extendible Hashing."
+      },
+      {
+        "no": 2,
+        "text": "Stack, Queue And Linked List: Stack definition and examples, Primitive Operations, Example Representing Stacks in C, Push And Pop Operation Implementation, Queue as ADT, C Implementation of Queues, Insert Operation, Priority Queue, Array Implementation of Priority Queue, Inserting and Removing Nodes from a list-linked Implementation of stack, Queue and Priority Queue, Other List Structures, Circular Lists: Stack and Queue as Circular List -Primitive Operations on circular lists, Header Nodes, Doubly Linked Lists, Addition of Long Positive Integers on Circular and Doubly Linked List."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Binary trees: Operations on Binary Trees, Applications of Binary Trees, Binary Tree Representation, Node Representation of Binary Trees, Implicit Array Representation of Binary Tree, Binary Tree Traversal in C, Threaded Binary Tree, Representing List as Binary Tree, Finding the Kth element, Deleting an Element, Trees and their applications: C Representation of trees, Tree Traversals, Evaluating an Expression Tree, Constructing a Tree."
+      },
+      {
+        "no": 4,
+        "text": "Sorting And Searching: General Background of Sorting: Efficiency Considerations, Notations, Efficiency of Sorting, Exchange Sorts: Bubble Sort; Quick Sort; Selection Sort; Binary Tree Sort; Heap Sort, Heap as a Priority Queue, Sorting Using a Heap, Heap Sort Procedure, Insertion Sorts: Simple Insertion, Shell Sort, Address Calculation Sort, Merge Sort, Radix Sort, Sequential Search: Indexed Sequential Search, Binary Search, Interpolation Search."
+      },
+      {
+        "no": 5,
+        "text": "Graphs: Application of Graph, C Representation of Graphs, Transitive Closure, Warshall's Algorithm, Shortest Path Algorithm, Linked Representation of Graphs, Dijkstra's Algorithm, Graph Traversal, Traversal Methods for Graphs, Spanning Forests, Undirected Graph and their Traversals, Depth First Traversal, Application of Depth First Traversal, Efficiency of Depth First Traversal, Breadth First Traversal, Minimum Spanning Tree, Kruskal's Algorithm, Round Robin Algorithm."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Aaron M. Tenenbaum, Yeedidyah Langsam, Moshe J. Augenstein, “Data structures using C and C++”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Reema Theraja, “Data Structure using C”, OUP Publication."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "E. Balagurusamy, “Programming in ANSI C', Second Edition, Tata McGraw Hill Publication."
+      },
+      {
+        "no": 2,
+        "book": "Robert L. Kruse, Bruce P. Leung Clovis L. Tondo, “Data Structures and Program Design in C”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Lipschutz, “Data Structures With C”, Tata McGraw-Hill Education."
+      },
+      {
+        "no": 4,
+        "book": "TH Koreman, “Introduction to Algorithms“, MIT Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted; btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Data Structure and Algorithms)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10); btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; 2017-18: detailed syllabus ingested/verified from btech_ece_y2_syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json; W8a §6b correction (W1/AUTH_TYPO_warshal: printed typo fixed, before preserved in corrections_json)",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'ECS-508, Data Structure and Algorithms'; scheme Sem-V row prints 'Data Structure and Algorithm'. '08' hour marker printed per unit (lectures_per_unit 8). Books under heading 'Test Books and references' (typo 'Test' kept). Typos kept: 'Quesues', 'experession', 'opration', 'Dquesues', 'spare matrices', 'binary tress', 'Transversal', 'hoisting', 'hopcropt', 'Coreman', 'Lisserson', 'Basse', 'Addision'. | Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Reference books heading prints 'References Books:' (sic) — transcribed verbatim. | Reference book 1 prints mismatched quotes ('“Programming in ANSI C'') — transcribed verbatim. | Reference book 4 prints 'TH Koreman' (sic; cf. 'Cormen') and a closing curly double quote before the comma — transcribed verbatim. | Textbook 2 prints 'Reema Theraja' (sic; cf. 'Thareja') — transcribed verbatim. | Unit II prints 'Circular List -Primitive Operations' (hyphen attached to next word) — transcribed verbatim. | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "corrected_AUTH_TYPO_warshal",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

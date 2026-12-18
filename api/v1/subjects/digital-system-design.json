@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S0881",
+    "subject_id": "digital-system-design",
+    "subject": "Digital System Design",
+    "subject_name_print": "Digital System Design | detailed-doc print: DIGITAL SYSTEM DESIGN",
+    "primary_code": "KEC302",
+    "all_codes": [
+      "KEC302",
+      "BEC302"
+    ],
+    "code_history_all": "KEC302 (2020-21, E&C sem-3) - no other authorized doc prints this code -> BEC302 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2020-21 E&C scheme (K-era pattern): sessional CT 30 + TA 20 (=50), end semester TE 100, total 150.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Perform numerous arithmetic and logic simplification using various methods."
+      },
+      {
+        "no": 2,
+        "text": "Design and analyze modular combinational circuits with MUX / DEMUX, Decoder & Encoder"
+      },
+      {
+        "no": 3,
+        "text": "Design & analyze synchronous sequential logic circuits"
+      },
+      {
+        "no": 4,
+        "text": "Analyze various logic families and design circuits using PLDs."
+      },
+      {
+        "no": 5,
+        "text": "Design various ADCs and DACs according to the given specifications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Logic simplification and combinational logic design: Number Systems, Binary arithmetic, signed magnitude representation, Binary codes, code conversion, review of Boolean algebra and Demorgans theorem, SOP & POS forms, Canonical forms, Karnaugh maps up to 5 variables, tabulation method."
+      },
+      {
+        "no": 2,
+        "text": "Combinational circuits: Analysis and Design of combinational circuits, MSI devices like comparators, multiplexers, demultiplexers, encoder, decoder, circuit realization using Multiplexers and decoders, half and full adders, subtractors, serial and parallel adders, BCD adder, barrel shifter and ALU."
+      },
+      {
+        "no": 3,
+        "text": "Sequential logic design: Building blocks like S-R, JK and Master-Slave JK FF, D FF, T FF, edge triggered FF, Flip flop conversion, Applications of Flip Flops: ripple and synchronous counters, Ring counter, Johnson counter, shift registers: SISO, SIPO, PISO, PIPO, Bidirectional shift register, Universal shift register; Finite state machines: Mealy and Moore machines, State diagrams, state reduction, Analysis of clocked sequential circuits, Design of clocked sequential circuits"
+      },
+      {
+        "no": 4,
+        "text": "Logic families and semiconductor memories: TTL NAND gate, specifications, noise margin, propagation delay, fan-in, fan-out, tristate TTL, ECL, CMOS families and their interfacing, memory elements, concept of programmable logic devices like FPGA, logic implementation using programmable devices."
+      },
+      {
+        "no": 5,
+        "text": "Digital-to-Analog converters (DAC): Specifications of DACs, Weighted resistor, R- 2R ladder, Analog-to-digital converters (ADC): Specifications of ADCs, principle of ADC, switched capacitor circuits: Basic concept, practical configurations, ADC etc. ADC Types: dual slope, successive approximation, counting type, flash etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "R.P. Jain, “Modern Digital Electronics,” Tata McGraw Hill, 4th edition, 2009."
+      },
+      {
+        "no": 2,
+        "book": "A. Anand Kumar, “Fundamental of Digital Circuits,” PHI 4th edition, 2018."
+      },
+      {
+        "no": 3,
+        "book": "W.H. Gothmann, “Digital Electronics- An Introduction to Theory and Practice,” PHI, 2nd edition, 2006."
+      },
+      {
+        "no": 4,
+        "book": "D.V. Hall, “Digital Circuits and Systems,” Tata McGraw Hill, 1989."
+      },
+      {
+        "no": 5,
+        "book": "A. K. Singh, “Foundation of Digital Electronics & Logic Design,” New Age Int. Publishers."
+      },
+      {
+        "no": 6,
+        "book": "Subrata Ghosal, “Digital Electronics,” Cengage publication, 2nd edition, 2018"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.4; B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted; btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted",
+    "source_scheme_line": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.2 (sem-III table) SN-3 (3-1-0 / 4 cr / 150)",
+    "source_history": "First appearance: B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 (only authorized doc printing this subject); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "2020-21: detailed syllabus ingested/verified from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (unit1, unit2, unit4, unit5, lpu, textbooks); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2020-21: scheme-line corroboration from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_bme_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co4, co5...); 2019-20: scheme-line corroboration from btech_ece-ei_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended)",
+    "notes": "Combined 'Text/Reference Books:' list under textbooks_structured (6 entries). | Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Single combined 'Text/Reference Books:' list (6 items) printed; not split, so all items recorded under textbooks and reference_books omitted. | Print kept verbatim: 'Demorgans theorem' (missing apostrophe) in Unit-I; book 2 'Fundamental of Digital Circuits'; book 6 ends '2018' with no trailing period; CO 2 and CO 3 printed with no trailing period. | Course outcomes printed without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Subject page header prints code as 'BEC-302' (hyphenated); scheme table prints 'BEC302' (p.5 vs p.2). | Unit-I prints 'Demorgans theorem' (no apostrophe) — kept verbatim. | Unit-V prints 'R- 2R ladder' (space after hyphen) — kept verbatim. | Unit-III prints without trailing full stop — kept verbatim. | Single combined 'Text/Reference Books:' list (p.5). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): Books printed as one combined 'Text/Reference Books:' list; recorded under textbooks. | Unit I prints 'Demorgans theorem' (no apostrophe). | CO2 and CO3 print without trailing period; CO2 prints 'MUX / DEMUX' with spaces around the slash. | Book 6 prints no trailing period after '2018'. | Book 2 prints 'Fundamental of Digital Circuits' (as printed). | No K-levels printed against COs in this document. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S0310",
+    "subject_id": "big-data",
+    "subject": "Big Data",
+    "subject_name_print": "Big Data (BCS061) | detailed-doc print: BCS061 Big Data | detailed-doc print: Big Data (BCS061H) | detailed-doc print: Big Data(BCS061) | detailed-doc print: BIG DATA",
+    "primary_code": "BCS061",
+    "all_codes": [
+      "BCS061",
+      "BCS061H",
+      "BCS-061H",
+      "KCS-061",
+      "NIT067",
+      "KOE097",
+      "BOE099"
+    ],
+    "code_history_all": "BCS061 (2024-25, sem-6) -> BCS061H + BCS-061H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KCS-061 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf -> NIT067 (2015-16) - codes printed with detailed syllabus in btech_it_syllabus_2015-16.pdf -> KOE097 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE099 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate knowledge of Big Data Analytics concepts and its applications in business."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate functions and components of Map Reduce Framework and HDFS."
+      },
+      {
+        "no": 3,
+        "text": "Discuss Data Management concepts in NoSQL environment."
+      },
+      {
+        "no": 4,
+        "text": "Explain process of developing Map Reduce based distributed processing applications."
+      },
+      {
+        "no": 5,
+        "text": "Explain process of developing applications using HBASE, Hive, Pig etc."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K6\", \"K2/K5\", \"K2/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Big Data: Types of digital data, history of \nBig Data innovation, introduction to Big Data platform, \ndrivers for Big Data, Big Data architecture and \ncharacteristics, 5 Vs of Big Data, Big Data technology \ncomponents, Big Data importance and applications, Big \nData features – security, compliance, auditing and \nprotection, Big Data privacy and ethics, Big Data \nAnalytics, Challenges of conventional systems, intelligent \ndata analysis, nature of data, analytic processes and tools, \nanalysis vs reporting, modern data analytic tools."
+      },
+      {
+        "no": 2,
+        "text": "Hadoop: History of Hadoop, Apache Hadoop, the Hadoop \nDistributed File System, components of Hadoop, data \nformat, analyzing data with Hadoop, scaling out, Hadoop \nstreaming, Hadoop pipes, Hadoop Echo System.   \nMap-Reduce: Map-Reduce framework and basics, how \nMap Reduce works, developing a Map Reduce application, \nunit tests with MR unit, test data and local tests, anatomy \nof a Map Reduce job run, failures, job scheduling, shuffle \nand sort, task execution, Map Reduce types, input \nformats, output formats, Map Reduce features, Real-world \nMap Reduce"
+      },
+      {
+        "no": 3,
+        "text": "HDFS (Hadoop Distributed File System): Design of HDFS, \nHDFS concepts, benefits and challenges, file sizes, block \nsizes and block abstraction in HDFS, data replication, how \ndoes HDFS store, read, and write files, Java interfaces to \nHDFS, command line interface, Hadoop file system \ninterfaces, data flow, data ingest with Flume and Scoop, \nHadoop archives, Hadoop I/O: Compression, serialization, \nAvro and file-based data structures. Hadoop Environment: \nSetting up a Hadoop cluster, cluster specification, cluster \nsetup and installation, Hadoop configuration, security in \nHadoop, administering Hadoop, HDFS monitoring & \nmaintenance, Hadoop benchmarks, Hadoop in the cloud"
+      },
+      {
+        "no": 4,
+        "text": "Hadoop Eco System and YARN: Hadoop ecosystem \ncomponents, schedulers, fair and capacity, Hadoop 2.0 \nNew Features – Name Node high availability, HDFS \nfederation, MRv2, YARN, Running MRv1 in YARN.   \nNoSQL Databases: Introduction to NoSQL MongoDB: \nIntroduction, data types, creating, updating and deleing \ndocuments, querying, introduction to indexing, capped \ncollections   \nSpark: Installing spark, spark applications, jobs, stages \nand tasks, Resilient Distributed Databases, anatomy of a \nSpark job run, Spark on YARN   \nSCALA: Introduction, classes and objects, basic types and \noperators, built-in control structures, functions and \nclosures, inheritance."
+      },
+      {
+        "no": 5,
+        "text": "Hadoop Eco System Frameworks: Applications on Big Data \nusing Pig, Hive and HBase   \nPig : Introduction to PIG, Execution Modes of Pig, \nComparison of Pig with Databases, Grunt, Pig Latin, User \nDefined Functions, Data Processing operators,  \nHive - Apache Hive architecture and installation, Hive \nshell, Hive services, Hive metastore, comparison with \ntraditional databases, HiveQL, tables, querying data and \nuser defined functions, sorting and aggregating, Map \nReduce scripts, joins & subqueries.   \nHBase – Hbase concepts, clients, example, Hbase vs \nRDBMS, advanced usage, schema design, advance \nindexing, Zookeeper – how it helps in monitoring a cluster, \nhow to build applications with Zookeeper. IBM Big Data \nstrategy, introduction to Infosphere, BigInsights and Big \nSheets, introduction to Big SQL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, \"Big Data, Big \nAnalytics: Emerging Business Intelligence and Analytic Trends for Today's \nBusinesses\", Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Big-Data Black Book, DT Editorial Services, Wiley."
+      },
+      {
+        "no": 3,
+        "book": "Dirk deRoos, Chris Eaton, George Lapis, Paul Zikopoulos, Tom Deutsch, \n\"Understanding Big Data Analytics for Enterprise Class Hadoop and \nStreaming Data\", McGrawHill."
+      },
+      {
+        "no": 4,
+        "book": "Thomas Erl, Wajid Khattak, Paul Buhler, \"Big Data Fundamentals: \nConcepts, Drivers and Techniques\", Prentice Hall."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (Big Data (BCS061))",
+    "source_history": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (first ingestion 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ce-cst-cse_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (unit2, unit4, T, P, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit2, unit4, textbooks, name_print, codes+BCS061H,BCS-061H); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KCS-061); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (unit4, name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2015-16: detailed syllabus ingested/verified from btech_it_syllabus_2015-16.pdf (codes+NIT067); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (codes+KOE097); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, T, lpu, textbooks...)",
+    "notes": "Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Proposed Lecture counts are NOT uniform for this subject: Unit-I prints 06, Units II-III print 08, Units IV-V print 09 - lectures_per_unit left null and per-unit counts recorded verbatim. | Unit-V lecture count 09 is printed mid-cell (after '...Data Processing operators,') before the Hive/HBase paragraphs continue on page 27 - overflow transcribed in full. | Unit-IV prints 'deleing documents' (deleting), 'HDFS federation,MRv2' (missing space); Unit-II prints 'Map Reducetypes' (missing space) and 'Hadoop Echo System' (Eco) - kept verbatim. | Book 6 prints 'ArshdeepBahga' (missing space) and 'A HandsOn Approach “' (missing space, stray quote) - kept verbatim; book list under combined heading 'Text books and References:'. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Proposed-lecture header on p.25 prints 'Lectures' (plural); unit lecture counts are non-uniform: Unit-I 06, Units II-III 08, Units IV-V 09. | Book list printed under combined heading 'Text books and References:'. | Book 7 prints 'ArshdeepBahga' (no space) and 'A HandsOn Approach ' — kept verbatim. | Unit-V text continues onto p.26 (Hive/HBase/IBM paragraphs). | Semester-VI scheme table (p.3) pools this code under 'Departmental Elective-III'. | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Proposed Lectures printed per unit are NOT uniform: I=06, II=08, III=08, IV=09, V=09; lectures_per_unit set to null (per-unit counts recorded here). | Unit V spans pp.27-28 (continues after page break). | Books printed under combined heading “Text books and References:” (single 18-item list, not split). | Print typos kept verbatim: “Hadoop Echo System”, “Map Reducetypes”, “Flume and Scoop”, “deleing documents”, “ArshdeepBahga”, “A HandsOn Approach “”. | Elective code printed dashed in elective list (BCS-061H, p.4) vs undashed in heading (BCS061H); both recorded. | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.25 lecture-count column header prints 'Proposed Lectures' (plural) and per-unit counts vary (06, 08, 08, 09, 09) — recorded in lectures_per_unit_map; lectures_per_unit left null | p.25-26 Unit-V spans two pages (continues 'Hive - Apache Hive architecture...' at top of p.26) | p.25 typos kept verbatim: 'Hadoop Echo System', 'deleing documents', 'ArshdeepBahga', 'HandsOn' | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Detail header prints 'Big Data(BCS061)' without space | Proposed Lecture column prints non-uniform values 06/08/08/09/09 for Units I-V; recorded in lectures_per_unit_map | Book list printed under single heading 'Text books and References:' (18 items, not split) | Typos/glues kept verbatim: 'Hadoop Echo System' and 'Map Reducetypes' (Unit-II), 'Scoop' (Unit-III, likely Sqoop), 'HDFS federation,MRv2' (Unit-IV), 'deleing' (Unit-IV), 'operators, Hive -' glue (Unit-V), 'ArshdeepBahga' and 'A HandsOn Approach ' (book 6), 'John Wiley & sons' (book 16) | Unit-IV prints double space in 'Spark  job run' and 'Spark  on YARN' as extracted; CO KL values print without space ('K1,K2') | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Marks/credit from the 'Departmental Elective-III' slot row of the SEMESTER-VI scheme table (p.3): 3-0-0, CT 30, TA 20, Total 50, End Sem 100, Total 150, Credit 3 (elective pages do not print their own marks). | Proposed Lectures are NOT uniform 08 for this subject: Unit-I 06, Unit-II 08, Unit-III 08, Unit-IV 09, Unit-V 09 as printed; lectures_per_unit therefore left unset. | Unit-V spans pp.26-27: 'Hadoop Eco System Frameworks: ... Data Processing operators,' prints on p.26 and the Hive/HBase/IBM paragraphs print on p.27 as continuation of the Unit-V row. | Heading prints 'Text books and References:' — single combined list of 18 items; stored under textbooks. | Printed typo kept verbatim: 'Hadoop Echo System' (Unit-II), 'deleing documents' (Unit-IV), 'Resilient Distributed Databases' (Unit-IV), 'ArshdeepBahga' and 'HandsOn' (book 6), 'Scoop' (Unit-III). |  | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac, btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88, btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858) — no printed scheme row recoverable",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010117",
+        "branch": "Computer Science & Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

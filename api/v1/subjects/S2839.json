@@ -1,0 +1,92 @@
+{
+  "data": {
+    "rr_id": "S2839",
+    "subject_id": "technology-of-printing-ii",
+    "subject": "Technology of Printing-II",
+    "subject_name_print": "Technology of Printing-II",
+    "primary_code": "EC801",
+    "all_codes": [
+      "EC801",
+      "RTC602"
+    ],
+    "code_history_all": "EC801 () -> RTC602 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Various styles of printing (1) including resist (1) & discharge style of printing (1) \nPrinting of cotton) wool and silk with different dye classes (4). \nTotal lecture required=7"
+      },
+      {
+        "no": 2,
+        "text": "Unit-2: Printing of polyester (2) nylon (2) acrylic (2) and polyester (2) cotton blends with \ndifferent dye classes. \nTotal lecture required=8"
+      },
+      {
+        "no": 3,
+        "text": "Pigment printing of cotton (3), Other styles of printing like raised (1)  crepon(1) \ndamask(1) metal (1) and flock(1) \nTotal lecture required = 8"
+      },
+      {
+        "no": 4,
+        "text": "), Faults in printing & their prevention (2),  Methods of print fixation (2) after \ntreatment after printing (3) \nTotal lecture required =7"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted; #0fad0dfc23287c88 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Technology of Printing-II)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #0fad0dfc23287c88 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (codes+RTC602); W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (): Unit headings use hyphen and colon (e.g., 'Unit-1:') | Stray closing parenthesis after 'cotton' in unit 1: 'Printing of cotton) wool and silk' | Unit 4 begins with a stray ')' before 'Faults' | Double spaces present in unit 3 and unit 4 | Page number '62' appears after the last unit | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): scheme-row extraction empty | W10d probe: 10/10 spans verified (unit1_text@7a468bc7f1bd6ba0 pp.62; unit2_text@7a468bc7f1bd6ba0 pp.62; unit2_text@7a468bc7f1bd6ba0 pp.62 …) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard) | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'departmental') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.62",
+    "quality_flags": "TOKEN_N_LOWER;w10d_token_n_faithful_print;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1770",
+    "subject_id": "machine-drawing-i-lab",
+    "subject": "Machine Drawing-I Lab",
+    "subject_name_print": "EME – 352: MACHINE DRAWING-I LAB | detailed-doc print: EME – 352: MACHINE DRAWING-I LAB (detail heading p.17) | scheme p.2 row 9: 'EME-352 |  Machine Drawing-I'",
+    "primary_code": "EME352",
+    "all_codes": [
+      "EME352"
+    ],
+    "code_history_all": "EME352 (2009-10, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction (1 drawing sheet) Graphics Language, Classification of drawings, Principles of drawing, IS codes for machine drawing, scales, types of lines, section lines, Dimensioning 2"
+      },
+      {
+        "no": 2,
+        "text": "Orthographic Projections (1 drawing sheet) Principle of first angle and third angle projection, drawing of machine elements in first angle projection, selection of views, sectional views 2"
+      },
+      {
+        "no": 3,
+        "text": "Screwed fasteners (2 drawing sheet) Thread nomenclature, Forms of thread, Thread series, designation, Representation of threads, Bolted joints, Locking arrangement of nuts 2"
+      },
+      {
+        "no": 4,
+        "text": "Keys and Cotters and Pin joint (1 drawing sheet) 2 Types of keys, Cotter joint or Knuckle joint"
+      },
+      {
+        "no": 5,
+        "text": "Shaft Couplings (1 drawing sheet) 2 Introduction, Rigid coupling or Flexible coupling"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Machine Drawing-KL Narayana, P Kannaiah, KV Reddy-New Age"
+      },
+      {
+        "no": 2,
+        "book": "Machine Drawing-PS Gill-SK Kataria & sons"
+      },
+      {
+        "no": 3,
+        "book": "Machine Drawing-N. Siddheshwar, P Kannaiah, VVS Shastry, Tata McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Engineering drawing Practice for School and Colleges, SP46-1988 (BIS)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EME – 352: MACHINE DRAWING-I LAB)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (unit4, unit5, L, T, name_print, units_count=5)",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Topics printed with '(n drawing sheet)' annotations and trailing hour digits (2,2,2,2,2,1,1), not as Unit-I..V; a further topic 'Free hand sketching* Introduction, Need for free hand sketching, Free hand sketching of foundation bolts, studs, pulleys, couplings etc.' with footnote '* students may be asked to submit the free hand sketching assignment at the end of the semester' prints at top of p.14. | Scheme (p.2) row 9 prints 'EME - 352 Machine Drawing-I' 0-0-3, credit 1. | Book list headed 'Books and References:' (single combined list). | Print quirks (btech_me-pe_syllabus_2009-10.pdf): Detailed lab content printed in eight titled sections with per-section drawing-sheet counts and hour numbers — recorded verbatim as units 1-8 (not Unit-I..V). | Section order quirk as printed: in 'Keys and Cotters and Pin joint' the hour number '2' prints before the descriptive line ('2 Types of keys, Cotter joint or Knuckle joint'). | Trailing footnote '* students may be asked to submit the free hand sketching assignment at the end of the semester' kept verbatim in unit 8. | Printed typos kept verbatim: 'Siddeshswar'; '2 drawing sheet' (singular). | Books list printed under heading 'Books and References:' — kept in textbooks. | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (EME – 352: MACHINE DRAWING-I LAB) (provenance-quote) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged | W12a (owner directive D2 2026-11-13): noted typo(s) Siddeshswar FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

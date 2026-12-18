@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0005",
+    "subject_id": "adaptive-signal-processing",
+    "subject": "Adaptive Signal Processing",
+    "subject_name_print": "ADAPTIVE SIGNAL PROCESSING",
+    "primary_code": "BAC-051",
+    "all_codes": [
+      "BAC-051"
+    ],
+    "code_history_all": "BAC-051 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the Signal processing in the conversion of analog to discrete signals."
+      },
+      {
+        "no": 2,
+        "text": "Apply mathematical tools to real-world signal processing."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the sampling rate conversion methodologies."
+      },
+      {
+        "no": 4,
+        "text": "Apply the fundamental knowledge of adaptive filtration for signal processing."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital Processing of Continuous-Time Signals: Sampling of low pass continuous-time signals; Bandpass Sampling, Aliasing, reconstruction of sampled signal. Anti-aliasing filter characteristics, Physical reliability of systems, analog to discrete signal representations."
+      },
+      {
+        "no": 2,
+        "text": "IIR filter design by approximation of derivatives, Inverse Chebyshev filter, Elliptic filters. Overview of FIR filter design using window function."
+      },
+      {
+        "no": 3,
+        "text": "Multirate digital signal processing, Basic structures for sampling rate conversion, Decimators, and Interpolators; Multistage design of interpolators and decimators; Polyphase decomposition and FIR structures;"
+      },
+      {
+        "no": 4,
+        "text": "Filtering Problems, Adaptive filters, Linear Filter Structures: Transversal Filter. Introduction of Adaptive filtering algorithms: LMS Algorithm, RLS Algorithm."
+      },
+      {
+        "no": 5,
+        "text": "Go Programming Concepts: Module 1 - Getting Started: Go Runtime and Compilations, Keywords and Identifiers, Constants and Variables, Operators and Expressions, Local Assignments, Booleans, Numerics, Characters, Pointers and Addresses, Strings Module 2 – Constructs: if-else and switch, for Statements, Counter-controlled Iterations, Condition-controlled Iterations, Range Loops, using break and continue Module 3 – Functions: Parameters and Return Values, Call by Value and Reference, Named Return Variables, Blank Identifiers, Variable Argument Parameters, Using defer statements, Recursive Functions, Functions as Parameters, Closures Module 4 - Working with Data: Array Literals, Multidimensional Arrays, Array Parameters, Slices and Slice Parameters, Multidimensional Slices, Reslicing, Maps and Map Parameters, Map Slices, Structures and Structure Parameters, Structure Tags and Fields, Embedded Structures, Recursive Structures Module 5 - Methods and Interfaces: Method Declarations, Functions vs. Methods, Pointer and Value Receivers, Method Values and Expressions, Interface Types and Values, Type Assertions and Type Switches, Method Sets with Interfaces, Embedded Interfaces, Empty Interfaces, Working with Interfaces Module 6 - Goroutines and Channels: Concurrency vs. Parallelism, Goroutine Functions and Lambdas, Wait Groups, Channels, Sending and Receiving, Unbuffered and Buffered Channels, Directional Channels, Multiplexing with select, Timers and Tickers Module 7 - Packages and Testing: Packages and Workspaces, Exporting Package Names, Import Paths and Named Imports, Package Initializations, Blank Imports, Unit Testing with Test Functions, Table Tests and Random Tests, Benchmarking Module 8 - Working with Go: Files and Directories, Reading Directories, Reading Files, Writing Files, Copying Files, Error Strategies, Panic and Recover, Package Error Handling, Regular Expressions"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "“Digital Signal Processing, 4th Edition” by Proakis and Manolakis, Prentice Hall, 2007 (ISBN: 0-13-187374-1)."
+      },
+      {
+        "no": 2,
+        "book": "Vetterli, J. Kovacevic, and V. K. Goyal, “Foundation of Signal Processing”, Cambridge University Press, 2014"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rabiner & Gold, “Theory & application of digital Signal Processing”, PHI 1992."
+      },
+      {
+        "no": 2,
+        "book": "Roman kuc, “Introduction to Digital Signal Processing,” McGraw hill Edition."
+      },
+      {
+        "no": 3,
+        "book": "Openheim AV & Schafer RW, “Discrete Time Signal Processing” PHI."
+      },
+      {
+        "no": 4,
+        "book": "Fredric J Harris, “Multirate Signal Processing for Communication Systems”, ISBN: 9788770222105, River Publishers Series in Signal, Image and Speech Processing."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (ADAPTIVE SIGNAL PROCESSING)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Unit-V prints a Go programming course (Modules 1-8, 16 lectures) disjoint from the subject's signal-processing Units I-IV — verbatim as printed | Unit-III topic text ends with a semicolon, no closing period — verbatim | Only 4 COs printed (other subjects print 5) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

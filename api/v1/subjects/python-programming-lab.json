@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S2527",
+    "subject_id": "python-programming-lab",
+    "subject": "Python Programming Lab",
+    "subject_name_print": "Python Programming Lab",
+    "primary_code": "BMC351",
+    "all_codes": [
+      "BMC351"
+    ],
+    "code_history_all": "BMC351 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Interpret the fundamental Python syntax and semantics and be fluent in the use \nof Python control flow statements."
+      },
+      {
+        "no": 2,
+        "text": "Express proficiency in the handling of strings and functions"
+      },
+      {
+        "no": 3,
+        "text": "Determine the methods to create and manipulate Python programs by utilizing \nthe data structures like lists, dictionaries, tuples and sets."
+      },
+      {
+        "no": 4,
+        "text": "Use OO concepts while programming in Python"
+      },
+      {
+        "no": 5,
+        "text": "Work with Python using GUI."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K1\", \"K3\", \"K1\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Programs based on the concepts of:  \n1. Building Python Modules  \n2. Obtaining user Data  \n3. Printing desired output  "
+      },
+      {
+        "no": 2,
+        "exp": "Programs based on the concepts of:  \n1. Conditional if statements  \n2. Nested if statements  \n3. Using else if and elif  "
+      },
+      {
+        "no": 3,
+        "exp": "Programs based on the concepts of Iteration using different kinds of loops Usage of Data Structures: \n1. Strings  \n2. Lists  \n3. Tuples  \n4. Sets  \n5. Dictionary  "
+      },
+      {
+        "no": 4,
+        "exp": "Program based on the concepts of User-defined modules and Standard Library (random, numpy, scipy, \nsys, Math Module, String Module, List Module).  "
+      },
+      {
+        "no": 5,
+        "exp": "Program based on Input Output.  "
+      },
+      {
+        "no": 6,
+        "exp": "Program based on exception Handling.  "
+      },
+      {
+        "no": 7,
+        "exp": "Program based on Simple Data Analysis"
+      },
+      {
+        "no": 8,
+        "exp": "Program based on Pandas."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (Python Programming Lab)",
+    "source_history": "mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mca_y2_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca_y2_syllabus_2025-26.pdf): Line 'Programs based on the concepts of Iteration using different kinds of loops Usage of Data Structures:' appears to merge two separate headings. | Note at end: 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner.' | Course Outcome header printed as 'Course Outcome ( CO)' with a space before CO.",
+    "quality_flags": "reviewed_book_block;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

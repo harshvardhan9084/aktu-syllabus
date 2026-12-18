@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S2050",
+    "subject_id": "ngp",
+    "subject": "NGP",
+    "subject_name_print": "NGP",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "NGP-301 (2014-15, sem-3) -> NGP-401 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf; NGP401 re-assigned by AKTU to General Proficiency per the 2014-15 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); NGP301 re-assigned by AKTU to GP per the 2014-15 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted",
+    "source_scheme_line": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (NGP)",
+    "source_history": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (first ingestion 2014-15); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ece-group_y2_syllabus_2014-15.pdf; 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (codes+NGP-401); NGP401 ownership transferred to general-proficiency per newest printed scheme/syllabus evidence (recorded B3 remedy); NGP301 ownership transferred to gp per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "flags: scheme_row_only | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): SCHEME-ROW-ONLY: scheme row p.2 S.No 11 prints only 'NGP-301 | NGP | 50 | 50 | --' — L/T/P, CT, TA and ESC cells are printed BLANK; sessional Total = 50, Subject Total = 50, Credit column prints '--'. | No expansion of the abbreviation 'NGP' is printed anywhere in the document; no units/experiments printed. | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (full text layer probed) | W10f probe: no_primary_code",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S0581",
+    "subject_id": "computer-aided-drug-design-practical",
+    "subject": "Computer Aided Drug Design (Practical)",
+    "subject_name_print": "Computer Aided Drug Design (Practical)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP610P (2026-27, sem-6) - BP610P slot print owned by computer-aided-drug-design-elective-pool per the 2026-27 era scheme (elective-pool row owns the printed slot code (B06-prep rule 1)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Familiarize students with target identification and protein preparation using biological databases and molecular visualization tools.\", \"2. Develop skills in ligand design, optimization, and 3D conformer generation using computational chemistry software.\", \"3. Provide practical understanding of molecular docking and interaction analysis for structure-based drug design.\", \"4. Introduce pharmacophore modelling and QSAR techniques for virtual screening and predictive modelling.\", \"5. Train students in ADMET prediction and molecular dynamics simulations for evaluating drug-likeness and stability of drug target complexes.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Retrieve and prepare biological targets from protein databases and analyze active sites using molecular modelling tools."
+      },
+      {
+        "no": 2,
+        "text": "Design and optimize ligand structures and generate energetically stable conformers for computational drug design studies."
+      },
+      {
+        "no": 3,
+        "text": "Perform molecular docking and analyze drug target interactions to evaluate ligand binding affinity and stability."
+      },
+      {
+        "no": 4,
+        "text": "Apply pharmacophore modelling and QSAR methods for virtual screening and prediction of biological activity."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate  drug  candidates  using  ADMET  prediction  tools  and  molecular  dynamics simulations to assess drug-likeness and complex stability."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Leach, A.R., Molecular Modelling: Principles and Applications. Harlow: Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Todeschini, R. and Consonni, V., Molecular Descriptors for Chemoinformatics. Weinheim: Wiley-VCH."
+      },
+      {
+        "no": 3,
+        "book": "Gupta, S.P., QSAR and Molecular Modeling. Berlin: Springer."
+      },
+      {
+        "no": 4,
+        "book": "Jorgensen, W.L., Efficient Drug Discovery and Development. Hoboken, NJ: Wiley."
+      },
+      {
+        "no": 5,
+        "book": "Bultinck, P., De Winter, H., Langenaeker, W. and Tollenaere, J.P., Computational Medicinal Chemistry for Drug Discovery. New York: Marcel Dekker."
+      },
+      {
+        "no": 6,
+        "book": "Andrew, L.H. and Brown, F.K., Rational Drug Design: Novel Methodology and Practical Applications. Washington, DC: American Chemical Society."
+      },
+      {
+        "no": 7,
+        "book": "Ward, S.E. and Davis, A., The Handbook of Medicinal Chemistry: Principles and Practice."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Target Identification and Preparation Retrieve protein sequence or structural information from publicly available biological databases. Prepare the target protein by removing unwanted molecules, correcting structural issues, and adding necessary atoms or charges using appropriate molecular visualization or preparation tools. Identify potential binding or active sites using computational methods that analyze structural pockets and cavities."
+      },
+      {
+        "no": 2,
+        "exp": "Ligand Design and Optimization Design or sketch candidate molecules using suitable molecular drawing tools. Convert structures into three-dimensional form and optimize their geometry using computational chemistry methods. Generate multiple conformations of the molecule and perform energy minimization to obtain stable structures."
+      },
+      {
+        "no": 3,
+        "exp": "Molecular Docking Perform docking simulations using computational docking platforms to predict the interaction between ligands and the target protein. Examine binding orientations and molecular interactions using visualization tools. Rank compounds based on predicted binding affinity and interaction quality."
+      },
+      {
+        "no": 4,
+        "exp": "Pharmacophore Modeling Identify essential molecular features responsible for biological activity such as hydrogen bond donors/acceptors, hydrophobic regions, and aromatic centers. Construct pharmacophore models representing these key features. Use these models to screen compound libraries for molecules that match the required feature pattern."
+      },
+      {
+        "no": 5,
+        "exp": "QSAR Modeling Calculate molecular descriptors that represent structural and physicochemical properties of compounds. Develop predictive statistical or machine learning models that relate these descriptors to biological activity. Validate models using appropriate validation techniques such as cross-validation and external datasets."
+      },
+      {
+        "no": 6,
+        "exp": "ADMET Prediction Evaluate pharmacokinetic and toxicity properties computationally, including: o Absorption o Distribution o Metabolism o Excretion o Toxicity Use predictive computational models and online resources to assess drug-likeness and safety profiles."
+      },
+      {
+        "no": 7,
+        "exp": "Molecular Dynamics Simulations Conduct simulations to study the dynamic behavior of the protein ligand complex over time. Analyze parameters such as structural stability, atomic fluctuations, hydrogen bonding, and interaction persistence. Visualize simulation trajectories to understand conformational changes and binding stability."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP610P | SEC* – Elective 4 (Practical) | 2 | 10 | 10 | 3 Hr | 20 | 30 | 3 Hr | 50 | 1)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP610P dropped to narrative (owner: computer-aided-drug-design-elective-pool)",
+    "notes": "flags: elective-pool-code-slot (AKTU print: APPENDIX 'List of Recommended Electives (AEC/SEC/VAC)' assigns ONE code to SEVERAL candidate courses — p.220 + per-course appendix sections) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

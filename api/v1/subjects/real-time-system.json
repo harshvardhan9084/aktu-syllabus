@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S2561",
+    "subject_id": "real-time-system",
+    "subject": "Real Time System",
+    "subject_name_print": "REAL TIME SYSTEM | detailed-doc print: Real Time System (KCS-063) | detailed-doc print: NEC-013R REAL TIME SYSTEMS | detailed-doc print: REAL TIME SYSTEMS | detailed-doc print: REC053 REAL TIME SYSTEMS | detailed-doc print: REAL TIME SYSTEM | detaile",
+    "primary_code": "NCS-082",
+    "all_codes": [
+      "NCS-082",
+      "KCS-063",
+      "NEC-013R",
+      "NEC013R",
+      "REC053",
+      "ECS-081",
+      "KOE-061"
+    ],
+    "code_history_all": "NCS-082 (2016-17, sem-8) -> KCS-063 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf -> NEC-013R + NEC013R (2016-17) - codes printed with detailed syllabus in btech_ece_syllabus_2016-17.pdf -> REC053 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> ECS-081 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> KOE-061 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe concepts of Real-Time systems and modeling."
+      },
+      {
+        "no": 2,
+        "text": "Recognize the characteristics of a real-time system in context with real time scheduling."
+      },
+      {
+        "no": 3,
+        "text": "Classify various resource sharing mechanisms and their related protocols."
+      },
+      {
+        "no": 4,
+        "text": "Interpret the basics of real time communication by the knowledge of real time models and\nprotocols."
+      },
+      {
+        "no": 5,
+        "text": "Apply the basics of RTOS in interpretation of real time systems."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K4\", \"K3\", \"K4/K5\", \"K2/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "I\nIntroduction\nDefinition, Typical Real Time Applications: Digital Control, High Level\nControls, Signal Processing etc., Release Times, Dead-lines, and Timing\nConstraints, Hard Real Time Systems and Soft Real Time Systems,\nReference Models for Real Time Systems: Processors and Resources,\nTemporal Parameters of Real Time Workload, Periodic Task Model,\nPrecedence Constraints and Data Dependency.\n8"
+      },
+      {
+        "no": 2,
+        "text": "II\nReal Time Scheduling\nCommon Approaches to Real Time Scheduling: Clock Driven Approach,\nWeighted Round Robin Approach, Priority Driven Approach, Dynamic\nVersus Static Systems, Optimality of Effective-Deadline-First (EDF) and\nLeast-Slack-Time-First (LST) Algorithms, Rate Monotonic Algorithm,\nOffline Versus Online Scheduling, Scheduling Aperiodic and Sporadic jobs\nin Priority Driven and Clock Driven Systems.\n8"
+      },
+      {
+        "no": 3,
+        "text": "III Resources Sharing\nEffect of Resource Contention and Resource Access Control (RAC), Non-\npreemptive Critical Sections, Basic Priority-Inheritance and Priority-Ceiling\nProtocols, Stack Based Priority- Ceiling Protocol, Use of Priority-Ceiling\nProtocol in Dynamic Priority Systems, Preemption Ceiling Protocol, Access\nControl in Multiple-Module Resources, Controlling Concurrent Accesses to\nData Objects.\n8"
+      },
+      {
+        "no": 4,
+        "text": "IV Real Time Communication\nBasic Concepts in Real time Communication, Soft and Hard RT\nCommunication systems, Model of Real Time Communication, Priority-\nBased Service and Weighted Round-Robin Service Disciplines for Switched\nNetworks, Medium Access Control Protocols for Broadcast Networks,\nInternet and Resource Reservation Protocols."
+      },
+      {
+        "no": 5,
+        "text": "V Real Time Operating Systems and Databases\nFeatures of RTOS, Time Services, UNIX as RTOS, POSIX Issues,\nCharacteristic of Temporal data, Temporal Consistency, Con-currency\nControl, Overview of Commercial Real Time databases.\n8"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Real Time Systems – Jane W. S. Liu, Pearson Education Publication."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Real Time Systems – Mall Rajib, Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Real-Time Systems: Scheduling, Analysis, and Verification – Albert M. K. Cheng, Wiley."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted; #ff5f0fe097f3f4bd pp.as-drafted; #a7b5fe659acf462d pp.as-drafted; btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted; btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (REAL TIME SYSTEM)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11); #ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested ); #a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested ); btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, textbooks...); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (lpu, name_print); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (unit3, sessional_ct, sessional_ta, ese_te_pe, total_marks, refbooks, name_print, codes+REC053); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, ese_te_pe...); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-081); : detailed syllabus ingested/verified from  (codes+KOE-061); : scheme-line corroboration from  (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2020-21.pdf (unit1, unit2, unit3, unit5, co4, lpu, name_print); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1-aicte_2020-21.pdf (unit1, unit2, unit3, unit5, co4, session=2020-21, name_print); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2020-21.pdf (unit1, unit2, unit3, unit5, co4, name_print)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective V' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 45 PERIODS'. | Unit hours printed trailing the topic line of each unit; kept verbatim in body; also recorded in lectures_per_unit. | Printed run-together words kept: 'Laplanta,SeppoJ.Ovaska' (ref 2). | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.28 per-unit lecture counts vary (05, 09, 09, 09, 08) — recorded in lectures_per_unit_map; lectures_per_unit left null | name variants: detailed p.28 title prints 'Real Time System'; scheme pool p.3 prints 'Real Time Systems' — both kept | p.28 textbook 2 prints 'Phillip A Laplanta,SeppoJ.Ovaska' without spaces — kept verbatim | Print quirks (btech_ece_syllabus_2016-17.pdf): Detail header prints 'NEC-013R REAL TIME SYSTEMS' (hyphenated code, caps name); Departmental Elective –I list (p.3) prints 'NEC013R Real Time Systems'. Both variants recorded. | Books 1-5 printed under heading 'Text Book:' and 1-4 under 'Reference Book:' (singular headings with 5/4 items, as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.18 heading prints 'NEC-013R REAL TIME SYSTEMS' (code with dash, name all caps); p.3 elective list prints 'NEC013R Real Time Systems'. | Printed lecture counts vary per unit (8/10/12/8/10); recorded in lectures_per_unit dict. | Unit texts embed lab-task sentences (e.g. 'Analog-to-Digital Converter Lab: ...', 'Introduction to the CCS IDE: ...') exactly as printed. | Books header on p.19 prints 'Text Book:' but lists 5 numbered items continuing onto p.20; 'Reference Book:' lists 4 TI documents. | Print artifacts kept: 'Krishna .C.M', books 1 and 4 end without periods; book 3 comma before quote differs from book 2. | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Reference Book list is printed on the following page (p.14) after the Text Book list on p.13. | Elective pool: DEPTT ELECTIVE COURSE–1 (scheme row 'REC051-055 Deptt. Elective Course 1', 3--1--0). | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   45 PERIODS'. | Hour counts: I=5, II=10, III=10, IV=10, V=10. | Typos verbatim: 'Phillip A Laplanta,SeppoJ.Ovaska', 'Mc Graw Hills'. | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective V' (p.2). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Typo 'Charecteristic' in Unit V (should be 'Characteristic'). | Typo 'Consistencey' in Unit V (should be 'Consistency'). | Inconsistent capitalization: 'Real time' in Unit IV vs 'Real Time' elsewhere. | Extra spaces after 'Resources Sharing' in Unit III and after 'systems,' in Unit IV. | Line break after 'POSIX' in Unit V. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Unit IV has no lecture count printed. | Some words contain unusual hyphens: 'Dead-lines', 'Con-currency', 'Priority-Ceiling'. | Unit headings are formatted inconsistently: some on separate lines (I, II, V), some inline (III, IV). | Print quirks (): Unit IV lacks a lecture count | Unit numbers sometimes appear on same line as title (III, IV, V) | Print quirks (btech_y3s6_open-elective-1-aicte_2020-21.pdf): Unit IV has no lecture count printed. | Some words contain unusual hyphens: 'Dead-lines', 'Con-currency', 'Priority-Ceiling'. | Unit headings are formatted inconsistently: some on separate lines (I, II, V), some inline (III, IV). | Print quirks (btech_y3s6_open-elective-1_2020-21.pdf): Unit IV lacks a lecture count | Unit numbers sometimes appear on same line as title (III, IV, V)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

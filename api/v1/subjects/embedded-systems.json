@@ -1,0 +1,168 @@
+{
+  "data": {
+    "rr_id": "S1019",
+    "subject_id": "embedded-systems",
+    "subject": "Embedded Systems",
+    "subject_name_print": "EMBEDDED SYSTEMS | detailed-doc print: BEN062: EMBEDDED SYSTEMS | detailed-doc print: EMBEDDED SYSTEMS | detailed-doc print: EMBEDDED SYSTEM | detailed-doc print: EMBEDDED SYSTEM | detailed-doc print: EMBEDDED SYSTEM | detailed-doc print: EMBEDDED SY",
+    "primary_code": "NCS-087",
+    "all_codes": [
+      "NCS-087",
+      "RCS070",
+      "KEN 062",
+      "BEN062",
+      "EEC-047",
+      "ECS-083",
+      "KOE-062",
+      "BOE062",
+      "NEE-043"
+    ],
+    "code_history_all": "NCS-087 (2016-17, sem-8) -> RCS070 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> KEN 062 (2020-21) - codes printed with detailed syllabus in btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEN062 (2024-25) - codes printed with detailed syllabus in btech_eee-ece_y3_syllabus_2024-25.pdf -> EEC-047 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf -> ECS-083 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> KOE-062 () - codes printed with detailed syllabus in  -> BOE062 () - codes printed with detailed syllabus in  -> NEE-043 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf; NEC802 printed on this  scheme for this subject — code stays owned by optical-networks per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner); NEC802 printed on this  scheme for this subject — code stays owned by optical-networks per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basics of Microprocessor",
+    "objectives_print": "[\"Attain the knowledge of embedded system and its development environment.\", \"Gain the knowledge of RTOS based embedded system design and its applications.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basics of embedded system and its structural units."
+      },
+      {
+        "no": 2,
+        "text": "CO3: Analyze the embedded system specification and develop software programs."
+      },
+      {
+        "no": 3,
+        "text": "Understand all the applications of the embedded system and designing issues."
+      },
+      {
+        "no": 4,
+        "text": "CO3: Understand the RTOS based embedded system design."
+      },
+      {
+        "no": 5,
+        "text": "CO3: Understand all the applications of the embedded system and designing issues."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Embedded Systems: Introduction to Embedded Systems – The build process for embedded systems- Structural units in Embedded processor, selection of processor & memory devices- DMA – Memory management methods- Timer and Counting devices, Watchdog Timer, Real Time Clock, In circuit emulator, Target Hardware Debugging."
+      },
+      {
+        "no": 2,
+        "text": "Embedded Networking: Embedded Networking: Introduction, I/O Device Ports & Buses– Serial Bus communication protocols – RS232 standard – RS422 – RS485 – CAN Bus -Serial Peripheral Interface (SPI) – Inter Integrated Circuits (I2C) –need for device drivers."
+      },
+      {
+        "no": 3,
+        "text": "Embedded Firmware Development Environment: Embedded Product Development Life Cycle objectives, different phases of EDLC, Modelling of EDLC; issues in Hardware-software Co-design, Data Flow Graph, state machine model, Sequential Program Model, concurrent Model, object oriented Model."
+      },
+      {
+        "no": 4,
+        "text": "RTOS Based Embedded System Design: Introduction to basic concepts of RTOS- Task, process & threads, interrupt routines in RTOS, Multiprocessing and Multitasking, Preemptive and non preemptive scheduling, Task communication shared memory, message passing-, Inter process Communication – synchronization between processes- semaphores, Mailbox, pipes, priority inversion, priority inheritance, comparison of Real time Operating systems: Vx Works, чC/OS-II, RT Linux."
+      },
+      {
+        "no": 5,
+        "text": "Embedded System Application Development: Design issues and techniques Case Study of Washing Machine- Automotive Application- Smart card System Application."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Wayne Wolf, \"Computers as Components: Principles of Embedded Computer System Design\", Elsevier, 2006."
+      },
+      {
+        "no": 2,
+        "book": "Michael J. Pont, \"Embedded C\", Pearson Education, 2007."
+      },
+      {
+        "no": 3,
+        "book": "Steve Heath, \"Embedded System Design\", Elsevier, 2005."
+      },
+      {
+        "no": 4,
+        "book": "Muhammed Ali Mazidi, Janice Gillispie Mazidi and Rolin D. McKinlay, \"The 8051"
+      },
+      {
+        "no": 5,
+        "book": "Microcontroller and Embedded Systems\", Pearson Education, Second edition, 2007."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Prasad, Embedded /Real Time System,Concept,Design  and Programming Black Book, Wiley India"
+      },
+      {
+        "no": 2,
+        "book": "H.Kopetz, “Real-Time Systems”, Kluwer"
+      },
+      {
+        "no": 3,
+        "book": "R.Gupta, “Co-synthesis of Hardware and Software for Embedded Systems”, Kluwer"
+      },
+      {
+        "no": 4,
+        "book": "Shibu K.V., “Introduction to Embedded Systems”, TMH"
+      },
+      {
+        "no": 5,
+        "book": "Marwedel, “Embedded System Design”, Springer"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted; #ff5f0fe097f3f4bd pp.as-drafted; #a7b5fe659acf462d pp.as-drafted; #f987c26d1e14903f pp.as-drafted; btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted; btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted; btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (EMBEDDED SYSTEMS)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11); #ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested ); #a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested ); #f987c26d1e14903f pp.as-drafted (detailed syllabus ingested ); btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, kls, name_print, codes+BEN062); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-047); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-083); : detailed syllabus ingested/verified from  (codes+KOE-062); : scheme-line corroboration from  (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+BOE062); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co3, objectives...); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (unit4, textbooks, objectives, name_print); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co3, textbooks...); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (unit4, textbooks, objectives, session=2024-25, name_print); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-043); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); NEC802  scheme print recorded as narrative; ownership stays with optical-networks; NEC802  scheme print recorded as narrative; ownership stays with optical-networks; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective VI' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | No printed TOTAL lecture/periods line for this subject (units I-IV 10 each, Unit-V 5). | Unit hours printed on heading lines; recorded in lectures_per_unit. | Printed run-together words kept: 'Processing.Modeling' (Unit-III), 'FormalVerification ,', 'OS,Development' (Unit-V), 'System,Concept,Design' (ref 1). | Printed heading is 'References:'; all 4 items stored under reference_books. | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Detailed page header prints L-T-P as '3-0-0'; scheme slot row (CS Elective-3) prints 3--0--0/Cr3 — consistent. | Unit-IV prints 'чC/OS-II' with a Cyrillic 'ч' (for µC/OS-II) as printed. | Textbook list: one book title is split across items 4 and 5 in print ('...“The 8051' / 'Microcontroller and Embedded Systems”, Pearson Education...'). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Unit headers printed 'Unit1:'..'Unit5:' (no space) as printed. | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table slot row (Sl. No. 4). | Code printed with internal space 'KEN 062' in the p.3 DEPARTMENT ELECTIVE - III list (scheme slot prints 'KE*06*'); verbatim printed form kept (note KEN prefix). | Printed typos kept verbatim: 'ASIP'S .', '80386, 80486,ARM', 'devices the microcontroller' (missing 'with'), 'there use in embedded system', 'DanielTabak,Tata', 'John Willey', 'Tata , McGraw-Hill', CO1 no trailing period. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): N-series elective code BEN062 printed for this DE-III member (pool token prints BEE*06*). | Unit headings printed as 'Unit1:'..'Unit5:' (no hyphen). | CO3 prints 'there use' (sic); CO1 ends without full stop - kept verbatim. | Unit-3 prints 'ASIP'S' followed by a period separated at line break - transcribed 'ASIP'S .'; also 'FSMD, data path & FSM , General' (space before comma) - kept verbatim. | Textbook 1 prints 'John Willey' (sic); textbook 2 prints 'DanielTabak,Tata' unspaced - kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Unit headers printed ‘Unit-I’, ‘Unit-II & III’, ‘Unit-IV’, ‘Unit-V’ (units 2 and 3 combined in print); unit keys kept as printed; numbered topics 1-10 kept inline within units. | Print typos kept: ‘Micoprocessors’, ‘John Willey@2005’ (‘@’ used before year), ‘Gillispie’, ‘Programmers View’. | Reference book numbering restarts at 1, as printed. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'References:' only (no separate textbooks). | Hour counts: I=10, II=10, III=10, IV=10, V=5. | No TOTAL lecture/periods line printed. | Typos verbatim: 'Processing.Modeling' run-together, 'FormalVerification ,', 'OS,Development', 'System,Concept,Design'. | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective VI' (p.2). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Header printed as 'ECS-083    Embedded Systems' with multiple spaces. | Unit-III is followed by a blank line and then 'Modeling and Characterization of Embedded Computation System.' which appears to be a continuation of Unit-III. | Unit-V contains printed typo: 'Formal Verification.,' with an extra comma. | References numbering restarts at 1 for this subject. | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below thresh | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

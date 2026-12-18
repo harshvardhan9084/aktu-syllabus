@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S0260",
+    "subject_id": "automotive-aerodynamics",
+    "subject": "Automotive Aerodynamics",
+    "subject_name_print": "EAU 032 AUTOMOTIVE AERODYNAMICS | detailed-doc print: AUTOMOTIVE AERODYNAMICS",
+    "primary_code": "EAU032",
+    "all_codes": [
+      "EAU032",
+      "NAU-032",
+      "NAU 032"
+    ],
+    "code_history_all": "EAU032 (2009-10, sem-7) -> NAU-032 + NAU 032 (2016-17) - codes printed with detailed syllabus in btech_au_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction Scope, Historical development trends, Fundamental of fluid mechanics, Flow phenomenon related to vehiclesExternal & Internal flow problem, Resistance to vehicle motion, Performance, Fuel consumption and, performance, Potential of vehicle aerodynamics."
+      },
+      {
+        "no": 2,
+        "text": "Aerodynamic Drag of Cars Cars as a bluff body, Flow field around car, drag force, types of drag force, analysis of aerodynamic drag, drag coefficient of cars, strategies for aerodynamic development, low drag profiles."
+      },
+      {
+        "no": 3,
+        "text": "Shape Optimization of Cars Front end modification, front and rear wind shield angle, Boat tailing, Hatch back, fast back and square back, Dust flow patterns at the rear, effects of gap configuration, effect of fasteners."
+      },
+      {
+        "no": 4,
+        "text": "Vehicle Handling The origin of forces and moments on a vehicle, side wind problems, methods to calculate forces and moments, vehicle dynamics under side winds, the effects of forces and moments, Characteristics of forces and moments, Dirt accumulation on the vehicle, wind noise, drag reduction in commercial vehicles."
+      },
+      {
+        "no": 5,
+        "text": "Wind Tunnels for Automotive Aerodynamic Introduction, Principle of wind tunnel technology, Limitation of simulation, Stress with scale models, full scale wind tunnels, measurement techniques, Equipment arid transducers, road testing methods, Numericalmethods."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Hucho.W.H. \"Aerodynamic of Road vehicles \", Butterworths Co. Ltd. 1997."
+      },
+      {
+        "no": 2,
+        "book": "Pope. A., \" Wind Tunnel Testing \", John Wiley & Sons, 2ndEdn, New York, 1974."
+      },
+      {
+        "no": 3,
+        "book": "Automotive Aerodynamic: Update SP-706, SAE."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Pope. A., \" Wind Tunnel Testing \", John Wiley & Sons, 2ndEdn, New York, 1974."
+      },
+      {
+        "no": 2,
+        "book": "Automotive Aerodynamic: Update SP-706, SAE,"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU 032 AUTOMOTIVE AERODYNAMICS)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10); btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; 2016-17: detailed syllabus ingested/verified from btech_au_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, name_print...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Printed typos kept: 'startegies', 'vechile', 'offerees', 'arid transducers', '2ndEdn', heading 'UNIT_I' underscore form. | Scheme (p.6) DE-III list item 2: EAU-032 Automotive aerodynamics. | Print quirks (btech_au_y4_syllabus_2016-17.pdf): Annexure L-T-P line prints collapsed 'L TP / 3 10' (p.8, scheme table prints 3 1 0); code printed 'NAU 032' (space form) on p.8 vs 'NAU-032' in scheme table. | Unit headings printed hyphenated style: 'UNIT-II', 'UNIT-III', 'UNIT-IV', 'UNIT-V'. | Books printed under combined heading 'Text / References Books:'; recorded under textbooks. | Run-together words/typos as printed: 'vehiclesExternal', 'Fuel consumption and, performance', 'Equipment arid transducers' (likely 'and'), 'Numericalmethods', '2ndEdn'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

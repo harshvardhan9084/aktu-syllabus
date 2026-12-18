@@ -1,0 +1,173 @@
+{
+  "data": {
+    "rr_id": "S2373",
+    "subject_id": "power-system-ii",
+    "subject": "Power System-II",
+    "subject_name_print": "POWER SYSTEMS-II | detailed-doc print: BEE601: POWER SYSTEMS-II | detailed-doc print: POWER SYSTEMS-II | detailed-doc print: BEE601: POWER SYSTEMS-II",
+    "primary_code": "KEE601",
+    "all_codes": [
+      "KEE601",
+      "BEE601"
+    ],
+    "code_history_all": "KEE601 (2020-21, sem-6) -> BEE601 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Networks Analysis and Synthesis, Electromagnetic Field Theory, Power System-I, Electrical Machines-II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Identify power system components on one line diagram of power system and its representation including the behaviour of the constituent components and sub systems and Analyse a network under both balanced and unbalanced fault conditions and design the rating of circuit breakers."
+      },
+      {
+        "no": 2,
+        "text": "Perform load flow analysis of an electrical power network and interpret the results of the analysis."
+      },
+      {
+        "no": 3,
+        "text": "Describe the concept of travelling waves in transmission lines and use the travelling wave theory to determine the over voltage caused by surge propagation in transmission networks."
+      },
+      {
+        "no": 4,
+        "text": "Assess the steady state and transient stability of the power system under various conditions."
+      },
+      {
+        "no": 5,
+        "text": "Describe Operating Principle of a relay and classify them according to applications. Explain working principle of Circuit breaker and phenomenon of arc production and quenching."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I (Fault Analysis in Power System): Symmetrical Components: Significance of positive, negative and zero sequence components, Average 3- phase power in terms of symmetrical components, sequence impedances and sequence networks. Fault Calculations: Fault calculations, sequence network equations, single line to ground fault, line to line fault, double line to ground fault, three phase faults, faults on power systems, and faults with fault impedance, reactors and their location, short circuit capacity of a bus"
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II (Load Flow Analysis): Introduction, Need for load flow, load dispatch centers and operating strategies, Formation of ZBUS and YBUS, development of load flow equations, load flow solution using Gauss Siedel and Newton-Raphson method, Comparison of Gauss Siedel and Newton Raphson Method, approximation to N-R method, fast decoupled method, introduction to forward backward sweep load flow for radial network"
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III (Travelling Waves in Power System): Travelling Waves on Transmission Lines: Production of travelling waves, open circuited line, short circuited line, line terminated through a resistance, line connected to a cable, reflection and refraction at T-junction line terminated through a capacitance, capacitor connection at a T-junction, Attenuation of travelling waves, Bewley’s Lattice diagram."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV (Stability in Power System): Power flow through a transmission line, Stability and Stability limit, Steady state stability study, derivation of Swing equation, transient stability studies by equal area criterion. Factors affecting steady state and transient stability and methods of improvement."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V (Introduction to Power System Protection): Relays: Operating Principle of a general relay, Basic Terminology: Relay, Energizing Quantity, setting, Pickup, drop out, Flag, fault clearing time, Relay time, Breaker time, Overreach, Underreach; Classification of Relays according to applications, according to time. Over current Relay, Distance Protection, Differential Protection. Circuit Breakers: Arc Phenomenon, Arc Extinction and its Methods, Restriking Voltage & Recovery Voltage, Circuit Breaker Rating."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D.P. Kothari & I.J. Nagrath, “Modern Power System Analysis” McGraw Hill, 3rd Edition."
+      },
+      {
+        "no": 2,
+        "book": "P.S.R. Murthy, “Operation and control in Power Systems” B.S. Publications."
+      },
+      {
+        "no": 3,
+        "book": "W. D. Stevenson, “Elements of Power System Analysis”, McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "J. Wood & B.F. Wollenburg, “Power Generation, Operation and Control” John Wiley & Sons."
+      },
+      {
+        "no": 5,
+        "book": "S. S. Rao, “Switchgear and Protection”, Khanna Publishers."
+      },
+      {
+        "no": 6,
+        "book": "B. Ravindranath and M. Chander, Power system Protection and Switchgear, Wiley Eastern Ltd."
+      },
+      {
+        "no": 7,
+        "book": "Arun Ingole, \"Power Transmission and Distribution\", Pearson Education, 2018"
+      },
+      {
+        "no": 8,
+        "book": "Jegatheesan & Vijaykumar, \"Modern Power System Analysis with MATLAB Applications\", Pearson Education, 2020"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "O.I. Elgerd, “Electric Energy System Theory” McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "P. Kundur, “Power System Stability and Control McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "T. K. Nagsarkar & M.S. Sukhija,’ Power System Analysis’ Oxford University Press."
+      },
+      {
+        "no": 4,
+        "book": "Hadi Sadat, “Power System Analysis”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "B. Ram and D. N. Vishwakarma, “Power System Protection and Switchgear”, McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (POWER SYSTEMS-II)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit5, sessional_ct, sessional_ta, sessional_total, ese_te_pe...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table name 'Power System-II' vs detail header 'POWER SYSTEMS-II' - both printed forms kept. | Printed typos kept verbatim: ref 2 unclosed quote '“Power System Stability and Control McGraw Hill.', ref 3 odd quote forms '’ Power System Analysis’'. | Subject code not printed in the detail section; code KEE601 taken from the p.3 scheme table. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Scheme row prints 'Power System-II'; detail header prints 'BEE601: POWER SYSTEMS-II' — both kept verbatim. | Reference Book 2 prints unbalanced quote: 'P. Kundur, “Power System Stability and Control McGraw Hill.' — kept verbatim. | Reference Book 4 prints 'Hadi Sadat' (commonly Saadat) — kept verbatim. | Unit-II prints multiple spaces before 'introduction to forward backward sweep' (layout gap) — normalized to single space. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table name 'Power System-II' vs detail header 'POWER SYSTEMS-II' - both printed forms kept. | UNIT-III header printed at end of p.16 with its body at top of p.17; joined across the page break. | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table row (Sl. No. 1). | Subject code not printed in the detail section; code KEE601 taken from the p.3 scheme table. | Printed typos kept verbatim: reference 2 unclosed quote '“Power System Stability and Control Mc Graw Hill.', reference 3 stray quote \"' Power System Analysis'\", reference 5 'Mc. Graw Hill'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Detail header prints 'BEE601: POWER SYSTEMS-II'; scheme row prints 'Power System-II'. | Reference book 2 leaves the opening quote unclosed ('Power System Stability and Control McGraw Hill.') - kept verbatim. | Reference book 3 prints stray leading quote: ',’ Power System Analysis’ - kept verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

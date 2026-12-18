@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1948",
+    "subject_id": "microwave-radar-engineering-lab",
+    "subject": "Microwave & Radar Engineering Lab",
+    "subject_name_print": "Microwave & Radar Engineering Lab | detailed-doc print: MICROWAVE & RADAR ENGINEERING LAB",
+    "primary_code": "KEC-751D",
+    "all_codes": [
+      "KEC-751D",
+      "KEC751D",
+      "KECZ-751B"
+    ],
+    "code_history_all": "KEC-751D (2021-22, sem-7) / KEC751D (2021-22, sem-7) -> KECZ-751B (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe working on microwave testing bench."
+      },
+      {
+        "no": 2,
+        "text": "Practically demonstrate the Characteristics of Reflex klystron using Microwave bench setup."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the performance of the Gunn diode using Microwave bench setup."
+      },
+      {
+        "no": 4,
+        "text": "Perform measurement of Frequency, attenuation, VSWR, Impedance of microwave passive device using Klystron Bench Setup."
+      },
+      {
+        "no": 5,
+        "text": "Interpret the basics of Smith chart for solution of transmission line problems and impedance matching."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study microwave test bench."
+      },
+      {
+        "no": 2,
+        "exp": "To study the characteristics of reflex klystron tube and to determine its electronic tuning range."
+      },
+      {
+        "no": 3,
+        "exp": "To determine the frequency and wavelength in a rectangular waveguide working on TE01 mode."
+      },
+      {
+        "no": 4,
+        "exp": "To study measurement of reflection coefficient and standing wave ratio using double minima method."
+      },
+      {
+        "no": 5,
+        "exp": "a) To study isolation and coupling coefficient of a magic Tee. b) To measure coupling coefficient, Insertion loss & Directivity of a Directional coupler."
+      },
+      {
+        "no": 6,
+        "exp": "To study V-I characteristic of Gunn diode."
+      },
+      {
+        "no": 7,
+        "exp": "To measure an unknown impedance with Smith chart."
+      },
+      {
+        "no": 8,
+        "exp": "a) To measure attenuation and insertion loss of a fixed and variable attenuator. b) To measure isolation and insertion loss of a three port Circulators/Isolator."
+      },
+      {
+        "no": 9,
+        "exp": "Study of Attenuator (Fixed and Variable type)."
+      },
+      {
+        "no": 10,
+        "exp": "To Study working of Doppler radar, and measure the velocity of the object moving in the Radar range."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (Microwave & Radar Engineering Lab)",
+    "source_history": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (first ingestion 2021-22); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ece_y4_syllabus-rcode_2021-22.pdf; 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (L, T, name_print, codes+KECZ-751B); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): lab belongs to the umbrella scheme row 'KEC-751X Lab for Department Elective -' (p.2); p.2 mapping table prints code 'KEC751D' (no dash), subject page prints 'KEC-751D' — both recorded | experiments 5 and 8 print sub-items a)/b) — kept inside the experiment text | marks from umbrella scheme row 5 'KEC-751X Lab for Department Elective -' printed tokens '0 0 2 | 25 25 50 | 1'; blank cells dropped by text layer, mapping (CT 25, TA 25, Total 50, End Sem Total 50 implied, Credits 1) is best-fit read anchored on the Project-II row (100+300=400); exact column split ambiguous — recorded | no K-levels printed for COs in this document | Print quirks (btech_electronics-computer_y4_syllabus-rev_2022-23.pdf): Lab paired with department electives per p.2 scheme row 'KECZ 751 A/ KECZ 751 B/ KECZ 751 C — Lab as per department electives*'; detailed header p.16 prints 'KECZ-751B / MICROWAVE & RADAR ENGINEERING LAB (all caps) / 0L:0T:2P / 1 Credit'; name from p.2 list print 'KECZ-751B Microwave & Radar Engineering Lab'. | Marks from shared p.2 scheme row: CT/TA/sessional-Total cells printed blank; PS 25 + PE 25 = Total 50 (recorded as ps/pe/total). | Experiments header prints 'SUGGESTIVE LIST OF EXPERIMENTS:'; experiments 5 and 8 print a)/b) sub-parts (8b printed on p.17) — joined with spaces in transcription. | Experiment 3 prints 'TE01 mode' (subscript flattened in print) — verbatim. | No unit texts, textbooks, reference books, objectives, eligibility or prerequisites printed for this lab. | CO K-levels not printed in this document. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ total_marks at btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b p.2 newest-print-wins printed[L=0.0 P=2.0 T=0.0 ese_te_pe=25.0 total_marks=50.0] row=S. No. Course Code Course Title Periods Evaluation Scheme End Semester Total Credits | L T P CT TA Total PS TE",
+    "quality_flags": "kls_not_printed;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

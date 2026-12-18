@@ -1,0 +1,167 @@
+{
+  "data": {
+    "rr_id": "S2121",
+    "subject_id": "operations-research",
+    "subject": "Operations Research",
+    "subject_name_print": "NOE-073: OPERATIONS  RESEARACH | detailed-doc print: OPERATIONS RESEARCH | detailed-doc print: OPERATIONS RESEARACH | detailed-doc print: OPERATION RESEARCH | detailed-doc print: NOE-073 Operation Research | detailed-doc print: NOE-073 Operation Rese",
+    "primary_code": "NOE073",
+    "all_codes": [
+      "NOE073",
+      "KOE075",
+      "RCS-051",
+      "EOE-073",
+      "RCS-E11",
+      "NME-051",
+      "RME075",
+      "RMT063",
+      "ROE085",
+      "EME051",
+      "EPL051",
+      "BOE075"
+    ],
+    "code_history_all": "NOE073 (2016-17, sem-7) -> KOE075 (2021-22) - codes printed with detailed syllabus in btech_common_y4_hsmc-courses_2021-22.pdf -> RCS-051 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> EOE-073 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> RCS-E11 (2018-19) - codes printed with detailed syllabus in btech_it_structure-syllabus_2018-19.pdf -> NME-051 (2016-17) - codes printed with detailed syllabus in btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf -> RME075 (2019-20) - codes printed with detailed syllabus in btech_me-ind_y4_syllabus-cbcs_2019-20.pdf; EME051 printed on this 2009-10 scheme for this subject — code stays owned by computer-aided-vehicle-design per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner) -> RMT063 (2018-19) - codes printed with detailed syllabus in btech_mfg-tech_y3_syllabus_2018-19.pdf -> ROE085 (2019-20) - codes printed with detailed syllabus in btech_open-electives_2019-20.pdf -> EME051 + EPL051 (2009-10) - codes printed with detailed syllabus in btech_plastic_syllabus_2009-10.pdf -> BOE075 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Course Objective: The objective of this course is to provide a comprehensive\", \"understanding of core machine learning concepts, algorithms, and models,\", \"enabling students to design, implement, and evaluate learning systems across\", \"various paradigms including neural networks, Bayesian methods, and\", \"reinforcement learning.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the scope, phases, and modeling techniques of\nOperations Research and apply linear programming\nmethods, including simplex and dual simplex, to solve\noptimization problems."
+      },
+      {
+        "no": 2,
+        "text": "Formulate and solve transportation and assignment\nproblems using appropriate mathematical models and\nalgorithms."
+      },
+      {
+        "no": 3,
+        "text": "Apply network techniques like shortest path, minimum\nspanning tree, max-flow, and CPM/PERT for efficient project\nand resource management."
+      },
+      {
+        "no": 4,
+        "text": "Analyze decision-making problems using game theory and\nqueuing models, and evaluate their practical applications in\noperations systems."
+      },
+      {
+        "no": 5,
+        "text": "Apply inventory and replacement models for effective control\nof stock and maintenance of deteriorating or failing\nequipment."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction:  Definition and scope of operations research \n(OR), OR model, solving   the   OR   model, art   of   modelling, \nphases   of   OR study.   Linear Programming: Two variable \nLinear Programming model and Graphical method of solution, \nSimplex method, Dual Simplex method, special cases of Linear \nProgramming, duality, sensitivity analysis."
+      },
+      {
+        "no": 2,
+        "text": "Transportation   Problems:   Types   of transportation \nproblems,  mathematical models, transportation algorithms, \nAssignment:  Allocation and assignment problems and models, \nprocessing of job through machines."
+      },
+      {
+        "no": 3,
+        "text": "Network Techniques:  Shortest path model, minimum \nspanning Tree Problem, Max-Flow problem and Min-cost \nproblem.  Project  Management:  Phases  of project \nmanagement, guidelines for network construction, CPM and \nPERT"
+      },
+      {
+        "no": 4,
+        "text": "Theory of Games: Rectangular games, Minimax theorem, \ngraphical solution of 2x n or mx2 games, game with mixed \nstrategies, reduction to linear programming model. Quality \nSystems: Elements of Queuing model, generalized Poisson \nqueing model, single server models."
+      },
+      {
+        "no": 5,
+        "text": "Inventory Control: Models of inventory, operation of inventory \nsystem, quantity discount. Replacement: Replacement models: \nEquipment’s that deteriorate with time, equipment’s that fail \nwith time."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Wayne L. Winston, “Operations Research” Thomson Learning, 2003."
+      },
+      {
+        "no": 2,
+        "book": "Hamdy H. Taha, “Operations Research-An Introduction” Pearson\nEducation, 2003."
+      },
+      {
+        "no": 3,
+        "book": "R. Panneer Seevam, “Operations Research” PHI Learning, 2008."
+      },
+      {
+        "no": 4,
+        "book": "V. K. Khanna, “Total Quality Management” New Age International,\n2008."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Wayne L. Winston, “Operations Research” Thomson Learning,2003."
+      },
+      {
+        "no": 2,
+        "book": "Hamdy H. Taha, “Operations Research‐An Introduction” Pearson Education,2003."
+      },
+      {
+        "no": 3,
+        "book": "R. Panneer Seevam, “Operations Research” PHI Learning, 2008."
+      },
+      {
+        "no": 4,
+        "book": "V.K.Khanna, “Total Quality Management” New Age International, 2008."
+      },
+      {
+        "no": 5,
+        "book": "T.Veerarajan \"Operation Research\" Universities Press"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted; btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted; btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted; btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted; btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted; btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted; btech_open-electives-science_2009-10.pdf#db1f836f585af9c4 pp.as-drafted; btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted; btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted; #7a468bc7f1bd6ba0 pp.as-drafted; btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted; #cff8a21a7f52052f pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #db9295d089de9858 pp.as-drafted; #7e25b41673d2a508 pp.as-drafted; btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted; btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (NOE-073: OPERATIONS  RESEARACH)",
+    "source_history": "btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (first ingestion 2016-17); btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (detailed syllabus ingested 2021-22); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (detailed syllabus ingested 2009-10); btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (detailed syllabus ingested 2016-17); btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (detailed syllabus ingested 2019-20); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10); btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted (detailed syllabus ingested 2019-20); btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted (detailed syllabus ingested 2018-19); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17); btech_open-electives-science_2009-10.pdf#db1f836f585af9c4 pp.as-drafted (detailed syllabus ingested 2009-10); btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted (detailed syllabus ingested 2019-20); btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted (detailed syllabus ingested 2019-20); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested ); btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (detailed syllabus ingested 2009-10); #cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested ); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #db9295d089de9858 pp.as-drafted (detailed syllabus ingested ); #7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested ); btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested 2020-21); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ce_y4_syllabus_2016-17.pdf; 2021-22: detailed syllabus ingested/verified from btech_common_y4_hsmc-courses_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2016-17: detailed syllabus ingested/verified from btech_cse_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, refbooks...); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, sessional_ct, sessional_ta...); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (T, sessional_ct, sessional_ta, ese_te_pe, total_marks, name_print); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EOE-073); 2016-17: detailed syllabus ingested/verified from btech_env_y4_syllabus_2016-17.pdf (name_print); 2009-10: scheme-line corroboration from btech_ft_syllabus-rev_2009-10.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_ft_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, refbooks, name_print); 2018-19: detailed syllabus ingested/verified from btech_it_structure-syllabus_2018-19.pdf (unit1, unit3, unit4, unit5, T, sessional_ct, sessional_ta, sessional_total...); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit5, T, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); 2016-17: detailed syllabus ingested/verified from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print, codes+NME-051); 2019-20: detailed syllabus ingested/verified from btech_me-ind_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, ese_te_pe...); 2009-10: scheme-line corroboration from btech_me-pe_syllabus_2009-10.pdf (no field changes; provenance/history extended); EME051 2009-10 scheme print recorded as narrative; ownership stays with computer-aided-vehicle-design; 2019-20: detailed syllabus ingested/verified from btech_me_y4_syllabus-cbcs_2019-20.pdf (name_print); 2018-19: detailed syllabus ingested/verified from btech_mfg-tech_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print, codes+RMT063); 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, ese_te_pe...); 2009-10: scheme-line corroboration from btech_open-electives-science_2009-10.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_open-electives_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, textbooks, name_print...); 2019-20: detailed syllabus ingested/verified from btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, sessional_ct, sessional_ta...); : scheme-line corroboration from  (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_plastic_syllabus_2009-10.pdf (codes+EME051,EPL051); EME051 ownership recorded per the 2009-10 print (code-reassigned EME051: owned by computer-aided-vehicle-design; name identity -> operations-research); : detailed syllabus ingested/verified from  (codes+BOE075); 2020-21: detailed syllabus ingested/verified from btech_y4_open-electives_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, textbooks, name_print); 2016-17: detailed syllabus ingested/verified from btech_y4_syllabus_2016-17.pdf (name_print); 2021-22: detailed syllabus ingested/verified from btech_y4s7_open-elective-2_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, credit, name_print); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from btech_y4_open-electives_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, session=2020-21, name_print); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_y4s7_open-elective-2_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, session=2021-22, name_print); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, session=2025-26, name_print); : scheme-line corroboration from btech_ee_y4_syllabus.pdf (no field changes; provenance/history extended); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ce_y4_syllabus_2016-17.pdf): Title prints 'OPERATIONS  RESEARACH' (typo for RESEARCH) — kept verbatim in name_print; pool list prints 'Operations Research'. | No per-unit lecture counts printed for this subject. | Unit-IV second sub-heading prints 'Quality Systems:' above a queuing-theory paragraph — kept verbatim (likely intended 'Queuing Systems'). | Printed typos kept verbatim: 'Difinition', 'Linear Programaming', 'senstivity', 'mathemataical', 'Network Teachniques', 'Rectanagular', 'queing', 'Seevam'. | Subject page prints only 'L T P / 3 1 0'; marks/credit from VII-semester scheme row. | No COs/K-levels, objectives, eligibility or prerequisites printed. | Print quirks (btech_common_y4_hsmc-courses_2021-22.pdf): No COs, no course objectives printed for this subject; no marks/evaluation scheme printed in document. | Credit printed without space as '3Credits' (kept in credit_print). | Unit III ends without a full stop: 'CPM and PERT' as printed. | Unit IV typos kept verbatim: 'Theory of Games :' (space before colon), '2x n  or  mx2  games', 'queing' (misspelt queuing), 'generalized poisson'. | Book 1 printed with closing curly quote as opener: 'Winston,”Operations Research”' kept verbatim. | Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Open Elective I' (scheme row p.1, pool list p.3); credit 4 and marks taken from that printed scheme row. | Printed title typo 'OPERATIONS RESEARACH' (Research misspelled) — name kept verbatim. | Printed typo 'Rectanagular games' in Unit-IV. | Printed heading 'Text / Reference Books:' is a combined list; all 4 items stored under reference_books. | Unit-V heading printed as 'UNIT‐V Inventory' with 'Control:' wrapping to next line; body kept verbatim ('Inventory Control: ...'). | Print quirks (btech_cse_y3_syllabus_2018-19.pdf): Printed title is 'OPERATION RESEARCH' (not 'Operations Research') — verbatim | Units use non-breaking-hyphen characters ('Max‐Flow', 'Min‐Cost', 'Operations Research‐An Introduction') — verbatim | Detailed syllabus heading (p.9) prints L-T-P '3-0-0', while the p.2 scheme table row for the CS-Elective-1 slot prints '3---1---0' — both recorded verbatim | Printed under pool heading 'CS-ELECTIVE -1:  Computer Science and Engineering Elective-1' | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): scheme-row-only; detailed syllabus not printed in this document. | Printed only in the pool footnote list (code printed with hyphen 'NOE-073'); L-T-P/marks/credit taken from pool slot row 'NOE 07* Open Elective-I**' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); individual marks row not printed. | Name printed verbatim 'Operation Research' (common form 'Operations Research' not printed). | Print quirks (btech_ee_syllabus_2009-10.pdf): scheme-row-only; detailed syllabus not printed in this document | OPEN ELECTIVE-I list (p9); Sem VII scheme slot row 1 prints 'EOE-071- EOE-074 Open Elective-I' (p6); slot marks 30/20/50/100/150, credit 4, L-T-P 3-1-0. | Code printed with an internal space 'EOE -071' on p9 — kept verbatim. | Print quirks (btech_env_y4_syllabus_2016-17.pdf): Printed name 'Operation Research' (for 'Operations Research') kept verbatim. | Code NOE073 appears only in the Open Elective-I pool list (p5); the VII-sem scheme row prints the range 'NOE071- ... NOE074'. | Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Detailed syllabus NOT printed — the subject appears only as code+name in the p.6 Open Elective-I pool note and in the Sem VII pool scheme row. | p.6 scheme note: '@Open Elective- I  1. EOE 071- Entrepreneurship Development             2. EOE 072-Quality Management               3. EOE 073- Operations Research                4. EOE 074-Introduction to Biotechnology' | Sem VII scheme row (p.6): '1 EOE071-EOE 074 Open elective -I @ 3 1 0 30 20 50 100 150 4' | Detailed-syllabus section (p.29) prints only the pool heading 'EOE 071- EOE 074 :OPEN ELECTIVE  -I  L : T: P 3 : 1: 0' with no units — individual elective syllabi n | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted ( : OPERATIONS  RESEARACH) (btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd p.10) | W10g probe: no_print_found @ cited scheme docs scanned (btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524, btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18, btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc) — no printed scheme row recoverable",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

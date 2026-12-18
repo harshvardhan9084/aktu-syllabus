@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2932",
+    "subject_id": "tractor-auto-motive-engine",
+    "subject": "Tractor & Auto Motive Engine.",
+    "subject_name_print": "Tractor & Auto Motive Engine.",
+    "primary_code": "RAG601",
+    "all_codes": [
+      "RAG601"
+    ],
+    "code_history_all": "RAG601 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Study of sources of farm power –conventional & non-conventional energy sources. Classification of tractors and IC engines. Review of thermodynamic principles of IC (CI & SI) engines and deviation from ideal cycle. General energy equation and heat balance sheet. Study of mechanical, thermal and volumetric efficiencies."
+      },
+      {
+        "no": 2,
+        "text": "Study of engine components their construction, operating principles and functions. Study of engine strokes and comparison of 2-stroke and 4-stroke engine cycles and CI and SI engines. Study of Engine Valve systems, valve mechanism, Valve timing diagram, and valve clearance adjustment."
+      },
+      {
+        "no": 3,
+        "text": "Study of Cam profile, valve lift and valve opening area. Study of importance of air cleaning system. Study of types of air cleaners and performance characteristics of various air cleaners. Study of fuel supply system. Study of fuels, properties of fuels, calculation of air-fuel ratio. Study of tests on fuel for SI and CI engines."
+      },
+      {
+        "no": 4,
+        "text": "Study of detonation and knocking in IC engines. Study of carburetion system, carburettors and their main functional components. Study of fuel injection system – Injection pump, their types, working principles. Fuel injector nozzles – their types and working principle. Engine governing – need of governors, governor types and governor characteristics."
+      },
+      {
+        "no": 5,
+        "text": "Study of lubrication system – need, types, functional components. Study of lubricants – physical properties, additives and their application. Engine cooling system – need, cooling methods and main functional components. Study of need and type of thermostat valves. Additives in the coolant. Study of radiator efficiency. Study of ignition system of SI engines. Study of electrical system including battery, starting motor, battery charging, cut-out, etc. Comparison of dynamo and alternator. Familiarization with the basics of engine testing with referance to BIS code."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tractors and their Power Units,John B. Lijiedahal, Paul K. Turnquist :CBS Publication"
+      },
+      {
+        "no": 2,
+        "book": "Farm Tractor maintenance and repair, S.C.Jain; Standard Publishers Distributors."
+      },
+      {
+        "no": 3,
+        "book": "Frazeee, Irving and Philip, V.E. Tractors and Crawlers."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3_syllabus_2018-19.pdf#d411cec7864d334a pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3_syllabus_2018-19.pdf#d411cec7864d334a pp.as-drafted (Tractor & Auto Motive Engine.)",
+    "source_history": "btech_ag_y3_syllabus_2018-19.pdf#d411cec7864d334a pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ag_y3_syllabus_2018-19.pdf",
+    "notes": "Print quirks (btech_ag_y3_syllabus_2018-19.pdf): Detail heading (p.13) prints 'RAG-601 Tractor & Auto Motive Engine.' with trailing period; scheme (p.3) prints 'Tractor & Auto MotiveEngine' (no space) - both kept verbatim. | Suggested Reading heading printed 'Suggested Reading :-' (p.13); 3 numbered books, numbering column layout kept in entries. | Print typos kept verbatim: 'Lijiedahal', 'Frazeee', 'referance'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

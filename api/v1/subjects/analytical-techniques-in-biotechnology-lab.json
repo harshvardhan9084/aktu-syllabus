@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0166",
+    "subject_id": "analytical-techniques-in-biotechnology-lab",
+    "subject": "Analytical Techniques in Biotechnology Lab",
+    "subject_name_print": "Analytical Techniques in Biotechnology Lab",
+    "primary_code": "RBT351",
+    "all_codes": [
+      "RBT351"
+    ],
+    "code_history_all": "RBT351 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Wilson and Walker, “Principles and Techniques of Practical Biochemistry” 4 Edn. Cambridge Knew pros 1997."
+      },
+      {
+        "no": 2,
+        "book": "Biotechniques: Theory & Practice: Second Edition by SVS Rana, Rustogi Publications."
+      },
+      {
+        "no": 3,
+        "book": "Biochemical Methods of Analysis: Saroj Dua And Neera Garg: Narosa Publishing House, New Delhi."
+      },
+      {
+        "no": 4,
+        "book": "Bioanalytical Techniques : ML Srivastava; Narosa Publishing House, New Delhi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Precision, accuracy and validity of an experiment. Analysis and presentation of data."
+      },
+      {
+        "no": 2,
+        "exp": "Absorption maxima– change in absorbance in potassium permanganate with wavelength."
+      },
+      {
+        "no": 3,
+        "exp": "Verification of Beer-Lambert’s law-using UV-Vis spectrophotometer."
+      },
+      {
+        "no": 4,
+        "exp": "To study the structure & function of basic microscope."
+      },
+      {
+        "no": 5,
+        "exp": "To study the paper chromatography for plant pigments"
+      },
+      {
+        "no": 6,
+        "exp": "To study the thin layer chromatography for Amino acids"
+      },
+      {
+        "no": 7,
+        "exp": "To study the column chromatography for separates the mix samples."
+      },
+      {
+        "no": 8,
+        "exp": "To study the analysis of DNA by agarose gel electrophoresis method."
+      },
+      {
+        "no": 9,
+        "exp": "To study the analysis of protein by SDS- PAGE method"
+      },
+      {
+        "no": 10,
+        "exp": "To study the structure & function of laboratory centrifuge and its principle."
+      },
+      {
+        "no": 11,
+        "exp": "To study the separation of compounds using liquid-liquid extraction experiments."
+      },
+      {
+        "no": 12,
+        "exp": "To study the separation of biological compounds using various membrane separation techniques like filtration, osmosis, dialysis and reverse osmosis."
+      },
+      {
+        "no": 13,
+        "exp": "To carry out Protein precipitation using various techniques."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (Analytical Techniques in Biotechnology Lab)",
+    "source_history": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_bt_y2_scheme-syllabus_2017-18.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json; W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (btech_bt_y2_scheme-syllabus_2017-18.pdf): Laboratory subject: 13-item experiment list + book list printed under the singular heading 'Reference book:' (p.9); all 4 entries recorded under reference_books, no textbooks list is printed. | Print typos kept verbatim (p.9): '4 Edn., Cambridge Knew pros 1997', 'SDS- PAGE method' (exp 9, no full stop), exps 5, 6 and 9 end without full stop.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

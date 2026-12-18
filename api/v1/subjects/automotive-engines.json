@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S0266",
+    "subject_id": "automotive-engines",
+    "subject": "Automotive Engines",
+    "subject_name_print": "AUTOMOTIVE ENGINES",
+    "primary_code": "RAU502",
+    "all_codes": [
+      "RAU502"
+    ],
+    "code_history_all": "RAU502 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Construction and operation: Constructional details of spark ignition (SI) and compression ignition (CI) engines. Working principles.Two stroke SI and CI engines – construction and working. Comparison of SI and CI engines and four stroke and two stroke engines. Engine classification, firing order. Otto, diesel and dual cycles."
+      },
+      {
+        "no": 2,
+        "text": "SI Engines: Combustion in SI engine, Flame speed, Ignition delay, abnormal combustion and it's Control, combustion chamber design for SI engines,Carburetion, Mixture requirements, Carburetors and fuel injection system in SI Engine, Ignition system requirements, Magneto and battery ignition systems, ignition timing and spark Plug, Electronic ignition, Scavenging in 2 Stroke engines, Supercharging and its effect"
+      },
+      {
+        "no": 3,
+        "text": "CI Engine: Combustion in CI engines, Ignition delay, Knock and it's control, Combustion chamber design of CI engines.\nFuel injection in CI engines, Requirements, Types of injection systems, Fuel pumps, Fuel injectors, Injection timings,Exhaust emissions from SI engine and CI engine and it's control"
+      },
+      {
+        "no": 4,
+        "text": "Engine Cooling and Lubrication: Different cooling systems, Radiators and cooling fans, Engine Friction, Lubrication principle, Type of lubrication, Lubrication oils, Crankcase ventilation. Different Fuels used in SI & CI Engines.\nTesting and Performance: Performance parameters, Basic measurements, Blow by measurement, Testing of SI and CI engines"
+      },
+      {
+        "no": 5,
+        "text": "Compressors: Classification, Reciprocating compressors, Single and Multi stage compressors, Intercooling, Volumetric efficiency.\nRotary compressors, Classification, Centrifugal compressor, Axial compressors, Surging and stalling, Roots blower, Vaned compressor."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ganesan V., \"Internal Combustion Engines\", Tata McGraw Hill, 2007"
+      },
+      {
+        "no": 2,
+        "book": "Ramalingam K.K., “Internal Combustion Engines”, Sci-Tech Publications, 2005"
+      },
+      {
+        "no": 3,
+        "book": "Mathur and Sharma \"Fundamental Combustion Engines\" Dhanpat Rai and Sons, 2002 Engineering"
+      },
+      {
+        "no": 4,
+        "book": "A.K. Babu, Automotive Engines, Khanna Publishing House"
+      },
+      {
+        "no": 4,
+        "book": "Fundamentals of Internal Combustion Engines by W.W. Pulkrabek,Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "I.C Engine, by R. Yadav, Central Publishing House, Allahabad"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Heisler, \"Advanced Engine Technology\" SAE Publication, 1995"
+      },
+      {
+        "no": 2,
+        "book": "Edward F. Obert \"Internal Combustion Engines\" 3 Edition, 1970"
+      },
+      {
+        "no": 3,
+        "book": "Gupta. H.N. \"Fundamentals of Internal Combustion\" Engines, reprint, PHI Learning Pvt. Ltd. 2006"
+      },
+      {
+        "no": 4,
+        "book": "Fundamentals of Internal Combustion Engine by Gill, Smith,Ziurs, Oxford & IBH Publishing CO"
+      },
+      {
+        "no": 5,
+        "book": "AK Babu, Automotive Electrical and Electronics, Khanna Publishing house."
+      },
+      {
+        "no": 6,
+        "book": "John B. Heywood, “Fundamentals of Internal Combustion Engines”, 1988"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted",
+    "source_scheme_line": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted (AUTOMOTIVE ENGINES)",
+    "source_history": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_au_y3_syllabus_2018-19.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_y3_syllabus_2018-19.pdf): TEXT BOOKS numbering prints '4.' twice (A.K. Babu and Pulkrabek both numbered 4), then '5.' | Book 3 line-wrap artifact: 'Dhanpat Rai and Sons, 2002 Engineering' | No COs/K-levels printed in this document | W9a2 probe: no_print_found @ reference_books_structured[3] — no printed books-list entry recovered (text-layer + OCR + corpus index), 30 page(s) probed",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_BOOK_TRUNC_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

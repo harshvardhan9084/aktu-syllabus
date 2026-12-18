@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S1977",
+    "subject_id": "mini-project-on-bfsi",
+    "subject": "Mini Project on BFSI",
+    "subject_name_print": "Mini Project on BFSI | detailed-doc print: MINI PROJECT ON BFSI",
+    "primary_code": "KMBF152",
+    "all_codes": [
+      "KMBF152",
+      "BMBF152"
+    ],
+    "code_history_all": "KMBF152 (2022-23, sem-1) -> BMBF152 (2025-26) - codes printed with detailed syllabus in mba_banking-fin-services_y1_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2022-23",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To develop an innovative idea for product or services in form of a project report.\", \"2. To understand the importance and relevance of innovative idea, its feasibilities and detail descriptions.\"]",
+    "co_count": 2,
+    "co": [
+      {
+        "no": 1,
+        "text": "CO1. Gain in depth knowledge on innovative idea for product or services in form of a project report."
+      },
+      {
+        "no": 2,
+        "text": "CO2. Toapply innovative idea, its feasibilities and detail descriptions."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To develop an innovative idea for product or services in form of a project report."
+      },
+      {
+        "no": 2,
+        "exp": "To understand the importance and relevance of innovative idea, its feasibilities and detail descriptions."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_banking-fin-services_y1_syllabus_2022-23.pdf#385e23c7fd854d7f pp.as-drafted; mba_banking-fin-services_y1_syllabus_2025-26.pdf#331530530f41e63d pp.as-drafted",
+    "source_scheme_line": "mba_banking-fin-services_y1_syllabus_2022-23.pdf#385e23c7fd854d7f pp.as-drafted (Mini Project on BFSI)",
+    "source_history": "mba_banking-fin-services_y1_syllabus_2022-23.pdf#385e23c7fd854d7f pp.as-drafted (first ingestion 2022-23); mba_banking-fin-services_y1_syllabus_2025-26.pdf#331530530f41e63d pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from mba_banking-fin-services_y1_syllabus_2022-23.pdf; 2025-26: detailed syllabus ingested/verified from mba_banking-fin-services_y1_syllabus_2025-26.pdf (co1, co2, session=2025-26, name_print, codes+BMBF152); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_course_no_units_numbered_topic_list | Print quirks (mba_banking-fin-services_y1_syllabus_2022-23.pdf): Bloom's Taxonomy table columns are interleaved in the text layer; CO1 maps to Knowledge (K2), CO2 maps to Applying (K4) | Typo 'Toapply' in CO2 printed as-is | Project description paragraph printed under 'Project/Practical work / Seminar' heading | no unit structure printed for this course; the detail page (p.22) prints a numbered topic list captured verbatim under experiments (B41 KMBI506/RMBI506 class) | Print quirks (mba_banking-fin-services_y1_syllabus_2025-26.pdf): Typo in CO2: 'Toapply' printed without space | Course outcomes table has broken formatting; 'S. No.' column numbers (1, 2) printed separately from CO text | Bloom's Taxonomy levels printed as 'Knowledge (K2)' and 'Applying (K4)' in parentheses | no unit structure printed for this course; the detail page (p.22) prints a numbered topic list captured verbatim under experiments (B41 KMBI506/RMBI506 class)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

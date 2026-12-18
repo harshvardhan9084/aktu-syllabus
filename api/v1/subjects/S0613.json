@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S0613",
+    "subject_id": "computer-concepts-and-programming-in-c",
+    "subject": "Computer Concepts and Programming in C",
+    "subject_name_print": "COMPUTER CONCEPTS AND PROGRAMMING IN C",
+    "primary_code": "ECS-101",
+    "all_codes": [
+      "ECS-101",
+      "ECS-201"
+    ],
+    "code_history_all": "ECS-101 (2009-10, sem-1) / ECS-201 (2009-10, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT 1: Introduction to any Operating System [Unix, Linux, Windows], Programming Environment, Write and Execute the first program, Introduction to the Digital Computer; Concept of an algorithm; termination and correctness. Algorithms to programs: specification, top-down development and stepwise refinement. Introduction to Programming, Use of high level programming language for the systematic development of programs. Introduction to the design and implementation of correct, efficient and maintainable programs, Structured Programming, Trace an algorithm to depict the logic, Number Systems and conversion methods"
+      },
+      {
+        "no": 2,
+        "text": "UNIT 2: Standard I/O in “C”,  Fundamental Data Types and Storage Classes: Character types, Integer, short, long, unsigned, single and double-precision floating point, storage classes, automatic, register, static and external, Operators and Expressions: Using numeric and relational operators, mixed operands and type conversion, Logical operators, Bit operations, Operator precedence and associativity,"
+      },
+      {
+        "no": 3,
+        "text": "UNIT 3: Conditional Program Execution: Applying if and switch statements, nesting if and else, restrictions on switch values, use of break and default with switch, Program Loops and Iteration: Uses of while, do and for loops, multiple loop variables, assignment operators, using break and continue, Modular Programming: Passing arguments by value, scope rules and global variables, separate compilation, and linkage, building your own modules."
+      },
+      {
+        "no": 4,
+        "text": "UNIT 4: Arrays: Array notation and representation, manipulating array elements, using multidimensional arrays, arrays of unknown or varying size, Structures: Purpose and usage of structures, declaring structures, assigning of structures, Pointers to Objects: Pointer and address arithmetic, pointer operations and declarations, using pointers as function arguments, Dynamic memory allocation, defining and using stacks and linked lists."
+      },
+      {
+        "no": 5,
+        "text": "UNIT 5: Sequential search, Sorting arrays, Strings, Text files, The Standard C Preprocessor: Defining and calling macros, utilizing conditional compilation, passing values to the compiler, The Standard C Library: Input/Output : fopen, fread, etc, string handling functions, Math functions : log, sin, alike  Other Standard C functions."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Problem Solving and Program Design in C, by Jeri R. Hanly, Elliot B.Koffman, Pearson Addison-Wesley, 2006."
+      },
+      {
+        "no": 2,
+        "book": "Computer Science- A Structured Programming Approach Using C, by Behrouz A. Forouzan, Richard F. Gilberg, Thomson, Third Edition [India Edition], 2007"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted; btech_y1_syllabus_2008-09.pdf#048628f7ebcd6180 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (COMPUTER CONCEPTS AND PROGRAMMING IN C)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10); btech_y1_syllabus_2008-09.pdf#048628f7ebcd6180 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; 2008-09: scheme-line corroboration from btech_y1_syllabus_2008-09.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'ECS-101/ECS-201'. Sem-I scheme row 4 pairs 'EBT-103/ECS-101'; Sem-II row 4 pairs 'ECS-201/EBT-203' (either-or alternates). A printed 'Lecture-wise Break-UP' week table (Week-1..Week-14 x Lecture 1/2/3/Lab Meeting) follows Unit-5 (recorded in non_subject_rows). Typos kept: 'Addision-Wesley', 'alike' for 'etc.'-like math functions list, trailing commas at unit ends. | Print quirks (btech_y1_syllabus_2008-09.pdf): Lecture-wise break-up table is included but not part of units. | Subject code printed with hyphens: ECS-101/ECS-201. | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

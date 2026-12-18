@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S0774",
+    "subject_id": "datawarehousing-data-mining",
+    "subject": "DATAWAREHOUSING & DATA MINING",
+    "subject_name_print": "DATAWAREHOUSING & DATA MINING | detailed-doc print: RIT-E22: DATAWAREHOUSING & DATA MINING",
+    "primary_code": "RIT-062",
+    "all_codes": [
+      "RIT-062",
+      "RIT-E22"
+    ],
+    "code_history_all": "RIT-062 (2018-19, sem-6) -> RIT-E22 (2018-19) - codes printed with detailed syllabus in btech_it_structure-syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Data Warehousing: Overview, Definition, Data Warehousing Components, Building a Data Warehouse, Warehouse Database, Mapping the Data Warehouse to a Multiprocessor Architecture, Difference between Database System and Data Warehouse, Multi Dimensional Data Model, Data Cubes, Stars, Snow Flakes, Fact Constellations, Concept"
+      },
+      {
+        "no": 2,
+        "text": "Data Warehouse Process and Technology: Warehousing Strategy, Warehouse /management and Support Processes, Warehouse Planning and Implementation, Hardware and Operating Systems for Data Warehousing, Client/Server Computing Model & Data Warehousing. Parallel Processors & Cluster Systems, Distributed DBMS implementations, Warehousing Software, Warehouse Schema Design,"
+      },
+      {
+        "no": 3,
+        "text": "Data Mining: Overview, Motivation, Definition & Functionalities, Data Processing, Form of Data Pre-processing, Data Cleaning: Missing Values, Noisy Data, (Binning, Clustering, Regression, Computer and Human inspection), Inconsistent Data, Data Integration and Transformation. Data Reduction:-Data Cube Aggregation, Dimensionality reduction, Data Compression, Numerosity Reduction, Discretization and Concept hierarchy generation, Decision Tree."
+      },
+      {
+        "no": 4,
+        "text": "Classification: Definition, Data Generalization, Analytical Characterization, Analysis of attribute relevance, Mining Class comparisons, Statistical measures in large Databases, Statistical-Based Algorithms, Distance-Based Algorithms, Decision Tree-Based Algorithms. Clustering: Introduction, Similarity and Distance Measures, Hierarchical and Partitioned Algorithms. Hierarchical Clustering- CURE and Chameleon. Density Based Methods-DBSCAN, OPTICS. Grid Based Methods- STING, CLIQUE. Model Based Method –Statistical Approach, Association rules: Introduction, Large Itemsets, Basic Algorithms, Parallel and Distributed Algorithms, Neural Network approach."
+      },
+      {
+        "no": 5,
+        "text": "Data Visualization and Overall Perspective: Aggregation, Historical information, Query Facility, OLAP function and Tools. OLAP Servers, ROLAP, MOLAP, HOLAP, Data Mining interface, Security, Backup and Recovery, Tuning Data Warehouse, Testing Data Warehouse. Warehousing applications and Recent Trends: Types of Warehousing Applications, Web Mining, Spatial Mining and Temporal Mining"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Alex Berson, Stephen J. Smith “Data Warehousing, Data-Mining & OLAP”, TMH"
+      },
+      {
+        "no": 2,
+        "book": "Mark Humphries, Michael W. Hawkins, Michelle C. Dy, “ Data Warehousing: Architecture and Implementation”, Pearson"
+      },
+      {
+        "no": 3,
+        "book": "I Singh, Data Mining and Warehousing, Khanna Publishing House"
+      },
+      {
+        "no": 4,
+        "book": "Margaret H. Dunham, S. Sridhar,”Data Mining:Introductory and Advanced Topics” Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Arun K. Pujari, “Data Mining Techniques” Universities Press"
+      },
+      {
+        "no": 6,
+        "book": "Pieter Adriaans, Dolf Zantinge, “Data-Mining”, Pearson Education"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted",
+    "source_scheme_line": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (DATAWAREHOUSING & DATA MINING)",
+    "source_history": "btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (first ingestion 2018-19); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_cse_y3_syllabus_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_it_structure-syllabus_2018-19.pdf (unit4, T, P, sessional_total, refbooks, name_print, codes+RIT-E22); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_y3_syllabus_2018-19.pdf): Unit I topic text ends abruptly with 'Fact Constellations, Concept' before the lecture-count column ('Concept' appears truncated in the print) — verbatim | Unit II topic text ends with a trailing comma 'Warehouse Schema Design,' — verbatim | References heading prints 'REFRENCES:' (typo) — verbatim | Detailed syllabus heading (p.17) prints L-T-P '3-0-0', while the p.2 scheme table row for the CS-Elective-2 slot prints '3---1---0' — both recorded verbatim | Printed under pool heading 'CS-ELECTIVE -2:  Computer Science and Engineering Elective-2' | Print quirks (btech_it_structure-syllabus_2018-19.pdf): detailed syllabus header prints L-T-P 3-0-0 while the scheme elective slot 'IT-Elective-2 / DEPTT ELECTIVE COURSE-2' prints 3---1---0 credit 4 (p.2); L-T-P recorded from the subject's own header, credit from the scheme slot | subject name printed 'DATAWAREHOUSING & DATA MINING' (one word 'Datawarehousing') kept verbatim | Unit-I ends abruptly at '...Fact Constellations, Concept' (possible print truncation, kept verbatim) | Unit-II ends with trailing comma 'Warehouse Schema Design,' as printed; 'Warehouse /management' spacing kept | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (DATAWAREHOUSING & DATA MINING) (btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd p.18) | W10g probe: no_print_found @ cited scheme docs scanned (btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18, btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd) — no printed scheme row recoverable",
+    "quality_flags": "reviewed_print_ends_here;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

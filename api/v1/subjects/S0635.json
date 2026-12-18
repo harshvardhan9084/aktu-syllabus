@@ -1,0 +1,162 @@
+{
+  "data": {
+    "rr_id": "S0635",
+    "subject_id": "computer-organization-architecture",
+    "subject": "Computer Organization & Architecture",
+    "subject_name_print": "Computer Organization & Architecture | detailed-doc print: COMPUTER ORGANIZATION & ARCHITECTURE | detailed-doc print: COMPUTER ORGANIZATION & ARCHITECTURE",
+    "primary_code": "RCA104",
+    "all_codes": [
+      "RCA104",
+      "KCA105",
+      "BMC105"
+    ],
+    "code_history_all": "RCA104 (2016-17, sem-1) -> KCA105 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> BMC105 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe functional units of digital system and explain how arithmetic\nand logical operations are performed by computers"
+      },
+      {
+        "no": 2,
+        "text": "Describe the operations of control unit and write sequence of instructions\nfor carrying out simple operation using various addressing modes."
+      },
+      {
+        "no": 3,
+        "text": "Design various types of memory and its organization."
+      },
+      {
+        "no": 4,
+        "text": "Describe the various modes in which IO devices communicate with CPU\nand memory."
+      },
+      {
+        "no": 5,
+        "text": "List the criteria for classification of parallel computer and describe\nvarious architectural schemes."
+      }
+    ],
+    "co_kls": "[\"K2/K3\", \"K2/K4\", \"K3\", \"K2/K3\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: \nFunctional \nunits \nof \ndigital \nsystem \nand \ntheir\ninterconnections, buses, bus architecture, types of buses and bus\narbitration. Register, bus and memory transfer. \nProcessor \norganization: \ngeneral \nregisters organization, \nstack\norganization and addressing modes."
+      },
+      {
+        "no": 2,
+        "text": "Arithmetic and logic unit: Look ahead carries adders. Multiplication: \nSigned operand multiplication, Booths algorithm and array multiplier. \nDivision and logic operations. Floating point arithmetic operation, \nArithmetic & logic unit design. IEEE Standard for Floating Point \nNumbers."
+      },
+      {
+        "no": 3,
+        "text": "Control Unit: Instruction types, formats, instruction cycles and sub \ncycles (fetch and execute etc.), micro-operations, execution of a \ncomplete instruction. Program Control, Reduced Instruction Set \nComputer, Pipelining. Hardwire and micro programmed control:  \nmicro-program sequencing, concept of horizontal and vertical \nmicroprogramming."
+      },
+      {
+        "no": 4,
+        "text": "Memory: Basic concept and hierarchy, semiconductor RAM \nmemories, 2D & 2 1/2D memory organization. ROM memories. Cache \nmemories: concept and design issues & performance, address mapping \nand replacement Auxiliary memories: magnetic disk, magnetic tape and \noptical disks Virtual memory: concept implementation."
+      },
+      {
+        "no": 5,
+        "text": "Input / Output: Peripheral devices, I/O interface, I/O ports, Interrupts: \ninterrupt hardware, types of interrupts and exceptions. Modes of Data \nTransfer: Programmed I/O, interrupt initiated I/O and Direct Memory \nAccess. I/O channels and processors.  \nSerial Communication: Synchronous & asynchronous communication, \nstandard communication interfaces."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Logic and Digital Design, Morris mano and Kimicharels 4th Edition, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Computer System Architecture, M. Mano(PHI)"
+      },
+      {
+        "no": 3,
+        "book": "Computer Organization, Vranesic, Zaky&Hamacher (TMH Publication)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "John P. Hayes, \"Computer Architecture and Organization\", McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "William Stallings, \"Computer Organization and Architecture-Designing for Performance\", Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "M. Morris Mano, \"Computer System Architecture\", PHI."
+      },
+      {
+        "no": 4,
+        "book": "Carl Hamacher, ZvonkoVranesic, SafwatZaky, \"Computer Organization\", McGraw-Hill."
+      },
+      {
+        "no": 5,
+        "book": "Parhami, “Computer Architecture”, Oxford University Press."
+      },
+      {
+        "no": 6,
+        "book": "David A. Patterson and John L. Hennessy, “Computer Architecture-A Quantitative Approach”, Elsevier Pub."
+      },
+      {
+        "no": 7,
+        "book": "Tanenbaum, \"Structured Computer Organization\", PHI."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted",
+    "source_scheme_line": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (Computer Organization & Architecture)",
+    "source_history": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (first ingestion 2016-17); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca_y1_scheme_2016-17.pdf; 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co4...); W1(AUTH_TYPO_vravice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8a §6b correction (W1/AUTH_TYPO_parahami)",
+    "notes": "Print quirks (mca_y1_scheme_2016-17.pdf): Unit headings have inconsistent numbering: Unit-1, Unit-2, Unit 3, Unit 4, Unit 5 | Line break inside '2D and 2\n1/2D' | Line breaks inside 'Micro\nprogrammed\ncontrol' and 'Microprogram\nsequencing' | Possibly misspelled 'Kimicharels' (should be 'Kime'?) | Possibly misspelled 'Vravice' (should be 'Vranesic'?) | 'RISC & CICS Architecture' might be a typo for 'CISC' | The hours are given as 08 for units 1-4 and 8 for unit 5 | Print quirks (mca_y1_syllabus_2020-21.pdf): CO table has extra spaces and line breaks (e.g., blank lines after CO2 and CO4). | Unit III has unusual line breaks with each word on separate line for the last part. | Subject name printed in all caps. | Stray period in 'Direct Memory Access.' in Unit V. | Print quirks (mca_y1_syllabus_2024-25.pdf): Unit texts contain PDF-extraction line breaks preserved verbatim | Unit IV contains odd notation '2 1/2D' | Unit V contains 'Direct Memory Access.,' with stray period before comma | CO numbering printed as 'CO 1' with space | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | targeted REX from detail-page slice p.10 after empty/failed first extraction (B44 16-REX class) | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "AUTH_TYPO_parahami;PUNCT_ARTIFACT;KLS_MISSING;corrected_AUTH_TYPO_vravice;corrected_KLS_FORMAT_NORMALIZE;corrected_AUTH_TYPO_parahami",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

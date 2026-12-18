@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1162",
+    "subject_id": "erp-systems",
+    "subject": "ERP SYSTEMS",
+    "subject_name_print": "ERP SYSTEMS | detailed-doc print: ERP Systems",
+    "primary_code": "MCA502(3)",
+    "all_codes": [
+      "MCA502(3)",
+      "MCAE31"
+    ],
+    "code_history_all": "MCA502(3) (2004-05) -> MCAE31 (2010-11) - codes printed with detailed syllabus in mca_y3_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "ERP Introduction, Benefits, Origin, Evolution and Structure: Conceptual Model of ERP, The \nEvolution of ERP, The Structure of ERP."
+      },
+      {
+        "no": 2,
+        "text": "Business Process Reengineering, Data ware Housing, Data Mining, Online Analytic \nProcessing(OLAP), Product Life Cycle Management(PLM),LAP, Supply chain Management."
+      },
+      {
+        "no": 3,
+        "text": "ERP Marketplace and Marketplace Dynamics: Market Overview, Marketplace Dynamics, The \nChanging ERP Market.\n\nERP- Functional Modules: Introduction, Functional Modules of ERP Software, Integration of \nERP, Supply chain and Customer Relationship Applications."
+      },
+      {
+        "no": 4,
+        "text": "ERP Implementation Basics, ERP Implementation Life Cycle, Role of SDLC/SSAD, Object \nOriented Architecture, Consultants, Vendors and Employees,"
+      },
+      {
+        "no": 5,
+        "text": "ERP & E-Commerce, Future Directives- in ERP, ERP and Internet, Critical success and failure \nfactors, Integrating ERP into organizational culture.\nUsing ERP tool: either SAP or ORACLE format to case study"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Alexis Leon, “ERP Demystified”, Tata McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Rahul V. Altekar “Enterprisewide Resource Planning”, Tata McGraw Hill,"
+      },
+      {
+        "no": 3,
+        "book": "Vinod Kumar Garg and Venkitakrishnan N K, “Enterprise Resource Planning –\nConcepts and Practice”, PHI"
+      },
+      {
+        "no": 4,
+        "book": "Joseph A Brady, Ellen F Monk, Bret Wagner, “Concepts in Enterprise Resource\nPlanning”, Thompson Course Technology"
+      },
+      {
+        "no": 5,
+        "book": "Mary Summer, “Enterprise Resource Planning”- Pearson Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (ERP SYSTEMS)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2010-11: detailed syllabus ingested/verified from mca_y3_syllabus_2010-11.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Only Unit-I and Unit-II are printed; remaining units absent from document | No references section printed for this subject | Print quirks (mca_y3_syllabus_2010-11.pdf): Unit II contains 'LAP' which may be a typo for 'SAP'. | Reference 2 has 'Enterprisewide' (missing space). | Reference 3 has a line break within the title. | Unit IV ends with a trailing comma. | W9a2 probe: print_garbled @ textbooks_structured[3] at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.24 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

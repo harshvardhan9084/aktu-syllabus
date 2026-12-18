@@ -1,0 +1,137 @@
+{
+  "data": {
+    "rr_id": "S0951",
+    "subject_id": "electrical-circuits-and-electrical-machine-lab",
+    "subject": "Electrical Circuits and Electrical machine Lab",
+    "subject_name_print": "Electrical Circuits and Electrical machine Lab",
+    "primary_code": "EAG-451",
+    "all_codes": [
+      "EAG-451"
+    ],
+    "code_history_all": "EAG-451 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To familiarize with the components and equipments used in Laboratory;"
+      },
+      {
+        "no": 2,
+        "exp": "To verify Kirchhoff’s current laws; To verify Kirchhoff’s voltage laws;"
+      },
+      {
+        "no": 3,
+        "exp": "To verify Thevenin theorems;"
+      },
+      {
+        "no": 4,
+        "exp": "To verify Norton’s theorems;"
+      },
+      {
+        "no": 5,
+        "exp": "To verify superposition theorem;"
+      },
+      {
+        "no": 6,
+        "exp": "To verify reciprocity theorem;"
+      },
+      {
+        "no": 7,
+        "exp": "To study the sinusoidal response of RL series circuit;"
+      },
+      {
+        "no": 8,
+        "exp": "To study the sinusoidal response of RC series circuit;"
+      },
+      {
+        "no": 9,
+        "exp": "`To study the step response of RL series circuit;"
+      },
+      {
+        "no": 10,
+        "exp": "To perform open circuit and short circuit tests on a single phase transformer"
+      },
+      {
+        "no": 11,
+        "exp": "To study characteristics of DC shunt/ series motors;"
+      },
+      {
+        "no": 12,
+        "exp": "To study d.c. motor starters;"
+      },
+      {
+        "no": 13,
+        "exp": "To Perform load-test on 3 ph. induction motor & to plot torque V/Sspeed characteristics;"
+      },
+      {
+        "no": 14,
+        "exp": "To perform no-load & blocked –rotor tests on 3 ph. Induction motor to obtain equivalent ckt."
+      },
+      {
+        "no": 15,
+        "exp": "To start the 3 ph. induction motor using it. (c) to reverse the direction of 3 ph. I.M.;"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (Electrical Circuits and Electrical machine Lab)",
+    "source_history": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ag_y3-4_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Scheme table (p3) prints 'Electrical Circuits & Machines Lab'; detailed section (p11) prints 'Electrical Circuits and Electrical machine Lab'. | Exp 9 prints stray leading backtick '`To study' (p11) as printed. | Exp 13 prints 'V/Sspeed' (p11); exp 14 prints 'blocked –rotor' and 'ckt.' (p11) - as printed. | Exp 15 prints stray '(c)' and reads like a truncated instruction (p11) - as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

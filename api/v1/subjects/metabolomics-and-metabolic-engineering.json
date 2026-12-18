@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1905",
+    "subject_id": "metabolomics-and-metabolic-engineering",
+    "subject": "Metabolomics and Metabolic Engineering",
+    "subject_name_print": "Metabolomics and Metabolic Engineering",
+    "primary_code": "BBI053",
+    "all_codes": [
+      "BBI053"
+    ],
+    "code_history_all": "BBI053 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the role of metabolomics, analytical methods, databases, and reconstruction of metabolic networks."
+      },
+      {
+        "no": 2,
+        "text": "Apply bioinformatics tools and computational methods in metabolomics, including GC-MS pipelines and medical applications."
+      },
+      {
+        "no": 3,
+        "text": "Apply metabolic engineering principles to construct metabolic pathways."
+      },
+      {
+        "no": 4,
+        "text": "Apply metabolic flux analysis using isotope labeling, control analysis, and pathway grouping."
+      },
+      {
+        "no": 5,
+        "text": "Explain metabolic networks, kinetic models, and systems metabolic engineering approaches."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO METABOLOMICS: Role of metabolomics in systems biology –application of metabolomics- Analytical methods in metabolomics – Data standards– Databases for Chemical, Spectral and Biological Data –Reconstruction of dynamic metabolic network model- examples- study of metabolome of a simple organism like E. Coli."
+      },
+      {
+        "no": 2,
+        "text": "BIOINFORMATICS IN METABOLOMICS: Online databases and pipelines for metabolomics – GC-MS based metabolomics – Computational methods to compute and integrate metabolic data software for metabolomics- metabolomics and medical sciences."
+      },
+      {
+        "no": 3,
+        "text": "INTRODUCTION TO METABOLIC ENGINEERING: Importance of metabolic engineering- comprehensive models for cellular reactions-material balances & data consistency- metabolic pathway synthesis."
+      },
+      {
+        "no": 4,
+        "text": "METABOLIC FLUX ANALYSIS AND ITS APPLICATION: Theory- determination of flux by isotope labeling-Metabolic control analysis- (control coefficients and summation theorems, FCC determination)-Grouping of reactions (gFCC, identification of independent pathways)."
+      },
+      {
+        "no": 5,
+        "text": "METABOLIC NETWORKS: Kinetic model of metabolic networks- Systems metabolic engineering of E. coli- bottom up and top down approaches of network analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silas G. Villas-Boas, Jens Nielsen, Jorn Smedsgaard, Michael A. E. Hansen, Ute Roessner-Tunali, “Metabolome Analysis: An Introduction”, John Wiley & Sons, 2007."
+      },
+      {
+        "no": 2,
+        "book": "Jens Høiriis Nielsen, Michael C. Jewett, “Metabolomics: A Powerful Tool in Systems Biology”, Springer, 2007."
+      },
+      {
+        "no": 3,
+        "book": "Dr. Christoph Wittmann, Sang Yup Lee, “Systems Metabolic Engineering”, Springer, 2012."
+      },
+      {
+        "no": 4,
+        "book": "Gregory N. Stephanopoulos, “Metabolic Engineering- Principles and Methodologies”, Academic Press, First Edition, 1998."
+      },
+      {
+        "no": 5,
+        "book": "Ute Roessner, “Metabolomics”, InTech, 2012."
+      },
+      {
+        "no": 6,
+        "book": "Wolfram Weckwerth, “Metabolomics: Methods and Protocols”, Humana Press, 2007."
+      },
+      {
+        "no": 7,
+        "book": "Cortassa S., “An Introduction to Metabolic and Cellular Engineering”, World Scientific Publishing Company Ltd., 2002."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI051-BBI054 Departmental Elective-I' (p.2); L-T-P 3-0-0 from detailed syllabus. | Detailed-syllabus locator: pp.15-16.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

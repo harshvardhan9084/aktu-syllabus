@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S2364",
+    "subject_id": "power-quality",
+    "subject": "Power Quality",
+    "subject_name_print": "POWER QUALITY",
+    "primary_code": "EEE-061",
+    "all_codes": [
+      "EEE-061",
+      "NEE-042"
+    ],
+    "code_history_all": "EEE-061 (2009-10, sem-8) -> NEE-042 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Power Quality:  Terms and definitions of transients, Long Duration Voltage Variations: under Voltage, Under Voltage and Sustained Interruptions; Short Duration Voltage Variations: interruption, Sag, Swell; Voltage Imbalance; Notching D C offset,; waveform distortion; voltage fluctuation; power frequency variations."
+      },
+      {
+        "no": 2,
+        "text": "Voltage Sag: Sources of voltage sag: motor starting, arc furnace, fault clearing etc; estimating voltage sag performance and principle of its protection; solutions at end user level- Isolation Transformer, Voltage Regulator, Static UPS, Rotary UPS, Active Series Compensator."
+      },
+      {
+        "no": 3,
+        "text": "Electrical Transients: Sources of Transient Over voltages- Atmospheric and switching transients- motor starting transients, pf correction capacitor switching transients, ups switching transients, neutral voltage swing etc; devices for over voltage protection."
+      },
+      {
+        "no": 4,
+        "text": "Harmonics: Causes of harmonics; current and voltage harmonics: measurement of harmonics; effects of harmonics on – Transformers, AC Motors, Capacitor Banks, Cables, and Protection Devices, Energy Metering, Communication Lines etc. harmonic mitigation techniques."
+      },
+      {
+        "no": 5,
+        "text": "Measurement and Solving of Power Quality Problems: Power quality measurement devices- Harmonic Analyzer, Transient Disturbance Analyzer, wiring and grounding tester, Flicker Meter, Oscilloscope, multi-meter etc.  Introduction to Custom Power Devices-Network Reconfiguration devices; Load compensation and voltage regulation using DSTATCOM; protecting sensitive loads using DVR; Unified power Quality Conditioner. (UPQC)"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Roger C Dugan, McGrahan, Santoso & Beaty, “Electrical Power System Quality” McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Arinthom Ghosh & Gerard Ledwich, “Power Quality Enhancement Using Custom Power Devices” Kluwer Academic Publishers"
+      },
+      {
+        "no": 3,
+        "book": "C. Sankaran, “ Power Quality” CRC Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (POWER QUALITY)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-042); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): No Reference Books printed; only Text Books list. | Printed typos kept: 'under Voltage, Under Voltage and Sustained Interruptions', 'Notching D C offset,;', 'Arinthom Ghosh', 'McGrahan', 'Roger C Dugan'. | Semester VIII scheme slot 'Departmental Elective-VI' (EEE-061- EEE-064); printed under section header 'ELECTIVE-VI' (p56). | Print quirks (btech_ee_y4_syllabus.pdf): Textbook 3 has a space before 'Power Quality' in the title: '“ Power Quality”' | Print quirks (btech_en_y4_syllabus.pdf): LT P printed instead of L T P | Notching D C offset has space in D C | Harmonic Analyzer , has space before comma | Unified power Quality Conditioner has capital Q in Quality | No reference books section printed",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

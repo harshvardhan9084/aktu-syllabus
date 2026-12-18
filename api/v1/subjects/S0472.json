@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S0472",
+    "subject_id": "chemical-process-thermodynamics",
+    "subject": "Chemical Process Thermodynamics",
+    "subject_name_print": "CHEMICAL PROCESS THERMODYNAMICS",
+    "primary_code": "KCH 505",
+    "all_codes": [
+      "KCH 505"
+    ],
+    "code_history_all": "KCH 505 (2020-21, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"To understand the laws of Thermodynamics in solving problems\", \"To impart fundamental concepts of solution Thermodynamics to describe & predict phase equilibria\", \"To understand the functional relationship between Chemical Reactions and Thermodynamics\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamental concepts of Thermodynamics"
+      },
+      {
+        "no": 2,
+        "text": "Understand phase Equilibrium data and draw Pxy,Txy diagram for the vapour liquid systems"
+      },
+      {
+        "no": 3,
+        "text": "Understand the relation between Thermodynamics and Chemical Reaction"
+      },
+      {
+        "no": 4,
+        "text": "Apply the concepts of Thermodynamics to Engineering applications in various plant processes"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic concepts in Thermodynamics, laws of Thermodynamics and their applications in engineering problems, steady flow processes, unsteady flow processes, entropy and entropy balance for open systems"
+      },
+      {
+        "no": 2,
+        "text": "An introduction to vapor-liquid Equilibria, qualitative behavior of the vapour-liquid equilibria (VLE),simple models for vapor-liquid equilibria,Raoults law, Henry’s law,Dew point and Bubble point calculations, VLE by modified Raoults law, the gamma/Philips formulation of VLE"
+      },
+      {
+        "no": 3,
+        "text": "Solution Thermodynamics- Fundamental property relay, Chemical potential, partial molar Property, partial properties in binary solutions, equations relating molar and partial molar properties, criteria for Equilibrium between phases in multi component non reacting systems in terms of chemical potential, fugacity and fugacity coefficient for pure species, fugacity and fugacity coefficient for species in solutions, fugacity coefficient from the virial equation of state and generalized correlations"
+      },
+      {
+        "no": 4,
+        "text": "Solution Thermodynamics Applications- ideal solution, Lewis randall rule, excess Gibbs energy and activity coefficient, Liquid phase properties from VLE data,Excess Gibbs energy data reduction, Thermodynamic consistency of phase equilibria, applications of the correlations and prediction of phase equilibria, models for excess Gibbs energy, Property change of mixing"
+      },
+      {
+        "no": 5,
+        "text": "Chemical Reaction Equilibria- The reaction coordinate, standard Gibbs free energy change and Equilibrium constant, Effect of temperature on Equilibrium constant, evaluation of Equilibrium constant, relation of equilibrium constants to composition for gas phase and liquid phase reactions, Equilibrium conversion for single reaction, Thermodynamic analysis of simultaneous reactions"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Smith, J.M., Van Ness, H.C. & Abbot, M.M. “Intro to Chemical Engineering Thermodynamics “, 5th edition. New York: Mc-Graw Hill",
+        "year": "1996"
+      },
+      {
+        "no": 2,
+        "book": "Daubert T.E., \"Chemical Engineering Thermodynamics\" McGraw Hill",
+        "year": "1986"
+      },
+      {
+        "no": 3,
+        "book": "Y.V.C.Rao,” Chemical Engineering Thermodynamics” University press",
+        "year": "1997"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_y3_scheme-syllabus_2020-21.pdf#3b5860baf691c4a1 pp.as-drafted",
+    "source_scheme_line": "btech_ft_y3_scheme-syllabus_2020-21.pdf#3b5860baf691c4a1 pp.as-drafted (CHEMICAL PROCESS THERMODYNAMICS)",
+    "source_history": "btech_ft_y3_scheme-syllabus_2020-21.pdf#3b5860baf691c4a1 pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ft_y3_scheme-syllabus_2020-21.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ft_y3_scheme-syllabus_2020-21.pdf): Reference books table header prints 'S.O' (for S.No) on p.5 | Unit table spans pp.5-6 with per-unit lecture hours 9/8/9/8/8; TOTAL 42 printed on p.6 | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

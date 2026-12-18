@@ -1,0 +1,262 @@
+{
+  "data": {
+    "rr_id": "S2654",
+    "subject_id": "sensor-instrumentation",
+    "subject": "Sensor & Instrumentation",
+    "subject_name_print": "SENSOR AND INSTRUMENTATION",
+    "primary_code": "BOE305",
+    "all_codes": [
+      "BOE305",
+      "BOE405",
+      "BOE305H",
+      "BOE405H",
+      "KOE034",
+      "KOE044",
+      "KOE034H",
+      "KOE044H",
+      "NEE-405",
+      "KOE034/044"
+    ],
+    "code_history_all": "BOE305 (2023-24) / BOE405 (2023-24) / BOE305H (2023-24) / BOE405H (2023-24) -> KOE034 + KOE044 + KOE034H + KOE044H (2019-20) - codes printed with detailed syllabus in btech_cse_y2_engg-science-course.pdf -> NEE-405 (2015-16) - codes printed with detailed syllabus in btech_ft_y2_syllabus_2015-16.pdf -> KOE034/044 (2019-20) - codes printed with detailed syllabus in btech_y2_engg-science-course_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the use of sensors for measurement of displacement, force and pressure."
+      },
+      {
+        "no": 2,
+        "text": "Employ commonly used sensors in industry for measurement of temperature, position, accelerometer, vibration sensor, flow and level."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the use of virtual instrumentation in automation industries."
+      },
+      {
+        "no": 4,
+        "text": "Identify and use data acquisition methods."
+      },
+      {
+        "no": 5,
+        "text": "Comprehend intelligent instrumentation in industrial automation."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Sensors & Transducer: Definition, Classification & selection of sensors, Measurement of displacement using Potentiometer, LVDT & Optical Encoder, Measurement of force using strain gauge, Measurement of pressure using LVDT based diaphragm & piezoelectric sensor."
+      },
+      {
+        "no": 2,
+        "text": "Measurement of temperature using Thermistor, Thermocouple & RTD, Concept of thermal imaging, Measurement of position using Hall effect sensors, Proximity sensors: Inductive & Capacitive, Use of proximity sensor as accelerometer and vibration sensor, Flow Sensors: Ultrasonic & Laser, Level Sensors: Ultrasonic & Capacitive."
+      },
+      {
+        "no": 3,
+        "text": "Virtual Instrumentation: Graphical programming techniques, Data types, Advantage of Virtual Instrumentation techniques, Concept of WHILE & FOR loops, Arrays, Clusters & graphs, Structures: Case, Sequence & Formula nodes, Need of software based instruments for industrial automation."
+      },
+      {
+        "no": 4,
+        "text": "Data Acquisition Methods: Basic block diagram, Analog and Digital IO, Counters, Timers, Types of ADC: successive approximation and sigma-delta, Types of DAC: Weighted Resistor and R-2R Ladder type, Use of Data Sockets for Networked Communication."
+      },
+      {
+        "no": 5,
+        "text": "Intelligent Sensors: General Structure of smart sensors & its components, Characteristic of smart sensors: Self calibration, Self-testing & self-communicating, Application of smart sensors: Automatic robot control & automobile engine control."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "DVS Murthy, Transducers and Instrumentation, PHI 2nd Edition 2013"
+      },
+      {
+        "no": 2,
+        "book": "D Patranabis, Sensors and Transducers, PHI 2nd Edition 2013."
+      },
+      {
+        "no": 3,
+        "book": "S. Gupta, J.P. Gupta / PC interfacing for Data Acquisition & Process Control, 2nd ED / Instrument Society of America, 1994."
+      },
+      {
+        "no": 4,
+        "book": "Gary Johnson / Lab VIEW Graphical Programing II Edition / McGraw Hill 1997."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Arun K. Ghosh, Introduction to measurements and Instrumentation, PHI, 4th Edition 2012."
+      },
+      {
+        "no": 2,
+        "book": "A.D. Helfrick and W.D. cooper,Modern Electronic Instrumentation & Measurement Techniques, PHI, 2001"
+      },
+      {
+        "no": 3,
+        "book": "Hermann K.P. Neubert, “Instrument Transducers” 2nd Edition 2012, Oxford University Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except EE and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted; btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted; btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted; btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (5. BOE305/ BOE405 BOE305H/BOE405H Sensor & Instrumentation — Any Engg. Branch except EE and allied branches)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (detailed syllabus ingested 2019-20); btech_ft_y2_syllabus_2015-16.pdf#64b2867ea9d7b73b pp.as-drafted (detailed syllabus ingested 2015-16); btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_cse_y2_engg-science-course.pdf (codes+KOE034,KOE044,KOE034H,KOE044H); 2015-16: detailed syllabus ingested/verified from btech_ft_y2_syllabus_2015-16.pdf (codes+NEE-405); 2019-20: detailed syllabus ingested/verified from btech_y2_engg-science-course_2019-20.pdf (codes+KOE034/044); 2021-22: scheme-line corroboration from btech_y2_engg-science-course_2021-22.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks: Section split across pages: CO table + Detailed Syllabus units on p.6, Text Books/Reference Books on p.7 | CO table column header prints 'Blooms Level'; CO2 KL cell extracts as '            K3' (column-alignment artifact); value K3 | Run-on kept verbatim: 'cooper,Modern Electronic Instrumentation' (reference book 2) | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): Section split across pages: CO table + Detailed Syllabus units on p.6, Text Books/Reference Books on p.7 | CO table column header prints 'Blooms Level'; CO2 KL cell extracts as '            K3' (column-alignment artifact); value K3 | Run-on kept verbatim: 'cooper,Modern Electronic Instrumentation' (reference book 2) | Print quirks (btech_cse_y2_engg-science-course.pdf): Detail-page title 'SENSOR AND INSTRUMENTATION' (AND) vs scheme row 'Sensor & Instrumentation'. | Prerequisite printed as 'Pre-requisites of course: Basic Electrical Engineering'. | CO-table caption prints: 'Upon the completion of the course, the student will be able to:'. | Unit markers print with irregular spacing: 'Unit- I:', 'Unit-II:', 'Unit -III:', 'Unit-IV:', 'Unit V:'. | No per-unit lecture counts printed. | CO labels print as 'CO 1' then 'CO2'..'CO5'. | Print quirks (btech_ft_y2_syllabus_2015-16.pdf): L-T-P printed as '3 1 0' (spaces, no colons). | Only subject in this document with a printed objectives paragraph, under heading 'Objective & Outcome of learning'. | Text book 1 has an unclosed quotation mark: 'DVS Murthy “Transducers and Instrumentation, PHI 2nd Edition 2013'. | Printed spellings kept verbatim: 'Envelop Detector' (Unit-II), 'Convertor', 'Active Filters(Low Pass & High Pass)'. | Scheme table (p.2) prints the name as 'Sensor & Instrumentation'; detailed page prints 'SENSOR AND INSTRUMENTATION'. | Print quirks (btech_y2_engg-science-course_2019-20.pdf): Printed name in all caps: SENSOR AND INSTRUMENTATION | CO numbering inconsistent: 'CO 1' (with space) vs 'CO2'–'CO5' (no space) | Unit heading formats inconsistent: 'Unit- I:', 'Unit-II:', 'Unit -III:', 'Unit-IV:', 'Unit V:' | Textbook 4 contains typo 'Programing' (should be Programming) | Reference book 2 has lowercase 'cooper' and en dash in 'PHI – 2001' | Print quirks (btech_y2_engg-science-course_2021-22.pdf): Inconsistent unit heading formats: 'Unit- I:', 'Unit-II:', 'Unit -III:', 'Unit-IV:', 'Unit V:' | 'CO 1' printed with space, others as 'CO2'–'CO5' | Textbook 4: 'Programing' (typo for 'Programming') | Reference book 2: 'cooper,Modern' missing space after comma; 'PHI – 2001' uses en dash",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

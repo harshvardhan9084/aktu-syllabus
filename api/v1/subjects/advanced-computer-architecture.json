@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S0041",
+    "subject_id": "advanced-computer-architecture",
+    "subject": "ADVANCED COMPUTER ARCHITECTURE",
+    "subject_name_print": "ADVANCED COMPUTER ARCHITECTURE",
+    "primary_code": "RCAI-E14",
+    "all_codes": [
+      "RCAI-E14",
+      "RCA-E14",
+      "NMCAE14"
+    ],
+    "code_history_all": "RCAI-E14 (2020-21, sem-8) -> RCA-E14 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCAE14 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION- Parallel Computing, Parallel Computer Model, Program and Network Properties, Parallel Architectural Classification Schemes, Flynn‟s &Feng‟s Classification, Performance Metrics and Measures, Speedup Performance Laws: Multiprocessor System and Interconnection Networks; IEEE POSIX Threads: Creating and Exiting Threads, Simultaneous Execution of Threads, Thread Synchronization using Semaphore and Mutex, Cancelling the Threads."
+      },
+      {
+        "no": 2,
+        "text": "PIPELINING AND MEMORY HIERARCHY- Basic and Intermediate Concepts, Instruction Set Principle; ILP: Basics, Exploiting ILP, Limits on ILP; Linear and Nonlinear Pipeline Processors; Super Scalar and Super Pipeline Design; Memory Hierarchy Design: Advanced Optimization of Cache Performance, Memory Technology and Optimization, Cache Coherence and Synchronization Mechanisms."
+      },
+      {
+        "no": 3,
+        "text": "THREAD AND PROCESS LEVEL PARALLEL ARCHITECTURE- Introduction to MIMD Architecture, Multithreaded Architectures, Distributed Memory MIMD Architectures, Shared Memory MIMD Architecture, Clustering, Instruction Level Data Parallel Architecture, SIMD Architecture, Fine Grained and Coarse Grained SIMD Architecture, Associative and Neural Architecture, Data Parallel Pipelined and Systolic Architectures, Vector Architectures."
+      },
+      {
+        "no": 4,
+        "text": "PARALLEL ALGORITHMS- PRAM Algorithms: Parallel Reduction, Prefix Sums, Preorder Tree Traversal, Merging two Sorted lists; Matrix Multiplication: Row Column Oriented Algorithms, Block Oriented Algorithms; Parallel Quicksort, Hyper Quicksort; Solving Linear Systems: Gaussian Elimination, Jacobi Algorithm; Parallel Algorithm Design Strategies."
+      },
+      {
+        "no": 5,
+        "text": "DEVELOPING PARALLEL COMPUTING APPLICATIONS-OpenMP Implementation in „C‟: Execution Model, Memory Model; Directives: Conditional Compilation, Internal Control Variables, Parallel Construct, Work Sharing Constructs, Combined Parallel Work-Sharing Constructs, Master and Synchronization Constructs; Run-Time Library Routines: Execution Environment Routines, Lock Routines, Timing Routines; Simple Examples in „C‟. Basics of MPI."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Hwang K.,” Advance Computer Architecture”, TMH."
+      },
+      {
+        "no": 2,
+        "book": "MatthewN. “Beginning Linux Programming”, SPD/WROX."
+      },
+      {
+        "no": 3,
+        "book": "Hennessy J. L. and Patterson D. A., “Computer Architecture: A Quantitative Approach”, Elsevier."
+      },
+      {
+        "no": 4,
+        "book": "Dezso S.,  “Advanced Computer Architecture”, Pearson."
+      },
+      {
+        "no": 5,
+        "book": "Quinn M.J., “Parallel Computing: Theory & Practice”, TMH."
+      },
+      {
+        "no": 6,
+        "book": "Quinn M.J., “Parallel Programming in C with MPI and Open MP”, TMH"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (ADVANCED COMPUTER ARCHITECTURE)",
+    "source_history": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (first ingestion 2020-21); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mca-integrated_y4_syllabus_2020-21.pdf; 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-E14); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCAE14); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Unit headers are inconsistent: UNIT–I, UNIT–II, UNIT–III, UNIT–V use en dash, but UNIT-IV uses a plain hyphen | Special Unicode quote/apostrophe characters appear: „C‟ (low/high double quotes) and Flynn‟s (right single quotation mark) | Reference 1 has mismatched quote marks: ” Advance Computer Architecture” (opening uses right double quote) | Reference 6 has a space before the comma: 'Quinn M.J. ,' | Reference 4 has a double space after the period: 'Dezso S.,  “Advanced Computer Architecture”' | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Reference list items 5 and 6 are printed on the same line without a line break. | The code is printed as 'RCA- E14' with a space after the hyphen, while in the scheme list it appears as 'RCA-E14'. | Unit headings use inconsistent dashes: '-' for unit I, '–' (en dash) for units II-IV, and '–V' for unit V. | Print quirks (mca_y2_syllabus_2014-15.pdf): Unit headings use inconsistent dashes (hyphen vs en dash) | Books section labeled 'Books:-' instead of 'References' | Double spaces present in text | Code printed with colon: 'NMCAE14:' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

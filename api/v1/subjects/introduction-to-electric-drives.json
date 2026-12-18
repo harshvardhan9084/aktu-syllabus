@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S1681",
+    "subject_id": "introduction-to-electric-drives",
+    "subject": "Introduction to Electric Drives",
+    "subject_name_print": "EEC 604 INTRODUCTION TO ELECTRIC DRIVES",
+    "primary_code": "EEC 604",
+    "all_codes": [
+      "EEC 604"
+    ],
+    "code_history_all": "EEC 604 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Thyristor: Principles and Characteristics Gate Triggering Circuits"
+      },
+      {
+        "no": 2,
+        "text": "Phase Controlled Rectifiers Phase Angle Control, Single-phase Half-wave Controlled Rectifier (One quadrant), Single-phase Full-wave Controlled Rectifier (Two quadrant Converters),Performance Factors of Line-commutated Converters, The Performance Measures of Two-pulse Converters, Three phase Controlled Converters Inverters: Introduction Thyristor Inverter Classification, Series Inverters, Parallel Inverter, Three-phase Bridge Inverters, Three-phase Bridge Inverter with Input-circuit Commutation."
+      },
+      {
+        "no": 3,
+        "text": "Choppers: Introduction, Principle of Chopper Operation, Control Strategies, step-up/Down Chopper, Jones Chopper Cycloconverters:  Introduction, The Basic Principle of Operation, Single-phase to Single-phase Cycloconverter, Three-phase half-wave Cycloconverters, Cycloconverter Circuits for Three-phase Output"
+      },
+      {
+        "no": 4,
+        "text": "Control of D.C. Drives: Introduction, Basic Machine Equations, Breaking Modes, Schemes for D.C. Motor Speed Control, Single-phase Separately Excited Drives, Braking Operation of Rectifier Controlled Separately excited Motor, Single-phase Separately Excited Drives, Power Factor Improvement, Three-phase Separately Excited Drives, D.C. Chopper Drives"
+      },
+      {
+        "no": 5,
+        "text": "Control of A.C. Drives: Introduction, basic Principle of Operation, Squirrel-cage Rotor Design, Speed Control of Induction Motors, stator Voltage Control, Variable Frequency control, Rotor Resistance Control, Slip Power Recovery Scheme, Synchronous Motor Drives"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M.D. Singh & K. Khan chandani, “Power Electronics”, Tata McGraw Hill 1998 Edition"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M H Rashid, “Power Electronics”, 3rd Ed., Pearson Education, 2009."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (EEC 604 INTRODUCTION TO ELECTRIC DRIVES)",
+    "source_history": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ece_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_syllabus_2009-10.pdf): Text book prints 'K. Khan chandani' (usually K.B. Khanchandani) — verbatim. | Unit-IV prints 'Breaking Modes' (usually Braking) — verbatim. | No course outcomes/K-levels printed (2009-10 format).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S3027",
+    "subject_id": "weaving-technology-i",
+    "subject": "Weaving Technology - I",
+    "subject_name_print": "KHT-302: WEAVING TECHNOLOGY – I",
+    "primary_code": "KHT-302",
+    "all_codes": [
+      "KHT-302",
+      "KHT302"
+    ],
+    "code_history_all": "KHT-302 (2021-22, sem-3) / KHT302 (2021-22, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To enable the students to understand about the concepts of preparatory process of fabric manufacturing.\"]",
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "Different Yarn Count/Numbering Systems."
+      },
+      {
+        "no": 2,
+        "text": "Winding principle, different type of yarn packages and machine used for winding."
+      },
+      {
+        "no": 3,
+        "text": "Warping, Sizing and Drawing-in process including their mathematical calculations."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to numbering of yarns; indirect system of numbering of yarns – New English cotton, New French, metric, worsted, Woolen Yorkshire Skein, linen, spun yarn, Direct system of numbering of yarns – Denier metric, flax/ jute/ hemp, Universal system of yarn numbering – Tex and its derivatives - Millitex, Kilotex; Determination of conversion factors, Conversion of count of yarn -indirect to indirect, direct to direct, indirect to direct, direct to indirect systems."
+      },
+      {
+        "no": 2,
+        "text": "Determination of Equivalent/Resultant count of folded yarns with and without contraction during twisting, Costing of folded yarn, Average count of warp. Read Count - dents per linear space and groups of dents per linear space models, Stockport System of Reed count - relation between reed count, number of ends per dent, ends per inch, cloth width, reed width and total number of ends, heald count calculations."
+      },
+      {
+        "no": 3,
+        "text": "Objects of winding; principles of cheese and cone winding machines;drum and precision winding; uniform build of yarn package; control of balloons; Classification of yarn faults and its removal; concepts in yarn clearing –mechanical, optical and electronic clearers; knotters and splicers, weft winding; study of modern automatic winders, Yarn winding calculations-Cone cheese and pirn efficiency, production and production planning."
+      },
+      {
+        "no": 4,
+        "text": "Objectives of warping, material flow in beam warping and creels used in warping machines; sectional warping machines. Sizing objectives of sizing; sizing materials and recipe used for different types of fibers; size preparation equipment; sizing machines; sizing filament yarns; concept of single end sizing, combined dyeing and sizing. Control concepts in modern sizing; energy conservation in sizing, Performance assessment and calculations."
+      },
+      {
+        "no": 5,
+        "text": "Need for drawing-in operation; manual and automatic drawing- in, leasing, knotting and pinning machines; selection and care of reeds, healds and drop pins, control of cross ends and extra ends and calculations."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Principles of weaving By Marks A.T.C. & Robinson."
+      },
+      {
+        "no": 2,
+        "book": "Weaving By Prof. DB Ajgaonkar, Prof. Sriramalu & Prof. MK Talukdar."
+      },
+      {
+        "no": 3,
+        "book": "Weaving Mechanism by K.T. Aswani."
+      },
+      {
+        "no": 4,
+        "book": "Yarn Preparation-Vol-I by Sengupta."
+      },
+      {
+        "no": 5,
+        "book": "Weaving Calculation by Sengupta."
+      },
+      {
+        "no": 6,
+        "book": "Textile Mathematics-Vol. I by JE Booth. Fibre to Fabric by PR Lord"
+      },
+      {
+        "no": 7,
+        "book": "Winding &Warping by Talukdar MK."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted",
+    "source_scheme_line": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (KHT-302: WEAVING TECHNOLOGY – I)",
+    "source_history": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_handloom-textile_y2_syllabus_2021-22.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_handloom-textile_y2_syllabus_2021-22.pdf): Unit-3 print keeps missing spaces after semicolons: 'machines;drum', 'clearing –mechanical'. | References p.6 numbering defect: an item numbered '8.' ('Fibre to Fabric by PR Lord') is printed inline inside item 6 after 'JE Booth.'; list prints 1-7 with the stray '8.' embedded (kept verbatim). | Ref 7 prints 'Winding &Warping' (no space after &). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: no_header_above at btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 p.5 | W10c2 probe: no_header_above at btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 p.None | W10f probe: code_found_no_header at btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 p.2; btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 p.5",
+    "quality_flags": "corrected_BOOK_NUMART;kls_not_printed;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

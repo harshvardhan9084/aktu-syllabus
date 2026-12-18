@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S0991",
+    "subject_id": "electronic-measurement-instrumentation-lab",
+    "subject": "Electronic Measurement & Instrumentation Lab",
+    "subject_name_print": "ELECTRONIC MEASUREMENT & INSTRUMENTATION LAB",
+    "primary_code": "REC453",
+    "all_codes": [
+      "REC453"
+    ],
+    "code_history_all": "REC453 (2017-18, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of semiconductor diode voltmeter and its use as DC average responding AC voltmeter."
+      },
+      {
+        "no": 2,
+        "exp": "Study of L.C.R. Bridge and determination of the value of the given components."
+      },
+      {
+        "no": 3,
+        "exp": "Study of distortion factor meter and determination of the % distortion of the given scillator."
+      },
+      {
+        "no": 4,
+        "exp": "Study of the transistor tester and determination of the parameters of the given transistors."
+      },
+      {
+        "no": 5,
+        "exp": "Study of the following transducer (i) PT-100 transducer (ii) J- type transducer (iii) K-type transducer (iv) Pressure transducer"
+      },
+      {
+        "no": 6,
+        "exp": "Measurement of phase difference and frequency using CRO (Lissajous Figure)"
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of low resistance Kelvin’s double bridge."
+      },
+      {
+        "no": 8,
+        "exp": "To measure unknown capacitance of small capacitors by using Schering’s bridge."
+      },
+      {
+        "no": 9,
+        "exp": "To measure unknown Inductance using Hay’s bridge."
+      },
+      {
+        "no": 10,
+        "exp": "To measure unknown frequency using Wein’s frequency bridge."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (9. REC453 | Electronic Measurement & Instrumentation Lab | 0-0-2 | 50 | 30 | 20 | 100 | 1 (PDF p.3))",
+    "source_history": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ece_y2_syllabus_2017-18.pdf; W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Experiment 5 prints 'J- type transducer' with a space after the hyphen (sic) — transcribed verbatim. | Experiments 6 ends without a full stop in print — transcribed verbatim. | Experiment 10 prints 'Wein’s frequency bridge' (sic) — transcribed verbatim. | Experiment 3 prints 'the given scillator.' (sic; missing 'o', verified against the PDF word layer on p.20: line ends '...of the given' / next line 'scillator.') — transcribed verbatim.",
+    "quality_flags": "corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "data": {
+    "rr_id": "S3010",
+    "subject_id": "water-flooding-and-enhanced-oil-recovery",
+    "subject": "Water Flooding and Enhanced Oil Recovery",
+    "subject_name_print": "NPE701: WATER FLOODING AND ENHANCED OIL RECOVERY (detail header p.4; scheme row p.2 prints 'Water Flooding and Enhanced  Oil Recovery')",
+    "primary_code": "NPE701",
+    "all_codes": [
+      "NPE701"
+    ],
+    "code_history_all": "NPE701 (2017-18, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Enhanced oil recovery methods – Definition – Schematic representation of enhanced oil Recovery – Techniques involved in EOR – Chemical flooding – Hydrocarbon or Gas injection – Thermal recovery methods."
+      },
+      {
+        "no": 2,
+        "text": "Chemical oil recovery methods – Polymer, surfactant/polymer and alkaline flooding – Carbon dioxide (CO2) flooding."
+      },
+      {
+        "no": 3,
+        "text": "Thermal recovery – fire flooding – steam flooding – mechanism of hydrocarbon miscible flooding – mechanism of nitrogen and flue gas flooding – mechanism of CO2 flooding – Mechanism of surfactant/polymer flooding – Mechanism of alkaline flooding – Mechanism of steam flooding."
+      },
+      {
+        "no": 4,
+        "text": "Criteria for gas injection - Criteria for chemical methods – criteria for thermal methods. Microbial EOR methods (MEOR)."
+      },
+      {
+        "no": 5,
+        "text": "Laboratory design for EOR – Preliminary test – Water analysis – Oil analysis – Core testing – Viscosity testing."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Von Pollen. H.K. and Associates. Inc. “Fundamentals of Enhanced oil Recovery” – Penn Well publishing co. Tulsa (1980)"
+      },
+      {
+        "no": 2,
+        "book": "Latil M. et al., “Enhanced oil recovery” – Gulf publishing co. Houston (1980)"
+      },
+      {
+        "no": 3,
+        "book": "Standard Hand Book of Petroleum & Natural Gas Engineering” – 2nd Edition 2005-William C. Lyons & Gary J. Plisga-Gulf professional publishing comp (Elsevier)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_petroleum_y4_scheme-syllabus_2017-18.pdf#5da3e4e52504a5cb pp.as-drafted",
+    "source_scheme_line": "btech_petroleum_y4_scheme-syllabus_2017-18.pdf#5da3e4e52504a5cb pp.as-drafted (NPE701: WATER FLOODING AND ENHANCED OIL RECOVERY (detail header p.4; scheme row p.2 prints 'Water Flooding and Enhanced )",
+    "source_history": "btech_petroleum_y4_scheme-syllabus_2017-18.pdf#5da3e4e52504a5cb pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_petroleum_y4_scheme-syllabus_2017-18.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_petroleum_y4_scheme-syllabus_2017-18.pdf): Scheme row (p.2): '2. NPE701 Water Flooding and Enhanced  Oil Recovery 3-0-0 100 30 20 150 3' (ESE 100 | CT 30 | TA 20 | Total 150 | Credit 3; x-geometry verified p.2). | Book list prints under generic 'BOOKS:' heading (p.4) — recorded under textbooks; reference_books left empty. | Book 3 prints unbalanced opening of the title (no opening “ before 'Standard Hand Book') and glued '2005-William' — verbatim. | No course outcomes, K-levels, objectives, eligibility or prerequisites printed (document-wide).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": []
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "data": {
+    "rr_id": "S1679",
+    "subject_id": "introduction-to-data-analytics-and-visualization",
+    "subject": "INTRODUCTION TO DATA ANALYTICS AND VISUALIZATION",
+    "subject_name_print": "Introduction to Data Analytics and Visualization | detailed-doc print: INTRODUCTION TO DATA ANALYTICS AND VISUALIZATION",
+    "primary_code": "KDS501",
+    "all_codes": [
+      "KDS501",
+      "BCDS501"
+    ],
+    "code_history_all": "KDS501 (2022-23, sem-5) -> BCDS501 (2024-25) - codes printed with detailed syllabus in btech_cse-ds_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the life cycle phases of Data Analytics through discovery, planning and building."
+      },
+      {
+        "no": 2,
+        "text": "Understand and apply Data Analysis Techniques."
+      },
+      {
+        "no": 3,
+        "text": "Implement various Data streams."
+      },
+      {
+        "no": 4,
+        "text": "Understand item sets, Clustering, frame works & Visualizations."
+      },
+      {
+        "no": 5,
+        "text": "Understand the Data Visualizations & Human Vision"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3/K4\", \"K2/K3\", \"K2/K4\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Data Analytics: Sources and nature of data, classification of data (structured, semi-structured, unstructured), characteristics of data, introduction to Big Data platform, need of data analytics, evolution of analytic scalability, analytic process and tools, analysis vs reporting, modern data analytic tools, applications of data analytics. Data Analytics Lifecycle: Need, key roles for successful analytic projects, various phases of data analytics lifecycle – discovery, data preparation, model planning, model building, communicating results, operationalization."
+      },
+      {
+        "no": 2,
+        "text": "Data Analysis: Regression modeling, multivariate analysis, Bayesian modeling, inference and Bayesian networks, support vector and kernel methods, analysis of time series: linear systems analysis & nonlinear dynamics, rule induction, neural networks: learning and generalisation, competitive learning, principal component analysis and neural networks, fuzzy logic: extracting fuzzy models from data, fuzzy decision trees, stochastic search methods."
+      },
+      {
+        "no": 3,
+        "text": "Mining Data Streams: Introduction to streams concepts, stream data model and architecture, stream computing, sampling data in a stream, filtering streams, counting distinct elements in a stream, estimating moments, counting oneness in a window, decaying window, Real-time Analytics Platform (RTAP) applications, Case studies – real time sentiment analysis, stock market predictions."
+      },
+      {
+        "no": 4,
+        "text": "Frequent Itemsets and Clustering: Mining frequent itemsets, market based modelling, Apriori algorithm, handling large data sets in main memory, limited pass algorithm, counting frequent itemsets in a stream, clustering techniques: hierarchical, K-means, clustering high dimensional data, CLIQUE and ProCLUS, frequent pattern based clustering methods, clustering in non-euclidean space, clustering for streams and parallelism."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Visualization and Stages – Computational Support – Issues – Different Types of Tasks – Data representation – Limitation: Display Space- Rendering Time – Navigation Links. Human Vision – Space Limitation – Time Limitations – Design – Exploration of Complex Information Space – Figure Caption in Visual Interface – Visual Objects and Data Objects - Space Perception and Data in Space – Images, Narrative and Gestures for Explanation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Michael Berthold, David J. Hand, Intelligent Data Analysis, Springer"
+      },
+      {
+        "no": 2,
+        "book": "Anand Rajaraman and Jeffrey David Ullman, Mining of Massive Datasets, Cambridge University Press."
+      },
+      {
+        "no": 3,
+        "book": "Bill Franks, Taming the Big Data Tidal wave: Finding Opportunities in Huge Data Streams with Advanced Analytics, John Wiley & Sons."
+      },
+      {
+        "no": 4,
+        "book": "Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, \"Big Data, Big Analytics: Emerging Business Intelligence and Analytic Trends for Today's Businesses\", Wiley"
+      },
+      {
+        "no": 5,
+        "book": "David Dietrich, Barry Heller, Beibei Yang, “Data Science and Big Data Analytics”, EMC Education Series, John Wiley"
+      },
+      {
+        "no": 6,
+        "book": "Frank J Ohlhorst, “Big Data Analytics: Turning Big Data into Big Money”, Wiley and SAS Business Series"
+      },
+      {
+        "no": 7,
+        "book": "Colleen Mccue, “Data Mining and Predictive Analysis: Intelligence Gathering and Crime Analysis”, Elsevier"
+      },
+      {
+        "no": 8,
+        "book": "Anil Maheshwari, “Data Analytics”, McGraw Hill Education"
+      },
+      {
+        "no": 9,
+        "book": "Paul Zikopoulos, Chris Eaton, Paul Zikopoulos, “Understanding Big Data: Analytics for Enterprise Class Hadoop and Streaming Data”, McGraw Hill"
+      },
+      {
+        "no": 10,
+        "book": "Trevor Hastie, Robert Tibshirani, Jerome Friedman, \"The Elements of Statistical Learning\", Springer"
+      },
+      {
+        "no": 11,
+        "book": "Mark Gardner, “Beginning R: The Statistical Programming Language”, Wrox Publication"
+      },
+      {
+        "no": 12,
+        "book": "Pete Warden, Big Data Glossary, O’Reilly"
+      },
+      {
+        "no": 13,
+        "book": "Glenn J. Myatt, Making Sense of Data, John Wiley & Sons"
+      },
+      {
+        "no": 14,
+        "book": "Pete Warden, Big Data Glossary, O’Reilly."
+      },
+      {
+        "no": 15,
+        "book": "Peter Bühlmann, Petros Drineas, Michael Kane, Mark van der Laan, \"Handbook of Big Data\", CRC Press"
+      },
+      {
+        "no": 16,
+        "book": "Jiawei Han, Micheline Kamber “Data Mining Concepts and Techniques”, Second Edition, ElsevierRobert Spence, “Information Visualization Design for Interaction”, Second Edition, Pearson Education, 2006."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (Introduction to Data Analytics and Visualization)",
+    "source_history": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (first ingestion 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (P); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit1, unit3, unit5, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...)",
+    "notes": "Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Single 'Text books:' list numbered 1-16 spans pages 5-6 (page break mid-list). | Items 12 and 14 print the same book twice: 'Pete Warden, Big Data Glossary, O'Reilly' (verbatim duplicate). | Item 16 runs two book titles together in print: '...Second Edition, ElsevierRobert Spence, ...' (split book title artifact). | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): Textbook list prints the same book twice as items 12 and 14 ('Pete Warden, Big Data Glossary, O’Reilly'); kept verbatim. | Item 16 jams two books into one entry: '...Second Edition, ElsevierRobert Spence, “Information Visualization Design for Interaction”...' (missing separator between 'Elsevier' and 'Robert Spence').",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

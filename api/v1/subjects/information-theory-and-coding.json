@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1607",
+    "subject_id": "information-theory-and-coding",
+    "subject": "Information Theory and Coding",
+    "subject_name_print": "Information Theory and Coding",
+    "primary_code": "NEC408",
+    "all_codes": [
+      "NEC408"
+    ],
+    "code_history_all": "NEC408 (2014-15, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Review of probability theory, Definition of Information Measure and Entropy: Measure of information, Average information content of symbols in long independent sequences, Average information content of symbols in long dependent sequences. Mark-off statistical model for information source, Entropy and information rate of mark-off source, Mutual information. Asymptotic Properties of Entropy and Problem Solving in Entropy"
+      },
+      {
+        "no": 2,
+        "text": "Block Code and its Properties, Data compression, Kraft-Mcmillan Equality and Compact Codes, Encoding of the source output, Shannon’s encoding algorithm, Coding Strategies, Huffman Coding, Shannon-Fano-Elias Coding and Introduction to Arithmetic Coding."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Information Channels, Communication Channels, Discrete communication channels, Continuous channels. Discrete memory less Channels, Mutual information, Channel Capacity, Channel coding theorem, Differential entropy and mutual information for continuous ensembles, Channel capacity Theorem."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Error Control Coding: Introduction, Types of errors, examples, Types of codes Linear Block Codes: Matrix description, Error detection and correction, Standard arrays and table look up for decoding"
+      },
+      {
+        "no": 5,
+        "text": "Binary Cycle Codes, Algebraic structures of cyclic codes, Encoding using an (n-k) bit shift register, Syndrome calculation. BCH codes. RS codes, Golay codes, Shortened cyclic codes, Burst error correcting codes. Burst and Random Error correcting codes. Convolution Codes, Time domain approach. Transform domain approach."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "K. Sam Shanmugam, “Digital and analog communication systems”, John Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Simon Haykin, “Digital communication”, John Wiley."
+      },
+      {
+        "no": 3,
+        "book": "Ranjan Bose, “ITC and Cryptography”,Tata McGraw-Hill."
+      },
+      {
+        "no": 4,
+        "book": "Thomas M. Cover, Joy A. Thomas,” Elements of Information Theory, 2nd Edition”, Wiley Publication."
+      },
+      {
+        "no": 5,
+        "book": "Roberto Togneri, Christopher J.S deSilva “Fundamentals of Information Theory and Coding Design”, CRC Press."
+      },
+      {
+        "no": 6,
+        "book": "Steven Roman,” Introduction to Coding and Information Theory”, Springer New York."
+      },
+      {
+        "no": 7,
+        "book": "Glover and Grant, “Digital Communications”, Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted",
+    "source_scheme_line": "btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted (Information Theory and Coding)",
+    "source_history": "btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted (first ingestion 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_it_y2_syllabus-rev_2014-15.pdf; NEC408 ownership recorded per the 2014-15 print (code-reassigned NEC408: owned by electronic-instrumentation-and-measurements (2011-12); collapsed-name similar); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_it_y2_syllabus-rev_2014-15.pdf): Detailed-syllabus heading prints 'NEC-408: INFORMATION THEORY AND CODING' | Book list printed under label 'Reference:' (singular); refs 4 and 6 print inverted opening quotes ('” Elements of Information Theory...') — kept verbatim | Unit labels printed 'Unit I', 'Unit – II', 'Unit – III', 'Unit – IV', 'Unit – V' without topic headings; 'mark-off'/'Mark-off' casing as printed; 'Kraft-Mcmillan' (sic) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

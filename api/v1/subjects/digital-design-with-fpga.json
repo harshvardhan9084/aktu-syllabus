@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0852",
+    "subject_id": "digital-design-with-fpga",
+    "subject": "DIGITAL DESIGN WITH FPGA",
+    "subject_name_print": "DIGITAL DESIGN WITH FPGA",
+    "primary_code": "BVL601",
+    "all_codes": [
+      "BVL601"
+    ],
+    "code_history_all": "BVL601 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Review the concept of combinational and sequential digital circuit"
+      },
+      {
+        "no": 2,
+        "text": "Implement digital circuits using hardware description language"
+      },
+      {
+        "no": 3,
+        "text": "Understand FPGA design flow."
+      },
+      {
+        "no": 4,
+        "text": "Understand FPGA Architectures and advanced technologies"
+      },
+      {
+        "no": 5,
+        "text": "Implementing Digital Systems on FPGAs using VHDL"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "DIGITAL SYSTEM OVERVIEW\nReview of Combinational Circuits: Adder, Subtractor, Code converter, Decoder, \nEncoder, Multiplexer, Demultiplexer\nReview of Sequential Circuits: Flip flops, Shift Registers, Synchronous Counter, \nRipple Counter, MOD Counter, Ring Counter, Johnson Counter"
+      },
+      {
+        "no": 2,
+        "text": "INTRODUCTION TO VHDL\nVHDL Invariants, VHDL Design units, VHDL Programming Paradigm, Standard \nModels in VHDL Architectures, VHDL Operators, FSM Design using VHDL, \nStructural Modelling Using VHDL, Data Objects, Looping Constructs"
+      },
+      {
+        "no": 3,
+        "text": "STANDARD DIGITAL CIRCUITS IN VHDL\nDesign of D Flip Flop, 8-bit Shift Register, Synchronous Up/Down Counter; \nDesign of parallel adder/subtractor with accumulator, Serial Adder with \nAccumulator, Design of Binary Multiplier and Binary Divider."
+      },
+      {
+        "no": 4,
+        "text": "INTRODUCTION TO FPGA AND ITS ARCHITECTURE\nTypes of Programmable Logic Devices: PLA, PAL, CPLD. FPGA Design flow, \nApplications of FPGA, FPGA Architecture,"
+      },
+      {
+        "no": 5,
+        "text": "DIGITAL SYSTEM DESIGN USING FPGA\nProgramming Technologies, Introduction to FPGA development environments \n(Vivado, Xilinx), features of commercially available Xilinx / Vivado FPGAs. Design \nand Synthesis of basic circuits such as logic gates, adder, subtractor, decoder, \nmultiplexer. Flipflops, counter using Xilinx /Vivado FPGA."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Digital Design (4th Edition) by M. Morris R. Mano Michael D. Ciletti"
+      },
+      {
+        "no": 2,
+        "book": "Cem Unsalan, Bora Tar. Digital System Design with FPGA: Implementation using Verilog and VHDL. McGrawHill, First Edition."
+      },
+      {
+        "no": 3,
+        "book": "John V. Old Field, Richrad C. Dorf, Field Programmable Gate Arrays, Wiley, 2008."
+      },
+      {
+        "no": 4,
+        "book": "Bhasker, Jayaram. “A VHDL primer.” (1995)."
+      },
+      {
+        "no": 5,
+        "book": "Wolf, W., FPGA-based System Design, PH/Pearson, (2004) Cheap ed."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Douglas L.Perry, VHDL: “Programming by Example”, McGraw-Hill, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Simon Monk. Programming FPGAs Getting Started with Verilog. McGrawHill, First Edition."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (DIGITAL DESIGN WITH FPGA)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ",
+    "notes": "Print quirks (): Unit IV ends with a trailing comma after 'FPGA Architecture' | Textbook 3 prints 'Richrad C. Dorf' (likely typo for Richard) as printed | Unit V prints 'Xilinx /Vivado' with inconsistent spacing | Textbook 5 prints '(2004) Cheap ed.' as an unusual edition notation | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

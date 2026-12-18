@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S1756",
+    "subject_id": "linear-integrated-circuits",
+    "subject": "Linear Integrated Circuits",
+    "subject_name_print": "LINEAR INTEGRATED CIRCUITS | detailed-doc print: BEN061: LINEAR INTEGRATED CIRCUITS",
+    "primary_code": "KEN 061",
+    "all_codes": [
+      "KEN 061",
+      "BEN061"
+    ],
+    "code_history_all": "KEN 061 (2020-21, sem-6) -> BEN061 (2024-25) - codes printed with detailed syllabus in btech_eee-ece_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Electronics Engineering and Network Analysis & Synthesis",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze integrated circuit designed by BJT."
+      },
+      {
+        "no": 2,
+        "text": "Design the higher order filters with Op-Amp."
+      },
+      {
+        "no": 3,
+        "text": "Use the CMOS to make digital integrated circuits"
+      },
+      {
+        "no": 4,
+        "text": "Comprehend the non-linear application of Op-Amp."
+      },
+      {
+        "no": 5,
+        "text": "Understand the 555 Timer and PLL."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I Analog Integrated Circuit Design: Current Mirror circuit using BJT, Base current compensated Current Mirror. Wilson current mirror and Widlar current source. The 741 IC Op-Amp: Basic Circuit and device parameters; DC analysis of 741, small signal analysis of input stage, output stage; Gain, Frequency response of 741; a simplified model, Slew rate."
+      },
+      {
+        "no": 2,
+        "text": "Unit II Linear Applications of IC Op-amps: An Overview of Op-Amp (ideal and non-ideal) based Circuits V-I and I- V converters, generalized Impedance converter. Filters: First and second order LP, HP, BP BS and All pass active filters, KHN (Kerwin, Huelsman, and Newcomb) filter."
+      },
+      {
+        "no": 3,
+        "text": "Unit III Digital Integrated Circuit Design- An Overview: CMOS Logic Gate Circuits: Basic Structure CMOS realization of Inverters, AND, OR, NAND and NOR Gates Latches and Flip flops: The Latch, The SR Flip-flop, CMOS Implementation of SR Flip- flops, A Simpler CMOS Implementation of the Clocked SR Flip-flop, D Flip-flop Circuits."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV Non-Linear applications of IC Op-amps: Log & Anti-Log Amplifiers, Precision Rectifiers, Peak Detectors, Sample and Hold Circuits, Analog Multipliers and their applications. Op- amp as a comparator, Zero crossing detector, Schmitt Trigger, Astable multivibrator, Monostable multivibrator, Bistable multivibrator, Generation of Triangular Waveforms."
+      },
+      {
+        "no": 5,
+        "text": "Unit V D/A and A/D converters Integrated Circuit Timer: The 555 Circuit, Implementing a Mono stable Multi- vibrator Using the 555 IC, Astable Multi vibrator Using the 555 IC. Phase locked loops (PLL): Ex-OR Gates and multipliers as phase detectors, Block Diagram of IC PLL, Working of PLL and Applications of PLL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Sedra and Smith, “Microelectronic Circuits”, 7thEdition, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "Michael Jacob, “Applications and Design with Analog Integrated Circuits”, PHI, 2nd Edition."
+      },
+      {
+        "no": 3,
+        "book": "A. K. Maini, Analog Circuits, Khanna Publishing House, Delhi."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Jacob Millman and Arvin Grabel, “Microelectronics”, 2ndEdition, Tata McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "BehzadRazavi, “Fundamentals of Microelectronics”, 2ndEdition, Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Mark N. Horenstein, “Microelectronic Circuits and Devices”, PHI."
+      },
+      {
+        "no": 3,
+        "book": "Paul R. Gray, Paul J. Hurst, Stephen H. Lewis and Robert G. Meyer, “Analysis and Design of Analog Integrated Circuits”, Wiley."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (LINEAR INTEGRATED CIRCUITS)",
+    "source_history": "btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (first ingestion 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit2, unit5, T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Reference Books list numbering printed as '1., 2., 2., 3.' (two items numbered 2.); recorded sequentially as nos 1-4 with the printed numbering noted here. | Pre-requisites line printed 'Pre-requisites of course:Electronics Engineering and Network Analysis & Synthesis' (no space after colon). | Unit headers printed inconsistently ('UNIT I' vs 'Unit II'..'Unit V') as printed. | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table slot row (Sl. No. 4). | Code printed with internal space 'KEN 061' in the p.3 DEPARTMENT ELECTIVE - III list (scheme slot prints 'KE*06*'); verbatim printed form kept. Printed typos kept verbatim: '7thEdition', '2ndEdition', 'BehzadRazavi', 'Op- amp', 'SR Flip- flops', 'Mono stable Multi-vibrator', 'Astable Multi vibrator', CO3 no trailing period. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): N-series elective code BEN061 printed for this DE-III member (pool token prints BEE*06*). | Prerequisite prints 'Pre-requisites of course:Electronics Engineering...' (missing space after colon) - kept verbatim. | Reference-book numbering prints 1, 2, 2, 3 (duplicate '2.') - kept as printed, both '2' entries recorded. | Reference book 2 prints 'BehzadRazavi' unspaced (sic) - kept verbatim. | Unit-V first line prints 'D/A and A/D converters Integrated Circuit Timer:' (run-on of two headings) - kept verbatim. | Textbook 1 prints '7thEdition' unspaced - kept verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

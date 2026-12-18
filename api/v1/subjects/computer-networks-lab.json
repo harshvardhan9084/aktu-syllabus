@@ -1,0 +1,179 @@
+{
+  "data": {
+    "rr_id": "S0630",
+    "subject_id": "computer-networks-lab",
+    "subject": "Computer Networks Lab",
+    "subject_name_print": "COMPUTER NETWORKS LAB | detailed-doc print: Computer Networks Lab (BCS653) | detailed-doc print: BCS653 Computer Networks Lab | detailed-doc print: COMPUTER NETWORKS LAB | detailed-doc print: COMPUTER NETWORKS LAB | detailed-doc print: COMPUTER NETWO",
+    "primary_code": "BCS653",
+    "all_codes": [
+      "BCS653",
+      "KCS653",
+      "NCS651",
+      "BCS653H",
+      "RCS-651",
+      "KCS-663"
+    ],
+    "code_history_all": "KCS653 'Computer Networks Lab' (2022-23 CSE-AI, sem-6, 0-0-2, 1 cr) - first print in registry; BCS653 (2024-25 AIML, sem-6 lab slot, 0-0-2, 1 cr) - latest print -> NCS651 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS653H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-651 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KCS-663 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML lab pattern: End Semester PS 50 + TE 50, total 100, no sessional cells printed, 1 cr.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Simulate different network topologies."
+      },
+      {
+        "no": 2,
+        "text": "Implement various framing methods of Data Link Layer."
+      },
+      {
+        "no": 3,
+        "text": "Implement various Error and flow control techniques."
+      },
+      {
+        "no": 4,
+        "text": "Implement network routing and addressing techniques."
+      },
+      {
+        "no": 5,
+        "text": "Implement transport and security mechanisms"
+      }
+    ],
+    "co_kls": "[\"K3/K4\", \"K3/K4\", \"K3/K4\", \"K3/K4\", \"K3/K4\"]",
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Implementation of Stop and Wait Protocol and Sliding Window Protocol."
+      },
+      {
+        "no": 2,
+        "exp": "Study of Socket Programming and Client – Server model"
+      },
+      {
+        "no": 3,
+        "exp": "Write a code simulating ARP /RARP protocols."
+      },
+      {
+        "no": 4,
+        "exp": "Write a code simulating PING and TRACEROUTE commands"
+      },
+      {
+        "no": 5,
+        "exp": "Create a socket for HTTP for web page upload and download."
+      },
+      {
+        "no": 6,
+        "exp": "Write a program to implement RPC (Remote Procedure Call)"
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of Subnetting ."
+      },
+      {
+        "no": 8,
+        "exp": "Applications using TCP Sockets like a. Echo client and echo server b. Chat c. File Transfer"
+      },
+      {
+        "no": 9,
+        "exp": "Applications using TCP and UDP Sockets like d. DNS e. SNMP f. File Transfer"
+      },
+      {
+        "no": 10,
+        "exp": "Study of Network simulator (NS).and Simulation of Congestion Control Algorithms using NS"
+      },
+      {
+        "no": 11,
+        "exp": "Perform a case study about the different routing algorithms to select the network path with its optimum and economical during data transfer. i. Link State routing ii. Flooding iii. Distance vector"
+      },
+      {
+        "no": 12,
+        "exp": "To learn handling and configuration of networking hardware like RJ-45 connector, CAT-6 cable, crimping tool, etc."
+      },
+      {
+        "no": 13,
+        "exp": "Configuration of router, hub, switch etc. (using real devices or simulators)"
+      },
+      {
+        "no": 14,
+        "exp": "Running and using services/commands like ping, traceroute, nslookup, arp, telnet, ftp, etc."
+      },
+      {
+        "no": 15,
+        "exp": "Network packet analysis using tools like Wireshark, tcpdump, etc."
+      },
+      {
+        "no": 16,
+        "exp": "Network simulation using tools like Cisco Packet Tracer, NetSim, OMNeT++, NS2, NS3, etc."
+      },
+      {
+        "no": 17,
+        "exp": "Socket programming using UDP and TCP (e.g. simple DNS, data & time client/server, echo client/server, iterative & concurrent servers)"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.39; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.3 SN-8 (0-0-2 / PS 50 + TE 50 / 100 / 1 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.35 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-8 (0-0-2 / PS 25 + TE 25 / 50 / 1 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new lab row (17 printed experiments).; v6 merge (2024-25 AIML doc): code KCS653 -> BCS653; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (experiments, kls); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (experiments, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (experiments, name_print); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (ese_te_pe, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (experiments, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (experiments, name_print); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS651); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (kls, name_print, codes+BCS653H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-651); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KCS-663); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (name_print); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W9b(W9b/SCHEME_LATEST_PRINT): primary-field correction per RULES §6b — before-form preserved in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Item 9 continues item 8's lettered list at 'd.' ('d. DNS e. SNMP f. File Transfer') - kept as printed. Printed note: 'The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + tools line '( C , C++ , Java , NS3, Mininet, Opnet, TCP Dump, Wireshark etc.' (unclosed parenthesis as printed).; 2024-25 re-print textually identical: same 17 experiments (containment 100%). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Lab subject: curriculum-table row prints L-T-P 0-0-2, PS 25, PE 25, Total 50, Credit 1; no L-T-P printed on the subject's own pages. | Curriculum-table subject cell prints 'Computer Networks  Lab' with double space (collapsed per whitespace policy). | Experiment sub-item lettering continues across experiments 8-9 (a. b. c. then d. e. f.) as printed; exp 10 prints '(NS).and' (kept verbatim). | A printed 'Note: The Instructor may add/delete/modify/tune experiments...' + '( C , C++  , Java , NS3, Mininet, Opnet, TCP Dump, Wireshark etc.' open-source-tools line follows the list and is the final printed content of the document; the tools parenthesis is left UNCLOSED in print (kept verbatim; recorded in draft non_subject_rows, kind lab_note). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Experiment 9's sub-item letters continue from experiment 8 ('d. DNS e. SNMP f. File Transfer') - verbatim (p.37). | Typos verbatim: 'Study of Network simulator (NS).and Simulation' (experiment 10). | Scheme row name prints 'Computer Networks  Lab' with double space (p.3); detailed header prints 'COMPUTER NETWORKS LAB'. | Lab has no L-T-P print of its own in the detailed syllabus; 0-0-2, PS/PE 25/25, Total 50, Credit 1 recorded from its own printed scheme row (p.3). | Printed note (p.37): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + open-source-tools line '( C , C++  , Java , NS3, Mininet, Opnet, TCP Dump, Wireshark etc.' (closing paren missing in print) - recorded in non_subject_rows. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.41 printed note (verbatim): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner It is also suggested that open source tools should be preferred to conduct the lab (C, C++, Java, NS3, Mininet, Opnet, TCP Dump, Wireshark etc.' (closing parenthesis missing in print). | p.41 experiment list numbering artifacts kept verbatim: items 2/3 and 5/6 printed inline; item 9 prints 'like;. DNS e. SNMP f. File Transfer' with missing letter markers (a.-d. not printed); item 10 prints '(NS).and'. | p.41 experiment 3 printed inline with item 2 ('...Client – Server model 3. Write a code simulating ARP /RARP protocols.') - split as items 2 and 3. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Experiments 8-9 print one lettered sequence spanning both items (a-c under item 8, continuing d-f under item 9) - kept verbatim. | Item 10 prints '(NS).and' (missing space) - kept verbatim; items 10-17 print their numbers on a separate line in the text layer. | Closing note has no closing parenthesis: '( C , C++ , Java , NS3, Mininet, Opnet, TCP Dump, Wireshark etc.' - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Experiment 7 prints 'Implementation of Subnetting .' with space before period — kept verbatim. | Experiments 8-9: sub-item lettering continues across items ('a. b. c.' then 'd. e. f.') — kept verbatim. | Experiment 10 prints '(NS).and' — kept verbatim. | Lab note ends with unclosed parenthesis '...( Wireshark etc.' — kept verbatim. | Scheme row (p.3) prints L0 T0 P2, marks '50 50 100', Credit 1. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Experiment 9 prints 'Sockets liked. DNS e. SNMP f. File Transfer' (lettering jumps d->e->f, 'liked.' for 'like d.') kept verbatim | Experiment 10 prints '(NS).and' kept verbatim | Printed note after experiment list (p.42) ends 'Wireshark etc.' with unclosed pare | W9b scheme adjudication (latest print wins / print-proved extraction error)",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_W9b/SCHEME_LATEST_PRINT;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

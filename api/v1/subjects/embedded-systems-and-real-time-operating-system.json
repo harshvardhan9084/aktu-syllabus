@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1020",
+    "subject_id": "embedded-systems-and-real-time-operating-system",
+    "subject": "Embedded Systems and Real Time Operating System",
+    "subject_name_print": "KOT 055                 EMBEDDED SYSTEMS AND REAL TIME OPERATING SYSTEM",
+    "primary_code": "KOT055",
+    "all_codes": [
+      "KOT055"
+    ],
+    "code_history_all": "KOT055 (2022-23, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the aspects of Real Time Embedded concepts"
+      },
+      {
+        "no": 2,
+        "text": "To learn the Essentials of Open Source RTOS and their usage"
+      },
+      {
+        "no": 3,
+        "text": "To select the proper technique to design a Real-Time System"
+      },
+      {
+        "no": 4,
+        "text": "To understand VxWorks RTOS and real time application programming with it"
+      },
+      {
+        "no": 5,
+        "text": "To build the device driver and kernel internal for Embedded OS and RTOSearn and apply the knowledge of Memory systems"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K1/K2\", \"K2/K3\", \"K5/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "EMBEDDED OS INTERNALS: Linux internals: Process Management, File Management, Memory Management, I/O Management. Overview of POSIX APIs, Threads – Creation, Cancellation, POSIX Threads Inter Process Communication – Semaphore, Pipes, FIFO, Shared Memory Kernel: Structure, Kernel Module Programming Schedulers and types of scheduling. Interfacing: Serial, Parallel Interrupt Handling Linux Device Drivers: Character, USB, Block & Network."
+      },
+      {
+        "no": 2,
+        "text": "OPEN SOURCE RTOS: Basics of RTOS: Real-time concepts, Hard Real time and Soft Real-time, Differences between General Purpose OS & RTOS, Basic architecture of an RTOS, Scheduling Systems, Inter-process communication, Performance Matric in scheduling models, Interrupt management in RTOS environment, Memory management, File systems, I/O Systems, Advantage and disadvantage of RTOS. POSIX standards, RTOS Issues – Selecting a Real-Time Operating System, RTOS comparative study"
+      },
+      {
+        "no": 3,
+        "text": "REAL TIME KERNEL BASICS: Converting a normal Linux kernel to real time kernel, Xenomai basics. Overview of Open source RTOS for Embedded systems (Free RTOS/ ChibiosRT) and application  development. Real Time Operating Systems: Event based, process based and graph based models, Petrinet models. Real time languages, real time kernel, OS tasks, task states, task scheduling, interrupt processing, clocking, communication and Synchronization. Control blocks, memory requirements and control, kernel services, basic design using RTOS"
+      },
+      {
+        "no": 4,
+        "text": "VXWORKS / FREE RTOS: VxWorks/ Free RTOS Scheduling and Task Management – Realtime scheduling, Task Creation, Intertask Communication, Pipes, Semaphore, Message Queue, Signals, Sockets, Interrupts I/O Systems – General Architecture, Device Driver Studies, Driver Module explanation, Implementation of Device Driver for a peripheral."
+      },
+      {
+        "no": 5,
+        "text": "CASE STUDY: Software Development and Tools: Simulators, debuggers, cross compilers, in circuit emulators for the microcontrollers. Interface Issues Related to Embedded Systems:A/D, D/A converters, FPGA, ASIC, diagnostic port. Cross compilers, debugging Techniques, Creation of binaries & porting stages for Embedded Development board (Beagle Bone Black, Rpi or similar), Porting an Embedded OS/ RTOS to a target board ().Testing a real-time application on the board."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "VenkateswaranSreekrishnan,” Essential Linux Device Drivers”, Ist Kindle edition, Prentice Hall, 2008"
+      },
+      {
+        "no": 2,
+        "book": "Jerry Cooperstein, ”Writing Linux Device Drivers: A Guide with Exercises”, J. Cooperstein publishers,2009"
+      },
+      {
+        "no": 3,
+        "book": "Qing Li and CarolynYao,”3Real Time Concepts for Embedded Systems – Qing Li, Elsevier ISBN:1578201241 CMP Books c 2003"
+      },
+      {
+        "no": 4,
+        "book": "Raj Kamal,” Embedded Systems Architecture Programming and Design”:,Tata McGraw Hill, 2011"
+      },
+      {
+        "no": 5,
+        "book": "KVK Prasad, ”Embedded/Real Time Systems Concepts, Design and Programming Black Book”, Wiley India 2003"
+      },
+      {
+        "no": 6,
+        "book": "Seppo J. Ovaska Phillip A. Laplante,”Real-Time Systems Design and Analysis:Tools for the Practitioner”, 4ed Paperback – 17 May 2013"
+      },
+      {
+        "no": 7,
+        "book": "Ward, Paul T & Mellor, Stephen,” Structured Development for Real – Time Systems v1, v2,V3 : Implementation ModelingTechniques “ Prentice hall,2015"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (KOT 055                 EMBEDDED SYSTEMS AND REAL TIME OPERATING SYSTEM)",
+    "source_history": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (first ingestion 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from btech_cse-iot_y3_syllabus-rev_2022-23.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): CO 5 prints 'RTOSearn' — glued 'RTOS'+'learn' in print | Unit-III prints 'ChibiosRT' (for ChibiOS/RT); Unit-II prints 'Performance Matric' (for Metric); Unit-V prints 'target board ().Testing' — empty parentheses printed | Text book 1 prints 'Ist Kindle edition' (for 1st); book 3 prints '”3Real Time Concepts' with stray '3' after quote; book 5 prints ', , Wiley India' double comma; book 7 prints 'ModelingTechniques' without space | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

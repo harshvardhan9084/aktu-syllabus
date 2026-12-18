@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S1741",
+    "subject_id": "knowledge-based-decision-support-system",
+    "subject": "Knowledge based decision Support System",
+    "subject_name_print": "NIT-064 Knowledge based decision Support System",
+    "primary_code": "NIT064",
+    "all_codes": [
+      "NIT064"
+    ],
+    "code_history_all": "NIT064 (2015-16, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "DECISION MAKING AND COMPUTERIZED SUPPORT : Management Support Systems: An Overview - Decision Making, Systems, Modeling, and Support."
+      },
+      {
+        "no": 2,
+        "text": "DECISION SUPPORT SYSTEMS: Decision Support Systems: An Overview - Modeling and Analysis - Business Intelligence: Data Warehousing, Data Acquisition, Data Mining, Business Analysis, and Visualization - Decision Support System Development."
+      },
+      {
+        "no": 3,
+        "text": "COLLABORATION, COMMUNICATION, ENTERPRISE DECISION SUPPORT SYSTEMS, AND KNOWLEDGE MANAGEMENT: Collaborative Computing Technologies: Group Support Systems - Enterprise Information Systems - knowledge Management."
+      },
+      {
+        "no": 4,
+        "text": "INTELLIGENT DECISION SUPPORT SYSTEMS: Artificial Intelligence and Expert Systems: Knowledge-Based System - Knowledge Acquisition, Representation, and Reasoning - Advanced Intelligent Systems - Intelligent Systems over the Internet."
+      },
+      {
+        "no": 5,
+        "text": "IMPLEMENTING IN THE E-BUSINESS ERA : Electronic Commerce - Integration, Impacts, and the Future of the Management Support Systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Efraim Turban, Jay Aronson E., Ting-Peng Liang, \"Decision Support Systems and Intelligent Systems\", 7th Edition, Pearson Education, 2006."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "George M .Marakas, \"Decision Support Systems in the 21st century\",2nd Edition, PHI, 2009."
+      },
+      {
+        "no": 2,
+        "book": "Janakiraman V.S., Sarukesi K., “ Decision Support Systems”, PHI, 2009."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (NIT-064 Knowledge based decision Support System)",
+    "source_history": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_it_syllabus_2015-16.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_it_syllabus_2015-16.pdf): printed under header 'DEPARTMENTAL ELECTIVE-I' (p.17); p.3 elective pool prints 'NIT 064: Knowledge based & decision Support System' (variant with '&') | verbatim kept: 'George M .Marakas' (stray space), 'Modeling , and Support.' (space before comma) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2755",
+    "subject_id": "strength-of-materials-engineering-mechanics",
+    "subject": "Strength of Materials & Engineering Mechanics",
+    "subject_name_print": "STRENGTH OF MATERIALS & ENGINEERING MECHANICS",
+    "primary_code": "KAG301",
+    "all_codes": [
+      "KAG301"
+    ],
+    "code_history_all": "KAG301 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Engineering Course",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic knowledge of mathematics and physics of secondary level.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze the stress and strain in beam."
+      },
+      {
+        "no": 2,
+        "text": "Analysis of Mohar circle and principle stress in beam, Identify the failure of the coloumn and its safe limit."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the basic knowledge of forces, motions."
+      },
+      {
+        "no": 4,
+        "text": "Analyze friction and strength of beam."
+      },
+      {
+        "no": 5,
+        "text": "Illustrate the application of parallel axis and perpendicular axis theorem and information of the behaviour of the materials."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Module 1 Simple stresses and strain Shear force and bending moment diagrams. Review of pure bending, Direct and shear stresses in beams due to transverse and axial loads. Analysis of statically intermediate beams. Fixed and continuous beams. Slope and deflection of beams using Mcauley techniques, moment area theorems and conjugate beam method."
+      },
+      {
+        "no": 2,
+        "text": "Module 2 Compound stress and strains: Principal stress and strain. Mohr’s stress circle, three dimensional states of stress and strain, Torsion of circular shaft and non-circular shaft. Columns and struts, derivation of buckling load equation for both end hinged, one end fixed and other end free, both end fixed & one end fixed and other end hinged, Empirical formula for columns."
+      },
+      {
+        "no": 3,
+        "text": "Module 3: Two dimensional force systems: Basic concepts, Laws of motion, Principle of Transmissibility of forces, Transfer of a force to parallel position, resultant of a force system simplest resultant of two dimensional concurrent force systems, Distributed force system, free body diagrams, equilibrium and equations of Equilibrium."
+      },
+      {
+        "no": 4,
+        "text": "Module 4 Friction: Introduction, Laws of Coulomb Friction, Equilibrium of Bodies involving Dry friction, belt friction, application. Beam: Introduction, shear force and bending moment, Shear force and bending moment diagrams for statically determinate Beams. Trusses: Introduction, Simple truss and solution of simple truss, Method of joints."
+      },
+      {
+        "no": 5,
+        "text": "Module 5: Centroid and Moment of Inertia : Centroid of plane, curve, area, volume and composite bodies, moment of inertia of plain area, parallel Axes theorem, Perpendicular axes theorems, Simple stress and Strain: Introduction, Normal and shear stresses, stress- strain Diagrams for ductile and brittle material, Elastic constants, One Dimensional Loading of members of varying cross-sections, Strain energy."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (STRENGTH OF MATERIALS & ENGINEERING MECHANICS)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed subject pages p.3-4. Header table prints: L-T-P 3-1-0, Theory Marks 100, Sessional Test 30, Assig/Att. 20, Total 150, Credit 4; sessional Total 50 and End-Sem corroborated by Sem-III scheme row (p.2 Sl.3). | Units printed as 'Module 1..5' (not 'Unit-I..V'); module texts transcribed verbatim including printed typos ('Mcauley' for Macaulay, spacing like 'curve , area ,'). | CO2 prints 'Mohar circle' and 'coloumn' verbatim (typos kept per RULES §6). | Its lab is detailed on p.4 as [KAG351] STRENGTH OF MATERIALS & ENGINEERING MECHANICS LAB — recorded as its own subject entry.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

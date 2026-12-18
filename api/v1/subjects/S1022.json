@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1022",
+    "subject_id": "embedded-systems-mca",
+    "subject": "EMBEDDED SYSTEMS",
+    "subject_name_print": "EMBEDDED SYSTEMS",
+    "primary_code": "NBC-8054",
+    "all_codes": [
+      "NBC-8054"
+    ],
+    "code_history_all": "NBC-8054 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to embedded systems: Classification, Characteristics and requirements, Applications"
+      },
+      {
+        "no": 2,
+        "text": "Timing and clocks in Embedded systems, Task Modeling and management, Real time operating system issues."
+      },
+      {
+        "no": 3,
+        "text": "Signals, frequency spectrum and sampling, digitization (ADC, DAC), Signal Conditioning and Processing. Modeling and Characterization of Embedded Computation System."
+      },
+      {
+        "no": 4,
+        "text": "Embedded Control and Control Hierarchy, Communication strategies for embedded systems: Encoding and Flow control."
+      },
+      {
+        "no": 5,
+        "text": "Fault-Tolerance, FormalVerification, Trends in Embedded Processor, OS,Development Language"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Prasad, Embedded /Real Time System,Concept,Design and Programming Black Book, Wiley India"
+      },
+      {
+        "no": 2,
+        "book": "H.Kopetz, “Real-Time Systems”, Kluwer"
+      },
+      {
+        "no": 3,
+        "book": "R.Gupta, “Co-synthesis of Hardware and Software for Embedded Systems”, Kluwer"
+      },
+      {
+        "no": 4,
+        "book": "Shibu K.V., “Introduction to Embedded Systems”, TMH"
+      },
+      {
+        "no": 5,
+        "book": "Marwedel, “Embedded System Design”, Springer"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (EMBEDDED SYSTEMS)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Elective list prints '8054. EMBEDDED SYSTEM' (singular) while detail page prints 'EMBEDDED SYSTEMS' (plural) | 'FormalVerification' printed without space | 'OS,Development Language' - missing space after comma | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'embedded-systems' is owned by another course's row; id suffixed to 'embedded-systems-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:embedded-systems — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

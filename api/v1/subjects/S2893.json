@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S2893",
+    "subject_id": "theory-of-machine-and-machine-design-lab",
+    "subject": "Theory of Machine and Machine Design Lab",
+    "subject_name_print": "[KAG451] THEORY OF MACHINE AND MACHINE DESIGN LAB",
+    "primary_code": "KAG451",
+    "all_codes": [
+      "KAG451"
+    ],
+    "code_history_all": "KAG451 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Experiments reveals about the inversion of mechanism."
+      },
+      {
+        "no": 2,
+        "text": "Analysis of coupling."
+      },
+      {
+        "no": 3,
+        "text": "Study of motion analysis of gears."
+      },
+      {
+        "no": 4,
+        "text": "Applications of flywheel and governors."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Analysis of 4-bar mechanism slides crank mechanism and their inversions."
+      },
+      {
+        "no": 2,
+        "exp": "Study of gear trains and motion analysis of some practical complex compound gear train."
+      },
+      {
+        "no": 3,
+        "exp": "To study the flywheel and governor action in laboratory."
+      },
+      {
+        "no": 4,
+        "exp": "To Study on Different Governors."
+      },
+      {
+        "no": 5,
+        "exp": "Design & drawing of Cotter joint."
+      },
+      {
+        "no": 6,
+        "exp": "Design & drawing of Knuckle joint"
+      },
+      {
+        "no": 7,
+        "exp": "Design of eccentrically loaded riveted joint"
+      },
+      {
+        "no": 8,
+        "exp": "Design of boiler riveted joint."
+      },
+      {
+        "no": 9,
+        "exp": "Design and drawing of flanged type rigid coupling."
+      },
+      {
+        "no": 10,
+        "exp": "Design and drawing of helical spring."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG451] THEORY OF MACHINE AND MACHINE DESIGN LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf",
+    "notes": "flags: needs_review: KAG451/KAG452 lab code-name swap between scheme table (p.2) and detail headings (p.9/p.12) | Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): CODE SWAP: detail heading (p.9) prints '[KAG451] THEORY OF MACHINE AND MACHINE DESIGN LAB', but the Sem-IV scheme table (p.2 Sl.7) prints KAG452 against the name 'Theory of  Machine and Machine Design Lab' (and KAG451 against the Soil, Water conservation... Lab row) — the two lab codes are swapped between the scheme table and the detail headings; structured code carries the detail-heading print KAG451; flagged needs_review. | Marks/credit taken from the scheme row bearing this subject's name (p.2 Sem-IV Sl.7: 0-0-2, CT 25, TA 25, Total 50, Credit 1; no End-Semester marks printed). | Experiments numbered 1-4 on p.9 and 5-10 on p.10 (list spans the page break); item numbering prints '2-', '3-' for items 2-3. | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl. | Books printed under 'Suggested Reading:'; print kept verbatim ('Kataria& Sons', double space in '1993,  Theory'). | No objectives or prerequisites printed for the lab. | W3: no K-levels in any cited doc's text layer (deterministic scan + mercury-3 REX zero-null verdict, 2026-11-09) — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "KLS_MISSING;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

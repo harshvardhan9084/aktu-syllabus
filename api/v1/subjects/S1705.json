@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1705",
+    "subject_id": "introduction-to-uav-system",
+    "subject": "Introduction to UAV System",
+    "subject_name_print": "INTRODUCTION TO UAV SYSTEM",
+    "primary_code": "RAE081",
+    "all_codes": [
+      "RAE081"
+    ],
+    "code_history_all": "RAE081 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to UAV: History of UAV –classification – Introduction to Unmanned Aircraft Systems models and prototypes System Composition-applications."
+      },
+      {
+        "no": 2,
+        "text": "Design of UAV Systems: Introduction to Design and Selection of the System- Aerodynamics and Airframe Configurations Characteristics of Aircraft Types- Design Standards and Regulatory Aspects- UK,USA and EuropeDesign for Stealth--control surfaces-specifications."
+      },
+      {
+        "no": 3,
+        "text": "Avionics Hardware:Autopilot – AGL-pressure sensors-servos-accelerometer –gyros-actuators- power supply-processor, integration, installation, configuration, and testing."
+      },
+      {
+        "no": 4,
+        "text": "Communication Payloads and Controls: Payloads-Telemetry-tracking-Aerial photography-controls-PID feedback-radio control frequency rangemodems-memory system-simulation-ground test-analysis-trouble shooting."
+      },
+      {
+        "no": 5,
+        "text": "Development of UAV Systems: Waypoints navigation-ground control software- System Ground Testing- System In-flight TestingFuture Prospects and Challenges-Case Studies – Mini and Micro UAVs."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Reg Austin “Unmanned Aircraft Systems UAV design, development”, Wiley, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Robert C. Nelson, Flight Stability and Automatic Control, McGraw-Hill, Inc, 1998."
+      },
+      {
+        "no": 3,
+        "book": "Kimon P. Valavanis, “Advances in Unmanned Aerial Vehicles: State of the Art and the Road toAutonomy”, Springer, 2007."
+      },
+      {
+        "no": 4,
+        "book": "Paul G Fahlstrom, Thomas J Gleason, “Introduction to UAV Systems”, UAV Systems, Inc, 1998."
+      },
+      {
+        "no": 5,
+        "book": "Dr. Armand J. Chaput, “Design of Unmanned Air Vehicle Systems”, Lockheed Martin AeronauticsCompany, 2001."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (INTRODUCTION TO UAV SYSTEM)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Unit texts contain run-on typos verbatim: 'EuropeDesign', 'rangemodems', 'TestingFuture', 'Road toAutonomy', 'AeronauticsCompany'. | Book list headed 'Books and References:' (single combined list).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

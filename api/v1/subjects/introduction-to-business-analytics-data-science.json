@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1675",
+    "subject_id": "introduction-to-business-analytics-data-science",
+    "subject": "Introduction to Business Analytics & Data Science",
+    "subject_name_print": "Introduction to Business Analytics & Data Science",
+    "primary_code": "BCBS070",
+    "all_codes": [
+      "BCBS070"
+    ],
+    "code_history_all": "BCBS070 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define the basics of business analysis and Data Science"
+      },
+      {
+        "no": 2,
+        "text": "Explain data management and handling and Data Science Project Life Cycle"
+      },
+      {
+        "no": 3,
+        "text": "Describe the data mining concept and its Techniques"
+      },
+      {
+        "no": 4,
+        "text": "Apply the machine learning concept"
+      },
+      {
+        "no": 5,
+        "text": "Describe the application of business analysis in different domain"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K1\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: What is business analytics? Historical Overview of data analysis, Data Scientist vs. Data Engineer vs. Business Analyst, Career in Business Analytics, what is data science, Why Data Science, Applications for data science, Data Scientists Roles and Responsibility"
+      },
+      {
+        "no": 2,
+        "text": "Data: Data Collection, Data Management, Big Data Management, Organization/sources of data, Types of Data, Importance of data quality, Dealing with missing or incomplete data, Data Visualization, Data Classification Data Science Project Life Cycle: Business Requirement, Data Acquisition, Data Preparation, Hypothesis and Modeling, Evaluation and Interpretation, Deployment, Operations, Optimization."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Data Mining, The origins of Data Mining, Data Mining Tasks, OLAP and Multidimensional data analysis, Basic concept of Association Analysis and Cluster Analysis."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Machine Learning: History and Evolution, AI Evolution, Statistics V/S Data Mining V/S Data Analytics V/S, Data Science, Supervised Learning, Unsupervised Learning, Reinforcement Learning, Frameworks for building Machine Learning Systems."
+      },
+      {
+        "no": 5,
+        "text": "Application of Business Analysis: Retail Analytics, Marketing Analytics, Financial Analytics, Healthcare Analytics, Supply Chain Analytics."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B. Pochiraju and S. Seshadri, “Essentials of Business Analytics: An Introduction to the Methodology and Its Applications”, 1st ed. Springer International Publishing, 2019."
+      },
+      {
+        "no": 2,
+        "book": "A. C. Müller and S. Guido, “Introduction to Machine Learning with Python: A Guide for Data Scientists”, 1st ed. O’Reilly Media, 2016."
+      },
+      {
+        "no": 3,
+        "book": "L. Igual and S. Seguí, “Introduction to Data Science: A Python Approach to Concepts, Techniques and Applications”, 2nd ed. Springer Cham, 2024."
+      },
+      {
+        "no": 4,
+        "book": "Pang-Ning Tan, Michael Steinbach, Vipin Kumar, “Introduction to Data Mining”, Pearson Education India, 2021."
+      },
+      {
+        "no": 5,
+        "book": "G. Koole, “An Introduction to Business Analytics: An Introduction to the Methodology and Its Application”, 1st ed. Lulu Press, 2019."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted",
+    "source_scheme_line": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (Introduction to Business Analytics & Data Science)",
+    "source_history": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_csbs_y4_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_csbs_y4_syllabus_2025-26.pdf): U-II prints 'Data Classification' and sub-heading 'Data Science Project Life Cycle:' on consecutive lines; joined with single space on line-wrap normalization | U-IV comma placement kept verbatim: 'Statistics V/S Data Mining V/S Data Analytics V/S, Data Science' | CO1/CO2/CO4/CO5 printed without trailing full stops; CO4 printed as 'Apply the machine learning concept'",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

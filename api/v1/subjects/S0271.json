@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S0271",
+    "subject_id": "avionics-i",
+    "subject": "Avionics-I",
+    "subject_name_print": "AVIONICS-I",
+    "primary_code": "RAE073",
+    "all_codes": [
+      "RAE073",
+      "NAE‐033"
+    ],
+    "code_history_all": "RAE073 (2019-20, sem-7) -> NAE‐033 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Information: Communication system, signals, analogue, digital and coded forms, time and frequency representation signal spectra, types of distortion.\nInformation: Nature and measure, influence of band width and signal /noise ratio on channel capacity, elements of Shannon’s theorem and its implication. Problem of communication in presence of noise.\nModulation: Amplitude, angle and phase modulation single and vestigial sideband forms demodulation, Super heterodyne principle automatic gain and frequency control typical circuit arrangements.\nPulse modulation: Sampling principle sampling criterion, quantization and quantization noise selection of number and distribution of quantization levels, bandwidth requirements, examples of coding and decoding circuits."
+      },
+      {
+        "no": 2,
+        "text": "Transmission: Transmission lines and their circuit representation, characteristic impedance, complex propagation constant, standing wave radio matching and impedance charts\nChannel Performance: Amplitude and phase distortion, phase and group delay distortion caused by multiple effects, Noise, origin measurements, noise figure and noise temperature effect on channel performance, Frequency and time division multiplexing.\nCircuits: Circuits for Communication transmitters and receivers, block diagrams and examples of typical circuits, television receivers, Camera and display tubes."
+      },
+      {
+        "no": 3,
+        "text": "Radiation: Principle: application of basic formulae for unipolar and dipolar aerials, effective height directional, properties, gain impedance, linear arrays traveling –wave aerials rhombic as parasitic elements.\nPropagation: Principles: influence of ionosphere and troposphere reflection from earth’s surface, field strength calculation, fading diversity reception\nTelevision Wave forms: Scanning, Interlacing, Horizontal and vertical resolution, bandwidth requirements, Colour television principles, chrominance and luminance singles, basic definitions of photometry and colorimetric dichromatic systems."
+      },
+      {
+        "no": 4,
+        "text": "Systems: Description of typical point-to-point and broadcast radio systems, choice of typical parameters (e.g. operating frequency, type of modulation, transmitter power level, bandwidth. Special Systems (Principles): V.H.F., D.H.F. Satellite communication and related equipment, electronic counter measure, low- level TV and Head down display, CRT displays, Direction finding Air borne Telemetry Systems, Laser and infrared systems, Air data and flight recording systems."
+      },
+      {
+        "no": 5,
+        "text": "Operating Cost: Direct operating cost-Depreciation of airframes and engine Insurance (Hull Insurance, passenger liability third party liability etc.) Housing and Parking Charges.\nIndirect. Operating cost-their breakdown and criteria for estimation of payload, range and Block speed, Characteristics of aircraft and their effect on operating cost.\nUnit operation costs: Cost per ton kilometre and cost per seat kilometre- Break- even load factor both in terms of passengers as well as total available payload.\nOther Costs: Introductory Costs, (Crew training, Technical personnel training, ferry flights, additional building and workshop facilities costs, route, proving etc,) Financing Charges, Aircraft suitability for Traffic and Route system."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Communication Systems by B.P. Lathi ( John Wiley and Sons 1968),"
+      },
+      {
+        "no": 2,
+        "book": "Communication System and Techniques by Schwartz, M.W.R. Benett and S. Stein ( McGraw Hill, New York, 1966)"
+      },
+      {
+        "no": 3,
+        "book": "Systems – An introduction to Signals and Noise in Electrical Communication by Carlson"
+      },
+      {
+        "no": 4,
+        "book": "A.N.(McGrawHill, New York 1968)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (AVIONICS-I)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE‐033); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): L-T-P printed as 'L T P' (spaces, not dashes) on p.14. | Book list items 3 and 4 are one bibliographic entry split across printed lines ('...by Carlson' / 'A.N.(McGrawHill, New York 1968).') - both numbers kept verbatim. | Book list headed 'Books and Reference:' (single combined list). | Print quirks (btech_ae_y4_syllabus_2016-17.pdf): LTP printed as '310' (concatenated digits) | Text and Reference Books heading combines both categories; books placed under textbooks | Code",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

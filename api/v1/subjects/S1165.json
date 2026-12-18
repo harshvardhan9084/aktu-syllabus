@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S1165",
+    "subject_id": "estimation-costing-valuation",
+    "subject": "ESTIMATION COSTING & VALUATION",
+    "subject_name_print": "5.10 NCE ‐ 553: ESTIMATION COSTING & VALUATION",
+    "primary_code": "NCE554",
+    "all_codes": [
+      "NCE554",
+      "NCE553"
+    ],
+    "code_history_all": "NCE554 (2015-16, sem-5) / NCE553 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Dutta, B.N., “Estimation and Costing in Civil Engineering (Theory and Practice)”, UBS Publishers Distributers Private Ltd., New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Singh, Gurucharan, Singh Jagadish, “A Text book of Estimation Costing and Valuation” Standard Publishers Distributers, Delhi -110006."
+      },
+      {
+        "no": 3,
+        "book": "Peurifoy, Robert L., Oberlender, Garold D., “Estimating Construction Costs” Tata Mc Graw Hill Education Pvt. Ltd., New Delhi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Method of Estimation: General items of works for estimates, units and measurement, method of accounting for the deduction of openings etc."
+      },
+      {
+        "no": 2,
+        "exp": "Detailed estimates of a single roomed and a two roomed residential building."
+      },
+      {
+        "no": 3,
+        "exp": "Analysis of rates: Definition of analysis of rates, Prime cost, and work charged establishment."
+      },
+      {
+        "no": 4,
+        "exp": "Quantity of materials per unit of works for major Civil Engineering items. Resource planning through analysis of rates, market rates."
+      },
+      {
+        "no": 5,
+        "exp": "PWD scheduled and cost indices for building material and labour."
+      },
+      {
+        "no": 6,
+        "exp": "Valuation: Purpose of Valuation, Market Value, Book Value, Rateable Value, Capital Cost, Capilized Value, Ideal investment, Sinking fund, Depreciation, Straight Line method, sinking fund method, quantity survey method, Valuation of building, rent fixation."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2015-16.pdf#155474986bb7ff5e pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2015-16.pdf#155474986bb7ff5e pp.as-drafted (5.10 NCE ‐ 553: ESTIMATION COSTING & VALUATION)",
+    "source_history": "btech_ce_syllabus_2015-16.pdf#155474986bb7ff5e pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_ce_syllabus_2015-16.pdf; NCE553 ownership recorded per the 2015-16 print (code-reassigned NCE553: owned by cad-lab-1 (2010-11); collapsed-name similarity 0.12 < 0.84 = different subjec)",
+    "notes": "flags: CODE-MISMATCH-HEADING-VS-SCHEME | Print quirks (btech_ce_syllabus_2015-16.pdf): CODE MISMATCH: subject heading prints '5.10 NCE ‐ 553' but the 5th-sem scheme row 10 assigns NCE 554 to Estimation Costing & Valuation (NCE 553 is CAD Lab-1). codes[] carries both printed codes; scheme row (NCE 554) is the table-consistent one. | Printed typos kept: 'Capilized Value' (experiment 6); 'Distributers'. | Subject is printed among PRACTICAL/DRAWING/DESIGN rows with L-0, T-0, P-3 (practical list, no 'LIST OF EXPERIMENTS' caption).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

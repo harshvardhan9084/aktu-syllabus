@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S2133",
+    "subject_id": "optimization-in-machine-learning",
+    "subject": "Optimization in Machine Learning",
+    "subject_name_print": "Optimization in Machine Learning",
+    "primary_code": "KAI071",
+    "all_codes": [
+      "KAI071"
+    ],
+    "code_history_all": "KAI071 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basics of the convex optimization."
+      },
+      {
+        "no": 2,
+        "text": "Understand the different Gradient-based methods."
+      },
+      {
+        "no": 3,
+        "text": "Can implement Newton’s method and L-BFGS solvers for convex optimization problems,"
+      },
+      {
+        "no": 4,
+        "text": "Can identify the trade-offs inherent in using first-order vs. second-order solvers for optimization problems arising in machine learning."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate competence with probability theory/statistics needed to formulate and solve machine learning problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K3\", \"K3/K4\", \"K2/K3\", \"K2/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "9",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basics of convex optimization Convex sets, convexity-preserving operations, examples of convex programs (linear programming (LP), second-order cone programming (SOCP), semidefinite programming (SDP)), convex relaxation, KKT conditions, duality"
+      },
+      {
+        "no": 2,
+        "text": "Gradient-based methods Gradient descent, subgradient, mirror descent, Frank–Wolfe method, Nesterov’s accelerated gradient method, ODE interpretations, dual methods, Nesterov’s smoothing, proximal gradient methods, Moreau–Yosida regularization"
+      },
+      {
+        "no": 3,
+        "text": "Operator splitting methods Augmented Lagrangian methods, alternating direction method of multipliers (ADMM), monotone operators, Douglas–Rachford splitting, primal and dual decomposition"
+      },
+      {
+        "no": 4,
+        "text": "Stochastic and nonconvex optimization Dual averaging, Polyak–Juditsky averaging, stochastic variance reduced gradient (SVRG), Langevin dynamics, escaping saddle points, landscape of nonconvex problems, deep learning"
+      },
+      {
+        "no": 5,
+        "text": "Two Use Case of ML optimization Techniques"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stephen Boyd and Lieven Vandenberghe’s book: Convex Optimization"
+      },
+      {
+        "no": 2,
+        "book": "Nesterov’s old book: Introductory Lectures on Convex Optimization: A Basic Course"
+      },
+      {
+        "no": 3,
+        "book": "Neal Parikh and Stephen Boyd’s monograph: Proximal Algorithms"
+      },
+      {
+        "no": 5,
+        "book": "S´ebastien Bubeck’s monograph: Convex Optimization: Algorithms and Complexity"
+      },
+      {
+        "no": 6,
+        "book": "Moritz Hardt’s Berkeley EE 227C course note"
+      },
+      {
+        "no": 7,
+        "book": "Prateek Jain and Purushottam Kar’s survey on nonconvex optimization"
+      },
+      {
+        "no": 8,
+        "book": "Linear Algebra and Learning from Data, Gilbert Strang"
+      },
+      {
+        "no": 9,
+        "book": "Convex Optimisation by Stephen Boyd"
+      },
+      {
+        "no": 10,
+        "book": "Optimisation for Machine Learning by Suvrit Sra, MIT Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted",
+    "source_scheme_line": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (Optimization in Machine Learning)",
+    "source_history": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ml_y4_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Text book numbering printed as 1,2,3,5,6,7,8,9,10 — number 4 skipped in print | Unit V prints only the title 'Two Use Case of ML optimization Techniques' with Proposed Lecture 04, no topic list | 'S´ebastien' printed with spacing artifact in textbook 5 (decode of 'Sébastien') | CO 3 text ends with trailing comma as printed | Detailed syllabus page prints L-T-P '3-0-0'; marks/credit taken from Sem-VII Dept. Elective-IV scheme row (p.2)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

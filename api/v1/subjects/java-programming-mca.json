@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S1735",
+    "subject_id": "java-programming-mca",
+    "subject": "Java Programming",
+    "subject_name_print": "JAVA PROGRAMMING",
+    "primary_code": "BMI401",
+    "all_codes": [
+      "BMI401",
+      "RCAI-503"
+    ],
+    "code_history_all": "BMI401 (2025-26, sem-4) -> RCAI-503 (2019-20) - codes printed with detailed syllabus in mca-integrated_y3_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "List the significance, key features, and principles of Object-Oriented \nProgramming in Java."
+      },
+      {
+        "no": 2,
+        "text": "Analyze basic structural, behavioral, and architectural models using object-\noriented software engineering in Java."
+      },
+      {
+        "no": 3,
+        "text": "Illustrate object-oriented modeling techniques and build GUI/web-based \napplications using Java APIs."
+      },
+      {
+        "no": 4,
+        "text": "Use the core Java features like abstraction, encapsulation, constructors, and \ngarbage collection in Java programs."
+      },
+      {
+        "no": 5,
+        "text": "Utilize Java generics and file handling mechanisms effectively for modular \nprogramming."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: History of Java, Characteristics of Java, The Java \nEnvironment, Java Source File Structure and Compilation. Fundamental \nProgramming Structures in Java: Data type, Variables, Comments, \nOperators, Methods & Classes, Constructors, Arrays, Control \nStatements, Access specifies."
+      },
+      {
+        "no": 2,
+        "text": "Inheritance, Interfaces, and Packages: OOP in Java, Inheritance and its \ntypes, super and this keyword, final and static keyword, method overloading \nand overriding, abstract classes and methods. Defining an interface, \nimplement interfaces, accessing implementations through interface \nreferences, extending interface.  \nPackages- Defining, creating and accessing a package, importing packages."
+      },
+      {
+        "no": 3,
+        "text": "Exception handling & File I/O:  Define Exception, advantages of \nexception handling, Exception hierarchy, checked exceptions and \nunchecked exceptions, usage of try, catch, throw, throws and finally, \ncreating own exception. Introduction to file I/O(Input/Output)."
+      },
+      {
+        "no": 4,
+        "text": "Java Awt & Swing: Differences Swing and AWT, Creating a Swing \nApplet and Application, Programming using Panes, Labels, Text fields, \nButtons, Scroll Bars, Lists, Combo box, Progress Bar, Menus and Toolbars, \nLayouts, Windows, Dialog Boxes, Inner frame. \nJDBC: Introduction to JDBC, Java.sql package, Introduction to MySQL \nDatabase, Server and connectivity to remote database."
+      },
+      {
+        "no": 5,
+        "text": "Java Servlets: Servlet basics, Servlet API basic, Life cycle of a Servlet, \nRunning Servlet, Debugging Servlets, Thread-safe Servlets, HTTP \nRedirects, Cookies, Introduction to Java Server pages (JSP)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Radha Krishna P., “Object Oriented Programming through Java”, Universities Press."
+      },
+      {
+        "no": 2,
+        "book": "Eckel B., “Thinking in Java”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Malhotra S. and Choudhary S., “Programming in Java”, Oxford University Press."
+      },
+      {
+        "no": 4,
+        "book": "Schildt H., “Java: The Complete Reference”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Horstmann C.S., “Core Java Volume I – Fundamentals”, Pearson Education."
+      },
+      {
+        "no": 6,
+        "book": "Basham B., Sierra K. and Bates B., “Head First Servlets and JSP”, O'Reilly Media."
+      },
+      {
+        "no": 7,
+        "book": "Balagurusamy E., “Programming with Java: A Primer”, McGraw-Hill Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted; mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (JAVA PROGRAMMING)",
+    "source_history": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (first ingestion 2025-26); mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mca-integrated_y2_syllabus_2025-26.pdf; 2019-20: detailed syllabus ingested/verified from mca-integrated_y3_syllabus-cbcs_2019-20.pdf (codes+RCAI-503); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca-integrated_y2_syllabus_2025-26.pdf): \"Access specifies\" appears to be a typo for \"Access specifiers\" | \"Differences Swing and AWT\" appears to be missing \"between\" | \"implement interfaces\" may be intended as \"implements interfaces\" | subject_id 'java-programming' is owned by another course's row; id suffixed to 'java-programming-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:java-programming, BTech:java-programming-btech — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "data": {
+    "rr_id": "S0856",
+    "subject_id": "digital-electronics",
+    "subject": "Digital Electronics",
+    "subject_name_print": "DIGITAL ELECTRONICS",
+    "primary_code": "BOE310",
+    "all_codes": [
+      "BOE310",
+      "BOE410",
+      "BOE310H",
+      "BOE410H",
+      "EEC-302",
+      "KOE039",
+      "KOE049",
+      "KOE039H",
+      "KOE049H",
+      "KEE401"
+    ],
+    "code_history_all": "BOE310 (2023-24) / BOE410 (2023-24) / BOE310H (2023-24) / BOE410H (2023-24) -> EEC-302 (2011-12) - codes printed with detailed syllabus in btech_bme_syllabus_2011-12.pdf -> KOE039 + KOE049 + KOE039H + KOE049H (2019-20) - codes printed with detailed syllabus in btech_cse_y2_engg-science-course.pdf -> KEE401 (2019-20) - codes printed with detailed syllabus in btech_ee_y2_model-curriculum_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply concepts of Digital Binary System and implementation of Gates."
+      },
+      {
+        "no": 2,
+        "text": "Analyze and design of Combinational logic circuits."
+      },
+      {
+        "no": 3,
+        "text": "Analyze and design of Sequential logic circuits with their applications."
+      },
+      {
+        "no": 4,
+        "text": "Implement the Design procedure of Synchronous & Asynchronous Sequential Circuits."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Digital Logic Families with circuit implementation."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital System And Binary Numbers: Number System and its arithmetic Signed binary numbers, Logic simplification and combinational logic design: Binary codes, code conversion, review of Boolean algebra and Demorgans theorem, SOP & POS forms, Canonical forms, Karnaugh maps method up to five variable, Don’t care conditions, POS simplification, NAND and NOR implementation, Quine McClusky method (Tabular method)."
+      },
+      {
+        "no": 2,
+        "text": "Combinational Logic: MSI devices like Magnitude comparator, Multiplexers, Demultiplexers, Decoders, Encoders. Multiplexed display, half and full adders, subtractors, serial and parallel adders, BCD adder"
+      },
+      {
+        "no": 3,
+        "text": "Sequential Logic And Its Applications: Storage elements: latches & flip flops, Characteristic Equations of Flip Flops, Flip Flop Conversion, Shift Registers, Ripple Counters, Synchronous Counters, Other Counters: Johnson & Ring Counter."
+      },
+      {
+        "no": 4,
+        "text": "Synchronous & Asynchronous Sequential Circuits: Analysis of clocked sequential circuits with state machine designing, State reduction and assignments, Design procedure. Analysis procedure of Asynchronous sequential circuits, circuit with latches, Design procedure, Reduction of state and flow table, Race-free state assignment, Hazards."
+      },
+      {
+        "no": 5,
+        "text": "Memory & Programmable Logic Devices: Digital Logic Families: DTL, DCTL, TTL, ECL & CMOS etc., Fan Out, Fan in, Noise Margin; RAM, ROM, PLA, PAL; Circuits of Logic Families, Interfacing of Digital Logic Families, Circuit Implementation using ROM, PLA and PAL"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Morris Mano and M. D. Ciletti, “Digital Design”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Digital Circuits and Design, S. Salivahanan, Oxford University Press"
+      },
+      {
+        "no": 3,
+        "book": "David J. Comer, “Digital Logic & State Machine Design”, Oxford University Press."
+      },
+      {
+        "no": 4,
+        "book": "RP Jain, “Modern Digital Electronics”, McGraw Hill Publication."
+      },
+      {
+        "no": 5,
+        "book": "A. Anand Kumar, “Fundamental of Digital Circuits,” PHI 4th edition, 2018."
+      },
+      {
+        "no": 6,
+        "book": "D.V. Hall, “Digital Circuits and Systems,” McGraw Hill, 1989."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except EC and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted; btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (10. BOE310/ BOE410 BOE310H/BOE410H Digital Electronics — Any Engg. Branch except EC and allied branches)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (detailed syllabus ingested 2019-20); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested ); btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2026-10-28 repair (RULES §1b, owner directive): BCA 2024-25/2025-26 draft content merged into this BTech row by the 18:30 run was REVERTED to the last clean verified state (commit 613ad63) - course boundaries are real; the BCA subjects are (re-)ingested as separate BCA rows.; 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (codes+EEC-302); 2019-20: detailed syllabus ingested/verified from btech_cse_y2_engg-science-course.pdf (codes+KOE039,KOE049,KOE039H,KOE049H); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_ee_y2_model-curriculum_2019-20.pdf (codes+KEE401); 2019-20: scheme-line corroboration from btech_eee-ece_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_y2_engg-science-course_2021-22.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks: CO table column header prints 'Knowledge Level, KL' | No lecture counts printed for the units (Detailed Syllabus without Lecture column) | 'Demorgans theorem' printed without apostrophe — kept verbatim | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): CO table column header prints 'Knowledge Level, KL' | No lecture counts printed for the units (Detailed Syllabus without Lecture column) | 'Demorgans theorem' printed without apostrophe — kept verbatim | Print quirks (btech_bme_syllabus_2011-12.pdf): 'Quine Mc-Clusky' kept verbatim (for McCluskey). | Unit I prints 'Floating point representation' as a standalone fragment between two topics; kept inline in sequence. | PATCH-B10: units printed as a table (Unit | Topic | Chapter/Section | Proposed Lectures) on p.9; the text layer interleaves the table columns so linear containment tops out at 0.83; page-image spot-check (p.9) confirms the transcription is faithful to the visible print (RULES §6) — patch_b10_verify_fixes.py. | Print quirks (btech_cse_y2_engg-science-course.pdf): Detail page prints codes as 'KOE039/KOE039H/KOE049/KOE049H' (H variants interleaved) vs scheme 'KOE039/KOE049/ KOE039H/KOE049H'. | Detail-page title prints 'DIGITAL ELECTRONICS' (all caps). | CO-table caption prints: 'Upon the completion of the course, the student will be able to:'. | No per-unit lecture counts printed. | CO labels print as 'CO 1' then 'CO2'..'CO5'. | Print quirks (btech_ece_syllabus_2009-10.pdf): Printed typo 'Mc-Clusky' (usually McCluskey) kept verbatim. | No course outcomes/K-levels printed (2009-10 format). | Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): No reference books printed for this subject (Text Books only). | No pre-requisites printed for this subject. | 'Detailed Syllabus' header printed without colon (p.10). | Subject code not printed in the detail section; code KEE401 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): 'Detailed Syllabus' printed without a colon for this subject (p.10); kept as printed. | Printed typos kept verbatim: 'Quine McClusky', 'Don’t care conditions'. | No pre-requisites, no reference books, no experiments, no objectives printed for this subject. | Subject code not printed in the detail section; code KEE401 taken from the p.2 scheme table. | A stray token group '2 1 0 3' prints between the row-2 credit and the KEE401 row in the Sem-IV scheme table (see non_subject_rows); not attributed to this subject (zero-guessing). | Print quirks (): Chapter/section references are printed as separate lines after each unit's topic text (e.g., '1.6, 1.7, 7.4' then '3.1 to 3.7, 3.10'), not aligned in table columns | The 'Proposed number of Lectures' column values are printed as standalone numbers (8) after the chapter references | Unit IV contains a blank line between its two paragraphs | The textbook label is printed as 'Text Book:' and reference label as 'Reference Books:' | The table header 'Chapter/ Section' is split across two lines in the source | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y2_engg-science-course_2021-22.pdf): Printed name is in all caps: 'DIGITAL ELECTRONICS' | Codes printed as 'KOE039/KOE049' with slash | Course outcomes are presented with 'CO 1' style with space | Unit texts have trailing spaces and line breaks | Textbook list uses numbered list with periods | The text includes 'KL- Bloom’s Knowledge Level' explanation after COs | There is a stray '---' at the end which is part of protocol, not content",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

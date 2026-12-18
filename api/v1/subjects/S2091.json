@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2091",
+    "subject_id": "office-automation",
+    "subject": "Office Automation",
+    "subject_name_print": "OFFICE AUTOMATION",
+    "primary_code": "RCAI102",
+    "all_codes": [
+      "RCAI102"
+    ],
+    "code_history_all": "RCAI102 (2017-18, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "MS-Office : Introduction, Overview of the office components, MS-Office files and folders, \nOpening, and saving files, Notepad, WordPad, Paint, Shortcut Bar, Windows Task Bar."
+      },
+      {
+        "no": 2,
+        "text": "MS-Word: Starting MS-Word, Creating and Formatting a document, Changing fonts and \npoint size, Table Creation and operations, Autocorrect, Auto-text, Spell Check, Word Art, \nWorking with Header, Footers and Footnotes, Working with Graphics, Inserting objects, \nPage setup, Page Preview, Printing a document, Mail Merge, Outline, Find and Automatic \nfeatures, Creating Macros."
+      },
+      {
+        "no": 3,
+        "text": "MS-Excel: Starting Excel, Worksheet, Rearranging Worksheet and Cell, Inserting Data into \nRows/Columns, Alignment, Text wrapping, Sorting data, Excel formatting tips and \nTechniques, Generating graphs, Organizing large project, Introduction to Functions, Excels \nchart features."
+      },
+      {
+        "no": 4,
+        "text": "MS-Power Point: Starting MS–Power Point, Creating a presentation using Auto-content \nWizard, Blank Presentation, Creating, Saving and Printing a presentation, Adding a slide to \npresentation, Navigating through a presentation, Slide-sorter, Slide-show, Editing slides, \nWorking with Graphics and Multimedia in PowerPoint (Inserting Photo, Video & Sound)."
+      },
+      {
+        "no": 5,
+        "text": "MS-Access: Introduction to Access, Creating Tables and Database, Data Type and \nProperties, Adding & Deleting Field in Table, Primary Key Fields, Queries, Forms: The \nForms wizard saving forms, Modifying forms, Pages, Macro, Module, Reports, Printing \nReport, Forms, Letter, Relation Database, Graphics in Database, Linking Importing and \nExporting Records."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Courter G. and Marquis A., “MS-Office 2000 – No Experience Required”, BPB \nPublications."
+      },
+      {
+        "no": 2,
+        "book": "Mansfield R., “Working in Microsoft Office”, Tata McGraw Hill Edition."
+      },
+      {
+        "no": 3,
+        "book": "Perry G., “Teach Yourself Microsoft Office 2000”, Techmedia."
+      },
+      {
+        "no": 4,
+        "book": "Srivastava SS, “MS Office”, Firewall Media."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (OFFICE AUTOMATION)",
+    "source_history": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca-integrated_y1_scheme-syllabus_2017-18.pdf",
+    "notes": "Print quirks (mca-integrated_y1_scheme-syllabus_2017-18.pdf): Unit-III contains 'Excels' (likely typo for 'Excel's') | Unit-IV heading uses 'MS-Power Point' while body uses 'MS–Power Point' with en-dash | Scheme table row shows subject name 'Office Automation' while detail heading shows 'OFFICE AUTOMATION'",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

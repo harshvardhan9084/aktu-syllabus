@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S1204",
+    "subject_id": "fabric-structure-analysis",
+    "subject": "Fabric Structure & Analysis",
+    "subject_name_print": "Fabric Structure & Analysis",
+    "primary_code": null,
+    "all_codes": [
+      "RTT654",
+      "KTT051"
+    ],
+    "code_history_all": "RTT654 () - codes printed with detailed syllabus in  -> KTT051 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Course Outcome: After completing the course student will be able to”\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify various types of fabrics and compare derivatives of plain and twill weaves"
+      },
+      {
+        "no": 2,
+        "text": "Explain various types of satin/sateen and twill weaves"
+      },
+      {
+        "no": 3,
+        "text": "Illustrate regular and irregular satins, various derivatives of twill, diamond, mock leno, honeycomb, huch-a-back and crepe weaves."
+      },
+      {
+        "no": 4,
+        "text": "Design of various derivatives of hopsack, ripstop, Bedford cord weave"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Classification of various fabrics, construction of plain weave and its derivatives (rib and mat weave), ordinary twill, right hand twill, warp faced, weft faced & balanced twills.\nTotal Lectures required = 7"
+      },
+      {
+        "no": 2,
+        "text": "Satin regular, irregular and their extension. Combined twills, end to end and pick-to-pick combination, elongated twills, steep twills, broken twill, curved twill, Fancy twills-large diagonal shaded twills, Wave/ zig-zag, herringbone twill.\nTotal Lectures Required = 8"
+      },
+      {
+        "no": 3,
+        "text": "Regular and irregular satin, sateen base diagonals and brained twills, Diamond, mock leno, ordinary honeycomb, brighten honeycomb, Huck-a-back and crepe weave.\nTotal Lectures Required = 8"
+      },
+      {
+        "no": 4,
+        "text": "derivatives of hopsack, barley corn stitched hopsack and twilled hopsack, Ripstop weave, Simple and wadded bed ford cords, weft and piques,\nTotal Lectures Required = 7"
+      },
+      {
+        "no": 5,
+        "text": "Principle of figuring with extra material extra warp figuring, extra weft, limitation of extra thread, Double & Triple cloth.\nTotal Lectures Required = 6"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "W. Watson Textile Design & colour Longmans Greens Co. London."
+      },
+      {
+        "no": 2,
+        "book": "Z.J Grosicki Watson's Textile design and colour Newnes Buter Worth, London."
+      },
+      {
+        "no": 3,
+        "book": "Z.J. Grosicki, Advance Textile Design Newnes Butter Worth, London."
+      },
+      {
+        "no": 4,
+        "book": "\"Nishant\" A Grammar of textile."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#0fad0dfc23287c88 pp.as-drafted; #93bce2667fcfd75b pp.as-drafted; #6ad16d983268fda9 pp.as-drafted",
+    "source_scheme_line": "#0fad0dfc23287c88 pp.as-drafted (Fabric Structure & Analysis)",
+    "source_history": "#0fad0dfc23287c88 pp.as-drafted (first ingestion ); #93bce2667fcfd75b pp.as-drafted (detailed syllabus ingested ); #6ad16d983268fda9 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, P, type, codes+RTT654); : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk,no_code_printed_in_doc,no code printed in document (elective/DE/OE slot family) | Print quirks (): Unit 2 contains 'Fancy twills-large diagonal shaded twills,' with a comma after 'twills'. | Unit 4 contains stray '(1)' after 'bed ford cords' and 'piques'. | Unit 3 has 'brighten honeycomb' and 'brained twills' possibly typos. | Reference book 2 has 'Buter Worth' possibly typo for 'Butterworth'. | The heading 'Reference Book: -' includes a dash. | Unit headings use parentheses: 'Unit (1):' etc. | Unit 1 has trailing spaces before 'Total Lectures required = 8'. | Grand Total Lectures Required = 34 appears after unit 4. | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | no individual course code printed for this subject in this document (elective/DE detail section) | Print quirks (): Subject appears under '6. Departmental Elective-2' with prefix 'a)'. | Code RTT654 not printed in the detailed syllabus text. | Unit 3 has 'brighten honeycomb ,' with space before comma. | Unit 4 has 'bed ford cords' (possibly intended 'bedford cords'). | Unit 4 has 'brained twills' (possibly intended 'braided twills'). | Lecture counts vary per unit: 8,8,9,9. | After unit 4, 'Grand Total Lectures Required = 34' is printed separately. | Reference book section is titled 'Reference Book: -'. | Laboratory work is only 'As per the lab Syllabus'. | Print quirks (): Subject appears under 'Departmental Elective 1' as item (a); other elective items not printed in this text portion | CO3 prints 'huch-a-back' while Unit 3 prints 'Huck-a-back' | Unit 3 prints 'brighten honeycomb' (possibly typo for 'Brighton honeycomb') | Unit 4 prints 'bed ford cords' (possibly typo for 'Bedford cords') | Unit 3 prints 'brained twills' (possibly typo for 'braided twills') | Unit 4 ends with a trailing comma after 'piques' | Course Outcome line ends with a stray closing curly quote: 'to”' | Lecture counts vary per unit (7,8,8,7,6); no uniform lectures_per_unit | No marks breakdown printed for this subject | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1949",
+    "subject_id": "mill-planning-and-organisation",
+    "subject": "MILL PLANNING AND ORGANISATION",
+    "subject_name_print": "MILL PLANNING AND ORGANISATION",
+    "primary_code": "RCT070",
+    "all_codes": [
+      "RCT070",
+      "ETEF701"
+    ],
+    "code_history_all": "RCT070 (2019-20, sem-7) -> ETEF701 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": null,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Selection of site for Textile/Carpet mills, General location, Calculation of spatial requirements, lighting of industrial building, factors influencing site selection, Climatic considerations, Humidification its importance and use in textile/carpet industry."
+      },
+      {
+        "no": 2,
+        "text": "Balancing a layout of cotton spinning/woolen spinning department,Prepration of project report,Breakeven point and evaluation of project work. Calculation for no. of machines in spinning /spin plan - Preparation of organizationfor ring spinning mill and preparatory, departments based on ring spindle capacityand production of ring spun yarn. Assumptions, Machinery Organizations, Requirement of Miscellaneous FixedAssets& Machinery Stores & Spares, Requirement& Calculations related toElectrical Power, Lighting etc."
+      },
+      {
+        "no": 3,
+        "text": "Balancing of machines and layout of weaving department. Type of industry: JV, company limited, public limited companies."
+      },
+      {
+        "no": 4,
+        "text": "Balancing of machine for wet processing of  textiles industry,layout of processing department,Water, Steam, Compressed Air Techno-economic Viability - Calculations of cost of project – Means of Finance – Estimates of sales & production – cost of production – working capital requirement – Profitability Projection – Break even point – Projected cash flow statements."
+      },
+      {
+        "no": 5,
+        "text": "Site selection of carpet industry. Balancing of machine and layout of carpet industry, piece & time wage system,incentives,export documentation of carpets."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Textile Project Management by A. Ormerod, The Textile Institute Publication."
+      },
+      {
+        "no": 2,
+        "book": "Project, Planning Analysis, Selection Implementation & Review by Prasanna Chandra, Tata McGraw Hill Publishing Co. Ltd.,"
+      },
+      {
+        "no": 3,
+        "book": "Management of Textile Production, A. Ormorod. Newnes – Butter WortrsPublication."
+      },
+      {
+        "no": 4,
+        "book": "Plant location, Layout & Maintenance by Ruddele Reed."
+      },
+      {
+        "no": 5,
+        "book": "Industrial Organisation &Engg. Economics T.R. Banga& S.C. Sharma, KhannaPublishers, Delhi."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted; #7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (2 RCT070 RCT071 DEPTT ELECTIVE III MILL PLANNING AND ORGANISATION ENGINEERING OF TEXTILE STRUCTURE Core Deptt. 3—0---0 7)",
+    "source_history": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (first ingestion 2019-20); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH 4th YEAR Carpet & Textile Technology' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '4' from the same cover evidence (repair_b13_branch_scope.py); : detailed syllabus ingested/verified from  (codes+ETEF701); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf): Detailed page heading prints 'MILL PLANNING & ORGANISATION' (ampersand) while scheme row prints 'MILL PLANNING AND ORGANISATION' | Reference item 5 printed without a number (continuation of list, p.3) | No per-unit lecture prints and no grand-total-lectures print on p.3 | Print quirks (): Code printed as 'ETEF701' without space (requested code 'ETEF 701') | Subject heading includes leading '3.' numbering from document | Typo: 'Prevention tours accidents' (likely 'Prevention of accidents') | Typo: 'Knowledge of cost cancellation' (likely 'cost calculation') | Unit numbering uses 'Unit-1', 'Unit-2', etc. with hyphens | Lecture totals vary per unit: 9, 7, 7, 8 | W9a2 probe: no_print_found @ reference_books_structured[1] — no printed books-list entry recovered (text-layer + OCR + corpus index), 20 page(s) probed",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED;reviewed_BOOK_TRUNC_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

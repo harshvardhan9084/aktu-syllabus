@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S2520",
+    "subject_id": "prompt-engineering-and-ai-application-design",
+    "subject": "Prompt Engineering and AI Application Design",
+    "subject_name_print": "Prompt Engineering and AI Application Design",
+    "primary_code": "KAD071",
+    "all_codes": [
+      "KAD071"
+    ],
+    "code_history_all": "KAD071 (2024-25, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of prompt engineering and its importance in AI applications."
+      },
+      {
+        "no": 2,
+        "text": "Develop effective prompts for various AI models, including GPT and other LLMs."
+      },
+      {
+        "no": 3,
+        "text": "Apply prompt engineering techniques to optimize model outputs for different use cases."
+      },
+      {
+        "no": 4,
+        "text": "Analyze real-world case studies to understand the application of prompt engineering."
+      },
+      {
+        "no": 5,
+        "text": "Design hands-on labs to experiment with prompt engineering using AI tools"
+      }
+    ],
+    "co_kls": "[\"K2/K3\", \"K1/K2\", \"K4\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Prompt Engineering - Definition and scope of prompt engineering - History and evolution in AI applications - Basic concepts and terminologies - Overview of Large Language Models (LLMs) and their relevance - Applications of prompt engineering in AI - Ethical considerations in prompt engineering"
+      },
+      {
+        "no": 2,
+        "text": "Designing Effective Prompts for AI Models Techniques for crafting effective prompts Prompt types: zeroshot, fewshot, and chain of thought Impact of different prompt styles on model output Practical exercises on designing prompts for specific tasks Evaluating prompts: Metrics and techniques Common pitfalls and best practices in prompt design"
+      },
+      {
+        "no": 3,
+        "text": "Optimization Techniques in Prompt Engineering Techniques to optimize prompt performance Understanding model biases and mitigating through prompts Case studies on optimization strategies Iterative approaches to prompt refinement Tools and platforms for prompt testing Integrating feedback loops in prompt engineering"
+      },
+      {
+        "no": 4,
+        "text": "Real-world Applications and Case Studies Case studies from various industries Application of prompt engineering in different domains Analysis of successful and failed prompt engineering strategies Role of prompts in interactive AI systems Developing domain-specific prompts Evaluating business impact of prompt engineering"
+      },
+      {
+        "no": 5,
+        "text": "Analysis of AI Models and Prompt Integration: Understand how different AI models integrate with prompts theoretically, including the use of GPT and other language models in diverse applications. Collaboration and Peer Review: Learn about the role of collaboration and peer review in the theoretical development and refinement of prompt engineering strategies. Evaluating and Presenting Prompt Strategies: understand how to present prompt strategies and incorporate feedback to improve design and application in various AI contexts."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Prompt Engineering for Generative AI Book by James Phoenix and Mike Taylor"
+      },
+      {
+        "no": 2,
+        "book": "Prompt Engineering for AI Techniques, Strategies, and Best Practice by Dr.Islam Abo Amna"
+      },
+      {
+        "no": 3,
+        "book": "Prompt Engineering for Everyone: A Comprehensive Guide to Unlock the Potential of ChatGPT and AI-Language Models by David Scott Bernstein"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Prompt Engineering and AI Application Design)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": null,
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

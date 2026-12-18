@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S1711",
+    "subject_id": "inventory-management",
+    "subject": "Inventory Management",
+    "subject_name_print": "INVENTORY MANAGEMENT",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Definition & importance of materials management, MM at micro level & macro level, systems approach to MM, functions, interfaces & benefits of integrated systems approach."
+      },
+      {
+        "no": 2,
+        "text": "Purchasing: Principles, procedure, source & supplier selection, learning curve, negotiation, heding, forward buying, make or buy decision, legal aspects of buying, vendor vendee relations& vendor development."
+      },
+      {
+        "no": 3,
+        "text": "Inventory management: Definition, types, need & functions of inventory management, cost elements, Economic Ordering Quantity, ABC, FSN, VED analysis and spare parts management. Deterministic models: Instantaneous replenishment model with & without shortages, production lot size model with & without shortages."
+      },
+      {
+        "no": 4,
+        "text": "Deterministic/ Probabilistic models: With price breaks and quantity discounts, multi item deterministic model- restriction on floor space, total value and number of items, Probabilistic model, LIMIT technique."
+      },
+      {
+        "no": 5,
+        "text": "Stores Management and Operations: Storage System, Stores location and Layout. Development of Storing, Centralization and Decentralization of stores, Standardization and Variety reduction, codification, Materials accounting and materials audit."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A.K. Chitale, R.C. Gupta - Materials Management A Supply Chain Perspective (Text and Cases), 3rd Edition PHI,2014."
+      },
+      {
+        "no": 2,
+        "book": "P. Gopalakrishna& M. Sundaresan -Materials Management- an integrated approach, 1 st Edition, PHI,2012."
+      },
+      {
+        "no": 3,
+        "book": "KantiSwaroop -Operation Research, S Chand &co.2001."
+      },
+      {
+        "no": 4,
+        "book": "A.K. Dutta -Materials Management, procedure, text and cases, prentice hall of India, new Delhi2006."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Taha -Operation research, Mc Milan, ISBN0-02-418940-5,2001, 9th Edition,2012."
+      },
+      {
+        "no": 2,
+        "book": "S.D.Sharma -Operation research, 4th Edition,2009."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (INVENTORY MANAGEMENT)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: uncoded-elective | Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): uncoded 5th elective in 'Department Elective Course –I' list (p.11); no code, no L-T-P/credit/marks printed anywhere for it - keys omitted (printed blank) | typo 'heding' (for hedging) kept verbatim",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

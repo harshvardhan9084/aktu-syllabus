@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S1965",
+    "subject_id": "mine-ventilation-lab",
+    "subject": "Mine Ventilation Lab",
+    "subject_name_print": "MINE VENTILATION LAB",
+    "primary_code": "BMN-652",
+    "all_codes": [
+      "BMN-652"
+    ],
+    "code_history_all": "BMN-652 (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Operate and Calibrate Ventilation Instruments"
+      },
+      {
+        "no": 2,
+        "text": "Measure and Analyze Mine Air Parameters"
+      },
+      {
+        "no": 3,
+        "text": "Detect and Quantify Mine Gases"
+      },
+      {
+        "no": 4,
+        "text": "Understand Airflow Principles and Resistance"
+      },
+      {
+        "no": 5,
+        "text": "Analyze Fan Performance"
+      },
+      {
+        "no": 6,
+        "text": "Assess and Control Mine Climate"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Measurement of Air Velocity and Quantity using Vane Anemometer"
+      },
+      {
+        "no": 2,
+        "exp": "Determination of Air Velocity using Pitot-Static Tube and Manometer"
+      },
+      {
+        "no": 3,
+        "exp": "Study and Operation of an MSA-D6 Methanometer"
+      },
+      {
+        "no": 4,
+        "exp": "Analysis of Mine Air Samples using Gas Detector Tubes"
+      },
+      {
+        "no": 5,
+        "exp": "Determination of Psychrometric Properties of Air using Whirling Hygrometer"
+      },
+      {
+        "no": 6,
+        "exp": "Estimation of Air-Cooling Power using Kata Thermometer"
+      },
+      {
+        "no": 7,
+        "exp": "Determination of Pressure Losses due to Friction in a Straight Airway"
+      },
+      {
+        "no": 8,
+        "exp": "Study of Fan Characteristic Curves (Pressure vs. Quantity, Efficiency vs. Quantity)"
+      },
+      {
+        "no": 9,
+        "exp": "Demonstration of Fans in Series and Parallel Operation"
+      },
+      {
+        "no": 10,
+        "exp": "Study of Ventilation Control Devices and their Impact on Airflow"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (MINE VENTILATION LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. Experiments 1-8 on p.40, 9-10 on p.41; COs follow (p.41). | CO preamble prints 'Course outcomes: Upon successful completion of this course, students will be able to:'. | L-T-P, credit and marks from the VIth-semester course-structure row (p.3): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

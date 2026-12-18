@@ -1,0 +1,74 @@
+{
+  "data": {
+    "rr_id": "S1262",
+    "subject_id": "finishing-of-textiles-i",
+    "subject": "Finishing of textiles-I",
+    "subject_name_print": "Finishing of textiles-I",
+    "primary_code": "ETC604P",
+    "all_codes": [
+      "ETC604P"
+    ],
+    "code_history_all": "ETC604P ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Finishing of textiles-I)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (): scheme-row extraction empty | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'department') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36",
+    "quality_flags": "reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

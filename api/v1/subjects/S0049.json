@@ -1,0 +1,164 @@
+{
+  "data": {
+    "rr_id": "S0049",
+    "subject_id": "advanced-digital-system-design-using-verilog",
+    "subject": "Advanced Digital System Design using Verilog",
+    "subject_name_print": "NEC 024R Advanced Digital System Design using Verilog | detailed-doc print: Advanced Digital System Design using Verilog | detailed-doc print: ADVANCED DIGITAL DESIGN USING VERILOG | detailed-doc print: REC064 ADVANCED DIGITAL DESIGN USING VERILOG | ",
+    "primary_code": "NEC 024R",
+    "all_codes": [
+      "NEC 024R",
+      "KEC-054",
+      "REC064",
+      "KECZ-054",
+      "BECZ052"
+    ],
+    "code_history_all": "NEC 024R (2016-17, sem-6) -> KEC-054 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC064 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-054 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ052 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe mixed logic circuits and their implementation."
+      },
+      {
+        "no": 2,
+        "text": "Implement combinational circuits using mixed logic and Verilog."
+      },
+      {
+        "no": 3,
+        "text": "Design sequential circuits using mixed logic and Verilog with mapping of Algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Understand faults and its elimination in sequential and combinational circuits."
+      },
+      {
+        "no": 5,
+        "text": "Understand the working of programmable logic families."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Mixed Logic, Logic Representation and Minimization with cost, Multiple output minimization, Entered Variable K- Map including don’t care handling, XOR Pattern Handling."
+      },
+      {
+        "no": 2,
+        "text": "Combinational Circuit Design, Multiplexers, Decoders, Encoders, Code Comparators, Adders, Subtractors, Multipliers, Introduction to Verilog, Behavioral and Structural specification of logic circuits, Boolean function implementation using Verilog, Timing Analysis, Hazard Detection and Elimination"
+      },
+      {
+        "no": 3,
+        "text": "Synchronous Sequential Circuits Design, Mapping Algorithm, Synchronous State Machines, ASM Charts, Asynchronous Sequential Circuit Design, Races, Multi-level minimization and optimization."
+      },
+      {
+        "no": 4,
+        "text": "Factoring, Decomposition, BDD, Ordered BDD, LPDD, Fault Detection and Analysis in combinational and sequential systems, Path Sensitization method, Boolean Difference Method, Initial State Method."
+      },
+      {
+        "no": 5,
+        "text": "Study of programmable logic families, PLD, CPLD, FPGA, ASIC, PLA, Architectures, Design of Combinational and sequential circuits using CPLD and FPGA, Design Examples."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Richard F. Tinder, “Engineering Digital Design”, Academic Press."
+      },
+      {
+        "no": 2,
+        "book": "Parag K. Lala, “Digital system Design Using PLDs”, PHI India Ltd."
+      },
+      {
+        "no": 3,
+        "book": "Stephen Brown and ZvonkoVranesiv, “Fundamental of Digital Logic with Verilog Design”, McGraw Hill."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "John Williams, “Digital VLSI Design with Verilog”, Springer Publication.."
+      },
+      {
+        "no": 2,
+        "book": "Samuel C. Lee, “Digital Circuit and Logic Design”, PHI India Ltd."
+      },
+      {
+        "no": 3,
+        "book": "Alexander Miczo, “Digital Logic Testing and Simulation”,Wiley Interscience."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (NEC 024R Advanced Digital System Design using Verilog)",
+    "source_history": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (first ingestion 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ece_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (P, lpu, refbooks, name_print); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (unit3, unit4, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks...); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (unit3, unit4, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks...); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (textbooks, name_print, codes+KECZ-054); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit4, unit5, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, kls...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ece_syllabus_2016-17.pdf): Departmental Elective - II list (p.3) prints name as 'Advance Digital Design using Verilog'; detail header prints 'Advanced Digital System Design using Verilog' — both as printed. | Unit III prints 'iƒ and iƒ-else' with florin glyph ƒ in place of 'if' (font artifact in the print itself, kept verbatim). | Text book 1 prints 'B. Bala Tripura Sundari , Design through Verilog HDL”' — opening quote missing before 'Design', kept verbatim. | Unit IV prints 'Computer Directives' (as printed; context is Compiler Directives). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.3 elective list prints the name as 'Advance Digital Design using Verilog' while the p.23 detail heading prints 'Advanced Digital System Design using Verilog'; heading form recorded. | Unit 3 prints 'iƒ' with a florin glyph for 'if' ('Simulation Flow iƒ and iƒ-else constructs') — glyph artifact in print; transcribed as printed. | Quote-glyph artifacts kept: text book 1 has no opening quote ('Design through Verilog HDL”,'), ref book 1 opens with '”', ref book 2 'FPGA “' stray opening quote and space before closing, ref book 4 'HDL “' space before closing quote. | Ref book 1 prints 'Stephen. Brown' (period after Stephen); spacing 'Lee ,' and 'Palnitkar ,' kept. | Print quirks (btech_ece_syllabus_2020-21.pdf): Subject page prints the code as 'KEC 054' (space, no hyphen); the scheme table (p.2) prints 'KEC-054' — both transcribed, code normalized to KEC-054. | Scheme list (p.2) prints the title as 'Advance Digital Design using Verilog'; subject page (p.12) prints 'ADVANCED DIGITAL DESIGN USING VERILOG' — both kept verbatim; name recorded from the subject page. | Unit header row prints 'Topic' (singular) instead of 'Topics'. | Verbatim typos kept: 'K- Map' (Unit I), 'incombinational' (Unit IV), 'Architectures,Design' (Unit V), 'ZvonkoVranesiv' and 'Fundamental of Digital Logic' (Book 3), double period 'Publication..' (Reference Book 1), missing space ',Wiley Interscience' (Reference Book 3). | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Scheme table elective list prints name 'Advance Digital Design Using Verilog' (p.3); detail header prints 'ADVANCED DIGITAL DESIGN USING VERILOG'. | Print runs 'Reference Books:1.' together — transcribed verbatim. | Elective pool: DEPTT ELECTIVE COURSE–2 (scheme row 'REC061-065 Deptt. Elective Course 2', 3--1--0). | Print quirks (btech_ei_syllabus_2020-21.pdf): Header prints code as 'KEC 054' (space, no hyphen) on p.13 while the scheme (p.2) prints 'KEC-054'; both variants kept in codes. | Scheme title prints 'Advance Digital Design using Verilog' (p.2) vs syllabus header 'ADVANCED DIGITAL DESIGN USING VERILOG' — both verbatim. | Unit-table header prints 'Topic' (singular) and 'Lectures' line-wrapped as 'Lecture s'. | Print quirks: Unit I 'K- Map'; Unit IV 'Analysis incombinational and sequential systems' (no space); Unit V 'Architectures,Design' (no space); Text Book 3 'ZvonkoVranesiv'; Ref 1 'Springer Publication..' (double period); Ref 3 ',Wiley Interscience.' (no space after comma). | CO intro prints 'Course Outcome: After completion of the course student will be able to' (singular Outcome). | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Subject header (p.10) prints the code without hyphen as 'KECZ 054'; the p.2 elective pool prints 'KECZ-054' — code recorded as printed in the pool table, page print quirk-noted. | Unit IV prints 'incombinational' (sic); Unit V prints 'Architectures,Design' (sic) — verbatim. | Reference book 1 ends with a double period 'Publication..'; reference book 3 prints 'ZvonkoVranesiv' (sic) — verbatim. | p.2 pool prints the title as 'Advance Digital Design using Verilog'; the subject page prints 'ADVANCED DIGITAL DESIGN USING VERILOG' — both verbatim. | The OPTICAL COMMUNICATION SYSTEM page (p.11) also prints code 'KECZ-054' — see that subject's quirks/flag. | Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): Subject n",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

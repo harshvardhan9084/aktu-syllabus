@@ -1,0 +1,109 @@
+{
+  "data": {
+    "rr_id": "S2437",
+    "subject_id": "process-control-in-weaving",
+    "subject": "Process Control in Weaving",
+    "subject_name_print": "Process Control in Weaving",
+    "primary_code": "ETEF042",
+    "all_codes": [
+      "ETEF042",
+      "ETFE042"
+    ],
+    "code_history_all": "ETEF042 () -> ETFE042 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Scope for process Control (1) Systems of process Control in wvg (2) Setting norms (2) and Schedule of Checks machinery audit (2) \nTotal lecture required=7"
+      },
+      {
+        "no": 2,
+        "text": "Process Control in wvg (2) optimizing quality of preparation. Control of   quality of knot (2) producing good package (1) control of productivity (2) \nTotal lecture required=7"
+      },
+      {
+        "no": 3,
+        "text": "Process Control in warping (2) minimizing end wreak age in warping (2) quality of warping beam (2) control of productivity (2) \nTotal lecture required=8"
+      },
+      {
+        "no": 4,
+        "text": "Process Control in sizing (2) Choice of size recipe and size pick-up (2) Control of size pick-up, Control of yarn stretch (2) quality of sized beams, Control of productivity (2) \nTotal lectures required=8"
+      },
+      {
+        "no": 5,
+        "text": "Care is use and Selection of healds (2) Care in use and selections of Reads (1) Care in dressing of the beams for reducing incidence of cross ends (2) Causes and remedies of fabric defects (2) \nTotal lectures required=7"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Weaving   tablets by ATIRA"
+      },
+      {
+        "no": 2,
+        "book": "Machine catalogues of various machines manufacture"
+      },
+      {
+        "no": 3,
+        "book": "Process control in weaving by ATIRA"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Process Control in Weaving)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (codes+ETFE042); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (): wvg used instead of weaving in units 1 and 2 | end wreak age instead of end breakage in unit 3 | Care is use instead of Care in use in unit 5 | Reads instead of Reeds in unit 5 | Weaving   tablets has extra spaces in reference book 1 | Inconsistent Total lecture required vs Total lectures required | Print quirks (): scheme-row extraction empty | W10d probe: 8/8 spans verified (unit1_text@7a468bc7f1bd6ba0 pp.31; unit2_text@7a468bc7f1bd6ba0 pp.31; unit2_text@7a468bc7f1bd6ba0 pp.31 …) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard)",
+    "quality_flags": "TOKEN_N_LOWER;corrected_TYPE_NORM_RECORDED;w10d_token_n_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

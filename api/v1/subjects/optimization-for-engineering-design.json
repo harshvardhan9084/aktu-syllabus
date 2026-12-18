@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S2132",
+    "subject_id": "optimization-for-engineering-design",
+    "subject": "Optimization for Engineering Design",
+    "subject_name_print": "EAU 033 OPTIMIZATION FOR ENGINEERING DESIGN",
+    "primary_code": "EAU033",
+    "all_codes": [
+      "EAU033"
+    ],
+    "code_history_all": "EAU033 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Single Variable Optimization for engineering design: Introduction-Engineering optimization problerns-Optimality criteria-Bracketing"
+      },
+      {
+        "no": 2,
+        "text": "methods-Region elimination methods-Point estimation methoOds-Gradient based methods-Root finding using  ptimization techniques-Computer programmes."
+      },
+      {
+        "no": 3,
+        "text": "Multi Variable Optimization Algorithm: Optimality criteria-Unidirectional search-Direct search methods-gradient based methods-Computer programmes."
+      },
+      {
+        "no": 4,
+        "text": "Constrained Optimization Algorithms: Kuhn - Tucker conditions -Transformation methods - sensitivity analysis Direct search for constrained minimization-Unearized search techniques - feasible direct method-generalized reduction gradient method-Gradient projection method- Computer programmes."
+      },
+      {
+        "no": 5,
+        "text": "Specialized Algorithms : Integer programming - Geometric programming. Non-Traditional Optimization Algorithms: Genetic algorithms - Simulated annealing - Global optimization Computer programmes."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kalyanmay Deb, Optimization for Engineering Design, Prentice Hall of India, New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Taha. M.A., Operations Research, Macmillan, New York, 1989"
+      },
+      {
+        "no": 3,
+        "book": "Rao.S.S. Optimisation Theory and Application, Wiley Eastern, New Delhi, 1990"
+      },
+      {
+        "no": 4,
+        "book": "Muirthy, Linear Programming, Wiley, New York, 1987."
+      },
+      {
+        "no": 5,
+        "book": "Rekiaaitis. G.V. Ravindran.A. And Regedell K.M., Engineering optimization methods and applications, Wiley, New York, 1986."
+      },
+      {
+        "no": 6,
+        "book": "Conley. W., Computer Optimization Techniques, Pntrecelli Book, 1980."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU 033 OPTIMIZATION FOR ENGINEERING DESIGN)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Unit sentence split across print: UNIT-I ends 'Bracketing' and UNIT-II begins 'methods-Region elimination...' — the Bracketing/methods sentence is split by the printed unit break; UNIT-II text starts lowercase in print (transcribed verbatim, noted here). | Printed typos kept: 'problerns', 'methoOds', 'ptimization', 'Unearized', 'Kalyanmay Deb', 'Rekiaaitis', 'Pntrecelli', 'Muirthy'. | Only REFERENCES list printed. | B09 verify fix: bracketed '[continuation of Unit-I sentence...]' editor note removed from unit2 text per §7 verbatim discipline (evidence quirk above re the printed UNIT-I/UNIT-II sentence split — patch_b09_verify_fixes.py).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

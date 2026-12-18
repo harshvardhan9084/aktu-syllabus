@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2124",
+    "subject_id": "optical-communication-lab",
+    "subject": "Optical Communication Lab",
+    "subject_name_print": "REC751        OPTICAL COMMUNICATION LAB",
+    "primary_code": "REC751",
+    "all_codes": [
+      "REC751"
+    ],
+    "code_history_all": "REC751 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To establish analog link using Optical Fiber."
+      },
+      {
+        "no": 2,
+        "exp": "To establish digital link using Optical Fiber."
+      },
+      {
+        "no": 3,
+        "exp": "To measure Propagation loss in optical fiber."
+      },
+      {
+        "no": 4,
+        "exp": "To measure bending loss in optical fiber."
+      },
+      {
+        "no": 5,
+        "exp": "To measure Numerical Aperture in optical fiber."
+      },
+      {
+        "no": 6,
+        "exp": "Time Division Multiplexing of signals using optical fiber."
+      },
+      {
+        "no": 7,
+        "exp": "Framimg in Time Division Multiplexing using optical fiber link."
+      },
+      {
+        "no": 8,
+        "exp": "To study the Manchester coding/Decoding used in optical fiber."
+      },
+      {
+        "no": 9,
+        "exp": "To study Voice Digitzation: A Law using optical fiber link."
+      },
+      {
+        "no": 10,
+        "exp": "To compare the effect of Electromagnetic Interference on a copper medium and on an optical fiber medium."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (REC751        OPTICAL COMMUNICATION LAB)",
+    "source_history": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ece_y4_syllabus-rev_2019-20.pdf",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): experiment 7 prints 'Framimg' (sic); experiment 9 prints 'Voice Digitzation: A Law' (sic) | scheme row marks: ESE 50, CT '-', TA 50 (printed dash for CT omitted from marks) | lab page prints only 'List of Experiments' — no units/COs/textbooks",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1929",
+    "subject_id": "microcontrollers-for-embedded-systems",
+    "subject": "Microcontrollers for Embedded Systems",
+    "subject_name_print": "NIC 601R Microcontrollers for Embedded Systems | detailed-doc print: Microcontrollers for Embedded Systems | detailed-doc print: NEC 022R Microcontrollers for Embedded Systems | detailed-doc print: Microcontrollers for Embedded Systems | detailed-doc",
+    "primary_code": "NIC-601R",
+    "all_codes": [
+      "NIC-601R",
+      "NEC 022R",
+      "RIC-601",
+      "RIC 601"
+    ],
+    "code_history_all": "NIC-601R (2016-17, sem-6) -> NEC 022R (2016-17) - codes printed with detailed syllabus in btech_ece_syllabus_2016-17.pdf -> RIC-601 + RIC 601 (2018-19) - codes printed with detailed syllabus in btech_ei_y3_scheme-syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 6, '2': 8, '3': 10, '4': 10, '5': 6}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, Microcontrollers and Embedded systems, Overview of the 8051, Inside the 8051, Addressing modes, assembly programming, 8051 data types and directives, Interfacing with 8051, Programming the 8051 timers"
+      },
+      {
+        "no": 2,
+        "text": "MSP430x5x series block diagram, address space, on-chip peripherals (analog and digital), and Register sets. Instruction set, instruction formats, and various addressing modes of 16-bit microcontroller; Sample embedded system on MSP430 microcontroller. Memory Mapped Peripherals, programming System registers, I/O pin multiplexing, pull up/down registers, GPIO control. Interrupts and interrupt programming."
+      },
+      {
+        "no": 3,
+        "text": "Watch dog timer, system clocks, Timer & Real Time Clock (RTC), PWM control, timing generation and measurements. Analog interfacing and data acquisition ADC and Comparator in MSP430, data transfer using DMA."
+      },
+      {
+        "no": 4,
+        "text": "Serial communication basics, Synchronous/Asynchronous interfaces (like UART, USB, SPI, and I2C). UART protocol, I2C protocol, SPI protocol. Implementing and programming UART, I2C, SPI interface using MSP430, Interfacing external devices."
+      },
+      {
+        "no": 5,
+        "text": "Internet of Things (IoT) overview and architecture, Overview of wireless sensor networks and design examples. Various wireless connectivity: NFC, ZigBee, Bluetooth, Bluetooth Low Energy, Wi-Fi. Adding Wi-Fi capability to the Microcontroller, Embedded Wi-Fi, User APIs for Wireless and Networking applications, Building IoT applications using CC3100 user API for connecting sensors."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mazidi Ali Muhammad, Mazidi Gillispie Janice, and Mc Kinlay Rolin D “ The 8051 Microcontroller and Embedded Systems using Assembly and C”, Pearson Publication."
+      },
+      {
+        "no": 3,
+        "book": "John H Davies, “MSP430 Microcontroller Basics” Newnes Publication."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "TI MSP430x5xx and MSP430x6xx Family User's Guide."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NIC 601R Microcontrollers for Embedded Systems)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (P, name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (L, credit, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks...); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (name_print); 2018-19: detailed syllabus ingested/verified from btech_ei_y3_scheme-syllabus_2018-19.pdf (unit1, unit3, L, T, sessional_ct, ese_te_pe, total_marks, textbooks...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Section heading above this subject prints 'Syllabus of Sixth Semester' (p.12). | Units printed with Roman numerals I-V; lecture counts 6, 8, 10, 10, 6 (non-uniform). | Text book 1 renders quotes as ― ... ‖ smart-quote artifacts in text layer. | Print quirks (btech_ece_syllabus_2016-17.pdf): Departmental Elective - II list (p.3) prints name as 'Microcontroller for Embedded Systems' (singular); detail header prints 'Microcontrollers for Embedded Systems' (plural). | Unit I prints 'Introduction ,' (space before comma, as printed). | Reference Book heading is singular 'Reference Book:' with 1 item; the entry ends with a doubled period 'Guide..' (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.3 elective list prints the name as 'Microcontroller for Embedded Systems' (singular) while the p.22 detail heading prints 'Microcontrollers for Embedded Systems' (plural); heading form recorded. | Printed lecture counts vary per unit (6/8/10/10/6); recorded in lectures_per_unit dict. | Print artifacts kept: 'Introduction , Microcontrollers' (space before comma, unit 1); text book 1 '“ The' space after opening quote; ref book 1 ends with double period 'Guide..'. | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): Unit II lecture cell prints blank (p.17); printed counts I=6, III=10, IV=10, V=6. | Textbook numbering jumps printed '1.' then '3.' (no 2 printed) — kept as printed. | Unit-column header prints 'Sr. No.' instead of 'Unit' on p.17. | Scheme (p.3) prints code 'RIC-601'; syllabus header prints 'RIC 601' (space) — both variants recorded. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0736",
+    "subject_id": "data-forensics",
+    "subject": "Data Forensics",
+    "subject_name_print": "DATA  FORENSICS (BCCS052)",
+    "primary_code": "BCCS052",
+    "all_codes": [
+      "BCCS052"
+    ],
+    "code_history_all": "BCCS052 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Undertand the basics of mobile and digital security."
+      },
+      {
+        "no": 2,
+        "text": "Explain mobile phone forensics and android forensics."
+      },
+      {
+        "no": 3,
+        "text": "Analyse issues in Digital forensics."
+      },
+      {
+        "no": 4,
+        "text": "Understand the common data privacy techniques."
+      },
+      {
+        "no": 5,
+        "text": "Examine and analyze Digital forensics techniques."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K1/K2\", \"K3/K4\", \"K2/K3\", \"K3/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION Overview of wireless technologies and security: Personal Area Networks, Wireless Local Area Networks, Metropolitan Area Networks, Wide Area Networks. Wireless threats, vulnerabilities and security: Wireless LANs, War Driving, WarChalking, War Flying, Common Wi-fi security recommendations, PDA Security, Cell Phones and Security, Wireless DoS attacks, GPS Jamming, Identity theft"
+      },
+      {
+        "no": 2,
+        "text": "CONFIDENTIALITY, INTEGRITY, AVAILABILITY TRIAD IN MOBILE 9 Confidentiality, integrity, availability (CIA) triad in mobile phones-Voice, SMS and Identification data interception in GSM: Introduction, practical setup and tools, implementation- Software and Hardware Mobile phone tricks: Netmonitor, GSM network service codes, mobile phone codes, catalog tricks and AT command set- SMS security issues"
+      },
+      {
+        "no": 3,
+        "text": "MOBILE PHONE FORENSICS Mobile phone forensics: crime and mobile phones, evidences, forensic procedures, files present in SIM card, device data, external memory dump, evidences in memory card, operators systemsAndroid forensics: Procedures for handling an android device, imaging android USB mass storage devices, logical and physical techniques"
+      },
+      {
+        "no": 4,
+        "text": "DIGITAL FORENSICS Digital forensics: Introduction – Evidential potential of digital devices: closed vs. open systems, evaluating digital evidence potential- Device handling: seizure issues, device identification, networked devices and contamination"
+      },
+      {
+        "no": 5,
+        "text": "DIGITAL FORENSICS EXAMINATION PRINCIPLES Digital forensics examination principles: Previewing, imaging, continuity, hashing and evidence locations- Seven element security model- developmental model of digital systems- audit and logs- Evidence interpretation: Data content and context"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Gregory Kipper, “Wireless Crime and Forensic Investigation”, Auerbach Publications, 2007"
+      },
+      {
+        "no": 2,
+        "book": "Iosif I. Androulidakis, “Mobile phone security and forensics: A practical approach”, Springer publications, Second Edition, 2016"
+      },
+      {
+        "no": 3,
+        "book": "Andrew Hoog, “Android Forensics: Investigation, Analysis and Mobile Security for Google Android”, Elsevier publications, 2011"
+      },
+      {
+        "no": 4,
+        "book": "Angus M.Marshall, “ Digital forensics: Digital evidence in criminal investigation”, John – Wiley and Sons, 2008"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted",
+    "source_scheme_line": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (DATA  FORENSICS (BCCS052))",
+    "source_history": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-cyber-security_y3_syllabus_2024-25.pdf",
+    "notes": "Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): CO1 prints 'Undertand' (for Understand) — kept verbatim. | Unit-II topic cell prints a stray numeral after the heading: 'CONFIDENTIALITY, INTEGRITY, AVAILABILITY TRIAD IN MOBILE 9 Confidentiality, ...' — transcribed verbatim (likely page-number artifact). | Unit-III prints 'operators systemsAndroid forensics' — the words 'systems' and 'Android' run together at a line break in the text layer — transcribed verbatim. | CO5 prints as 'CO5' (no space, unlike 'CO 1'..'CO 4') — as printed. | Detail heading prints 'DATA  FORENSICS (BCCS052)' with double space (as printed).",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

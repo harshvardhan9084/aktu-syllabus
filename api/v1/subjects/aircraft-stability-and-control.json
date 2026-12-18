@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S0134",
+    "subject_id": "aircraft-stability-and-control",
+    "subject": "Aircraft Stability and Control",
+    "subject_name_print": "Aircraft Stability and Control | detailed-doc print: Subject Code: KAE-072 Aircraft Stability and Control",
+    "primary_code": "KAE072",
+    "all_codes": [
+      "KAE072"
+    ],
+    "code_history_all": "KAE072 (2020-21, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basics of control theory and its application in aircraft control systems."
+      },
+      {
+        "no": 2,
+        "text": "Understand the PI, PD and PID controller design and its implementation in avionics components."
+      },
+      {
+        "no": 3,
+        "text": "Understand the functioning of auto-pilot system in an aircraft."
+      },
+      {
+        "no": 4,
+        "text": "Apply the concept of aircraft control for obstacle clearance and motion planning"
+      },
+      {
+        "no": 5,
+        "text": "Apply the stability criteria to determine the stability level for different configurations of aircraft."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 (8 hours) Introduction to Modern Control Theory, Introduction to state-space versus transform methods in linear systems, internal versus input/output formulation, discrete-time and continuous- time systems, Fundamental concepts of linearity, causality, time-invariance, Solution to LTI and LTV systems, Solutions to homogeneous and non-homogeneous cases. Computation of matrix exponentials using Laplace transforms and Jordan Normal form, positive definite matrices, quadratic forms."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 (8 hours) Coordinate systems, Attitude dynamics and control, Rotational kinematics, Direction cosine matrix, Euler angles, Euler’s Eigen axis rotation, Quaternion, Rigid body dynamics of launch vehicle, Angular momentum, Inertia matrix, Principal axes, Effect of aerodynamics, Generalized equations of motion, derivation of dynamic equations, structural dynamics and flexibility, actuator dynamics, gimbaled engine dynamics, External forces and moments, Linear model for Aero-structure-control-slosh interaction studies."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 (8 hours) Classical linear time invariant control systems, Transfer function representations; stability; time domain characteristics, proportional–integral–derivative (PID) controller design for aerospace systems, Proportional term, Steady-state error, Integral term, Derivative term, Transient Response via Gain Adjustment, Lag Compensation, Lead Compensation, Lag-Lead Compensation."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 (8 hours) Equations of motion, Stability  derivatives, Routh's discriminant, solving the stability quartic, Stability definitions, characteristic equation, location of roots in the s-plane for stability, Routh-Hurwitz criteria of stability, Root locus and Bode techniques and its application to controller design for aerospace systems. concept and construction,  frequency response. Gain Margin and Phase Margin via the Nyquist Diagram, Stability, Gain Margin, and Phase Margin via Bode Plots, Relation Between Closed-Loop Transient and Closed-Loop Frequency Responses."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5 (8 hours) Basics of feedback control: History and motivation for feedback; terminologies, Frequency response, Stability concepts, Bandwidth, Transient response, Closed loop design specifications, tracking and disturbance rejection, Sensitivity to parameter variations. Obstacle avoidance and Motion planning, the canonical problem, Configuration space, Different types of obstacles, Planning via retraction, Planning via cell decomposition, Probabilistic planning, Planning via artificial potentials, Motion planning for manipulators."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Perkins C.D, & Hage, R.E. \"Airplane Performance, Stability and Control\", Wiley Toppan"
+      },
+      {
+        "no": 2,
+        "book": "Babister, A.W. \"Aircraft stability and response \", Pergamum Press"
+      },
+      {
+        "no": 3,
+        "book": "Nelson, R.C. \"Flight Stability & Automatic Control \", McGraw Hill"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Perkins C.D, & Hage, R.E.\"Airplane Performance, Stability and Control\", Wiley Toppan"
+      },
+      {
+        "no": 2,
+        "book": "Babister, A.W. \"Aircraft stability and response \", Pergamum Press"
+      },
+      {
+        "no": 3,
+        "book": "Nelson, R.C. \"Flight Stability & Automatic Control \", McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (2 Departmental Elective‐IV 3 0 0 30 20 50 100 150 3)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2021-22: detailed syllabus ingested/verified from btech_ae_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co3, T, P...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_effective_2021_22_yet_to_finalized | Print quirks (btech_ae_y4_syllabus_2021-22.pdf): U4 prints 'for aerospace systems.,' (comma after full stop) verbatim. | Book 2 prints 'Pergamum Press' verbatim (cf. Pergamon). | Books printed as one combined 'Books and References:' list without textbook/reference split — recorded under textbooks. | Pool (p.2) prints 'KAE-072 : Aircraft Stability & Control' vs subject page 'Aircraft Stability and Control'. | Marks taken from the printed scheme rows for Department Elective-IV/V; subject page prints no marks.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1966",
+    "subject_id": "mineralogy-and-petrology-lab",
+    "subject": "Mineralogy And Petrology Lab",
+    "subject_name_print": "BMN351-MINERALOGY AND PETROLOGY LAB",
+    "primary_code": "BMN351",
+    "all_codes": [
+      "BMN351"
+    ],
+    "code_history_all": "BMN351 (2024-25, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": null,
+        "exp": "Study of physical properties of:"
+      },
+      {
+        "no": 1,
+        "exp": "Rock forming minerals: Talc, Gypsum, Calcite, Fluorite, Feldspar (Orthoclase, Microcline, Plagioclase), Muscovite, Biotite, Quartz, Beryl, Tourmaline,"
+      },
+      {
+        "no": 2,
+        "exp": "Corundum, Kyanite, Serpentine, Garnet and Sillimanite."
+      },
+      {
+        "no": 3,
+        "exp": "Ore minerals: Haematite, Magnetite. Chalcopyrite, Malachite,"
+      },
+      {
+        "no": 4,
+        "exp": "Azurite, Chromite, Bauxite, Pyrolusite, Psilomelane, Sphalerite, Galena"
+      },
+      {
+        "no": null,
+        "exp": "Study of common rocks with reference to their structures, mineral composition and uses."
+      },
+      {
+        "no": 5,
+        "exp": "Igneous Rocks: Granite, Syenite, Gabbro, Basalt, Dolerite, Lamprophyre, Aplite, Pegmatite."
+      },
+      {
+        "no": 6,
+        "exp": "Metamorphic Rocks: Slate, Schists, Gneisses, Quartzite, Marble, Amphibolite, Charnockite."
+      },
+      {
+        "no": 7,
+        "exp": "Sedimentary Rocks: Conglomerate, Sandstone, Shale."
+      },
+      {
+        "no": 8,
+        "exp": "Carbonaceous Shale, Coal, Limestone."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN6 | BMN351 | Mineralogy And Petrology Lab | P | PC | 0 0 2 | CT:- TA:50 CT+TA:50 TE/PE:50 | Total:100 | Cr:1)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (L, T); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_subject,experiments_only_no_units,detailed_experiment_list_printed | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Printed numbering runs inline mid-sentence: item 1 ends '...Tourmaline, 2. Corundum, Kyanite, Serpentine, Garnet and Sillimani.' — items 1-4 as printed with 'Sillimani' typo and 'Magnetite.' mid-list period kept verbatim. | Two unnumbered lead-in lines printed ('Study of physical properties of:' and 'Study of common rocks with reference to their structures, mineral composition and uses.') recorded with no:null in document order. | No units/COs/objectives/books printed for this lab; scheme row prints CT blank, TA=50, CT+TA=50, TE/PE=50. | W12a (owner directive D2 2026-11-13): noted typo(s) Sillimani FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S1639",
+    "subject_id": "interactive-computer-graphics",
+    "subject": "Interactive Computer Graphics",
+    "subject_name_print": "EAU 043 INTERACTIVE COMPUTER GRAPHICS",
+    "primary_code": "EAU043",
+    "all_codes": [
+      "EAU043"
+    ],
+    "code_history_all": "EAU043 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, Application area of Computer graphics, overview of graphic system, video-display devices, raster-scan systems, random scan systems, graphics monitors and work stations and input devices"
+      },
+      {
+        "no": 2,
+        "text": "Output primitives: Points and lines, line drawing algorithms, mid-point circle algorithm.   Filled     area     primitives: scan-line   polygon   fill   algorithm,   boundary-fill   and   flood-fill   algorithm.   2-D   geometrical   transformations: Translation, scaling, rotation, reflection and shear transformation matrix representations and homogeneous coordinates, composite transformations, transformations between coordinates"
+      },
+      {
+        "no": 3,
+        "text": "2-D viewing:  The  viewing pipe-line,  viewing coorclinat4  reference  frame,  window  to  view-port co-ordinate transformations,   viewing   function.   Cohen-Sutherland   and   Cyrus-beck   line   clipping   algorithms,   Sutherland Hodgeman polygon clipping algorithm"
+      },
+      {
+        "no": 4,
+        "text": "3-D object representation: Polygon surfaces, quadric surfaces, spline representation, Hermite curve, Bezier curve and B-spIine curve, Bezier and B-spline surfaces, Basic illumination models, shading algorithms 3-0 geometric transformations: Translation, rotation, scaling, reflection and shear transformation and composite transformations"
+      },
+      {
+        "no": 5,
+        "text": "Visible surface detection methods: Classification, back-face detection, depth-buffer, scan-line, depth sorting Computer animation: Design of animation sequence, general computer animation functions, raster animation, computer animation language, key frame system, motion specification"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Computer Graphics C version1 Donald Hearn and M. Pauline Baker, Pearson/PHI"
+      },
+      {
+        "no": 2,
+        "book": "Computer Graphics Principles & practice\", second edition in C, Foley, VanDarn, Feiner and Hughes, Pearson Educalion"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Computer Graphics Second edition', Zhigand xiang, Roy Plastock. Schaum's outlines. Tata McGravv hill edition."
+      },
+      {
+        "no": 2,
+        "book": "Procedural elements for Computer Graphics, David F Rogers, Tata Me Graw hili, 2nd edition."
+      },
+      {
+        "no": 3,
+        "book": "Principles of Interactive Computer Graphics\", Neuman and Sprout. TMH."
+      },
+      {
+        "no": 4,
+        "book": "Principles of Computer Graphics. Shalini Govil, Pai, 2005, Springer."
+      },
+      {
+        "no": 5,
+        "book": "Computer Graphics. Steven Harrington, TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU 043 INTERACTIVE COMPUTER GRAPHICS)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Printed typos kept: 'version1', 'coorclinat4', 'B-spIine', '3-0 geometric' (3-D), 'VanDarn', 'Educalion', 'Zhigand xiang', 'McGravv hill', 'Me Graw hili', 'UN1T-V' (digit 1 in unit heading). | Scheme (p.6) DE-IV (Modified) list item 3: EAU-043 Interactive computer graphics.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

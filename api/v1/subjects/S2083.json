@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S2083",
+    "subject_id": "object-oriented-system-design",
+    "subject": "Object Oriented System Design with C++",
+    "subject_name_print": "OBJECT ORIENTED SYSTEM DESIGN with C++ | detailed-doc print: Object Oriented System Design with C++ (BCS054) | detailed-doc print: BCS054 Object Oriented System Design with C++ | detailed-doc print: OBJECT ORIENTED SYSTEM DESIGN with C++ | detailed-d",
+    "primary_code": "BCS054",
+    "all_codes": [
+      "BCS054",
+      "KCS054",
+      "BCS054H",
+      "BCS-054H",
+      "KECZ-058"
+    ],
+    "code_history_all": "KCS054 'Object Oriented System Design' (2022-23 CSE-AI, sem-5 Dept. Elective-I member, 3-0-0 slot, 3 cr) - first print in registry; BCS054 (2024-25 AIML, sem-5 DE-I slot, 3-1-0, 4 cr) - latest print -> BCS054H + BCS-054H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KECZ-058 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme (elective slot): sessional CT 20 + TA 10 (=30), ESE 70, total 100. Detailed-syllabus header prints 3-0-0 while the 2024-25 Dept. Elective slot prints 3-1-0 / 4 cr - slot adopted (4-credit arithmetic requires L+T=4).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To Understand the application development and analyze the insights of object oriented programming to implement application"
+      },
+      {
+        "no": 2,
+        "text": "To Understand, analyze and apply the role of overall modeling concepts (i.e. System, structural)"
+      },
+      {
+        "no": 3,
+        "text": "To Understand, analyze and apply oops concepts (i.e. abstraction, inheritance)"
+      },
+      {
+        "no": 4,
+        "text": "To know the concepts of C++ for understanding the implementation of object oriented concepts"
+      },
+      {
+        "no": 5,
+        "text": "To understand and apply object oriented paradigm concepts to implement real world problems."
+      }
+    ],
+    "co_kls": "[\"K2/K4\", \"K2/K3\", \"K2/K3/K4\", \"K2/K3\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: The meaning of Object Orientation, object identity, Encapsulation, information hiding, polymorphism, generosity, importance of modelling, principles of modelling, object oriented modelling, Introduction to UML, conceptual model of the UML, Architecture."
+      },
+      {
+        "no": 2,
+        "text": "Basic Structural Modeling: Classes, Relationships, common Mechanisms, and diagrams. Class &Object Diagrams: Terms, concepts, modelling techniques for Class & Object Diagrams. Collaboration Diagrams: Terms, Concepts, depicting a message, polymorphism in collaboration Diagrams, iterated messages, use of self in messages. Sequence Diagrams: Terms, concepts, depicting asynchronous messages with/without priority, call-back mechanism, broadcast messages. Basic Behavioural Modeling: Use cases, Use case Diagrams, Activity Diagrams, State Machine, Process and thread, Event and signals, Time diagram, interaction diagram, Package diagram. Architectural Modeling: Component, Deployment, Component diagrams and Deployment diagrams."
+      },
+      {
+        "no": 3,
+        "text": "Object Oriented Analysis: Object oriented design, Object design, Combining three models, Designing algorithms, design optimization, Implementation of control, Adjustment of inheritance, Object representation, Physical packaging, Documenting design considerations. Structured analysis and structured design (SA/SD), Jackson Structured Development (JSD).Mapping object oriented concepts using non-object oriented language, Translating classes into data structures, Passing arguments to methods, Implementing inheritance, associations encapsulation. Object oriented programming style: reusability, extensibility, robustness, programming in the large. Procedural v/s OOP, Object oriented language features. Abstraction and Encapsulation."
+      },
+      {
+        "no": 4,
+        "text": "C++ Basics : Overview, Program structure, namespace, identifiers, variables, constants, enum, operators, typecasting, control structures C++ Functions : Simple functions, Call and Return by reference, Inline functions, Macro Vs. Inline functions, Overloading of functions, default arguments, friend functions, virtual functions"
+      },
+      {
+        "no": 5,
+        "text": "Objects and Classes : Basics of object and class in C++, Private and public members, static data and function members, constructors and their types, destructors, operator overloading, type conversion. Inheritance : Concept of Inheritance, types of inheritance: single, multiple, multilevel, hierarchical, hybrid, protected members, overriding, virtual base class Polymorphism : Pointers in C++, Pointes and Objects, this pointer, virtual and pure virtual functions, Implementing polymorphism"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "James Rumbaugh et. al, “Object Oriented Modeling and Design”, 2nd Edition Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Grady Booch, James Rumbaugh, Ivar Jacobson, “The Unified Modeling Language User Guide”, Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "Object Oriented Programming With C++, E Balagurusamy, McGraw-Hill Education"
+      },
+      {
+        "no": 4,
+        "book": "C++ Programming, Black Book, Steven Holzner, dreamtech"
+      },
+      {
+        "no": 5,
+        "book": "Object Oriented Programming in Turbo C++, Robert Lafore, Galgotia"
+      },
+      {
+        "no": 6,
+        "book": "Object Oriented Programming with ANSI and Turbo C++, Ashok Kamthane, Pearson"
+      },
+      {
+        "no": 7,
+        "book": "The Compete Reference C++, Herbert Schlitz, McGraw-Hill Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE1-CSEAI-3Y;CG-DE1-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-I (Sem-V): the five printed members (KAI051, KCS052, KDS051, KCS054, KDS052) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document. || [CG-DE1-AIML-3Y] Departmental Elective-I (Sem-V, AIML 2024-25): the four printed members (BCAI051, BCS058, BCS052, BCS054) form the basket; the scheme slot counts ONE of them (3-1-0, CT 20 + TA 10, TE 70, total 100, 4 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.13-14; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-4 (Dept. Elective-I slot, 3-1-0 / 100 / 4 cr) + p.3 (Departmental Elective-I list, member 4)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.11-12 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-4 (Dept. Elective-I slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-I list, member 4); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-I member) with full detailed syllabus (5 COs, 5 units, 7 textbooks).; v6 merge (2024-25 AIML doc): code KCS054 -> BCS054; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; elective basket += CG-DE1-AIML-3Y; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit1, unit3, T, credit, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit3, unit5, T, credit, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-058); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "'generosity' (for generics), 'Compete' and 'Schlitz' are printed typos kept as-is.; 2024-25 AIML list renames the subject 'Object Oriented System Design with C++'; units/COs/books re-printed IDENTICALLY to the 2022-23 KCS054 print (containment 100%) - the C++ units were already there in 2022-23; only the title now says so. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 4 under the printed 'Departmental Elective-I' pool on p.3. | Text-book list spans two pages: items 1-6 print on p.11 and item 7 ('The Compete Reference C++, Herbert Schlitz, TMH') prints at the top of p.12. | Printed typos kept verbatim: 'generosity' (Unit-I), 'The Compete Reference C++', 'Herbert Schlitz', 'Pointes and Objects', 'type conversion.Inheritance'. | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Printed typos verbatim: 'generosity' (Unit-I, likely 'generality'), 'Pointes and Objects' (Unit-V), 'The Compete Reference C++, Herbert Schlitz' (book 7). | L-T-P/credit/marks recorded from the printed Dept. Elective-I slot scheme row (p.2); subject's own DETAILED SYLLABUS prints 3-0-0 (p.12). | Departmental Elective-I membership: list printed on p.3 (4. KCS054). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.14 Unit-I prints 'generosity' (usually 'genericity'), Unit-V prints 'Pointes and Objects' - typos kept verbatim. | p.15 textbook item 7 prints 'The Compete Reference C++, Herbert Schlitz' (typos for Complete/Schildt, kept verbatim). | Listed as Departmental Elective-I (Sem-V scheme row 4, p.2; pool list p.3 prints 'Object Oriented System Design with C++'). | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Unit-I prints 'polymorphism, generosity, importance of modelling' ('generosity' for generics) - kept verbatim. | Book 7 prints 'The Compete Reference C++, Herbert Schlitz' (Complete / Schildt) - kept verbatim. | Unit-II print breaks 'Class &Object Diagrams' (missing space) - kept verbatim; Unit-III prints '(JSD).Mapping' (missing space) - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Unit-I prints 'generosity' (as printed; context suggests 'generics') — kept verbatim. | Unit-II prints 'Class &Object Diagrams' with no space after '&' — kept verbatim. | Unit-III prints '(JSD).Mapping' with no space after period — kept verbatim. | Text book 7 prints 'The Compete Reference C++, Herbert Schlitz, TMH' (typos: Compete/Schlitz) — kept verbatim. | Semester-V scheme table (p.2) pools this code under 'Departmental Elective-I'. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Unit-I prints 'generosity' (apparent print for 'generality') kept verbatim; 'object- oriented' hyphen line-break kept | Unit-V runs 'virtual base class Polymorphism:' with no separator (kept verbatim); 'Pointes and Objects' kept verbatim | Textbook item 7 prints 'The Compete Reference C++, Herbert Schlitz' (for 'Complete'/'Schieldt') kept verbatim | CO1-CO4 printed without trailing full stops; kept verbatim | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Unit I prints 'generosity' (for genericity, kept verbatim); Unit II prints 'Class &Object Diagrams' without space; Unit III prints '(JSD).Mapping' without space and 'Procedural v/s OOP'; Unit V prints 'Pointes and Objects' (for Pointers, kept verbatim) | Text book 1 prints 'James Rumbaughet. al' (for 'James Rumbaugh et. al.', kept verbatim); text book 7 prints 'The Compete Reference C++, Herbert Schlitz' (for 'Complete Reference C++, Herbert Schildt') and is printed at the top of page 11, separated from items 1-6 on page 10 | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Detail heading prints mixed case 'OBJECT ORIENTED SYSTEM DESIGN with C++' — kept verbatim. | Detail page prints 'DETAILED SYLLABUS 3-0-0' while its scheme row prints 3-1-0 — L-T-P recorded from the scheme row. | Unit-I prints 'generosity' (for generality); Unit-II prints 'Class &Object' run together; Unit-V prints 'Pointes and Objects' (for Pointers) — kept verbatim. ",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

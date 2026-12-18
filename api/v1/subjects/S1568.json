@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S1568",
+    "subject_id": "industrial-manufacturing-process",
+    "subject": "Industrial Manufacturing Process",
+    "subject_name_print": "Industrial Manufacturing Process",
+    "primary_code": "ECT501",
+    "all_codes": [
+      "ECT501"
+    ],
+    "code_history_all": "ECT501 (2009-10, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Manufacturing material and application: Introduction to manufacturing process. Basic terminologies, Economical and technological considerations. Different engineering materials, Properties, Nomenclature, Basics of heat treatment. (7)"
+      },
+      {
+        "no": 2,
+        "text": "Manufacturing Planning: Selection of site, Building planning, Plant locations & layout and balancing of machinery for carpet/textile industry (7)"
+      },
+      {
+        "no": 3,
+        "text": "Manufacturing Organization: Plant utilities services, Atmospheric conditioning, Safety arrangement, material handling & transportation for carpet/textile industry (7)"
+      },
+      {
+        "no": 4,
+        "text": "Manufacturing Management: Contract review, Production Planning and product mix, work Standardization of Productivity, Inventory Control, Payments of wages & incentives, Factory act for carpet/textile industry (7)"
+      },
+      {
+        "no": 5,
+        "text": "Miscellaneous topics Importance of materials & methods of manufacturing towards technological and socio-economic developments, Plastics and composite materials, Contamination; sources & remedies for Carpet/Textile Industry. (7)"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Chapman W A J, \"Workshop Technology Part 1-3\", 5th Ed., Viva Books Pvt. Ltd,New Delhi (1998)"
+      },
+      {
+        "no": 2,
+        "book": "Hajra Chowdary S K and Hajra Chowdhay A K, \"Work Shop Technology\" 10th Ed. Media Promoters and Publishers"
+      },
+      {
+        "no": 3,
+        "book": "Raghuwanshi R S, \"Work Shop Technology\", 9th Ed. Dhanpat Rai and Sons,New Delhi"
+      },
+      {
+        "no": 4,
+        "book": "Jain R K, \"Prodction Technology\", 5th Ed. Khanna Publishers, New Delhi (1995)"
+      },
+      {
+        "no": 5,
+        "book": "Lindberg R A \"Process and materials of Manufacturing\", 4th Ed., Prentice Hall of India, New Delhi (1999)."
+      },
+      {
+        "no": 6,
+        "book": "Operations and Production Management by Charry"
+      },
+      {
+        "no": 7,
+        "book": "Operations Management by Chase"
+      },
+      {
+        "no": 8,
+        "book": "Process control in Spinning by ATIRA"
+      },
+      {
+        "no": 9,
+        "book": "Process control in weaving by ATIRA"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted (Industrial Manufacturing Process)",
+    "source_history": "btech_carpet-textile_syllabus_2009-10.pdf#2ac6e53d06c52026 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_carpet-textile_syllabus_2009-10.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'Syllabus 2nd, 3rd and 4th Year [Effective from session 2009-10] — B.TECH. CARPET & TEXTILE TECHNOLOGY' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_carpet-textile_syllabus_2009-10.pdf): Heading printed as 'ECT-501 Industrial Manufacturing Process L-T-P 3-1-0'. Hour markers printed in parentheses '(7)' instead of the '[7]' style used elsewhere. Reference typo 'Prodction Technology' kept verbatim. No COs/objectives printed. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

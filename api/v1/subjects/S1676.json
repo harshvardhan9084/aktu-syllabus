@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S1676",
+    "subject_id": "introduction-to-cfd",
+    "subject": "Introduction to CFD",
+    "subject_name_print": "Introduction to CFD | detailed-doc print: Subject Code: KAE-077 Introduction to CFD",
+    "primary_code": "KAE077",
+    "all_codes": [
+      "KAE077",
+      "RAE076"
+    ],
+    "code_history_all": "KAE077 (2020-21, sem-7) -> RAE076 (2019-20) - codes printed with detailed syllabus in btech_ae_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the governing equations of fluid flow in conservative and non-conservative forms."
+      },
+      {
+        "no": 2,
+        "text": "Understand the methods of numerical differentiation."
+      },
+      {
+        "no": 3,
+        "text": "Understand the different algorithms to capture shock in any flow field."
+      },
+      {
+        "no": 4,
+        "text": "Apply the different methods of domain discretization to numerically solve any physical problem."
+      },
+      {
+        "no": 5,
+        "text": "Apply boundary conditions corresponding to any CFD problem."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 (8 hours) Introduction to CFD: Principles of Conservation-Continuity Equation, Navier-Stokes  Equation, Energy Equation and General Structure of Conservation Equations,  Classification  of  Partial  Differential Equations and Physical Behavior, Approximate  Solutions  of  Differential  Equations- Error Minimization Principles, Variation Principles and Weighted Residual Approach."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 (8 hours) Finite Element Method, Finite Difference and Finite  Volume  Method, Some Conceptual Basics and Illustrations through 1-D Steady State Diffusion Problems, Boundary Condition Implementation and discretization of unsteady state Problems, Equations of fluid dynamics and their classification, Boundary conditions, Finite difference schemes- Projection and truncation error, Stability, consistency, accuracy and convergence of numerical schemes."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3 (8 hours) Basics of Finite Volume Method: Equations in integral form, numerical flux at cell faces, upwind methods, flux - vector splitting, flux- difference splitting, shock capturing methods, Introduction to CFD as a design tool; explicit and implicit methods; O.C.H types of grids. Important Consequences of discretization of time dependent diffusion type problems and stability analysis."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4 (8 hours) LAX Equivalence theorem, Stability analysis of parabolic equations (1-D unsteady state diffusion problems): FTCS (Forward time central space) scheme, Stability analysis of parabolic equations (1-D unsteady state diffusion problems): CTCS scheme (Leap frog scheme), Dunford-Frankel scheme, Stability analysis of hyperbolic equations: FTCS, FTFS, FTBS and CTCS Schemes, Finite Volume Discretization of 2-D unsteady State Diffusion type Problems."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5 (8 hours) Solution of Systems of Linear Algebraic Equations: Elimination Methods, Iterative Methods, Gradient Search Methods, Discretization of Convection-Diffusion Equations: A Finite Volume Approach, Discretization of Naiver Stokes Equations- Stream Function Vorticity approach and Primitive variable approach, SIMPLE Algorithm, SIMPLER Algorithm, Unstructured Grid Formulation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T.J.R. Hughes, The Finite Element Method: Linear Static and Dynamic Finite Element Analysis."
+      },
+      {
+        "no": 2,
+        "book": "O.C. Zicnkievicz and R.L. Taylor, The Finite Element Method, Vol I & II, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "John. D. Anderson Jr., Computational Fluid Dynamics: The Basics with Applications, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Charles Hirsch, Numerical Computation of Internal and External Flows, Wiley Series I."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "T.J.R.  Hughes,  The  Finite  Element  Method:  Linear  Static  and  Dynamic  Finite  Element Analysis."
+      },
+      {
+        "no": 2,
+        "book": "O.C. Zicnkievicz and R.L. Taylor, The Finite Element Method, Vol I & II, McGrawHill"
+      },
+      {
+        "no": 3,
+        "book": "John. D. Anderson Jr., Computational Fluid Dynamics: The Basics with Applications, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Charles Hirsch, Numerical Computation of Internal and External Flows, Wiley Series I."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted; btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (3 Departmental Elective‐V 3 0 0 30 20 50 100 150 3)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (detailed syllabus ingested 2019-20); btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2019-20: detailed syllabus ingested/verified from btech_ae_y4_syllabus-cbcs_2019-20.pdf (codes+RAE076); 2021-22: detailed syllabus ingested/verified from btech_ae_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, T, P...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_effective_2021_22_yet_to_finalized | Print quirks (btech_ae_syllabus_2020-21.pdf): Book item 2 prints \"O.C. Zicnkievicz\" (for Zienkiewicz) — as printed. | Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Prints 'Naiver Stokes Equation' (sic, for Navier-Stokes) verbatim in Units I and V; 'O.C.H types of grids' verbatim in Unit-III. | Book 2 prints 'Zicnkievicz' (sic) verbatim. | Book list headed 'Books and References:' (single combined list). | Print quirks (btech_ae_y4_syllabus_2021-22.pdf): U5 prints 'Naiver Stokes' verbatim (cf. Navier Stokes). | U3 prints 'O.C.H types of grids' verbatim. | Book 2 prints 'Zicnkievicz' verbatim (cf. Zienkiewicz); book 4 prints 'Wiley Series I.' verbatim. | Books printed as one combined 'Books and References:' list without textbook/reference split — recorded under textbooks. | Pool (p.2) prints 'KAE-077 : Introduction to CFD'. | Marks taken from the printed scheme rows for Department Elective-IV/V; subject page prints no marks.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

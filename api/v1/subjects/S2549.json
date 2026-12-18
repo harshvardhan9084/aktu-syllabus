@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2549",
+    "subject_id": "quantum-computing",
+    "subject": "Quantum Computing",
+    "subject_name_print": "Quantum Computing | detailed-doc print: Quantum Computing (KCS710)",
+    "primary_code": "KCS710",
+    "all_codes": [
+      "KCS710",
+      "NCS-086",
+      "RCS088"
+    ],
+    "code_history_all": "KCS710 (2024-25, sem-7) -> NCS-086 (2016-17) - codes printed with detailed syllabus in btech_cse_syllabus_2016-17.pdf -> RCS088 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Distinguish problems of different computational complexity and explain why certain problems are rendered tractable by quantum computation with reference to the relevant concepts in quantum theory."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate an understanding of a quantum computing algorithm by simulating it on a classical computer, and state some of the practical challenges in building a quantum computer."
+      },
+      {
+        "no": 3,
+        "text": "Contribute to a medium-scale application program as part of a co-operative team, making use of appropriate collaborative development tools (such as version control systems)."
+      },
+      {
+        "no": 4,
+        "text": "Produce code and documentation that is comprehensible to a group of different programmers and present the theoretical background and results of a project in written and verbal form."
+      },
+      {
+        "no": 5,
+        "text": "Apply knowledge, skills, and understanding in executing a defined project of research, development, or investigation and in identifying and implementing relevant outcomes."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K2/K3\", \"K3/K4\", \"K3/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamental Concepts: Global Perspectives, Quantum Bits, Quantum Computation, Quantum Algorithms, Quantum Information, Postulates of Quantum Mechanisms."
+      },
+      {
+        "no": 2,
+        "text": "Quantum Computation: Quantum Circuits – Quantum algorithms, Single Orbit operations, Control Operations, Measurement, Universal Quantum Gates, Simulation of Quantum Systems, Quantum Fourier transform, Phase estimation, Applications, Quantum search algorithms – Quantum counting – Speeding up the solution of NP – complete problems – Quantum Search for an unstructured database."
+      },
+      {
+        "no": 3,
+        "text": "Quantum Computers: Guiding Principles, Conditions for Quantum Computation, Harmonic Oscillator Quantum Computer, Optical Photon Quantum Computer – Optical cavity Quantum electrodynamics, Ion traps, Nuclear Magnetic resonance"
+      },
+      {
+        "no": 4,
+        "text": "Quantum Information: Quantum noise and Quantum Operations – Classical Noise and Markov Processes, Quantum Operations, Examples of Quantum noise and Quantum Operations – Applications of Quantum operations, Limitations of the Quantum operations formalism, Distance Measures for Quantum information."
+      },
+      {
+        "no": 5,
+        "text": "Quantum Error Correction: Introduction, Shor code, Theory of Quantum Error –Correction, Constructing Quantum Codes, Stabilizer codes, Fault – Tolerant Quantum Computation, Entropy and information – Shannon Entropy, Basic properties of Entropy, Von Neumann, Strong Sub Additivity, Data Compression, Entanglement as a physical resource ."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Micheal A. Nielsen. &Issac L. Chiang, “Quantum Computation and Quantum Information”, Cambridge University Press, Fint South Asian edition, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Eleanor G. Rieffel, Wolfgang H. Polak, “Quantum Computing - A Gentle Introduction” (Scientific and Engineering Computation) Paperback – Import, Oct 2014"
+      },
+      {
+        "no": 3,
+        "book": "Computing since Democritus by Scott Aaronson, Computer Science: An Introduction by N. DavidMermin Yanofsky's and Mannucci, Quantum Computing for Computer Scientists."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Quantum Computing)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (unit2, T, P); 2024-25: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2024-25.pdf (unit2, textbooks, name_print); 2016-17: detailed syllabus ingested/verified from btech_cse_syllabus_2016-17.pdf (codes+NCS-086); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS088); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_NUMART, BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.20 textbook numbering run-on: book 2's date '3 Oct 2014' runs into item '3.'; items '4.' and '5.' printed on one line ('N. DavidMermin 5. Yanofsky's...'); transcribed as printed. | p.20 print typos kept verbatim: 'Micheal', '&Issac L. Chiang', 'Fint South Asian edition', 'DavidMermin'. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Print typos kept: 'Micheal A. Nielsen. &Issac L. Chiang', 'Fint South Asian edition', 'N. DavidMermin', 'operations,Control' (missing space) | Book 2 print runs 'Paperback – Import, 3 Oct 2014' directly into the printed '3.' of the next book number | Unit 5 ends 'physical resource .' with space before period as printed | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Textbook 1 prints 'Micheal A. Nielsen. &Issac L. Chiang' and 'Fint South Asian edition' (for Michael/Isaac/Chuang/First) — kept verbatim. | Textbook 3 is printed as one numbered item bundling two works with a stray item number '5.' mid-item ('...N. DavidMermin 5. Yanofsky's and Mannucci...') — kept verbatim, zero-guessing; only 3 numbered book items printed. | Unit V ends 'physical resource .' (space before period) — kept verbatim. | p.3 pool list prints subject name as 'Quantum Computing'. | Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective VI' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 45 PERIODS'. | Printed heading is 'TEXT BOOK'; all 5 items stored under textbooks. | Unit hours printed on heading lines ('UNIT I 10', 'UNIT II', with '10' trailing the topic line 'QUANTUM COMPUTATION 10', 'UNIT V' with 'QUANTUM ERROR CORRECTION 5'); recorded in lectures_per_unit. | Printed typos kept: 'Single Orbit operations' (Single-qubit?), 'QUANTUM INFORMATIONS', 'Micheal A. Nielsen. &Issac L. Chiang' (Michael A. Nielsen & Isaac L. Chuang), 'Fint South Asian edition' (First?), 'DavidMermin'. | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Unit-I prints 'Postulates of Quantum Mechanisms' (as printed); Unit-II prints 'Single Orbit operations' and 'NP – complete' spacing — verbatim. | Unit-V prints 'Quantum Error –Correction', 'Strong Sub Additivity' and 'physical resource .' (space before period) — verbatim. | Textbook 1 prints 'Micheal A. Nielsen. &Issac L. Chiang' and 'Fint South Asian edition' (typos); textbook 2 ends 'Paperback – Import, 3 Oct 2014' and items 2-5 numbering is broken/merged in print (item 3 'Computing since Democritus...', item 4 'Computer Science: An Introduction by N. DavidMermin' missing space, item 5 on the same print line) — verbatim. | Elective list carries MOOC mapping: https://onlinecourses.nptel.ac.in/noc18_cy07 (recorded in non_subject_rows). | Print quirks (btech_cse_y4_syllabus_2021-22.pdf): Book 1 prints 'Micheal A. Nielsen. &Issac L. Chiang' and 'Fint South Asian edition' (sic, kept verbatim). | Book 3 line contains an embedded '5.' numbering artifact ('...N. DavidMermin 5. Yanofsky's and Mannucci...'); no separate entries 4/5 printed; transcribed as printed. | Unit I prints 'Postulates of Quantum Mechanisms' (sic). | CO5 KL prints 'K3, K6' (as printed). | Departmental Elective-V slot (elective list p.3); scheme row VII Sl.3 prints L-T-P 3-0-0, CT 30, TA 20, Total 50, TE 100, Total 150, Credit 3. | Print quirks (btech_it_y4_syllabus-cbcs_2019-20.pdf): Elective code RCS088 from Departmental Electives list IT-ELECTIVE-6 (p.3); detailed syllabus page (p.21) prints no code. | Credit 3 and marks 70/20/10/100 from IT Elective-6 slot row (p.2, VIII semester, L-T-P 3-0-0). | Elective list (p.3) prints MOOC mapping for this subject: 'Mapping with MOOCS:  https://onlinecourses.nptel.ac.in/noc18_cy07'. | Text layer runs books 2-5 together on p.21 ('...Paperback – Import, 3 Oct 2014 3. Computing since Democritus...'); split at printed item numbers 3., 4., 5. — '3 Oct 2014' belongs to book 2's date. | Print typos kept verbatim: 'Micheal A. Nielsen. &Issac L.  | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_NUMART;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

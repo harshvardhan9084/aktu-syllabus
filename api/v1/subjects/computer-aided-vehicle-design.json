@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0592",
+    "subject_id": "computer-aided-vehicle-design",
+    "subject": "Computer Aided Vehicle Design",
+    "subject_name_print": "EAU 051:COMPUTER AIDED VEHICLE DESIGN",
+    "primary_code": "EAU051",
+    "all_codes": [
+      "EAU051"
+    ],
+    "code_history_all": "EAU051 (2009-10, sem-8) / EME051 (2009-10, sem-8); EME051 re-assigned by AKTU to Operations Research per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "VEHICLE FRAME AND SUSPENSION Study of loads - moments and stresses on frame members. Computer aided design of frame for passenger and commercial vehicle - Computer aided design of leaf springs - Coil springs and torsion bar springs."
+      },
+      {
+        "no": 2,
+        "text": "FRONT AXLE AND STEERING SYSTEMS Analysis of loads - moments and stresses at different sections of front axle. Determination of bearing loads at Kingpin bearings. Wheel spindle bearings. Choice of bearings. Determination of optimum dimensions and proportions for steering linkages ensuring minimum error in steering."
+      },
+      {
+        "no": 3,
+        "text": "CLUTCH Torque capacity of clutch. Computer aided design of clutch components, Design details of roller and sprag type of clutches."
+      },
+      {
+        "no": 4,
+        "text": "GEARBOX Computer aided design of three speed and four speed gear boxes."
+      },
+      {
+        "no": 5,
+        "text": "DRIVE LINE AND READ AXLE Computer aided design of propeller shaft. Design details of final drive gearing. Design details of full floating, semi-floating and three quarter floating rear shafts and rear axle housings1."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Dean Averns, \" Automobile Chassis Design \", llliffe Books Ltd, 1992."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Heldt.P.M. \" Automotive Chassis \", Chilton Co. New York, 1992."
+      },
+      {
+        "no": 2,
+        "book": "Steeds. W., \" Mechanics of Road vehicles \", llliffe Books Ltd. London, 1990."
+      },
+      {
+        "no": 3,
+        "book": "Giles.J.G. Steering,\" Suspension and tyres \", llliffe Books Ltd. London, 1988."
+      },
+      {
+        "no": 4,
+        "book": "Newton, Steeds & Garret, \" Motor vehicle \", llliffe Books Ltd. London, 1982."
+      },
+      {
+        "no": 5,
+        "book": "Heldt.P.M. \" Torque converter \", Chilton Book Co. New York, 1982."
+      },
+      {
+        "no": 6,
+        "book": "Giri.N.K. \" Automobile Mechanics \", Khanna Publisher, New Delhi, 1996."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU 051:COMPUTER AIDED VEHICLE DESIGN)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; EME051 ownership transferred to operations-research per newest printed scheme/syllabus evidence (recorded B3 remedy); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Dual printed code: syllabus page (p.46) prints 'EAU 051'; scheme (p.7) Department Elective-V list prints '1. EME-051 Computer aided vehicle design' — both recorded. | Printed typos kept: 'DRIVE LINE AND READ AXLE' (REAR), 'housings1', 'llliffe'. | Scheme (p.7) DE-V/DE-VI rows print 3-1-0, credit 4.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

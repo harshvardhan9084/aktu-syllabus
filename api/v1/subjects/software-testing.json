@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S2700",
+    "subject_id": "software-testing",
+    "subject": "Software Testing",
+    "subject_name_print": "Software Testing (KCS076)",
+    "primary_code": "KCS076",
+    "all_codes": [
+      "KCS076",
+      "EIT-062"
+    ],
+    "code_history_all": "KCS076 (2024-25, sem-7) -> EIT-062 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Have an ability to apply software testing knowledge and engineering methods."
+      },
+      {
+        "no": 2,
+        "text": "Have an ability to design and conduct a software test process for a software testing project."
+      },
+      {
+        "no": 3,
+        "text": "Have an ability to identify the needs of software test automation, and define and develop a test tool to support test automation."
+      },
+      {
+        "no": 4,
+        "text": "Have an ability understand and identify various software testing problems, and solve these problems by designing and selecting software test models, criteria, strategies, and methods."
+      },
+      {
+        "no": 5,
+        "text": "Have basic understanding and knowledge of contemporary issues in software testing, such as component-based software testing problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Review of Software Engineering: Overview of Software Evolution, SDLC, Testing Process, Terminologies in Testing: Error, Fault, Failure, Verification, Validation, Difference Between Verification and Validation, Test Cases, Testing Suite, Test,Oracles, Impracticality of Testing All Data; Impracticality of Testing AllPaths. Verification: Verification Methods, SRS Verification, Source Code Reviews, User Documentation Verification, Software, Project Audit, Tailoring Software Quality Assurance Program by Reviews, Walkthrough, Inspection and Configuration Audits"
+      },
+      {
+        "no": 2,
+        "text": "Functional Testing: Boundary Value Analysis, Equivalence Class Testing, Decision Table Based Testing, Cause Effect Graphing Technique. Structural Testing: Control Flow Testing, Path Testing, Independent Paths, Generation of Graph from Program, Identification of Independent Paths, Cyclomatic Complexity, Data Flow Testing, Mutation Testing"
+      },
+      {
+        "no": 3,
+        "text": "Regression Testing: What is Regression Testing? Regression Test cases selection, Reducing the number of test cases, Code coverage prioritization technique. Reducing the number of test cases: Prioritization guidelines, Priority category, Scheme, Risk Analysis"
+      },
+      {
+        "no": 4,
+        "text": "Software Testing Activities: Levels of Testing, Debugging, Testing techniques and their applicability, Exploratory Testing Automated Test Data Generation: Test Data, Approaches to test data generation, test data generation using genetic algorithm, Test Data Generation Tools, Software Testing Tools, and Software test Plan."
+      },
+      {
+        "no": 5,
+        "text": "Object Oriented Testing: Definition, Issues, Class Testing, Object Oriented Integration and System Testing. Testing Web Applications: Web Testing, User Interface Testing, Usability Testing, Security Testing, Performance Testing, Database testing, Post Deployment Testing"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Yogesh Singh, “Software Testing”, Cambridge University Press, New York, 2012"
+      },
+      {
+        "no": 2,
+        "book": "K..K. Aggarwal & Yogesh Singh, “Software Engineering”, New Age International Publishers, New Delhi, 2003."
+      },
+      {
+        "no": 3,
+        "book": "Roger S. Pressman, “Software Engineering – A Practitioner’s Approach”, Fifth Edition, McGraw-Hill International Edition, New Delhi,2001."
+      },
+      {
+        "no": 4,
+        "book": "Marc Roper, “Software Testing”, McGraw-Hill Book Co., London, 1994."
+      },
+      {
+        "no": 5,
+        "book": "M.C. Trivedi, Software Testing & Audit, Khanna Publishing House"
+      },
+      {
+        "no": 6,
+        "book": "Boris Beizer, “Software System Testing and Quality Assurance”, Van Nostrand Reinhold, New York, 1984"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (Software Testing (KCS076))",
+    "source_history": "btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (first ingestion 2024-25); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_csd_y4_syllabus_2024-25.pdf; 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-062); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Unit I prints 'Test ,Oracles', 'AllPaths', 'Software, Project Audit' — kept verbatim. | Textbook 2 prints 'K..K. Aggarwal' (double period); textbook 3 prints 'New Delhi,2001' without space — kept verbatim. | Books 5 and 6 are printed on one continuous line ('...Khanna Publishing House 6. Boris Beizer...'); split at the printed item numbers 5./6. | Print quirks (btech_cse_y4_syllabus_2021-22.pdf): Books 5 and 6 are printed run together on one line ('...Khanna Publishing House 6. Boris Beizer...'); split at the printed '6.' marker. | Book 2 prints 'K..K. Aggarwal' (sic, double period). | Unit I prints 'Test ,Oracles' and 'AllPaths' (sic); CO4 prints 'Have an ability understand' (sic, missing 'to'). | DETAILED SYLLABUS heading is preceded by stray spaces in print. | Departmental Elective-IV slot (elective list p.3); scheme row VII Sl.2 prints L-T-P 3-0-0, CT 30, TA 20, Total 50, TE 100, Total 150, Credit 3. | Print quirks (btech_it_y4_syllabus_2021-22.pdf): Unit I prints 'Test ,Oracles' and 'AllPaths' run-on [sic]. | Text book 2 prints 'K..K. Aggarwal' [sic]; items 5 and 6 printed on one line in the PDF. | L-T-P/credit/marks from printed Sem-VII KCS07X slot row (p.2). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Unit-III ends with a trailing comma after 'execution' | References section labeled 'References:' rather than 'Textbooks'/'Reference Books' | No semester, LTP, credit, marks, or COs printed in this detail page | Page number '30' appears at top of extracted text",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

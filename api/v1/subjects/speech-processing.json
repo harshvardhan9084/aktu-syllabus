@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S2726",
+    "subject_id": "speech-processing",
+    "subject": "Speech Processing",
+    "subject_name_print": "Speech Processing",
+    "primary_code": "KEC-078",
+    "all_codes": [
+      "KEC-078",
+      "KEC078",
+      "REC087",
+      "EEC 033",
+      "NEC 043",
+      "EEC-067"
+    ],
+    "code_history_all": "KEC-078 (2021-22, sem-7) / KEC078 (2021-22, sem-7) -> REC087 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 033 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 043 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> EEC-067 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the mechanism of speech production & acoustic phonetics, the acoustic theory of speech production, lossless tube models."
+      },
+      {
+        "no": 2,
+        "text": "Explain time dependent processing of speech, short time energy and average magnitude, short time average zero crossing rate."
+      },
+      {
+        "no": 3,
+        "text": "Design filter banks, implement filter banks and perform summation method using FFT."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate homomorphic system for convolution, complex cepstrum of speech, pitch detection using Homomorphic processing."
+      },
+      {
+        "no": 5,
+        "text": "Interpret the basic principles of linear predictive analysis, the autocorrelation method, computation of the gain for the model, solution of LPC equations."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital models for speech signals: Mechanism of speech production & acoustic phonetics, the acoustic theory of speech production, lossless tube models, and digital models for speech signals."
+      },
+      {
+        "no": 2,
+        "text": "Time domain methods of speech sampling: Time dependent processing of speech, short time energy and average magnitude, short time average zero crossing rate, discrimination between speech & silence, pitch period estimation using parallel processing, short time autocorrelation function & AMDF, pitch period estimation using autocorrelation function."
+      },
+      {
+        "no": 3,
+        "text": "Short time Fourier analysis: Definition and properties, design of filter banks, implementation of filter bank summation method using FFT, spectrographic displays, pitch detection, analysis by synthesis phase, vocoder and channel vocoder."
+      },
+      {
+        "no": 4,
+        "text": "Homomorphic speech processing: Homomorphic system for convolution, complex cepstrum of speech, pitch detection using Homomorphic processing, formant estimation, Homomorphic vocoder."
+      },
+      {
+        "no": 5,
+        "text": "Linear predictive coding of speech: Basic principles of linear predictive analysis, the autocorrelation method, computation of the gain for the model, solution of LPC equations for auto correlation method, prediction error and normalized mean square error, frequency domain interpretation of mean squared prediction error relation of linear predictive analysis to lossless tube models, relation between various speech parameters, synthesis of speech from linear predictive parameters, application of LPC parameters."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "R. L. Rabiner & R.W. Schafer, “Digital Processing of speech signals”, Pearson Education, 2004."
+      },
+      {
+        "no": 2,
+        "book": "B. Gold and Nelson Morgon, “Speech and audio signal processing”, Wiley India Edition, 2006."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "D O Shaughnessy, “Speech Communication: Human and Machine” May 29, 2012."
+      },
+      {
+        "no": 2,
+        "book": "J L Flanagan, “Speech Analysis, Synthesis and Perception” October 11, 2012."
+      },
+      {
+        "no": 3,
+        "book": "John Coleman, “Digital Speech Processing: Synthesis, and Recognition” by Sadaoki Furui, “Introducing Speech and Language Processing” 2nd edition, November 17, 2000."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (Speech Processing)",
+    "source_history": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (first ingestion 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ece_y4_syllabus-rcode_2021-22.pdf; 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC087); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 033); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 043); 2019-20: scheme-line corroboration from btech_ei_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-067); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): lectures per unit are NOT uniform (printed Lectures column: Unit-I 6, Unit-II 10, Unit-III 8, Unit-IV 6, Unit-V 10); lectures_per_unit key omitted | cos preamble printed 'Course Outcome:' (singular) — kept verbatim | textbook 2 prints 'Nelson Morgon' (sic) — kept verbatim | reference book 3 mixes two titles/authors in one entry ('John Coleman, “Digital Speech Processing: Synthesis, and Recognition” by Sadaoki Furui, “Introducing Speech and Language Processing”...') — kept verbatim | no K-levels printed for COs in this document | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): printed lecture counts vary by unit (6, 10, 8, 6, 10) — non-uniform, recorded in lectures_per_unit_map | unit II prints 'speech& silence' (sic); textbook 2 prints 'Nelson Morgon' and 'Edition,2006' (sic) | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '2. EEC 03* Departmental Elective-III 3 1 0 30 20 50 100 150 4' (p.2) via the 'Elective – III' list (p.3) | subject_type from printed 'Elective – III' list (p.3) | per-unit LECTURES column printed non-uniform: Unit I 10, II 10, III 10, IV 6, V 10; lectures_per_unit key omitted | both books printed under the single combined heading 'Text / Reference Books:' | printed typos kept verbatim: 'speech& silence', author print 'Nelson Morgon' | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-IV option 3 (elective list p.3). | Marks/credit from pool scheme row 'NEC 04* Departmental Elective-IV' p.2 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | Books printed under combined label 'Text / Reference Books:' (2 entries) — recorded under textbooks. | Unit lectures not uniform: 6/10/8/6/10 (justified wide inter-word spacing in print collapsed to single spaces on transcription). | Printed artifact kept verbatim: 'speech& silence' (missing space before &), 'Nelson Morgon' (likely Morgan). | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Printed typos kept verbatim: 'speech& silence' (Unit-2), author 'Nelson Morgon', 'Edition,2006' spacing. | Unit table header prints 'Topics'; unit labels I and IV have an extra blank line before topic text in text layer. | Per-unit lecture counts printed (6/10/8/6/10). | Objectives header prints 'Students undergoing this course are expected:' (missing 'to', verbatim). | No reference books printed for this subject. | Departmental Elective-VI pool subject (p.3 list). | Print quirks (btech_en_syllabus_2009-10.pdf): L-T-P not printed on the syllabus header; recorded from the Sem-VIII scheme row for the ‘Departmental Elective-VI’ slot (3 1 0, p.7). | Unit topics 1-4 carry printed serial numbers; the Unit-V topic prints without a serial number — kept verbatim. | Books printed under combined header ‘Text / Reference Books’ (4 entries kept in textbooks); no separate reference list. | Print typos kept: ‘phoenetics’, ‘chafer’ (for Schafer), ‘Springer- Verlog’, ‘Diserete’, ‘Jhomas Quatieri’, ‘speech& silence’ (missing space), ‘vocoder .’. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

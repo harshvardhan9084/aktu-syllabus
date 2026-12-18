@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S0777",
+    "subject_id": "dbms-lab-btech",
+    "subject": "DBMS Lab",
+    "subject_name_print": "NCS 552 DBMS Lab",
+    "primary_code": "NCS552",
+    "all_codes": [
+      "NCS552",
+      "ECS-452"
+    ],
+    "code_history_all": "NCS552 (2015-16, sem-5) -> ECS-452 (2009-10) - codes printed with detailed syllabus in btech_cse_y2_scheme-syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"Objectives:-\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Installing oracle."
+      },
+      {
+        "no": 2,
+        "exp": "Creating Entity-Relationship Diagram using case tools."
+      },
+      {
+        "no": 3,
+        "exp": "Writing SQL statements Using ORACLE /MYSQL: a)Writing basic SQL SELECT statements. b)Restricting and sorting data. c)Displaying data from multiple tables. d)Aggregating data using group function. e)Manipulating data. e)Creating and managing tables."
+      },
+      {
+        "no": 4,
+        "exp": "Normalization in ORACLE."
+      },
+      {
+        "no": 5,
+        "exp": "Creating cursor in oracle."
+      },
+      {
+        "no": 6,
+        "exp": "Creating procedure and functions in oracle."
+      },
+      {
+        "no": 7,
+        "exp": "Creating packages and triggers in oracle."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (8 | NCS 552 | DBMS Lab | 0 | 0 | 3 | 10 | 10 | 20 | 30 | 50 | 1)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16); btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (detailed syllabus ingested 2009-10); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; 2009-10: detailed syllabus ingested/verified from btech_cse_y2_scheme-syllabus_2009-10.pdf (codes+ECS-452); 2015-16: detailed syllabus ingested/verified from btech_it_syllabus_2015-16.pdf (L, T); 2009-10: scheme-line corroboration from btech_it_y2_scheme-syllabus_2009-10.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Item 3 contains sub-items printed inline; the sub-item letter 'e)' is printed TWICE ('e)Manipulating data.' and 'e)Creating and managing tables.') — as printed. | 'a)Writing' printed without space after ')'. | subject_id 'dbms-lab' is owned by another course's row; id suffixed to 'dbms-lab-btech' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:dbms-lab — kept separate; course boundaries are real. | Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Printed note after the experiment list (verbatim): 'Note: 1. The queries to be implemented on DBMS using SQL 2. Students are advised to use Developer 2000/Oracle9i or other latest version for above experiments.. However student may use Power Builder/SQL SERVER . Mini Projects may also be planned & carried out through out the semester to understand important concepts of database.' | Printed typos kept verbatim: 'Creat' (items 10-11), 'TRGGERS', 'programme', doubled period 'experiments..' in the note. | L-T-P printed on the syllabus page as '0 0 2'. | Scheme row (p.3, Sem-IV row 9): ECS-452 | DBMS Lab | 0 0 2 | 10 10 20 30 50 | Credits 1; syllabus p.15. | Print quirks (btech_it_syllabus_2015-16.pdf): list printed under label 'Objectives:-' (p.9) | item 3 sub-list prints two 'e)' sub-items ('e)Manipulating data. e)Creating and managing tables.') — duplicate letter in print, kept verbatim | Print quirks (btech_it_y2_scheme-syllabus_2009-10.pdf): Printed 'Note:' block (p.14) kept verbatim: '1. The queries to be implemented on DBMS using SQL 2. Students are advised to use Developer 2000/Oracle9i or other latest version for above experiments.. However student may use Power Builder/SQL SERVER . Mini Projects may also be planned & carried out through out the semester to understand important concepts of database.' — double period 'experiments..' as printed. | Typos as printed: 'Creat VIEWS, CURSORS and TRGGERS', 'Creat FORMS', 'Write programme'. | No unit theory printed (lab by design). | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (8 |   | DBMS Lab | 0 | 0 | 3 | 10 | 10 | 20 | 30 | 50 | 1) (provenance-quote; provenance-pipe) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "formula_variance_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

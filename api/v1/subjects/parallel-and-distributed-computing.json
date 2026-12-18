@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2145",
+    "subject_id": "parallel-and-distributed-computing",
+    "subject": "Parallel and Distributed Computing",
+    "subject_name_print": "PARALLEL AND DISTRIBUTED COMPUTING",
+    "primary_code": "RCS083",
+    "all_codes": [
+      "RCS083"
+    ],
+    "code_history_all": "RCS083 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Scope, issues, applications and challenges of Parallel and Distributed Computing Parallel Programming Platforms: Implicit Parallelism: Trends in Microprocessor Architectures, Dichotomy of Parallel Computing Platforms, Physical Organization, Communication Costs in Parallel Machines, Routing Mechanisms for Interconnection Networks, GPU, co- processing. Principles of Parallel Algorithm Design: Decomposition Techniques,Characteristics of Tasks and Interactions,Mapping Techniques for Load Balancing."
+      },
+      {
+        "no": 2,
+        "text": "CUDA programming model: Overview of CUDA, Isolating data to be used by parallelized code, API function to allocate memory on parallel computing device, to transfer data, Concepts of Threads, Blocks, Grids, Developing a kernel function to be executed by individual threads, Execution of kernel function by parallel threads, transferring data back to host processor with API function."
+      },
+      {
+        "no": 3,
+        "text": "Analytical Modeling of Parallel Programs: Sources of Overhead in Parallel Programs, Performance Metrics for Parallel Systems, The Effect of Granularity on Performance, Scalability of Parallel Systems, Minimum Execution Time and Minimum Cost-Optimal Execution Time"
+      },
+      {
+        "no": 4,
+        "text": "Dense Matrix Algorithms: Matrix-Vector Multiplication, Matrix-Matrix Multiplication, Issues in Sorting on Parallel Computers, Bubble Sort and Variants, Quick Sort, Other Sorting Algorithms Graph Algorithms: Minimum Spanning Tree: Prim's Algorithm, Single-Source Shortest Paths: Dijkstra's Algorithm, All-Pairs Shortest Paths, Transitive Closure, Connected Components, Algorithms for Sparse Graph"
+      },
+      {
+        "no": 5,
+        "text": "Search Algorithms for Discrete Optimization Problems: Sequential Search Algorithms, Parallel Depth-First Search, Parallel Best-First Search, Speedup Anomalies in Parallel Search Algorithms"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A Grama, A Gupra, G Karypis, V Kumar. Introduction to Parallel Computing (2nd ed.). Addison Wesley, 2003."
+      },
+      {
+        "no": 2,
+        "book": "C Lin, L Snyder. Principles of Parallel Programming. USA: Addison-Wesley Publishing Company, 2008."
+      },
+      {
+        "no": 3,
+        "book": "J Jeffers, J Reinders. Intel Xeon Phi Coprocessor High-Performance Programming. Morgan Kaufmann Publishing and Elsevier, 2013."
+      },
+      {
+        "no": 4,
+        "book": "T Mattson, B Sanders, B Massingill. Patterns for Parallel Programming. Addison-Wesley Professional, 2004."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (PARALLEL AND DISTRIBUTED COMPUTING)",
+    "source_history": "btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (first ingestion 2019-20); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_cse_y4_syllabus-cbcs_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_it_y4_syllabus-cbcs_2019-20.pdf (unit4, T, P); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Scheme slot row (CS Elective-5, VIII sem) prints L-T-P '3--1--0' and Credit 4; the detailed syllabus header for this subject prints '3-0-0'. Recorded ltp from the detailed header, credit/marks from the printed scheme slot row. | Elective list prints 'Parallel and Distributed Computing' with MOOC mapping: https://nptel.ac.in/courses/106102114/, https://nptel.ac.in/courses/106104024/ (recorded in non_subject_rows). | Unit-I prints 'Scope , issues' (space before comma) and 'Decomposition Techniques,Characteristics of Tasks and Interactions,Mapping' without spaces after commas; 'co- processing' hyphen-space from line break — verbatim. | Unit-IV contains 'Graph Algorithms' section inside the same unit cell as printed; 'Prim’s', 'Dijkstra’s' with curly apostrophes — verbatim. | Textbook 1 prints 'A Gupra' (typo for Gupta) — verbatim. | Print quirks (btech_it_y4_syllabus-cbcs_2019-20.pdf): Elective code RCS083 from Departmental Electives list IT-ELECTIVE-5 (p.3); detailed syllabus page (p.17) prints no code. | Credit 4 and marks 70/20/10/100 from IT Elective-5 slot row (p.2, VIII semester, L-T-P 3-1-0). | Elective list (p.3) prints MOOC mapping for this subject: 'Mapping with MOOCS: https://nptel.ac.in/courses/106102114/, https://nptel.ac.in/courses/106104024/'. | Unit-I text extracted with one-word-per-line fragments ('Parallel Programming Platforms: Implicit Parallelism: Trends in Microprocessor Architectures...') — justified-text artifact, rejoined with spaces. | Print typos kept verbatim: 'A Gupra' (Gupta, sic), 'Decomposition Techniques,Characteristics' (missing spaces), 'co- processing' hyphen-split. | No course outcomes (COs), objectives, eligibility or prerequisites printed in this document.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

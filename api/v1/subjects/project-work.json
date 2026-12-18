@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S2518",
+    "subject_id": "project-work",
+    "subject": "Project Work",
+    "subject_name_print": "Project Work",
+    "primary_code": "NAU-754",
+    "all_codes": [
+      "NAU-754"
+    ],
+    "code_history_all": "NAU-754 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted",
+    "source_scheme_line": "btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted (Project Work)",
+    "source_history": "btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_au_y4_syllabus_2016-17.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'YEAR IV, SEMESTER-VII B.Tech. Automobile Engineering' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "flags: scheme_row_only_no_detailed_syllabus | Print quirks (btech_au_y4_syllabus_2016-17.pdf): PATCH-B10: fulltext evidence — primary code(s) NAU754 appear 0 time(s) in this document, only inside printed scheme-table / elective-pool lines; no unit theory is printed for this course anywhere (zero-guess: units not invented).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010107",
+        "branch": "Automobile Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

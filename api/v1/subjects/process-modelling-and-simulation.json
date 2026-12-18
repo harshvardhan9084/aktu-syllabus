@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S2453",
+    "subject_id": "process-modelling-and-simulation",
+    "subject": "PROCESS MODELLING AND SIMULATION",
+    "subject_name_print": "PROCESS MODELLING AND SIMULATION | detailed-doc print: RCH701:Process Modeling & Simulation (3:0:0)",
+    "primary_code": "ECH701",
+    "all_codes": [
+      "ECH701",
+      "RCH701"
+    ],
+    "code_history_all": "ECH701 (2009-10, sem-7) -> RCH701 (2019-20) - codes printed with detailed syllabus in btech_che_y4_syllabus_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to mathematical modeling; Advantages and limitations of models and applications of process models of stand-alone unit operations and unit processes; Classification of models: Linear vs. Nonlinear, Lumped parameter vs. Distributed parameter; Static vs. Dynamic, Continuous vs. Discrete; Numerical Methods: Iterative convergence methods, Numerical integration of ODE- IVP and ODE- BVP."
+      },
+      {
+        "no": 2,
+        "text": "Concept of degree of freedom analysis: System and its subsystem, System interaction, Degree of freedom in a system e.g. Heat exchanger, Equilibrium still, Reversal of information flow, Design variable selection algorithm, Information flow through subsystems, Structural effects of design variable selection, Persistent Recycle."
+      },
+      {
+        "no": 3,
+        "text": "Simple examples of process models; Models giving rise to nonlinear algebraic equation (NAE) systems, - steady state models of flash vessels, equilibrium staged processes distillation columns, absorbers, strippers, CSTR, heat exchangers, etc.; Review of solution procedures and available numerical software libraries."
+      },
+      {
+        "no": 4,
+        "text": "Steady state models giving rise to differential algebraic equation (DAE) systems; Rate based approaches for staged processes; Modeling of differential contactors – distributed parameter models of packed beds; Packed bed reactors; Modeling of reactive separation processes; Review of solution strategies for Differential Algebraic Equations (DAEs), Partial Differential Equations (PDEs), and available numerical software libraries. Introduction to unsteady state models and their applications."
+      },
+      {
+        "no": 5,
+        "text": "Simulation and their approaches, Modular, Sequential, Simultaneous and Equation solving approach, Simulation softwares and their applications, Review of solution techniques and available numerical software libraries. Review of thermodynamic procedures and physical property data banks."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Luyben W.L., “Process Modeling, Simulation, and Control for Chemical Engineering”, Wiley."
+      },
+      {
+        "no": 2,
+        "book": "M.M. Denn, “Process Modelling”, Wiley, New York, (1990)."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Luyben W.L., “Process Modeling, Simulation, and Control for Chemical Engineering”, Mc Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": "D. F. Rudd and C. C. Watson, “ Strategy of Process Engineering”, Wiley international."
+      },
+      {
+        "no": 3,
+        "book": "M.M. Denn, “Process Modelling”, Wiley, New York, (1990)."
+      },
+      {
+        "no": 4,
+        "book": "A. K. Jana, “Chemical Process Modelling and Computer Simulation”, PHI,(2011)"
+      },
+      {
+        "no": 5,
+        "book": "C.D. Holland, “Fundamentals of Modelling Separation Processes”, Prentice Hall, (1975)"
+      },
+      {
+        "no": 6,
+        "book": "Hussain Asghar, “Chemical Process Simulation”, Wiley Eastern Ltd., New Delhi, (1986)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (PROCESS MODELLING AND SIMULATION)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10); btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; 2019-20: detailed syllabus ingested/verified from btech_che_y4_syllabus_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...)",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Scheme (p.6) prints 'Process Modeling & Simulation' (single-l, ampersand) while heading (p.36) prints 'PROCESS MODELLING AND SIMULATION' | Unit V printed garble kept verbatim: 'artitioning and tearing' (likely 'Partitioning', initial P lost)",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

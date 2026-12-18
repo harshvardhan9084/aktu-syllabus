@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S2491",
+    "subject_id": "programming-in-c",
+    "subject": "Programming in C",
+    "subject_name_print": "PROGRAMMING IN C",
+    "primary_code": "RCAI101",
+    "all_codes": [
+      "RCAI101"
+    ],
+    "code_history_all": "RCAI101 (2017-18, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction of computers: Characteristics, Classification, Components, Software and their \ntypes, Types of computer languages- low-level, middle-level and high-level; Concept of \nassembler, compiler, loader and linker.  \nBasics of programming: Approaches to problem solving, Use of high level programming \nlanguage for the systematic development of programs, Concepts of algorithms and \nflowcharts, Structured programming."
+      },
+      {
+        "no": 2,
+        "text": "Fundamentals of C: Introduction, History, Basic structure of a program, Character set, \nTokens, Keywords, Identifiers, Constants, Variables, Instructions, Standard Input/Output.   \nData types: Introduction, Types - character, integer, short, long, unsigned, single and double-\nprecision floating point."
+      },
+      {
+        "no": 3,
+        "text": "Operators and Expressions: Arithmetic operators, Relational operators, Logical operators, \nMixed operands, Type conversion, Operator precedence and associativity.  \nBasic Input Output: Introduction, Single character input-output, String input-output, \nGeneral input output, Types of characters in format strings."
+      },
+      {
+        "no": 4,
+        "text": "Conditional Program Execution: if, if-else, and nested if-else statements, Switch \nstatements, Restrictions on switch values, Use of break and default with switch, Comparison \nof switch and if-else.  \nLoops and Iteration: for, while and do-while loops, Multiple loop variables, Nested loops, \nAssignment operators, break and continue statement."
+      },
+      {
+        "no": 5,
+        "text": "Functions: Introduction, Types, Need, Advantages, Elements of User-defined functions, \nFunction calls, Defining functions, Return values and their types, Writing multifunction \nprogram, Calling functionby value, Local and external variables, Recursive functions. \nStorage classes: Introduction, Types- automatic, register, static and external."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kanetkar Y., “Let Us C”, BPB Publications.  "
+      },
+      {
+        "no": 2,
+        "book": "Hanly J. R. and Koffman E. B.,“Problem Solving and Program Design in C”, Pearson \nEducation.  "
+      },
+      {
+        "no": 3,
+        "book": "Gottfried B., “Schaum’s Outlines- Programming in C”, Tata McGraw-Hill \nPublications. "
+      },
+      {
+        "no": 4,
+        "book": "Yadav D. S. and Khanna R., “Computer System and Programming in C”, New Age \nInternational Publishers.  "
+      },
+      {
+        "no": 5,
+        "book": "Ravichandran D., “Programming in C”, New Age International Publishers. "
+      },
+      {
+        "no": 6,
+        "book": "Goyal K. K., Thapaliyal M. P. and Sharma M. K., “Computer Concept & C \nProgramming”, University Science Press. "
+      },
+      {
+        "no": 7,
+        "book": "Patel R.B., “Go Through C”, BPB Publications. "
+      },
+      {
+        "no": 8,
+        "book": "Dey P. and Ghosh M., “Computer Fundamentals and Programming in C”, Oxford \nUniversity Press.  "
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (PROGRAMMING IN C)",
+    "source_history": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca-integrated_y1_scheme-syllabus_2017-18.pdf",
+    "notes": "Print quirks (mca-integrated_y1_scheme-syllabus_2017-18.pdf): Detail page header prints 'PROGRAMMING IN C' (double M typo) | UNIT-V prints 'Calling functionby value' — missing space between 'function' and 'by' | UNIT-II line break splits 'double-precision' across lines",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

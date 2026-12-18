@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S0475",
+    "subject_id": "chemical-processing-of-textiles",
+    "subject": "Chemical Processing of Textiles",
+    "subject_name_print": "Chemical Processing of Textiles",
+    "primary_code": "KTT503",
+    "all_codes": [
+      "KTT503",
+      "BTT503"
+    ],
+    "code_history_all": "KTT503 () -> BTT503 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Course Outcome: After completing the course student will be able to:\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the objectives of desizing, scouring, bleaching, heat setting and \nmercerization of textile materials"
+      },
+      {
+        "no": 2,
+        "text": "Understanding of the processing machinery: Jigger, Winch, Jet dyeing m/c, \nSoft flow dyeing m/c, Pre treatment range (PTR), Mercerizing m/c etc"
+      },
+      {
+        "no": 3,
+        "text": "Classification of dyes according to their mode of application"
+      },
+      {
+        "no": 4,
+        "text": "Methods of printing and role & types of printing thickeners"
+      },
+      {
+        "no": 5,
+        "text": "Classification of finishing and various types of finishing methods"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Importance of textile wet processing, Role of water & its quality for wet processing, \nRole of surfactants, Objectives of desizing, scouring, bleaching, heat setting and \nmercerization of textile materials, Different types of desizing and bleaching agents, methods \nof singeing, desizing, scouring and bleaching of textile material."
+      },
+      {
+        "no": 2,
+        "text": "Brief introduction to processing machinery: Jigger, Winch, Jet dyeing m/c, Soft \nflow dyeing m/c, Pre treatment range (PTR), Mercerizing m/c, Stenter, Continuous dyeing \nrange (CDR), Cold Pad Batch (CPB) dyeing m/c, Flat bed printing m/c, Roller printing m/c, \nRotary printing m/c"
+      },
+      {
+        "no": 3,
+        "text": "Classification of dyes according to their mode of application, Dyeing of cellulosic \nmaterial (fibre, yarn & fabric) with direct, reactive, vat and sulphur dyes. Dyeing of polyester \nwith disperse dyes, exhaust and continuous dyeing, Dyeing of P/C blends, Common dyeing \nfaults and their remedies."
+      },
+      {
+        "no": 4,
+        "text": "Styles and methods of printing, Role and types of printing thickeners, Properties of \nthickeners, Printing auxiliaries, Printing faults and their remedies."
+      },
+      {
+        "no": 5,
+        "text": "Finishing: Introduction to finishing, Classification of finishing - Mechanical and \nChemical, Various types of finishing such as Calendaring, Milling, sanforizing or zero-zero, \nOptical brightening, softening, flame retardant, Oil & soil resistance, water repellent, Easy \ncare."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Pre-treatment of Textile Materials for Dyeing and Printing by Prof (Dr) M.S.Parmar, \nNITRA Publication"
+      },
+      {
+        "no": 2,
+        "book": "A glimpse on the chemical technology of textile fibres, by R.R. Chakraborty"
+      },
+      {
+        "no": 3,
+        "book": "Technology of dyeing, by V.A. Shenai"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#6ad16d983268fda9 pp.as-drafted; #6a5e13f63817e1e7 pp.as-drafted",
+    "source_scheme_line": "#6ad16d983268fda9 pp.as-drafted (Chemical Processing of Textiles)",
+    "source_history": "#6ad16d983268fda9 pp.as-drafted (first ingestion ); #6a5e13f63817e1e7 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, codes+BTT503); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "Print quirks (): The subject title line includes a leading '3.' from a list. | Stray '5' appears at the top of the extracted text. | CO lines have double spaces after the CO number. | Unit texts are followed by 'Total Lectures required' lines which are not part of the unit content. | Print quirks (): scheme table row 3 (p.2, 'T PCS' = Theory PCS column print): marks CT 20 / TA 10 / Total 30 / TE 70 / Total 100 printed; detailed syllabus for BTT503 not printed in this document (it is the K-era KTT503 course — the registry's KTT503 row carries the detailed print) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: print_category -> departmental-elective at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2 | W10c2 reaudit: REVERT (was departmental-elective) table column-header starts between header and code (code,credit,ct,evaluation scheme,pe,period); semester break between header and code at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2 | W10f probe: code_found_no_header at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

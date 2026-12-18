@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S1050",
+    "subject_id": "engg-maths-ii",
+    "subject": "Engg. Maths-II",
+    "subject_name_print": "Engg. Maths-II",
+    "primary_code": "EAG201",
+    "all_codes": [
+      "EAG201"
+    ],
+    "code_history_all": "EAG201 (2008-09, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2008-09",
+    "first_introduced_session": "2008-09",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Vector calculus: Differentiation of vectors, scalar and vector point functions, vector differential operator Del, Gradient of a scalar point function, Divergence and Curl of a vector point function and their physical interpretations, identities involving Del, second order differential operator; line, surface and volume integrals, Stoke’s, divergence and Green’s theorems (without proofs)."
+      },
+      {
+        "no": 2,
+        "text": "Functions of a Complex variable: Limit, continuity and derivative of complex functions, analytic function, Cauchy-Reimann equations, conjugate functions, Harmonic functions."
+      },
+      {
+        "no": 3,
+        "text": "Fourier series: Infinite series and its convergence, periodic functions, Fourier series, Euler’s formulae, Dirichlet’s conditions, functions having arbitrary period, even and odd functions, half range series, Harmonic analysis."
+      },
+      {
+        "no": 4,
+        "text": "Partial differential equations: Formation of partial differential equations, agrage’s linear equation, Higher order linear partial differential equations with constant coefficients, solution of non-linear partial differential equations, Charpit’s method,"
+      },
+      {
+        "no": 5,
+        "text": "application of partial differential equations (one dimensional wave and heat flow equations, two dimensional steady state heat flow equation (Laplace equation)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "H K Dass, Advanced Engineering Mathematics, S Chand Publication, 2004"
+      },
+      {
+        "no": 2,
+        "book": "B.V.Ramana, Higher Engineering Mathematics, Khanna Publishers, 2005"
+      },
+      {
+        "no": 3,
+        "book": "R.K.Jain & S.R.K.Iyenger, Advance Engineering Mathematics, Narosa Publications House,2002"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Erwin Kreyszig,Advanced Engineering Mathematics, John Wiley & Sons,2005"
+      },
+      {
+        "no": 2,
+        "book": "B.S. Grewal, Engineering Mathematics, Khanna Publishers, 2004"
+      },
+      {
+        "no": 3,
+        "book": "B.S. Grewal, Engineering Mathematics, Khanna Publishers, 2005"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted; btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted",
+    "source_scheme_line": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (Engg. Maths-II)",
+    "source_history": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (first ingestion 2008-09); btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from btech_ag_evaluation-scheme_2008-09.pdf; 2008-09: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2008-09.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_y4_syllabus_2008-09.pdf): Detail page (p.11) prints 'EAG-201 ENGG. MATHS-II'; scheme (p.3) prints 'EAG201 Engg. Maths-II' (hyphenation variance). | Printed typo kept verbatim: Unit-IV 'agrage's linear equation'. | Unit-V printed starting lowercase and with unbalanced parentheses as printed. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

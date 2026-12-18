@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S2761",
+    "subject_id": "structural-analysis-lab",
+    "subject": "Structural Analysis Lab",
+    "subject_name_print": "ECE-451   STRUCTURAL ANALYSIS LAB (syllabus header) / scheme row prints 'Structural Analysis Lab' | detailed-doc print: Structural Analysis Lab | detailed-doc print: NCE-451STRUCTURALANALYSISLAB | detailed-doc print: Structural Analysis Lab",
+    "primary_code": "ECE451",
+    "all_codes": [
+      "ECE451",
+      "RCE453",
+      "NCE451",
+      "NEN553"
+    ],
+    "code_history_all": "ECE451 (2009-10, sem-4) -> RCE453 (2017-18) - codes printed with detailed syllabus in btech_ce_y2_scheme-syllabus_2017-18.pdf -> NCE451 (2014-15) - codes printed with detailed syllabus in btech_ce_y2_syllabus_2014-15.pdf -> NEN553 (2015-16) - codes printed with detailed syllabus in btech_env_syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To determine Flexural Rigidity (EI) of a given beam."
+      },
+      {
+        "no": 2,
+        "exp": "To verify Maxwell’s Reciprocal theorem."
+      },
+      {
+        "no": 3,
+        "exp": "To find horizontal thrust in a three-hinged arch and to draw influence line diagrams for Horizontal Thrust end Bending moment."
+      },
+      {
+        "no": 4,
+        "exp": "To find horizontal thrust in a two hinged arch and to draw influence line diagrams for horizontal Thrust and bending moment."
+      },
+      {
+        "no": 5,
+        "exp": "To find deflection of curved members."
+      },
+      {
+        "no": 6,
+        "exp": "To find bar forces in a three members structural frames with pin jointed bar."
+      },
+      {
+        "no": 7,
+        "exp": "To find Critical load in Struts with different end conditions."
+      },
+      {
+        "no": 8,
+        "exp": "To find deflections in Beam having unsymmetrical bending."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted; btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted; btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted; btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted",
+    "source_scheme_line": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (ECE-451   STRUCTURAL ANALYSIS LAB (syllabus header) / scheme row prints 'Structural Analysis Lab')",
+    "source_history": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (first ingestion 2009-10); btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted (detailed syllabus ingested 2017-18); btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted (detailed syllabus ingested 2014-15); btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ce-env_y2_scheme-syllabus_2009-10.pdf; 2017-18: detailed syllabus ingested/verified from btech_ce_y2_scheme-syllabus_2017-18.pdf (L, T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); 2014-15: detailed syllabus ingested/verified from btech_ce_y2_syllabus_2014-15.pdf (P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, experiments, name_print...); 2015-16: detailed syllabus ingested/verified from btech_env_syllabus_2015-16.pdf (experiments, name_print, codes+NEN553)",
+    "notes": "Print quirks (btech_ce-env_y2_scheme-syllabus_2009-10.pdf): Print typo kept verbatim in experiment 3: 'Horizontal Thrust end Bending moment' ('end' for 'and'). | Print quirks (btech_ce_y2_scheme-syllabus_2017-18.pdf): Print preserved verbatim: item 3 '...for Horizontal Thrust end Bending moment' ('end' as printed), item 6 'a three members structural frames with pin jointed bar'. | Print quirks (btech_ce_y2_syllabus_2014-15.pdf): Header prints 'NCE-451STRUCTURALANALYSISLAB' (missing spaces) as printed. | Print line '003 Following experiments to be performed' places the note inline with the LTP row. | Experiment 3 prints 'diagramsfor Horizontal Thrust end Bending moment' ('diagramsfor', 'end' for 'and' as printed). | Experiments 1, 6, 7 print without trailing period. | Print quirks (btech_env_syllabus_2015-16.pdf): Experiment 3 prints ‘Horizontal Thrust end Bending moment’ (sic, ‘end’ for ‘and’) — kept verbatim. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b, btech_env_syllabus_2015-16.pdf#f18b9892a800b47a, btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

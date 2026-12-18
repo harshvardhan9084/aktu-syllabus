@@ -1,0 +1,83 @@
+{
+  "data": {
+    "rr_id": "S0895",
+    "subject_id": "discrete-structures",
+    "subject": "Discrete Structures",
+    "subject_name_print": "Discrete Structures",
+    "primary_code": "EIT071",
+    "all_codes": [
+      "EIT071"
+    ],
+    "code_history_all": "EIT071 (2010-11)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 2,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Set Theory: Introduction, Combination of sets, Multisets, Ordered pairs. Proofs of some general\nidentities on sets.  \nRelations: Definition, Operations on relations, Properties of relations, Composite Relations,\nEquality of relations, Recursive definition of relation, Order of relations.\nFunctions: Definition, Classification of functions, Operations on functions, Recursively defined\nfunctions. Growth of Functions.\nNatural Numbers: Introduction, Mathematical Induction, Variants of Induction, Induction with\nNonzero Base cases. Proof Methods, Proof by counter – example, Proof by contradiction."
+      },
+      {
+        "no": 2,
+        "text": "Algebraic Structures: Definition, Groups, Subgroups and order, Cyclic Groups, Cosets,\nLagrange's theorem, Normal Subgroups, Permutation and Symmetric groups, Group\nHomomorphisms, Definition and elementary properties of Rings and Fields, Integers Modulo n."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (Discrete Structures)",
+    "source_history": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_y3-4_syllabus_2010-11.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Only Unit-I and Unit-II are printed; remaining units absent. | Header 'EIT-071   Discrete Structures' appears as a separate line. | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: cross_page_section -> elective at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.11 (section continues from p.6) | W10c2 probe: no_header_above at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.None | W10f probe: code_found_no_header at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.11; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.37",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S1480",
+    "subject_id": "home-textile-technology-lab",
+    "subject": "Home Textile Technology Lab",
+    "subject_name_print": "Home Textile Technology Lab",
+    "primary_code": "KCT-653",
+    "all_codes": [
+      "KCT-653"
+    ],
+    "code_history_all": "KCT-653 (2020-21, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 25,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To learn about sewing machines and practice on it.\", \"To prepare various samples necessary for construction of home textiles.\", \"To prepare various samples necessary for embellishment of home textiles.\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate various parts of lock stitch sewing machine."
+      },
+      {
+        "no": 2,
+        "text": "Operate various sewing machines."
+      },
+      {
+        "no": 3,
+        "text": "Construction of various samples like basic hand stitches, seams, seam finishes and self-finish seams, which are necessary for construction of home textiles."
+      },
+      {
+        "no": 4,
+        "text": "Construction of various samples like fullness tools, plackets and hand embroidery stitches, which are necessary for embellishment of home textiles."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study the various parts and its functions of the lock stitch Sewing Machines."
+      },
+      {
+        "no": 2,
+        "exp": "Practice of machine stitch on paper."
+      },
+      {
+        "no": 3,
+        "exp": "Practice of machine stitch on fabric."
+      },
+      {
+        "no": 4,
+        "exp": "Sample preparation for basic Hand Stitches. i) Temporary Stitches (Even basting, Uneven Basting, Diagonal, Slip stitch) ii) Permanent Stitches (Running, Hemming, Back, Run and Back, Over casting, Whipping)"
+      },
+      {
+        "no": 5,
+        "exp": "Preparation of seam samples. i) Superimposed seam. ii) Lapped seam. iii) Bound seam. iv) Ornamental seam. v) Edge finishing. vi) Flat seam."
+      },
+      {
+        "no": 6,
+        "exp": "Sample preparation for seam finishes and self-finish seams. i. Seam finishes (Clean finish, Bias binding, Bound finish, Hand overcast). ii. Self finished seam (Standing fell, Drapery French, Single needle, Quick flat seam, Lap seam)"
+      },
+      {
+        "no": 7,
+        "exp": "Preparation of samples for following fullness tools: - a. Darts. b. Tucks. c. Pleats. d. Godets. e. Gathers. f. Shirrs. g. Frills."
+      },
+      {
+        "no": 8,
+        "exp": "Preparation of samples for different types of Plackets."
+      },
+      {
+        "no": 9,
+        "exp": "Sample preparation for hand embroidery stitches. (Running, Stem, Single lace, Double lace, Chain, Satin, Lock, Whip, Cross, Pipe, Loop, Flat, Knotted)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted (Home Textile Technology Lab)",
+    "source_history": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_carpet-textile_y3_model-curriculum_2020-21.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B.TECH. THIRD YEAR CARPET & TEXTILE TECHNOLOGY' (model-curriculum 2020-21) (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y3_model-curriculum_2020-21.pdf): detailed page prints 'KCT-653 Home Textile Technology Lab L: T: P:: 0:2:0' CONFLICTING with scheme table row (0-0-2); scheme values used; no credit printed on detailed page (scheme Credit 1) | scheme table lab row prints CT/TA/Total blank; PS 25 and PE 25, Total 50 | no K-levels (K1-K5) printed for course outcomes | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S0568",
+    "subject_id": "computational-geometry",
+    "subject": "Computational Geometry",
+    "subject_name_print": "NCS-061 Computational Geometry",
+    "primary_code": "NCS061",
+    "all_codes": [
+      "NCS061",
+      "ECS-071"
+    ],
+    "code_history_all": "NCS061 (2015-16, sem-6) -> ECS-071 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Convex hulls: construction in 2d and 3d, lower bounds; Triangulations: polygon triangulations, representations, point-set triangulations, planar graphs."
+      },
+      {
+        "no": 2,
+        "text": "Voronoi diagrams: construction and applicat ions, variants; Delayney triangulations: divide-and-conquer, flip and incremental algorithms, duality of Voronoi diagrams, min-max angle properties"
+      },
+      {
+        "no": 3,
+        "text": "Geometric searching: point-location, fractional cascading, linear programming with prune and search, finger trees, concatenable queues, segment trees, interval trees; Visibility: algorithms for weak and strong visibility, visibility with reflections, art-gallery problems"
+      },
+      {
+        "no": 4,
+        "text": "Arrangements of lines: arrangements of hyper planes, zone theorems, many-faces complexity and algorithms; Combinatorial geometry: Ham- sandwich cuts."
+      },
+      {
+        "no": 5,
+        "text": "Code Generation: Design Issues, the Target Language. Addresses in the Target Code, Basic Blocks and Flow Graphs, Optimization of Basic Blocks, Code Generator. Code optimization: Machine-Independent Optimizations, Loop optimization, DAG representation of basic blocks, value numbers and algebraic laws, Global Data-Flow analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Computational Geometry: An Introduction by Franco P. Preparata and Michael Ian Shamos; Springer Verlag"
+      },
+      {
+        "no": 2,
+        "book": "Mark de Berg, Marc van Kreveld, Mark Overmars, and Otfried Schwarzkopf, Computational Geometry, Algorithms and Applications, Springer-Verlag,"
+      },
+      {
+        "no": 3,
+        "book": "Ketan Mulmuley, Computational Geometry: An Introduction Through Randomized Algorithms, Prentice-Hall"
+      },
+      {
+        "no": 4,
+        "book": "Joseph O'Rourke, Computational Geometry in C, Cambridge University Press"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (4 |  | Departmental Elective-I | 3 | 1 | 0 | 30 | 20 | 50 | 100 | 150 | 4)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-071); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Banner 'DEPARTMENTAL ELECTIVE-I' is printed above the header on p.14; the DE-I scheme row (p.3 row 4) prints no course code — marks/credit taken from that printed row. | Unit II prints 'applicat ions' (word 'applications' split by a space) and 'Delayney' as printed. | Unit IV prints 'Ham- sandwich cuts.' as printed. | Unit V text is identical to NCS-603 Compiler Design unit V in the source print (copy-paste artifact of the university document). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Only Unit-I is printed; no further units appear. | Subject heading has multiple spaces between code and name: 'ECS-071   COMPUTATIONAL GEOMETRY' | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

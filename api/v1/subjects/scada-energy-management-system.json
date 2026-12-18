@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S2637",
+    "subject_id": "scada-energy-management-system",
+    "subject": "SCADA & Energy Management System",
+    "subject_name_print": "SCADA & ENERGY MANAGEMENT SYSTEM",
+    "primary_code": "EEE-062",
+    "all_codes": [
+      "EEE-062"
+    ],
+    "code_history_all": "EEE-062 (2009-10, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "SCADA: Purpose and necessity, general structure, data acquisition, transmission & monitoring. general power system hierarchical Structure.  Overview of the methods of data acquisition systems, commonly acquired data, transducers, RTUs, data concentrators, various communication channels- cables, telephone lines, power line carrier, microwaves, fiber optical channels and satellites."
+      },
+      {
+        "no": 2,
+        "text": "Supervisory and Control Functions:  Data acquisitions, status indications, majored values, energy values, monitoring alarm and event application processing. Control Function: ON/ OFF control of lines, transformers, capacitors and applications in process in industry - valve, opening, closing etc. Regulatory functions: Set points and feed back loops, time tagged data, disturbance data collection and analysis. Calculation and report preparation."
+      },
+      {
+        "no": 3,
+        "text": "MAN- Machine Communication: Operator consoles and VDUs, displays, operator dialogues, alarm and event loggers, mimic diagrams, report and printing facilities."
+      },
+      {
+        "no": 4,
+        "text": "Data basis- SCADA, EMS and network data basis. SCADA system structure - local system, communication system and central system. Configuration- NON-redundant- single processor, redundant dual processor. multicontrol centers, system configuration.  Performance considerations: real time operation system requirements, modularization of software programming languages."
+      },
+      {
+        "no": 5,
+        "text": "Energy Management Center:  Functions performed at a centralized management center, production control and load management economic dispatch, distributed centers and power pool management."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Torsten Cergrell, \" Power System Control Technology\", Prentice Hall International."
+      },
+      {
+        "no": 2,
+        "book": "George L Kusic \"Computer Aided Power System Analysis\", Prentice Hall of India,"
+      },
+      {
+        "no": 3,
+        "book": "A. J. Wood and B. Woolenberg, \"Power Generation Operation and Control\", John Wiley & Sons."
+      },
+      {
+        "no": 4,
+        "book": "Sunil S Rao, \"Switchgear Protection & Control System\" Khanna Publishers 11th Edition."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (SCADA & ENERGY MANAGEMENT SYSTEM)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Topics printed as a numbered list 1-5 without 'Unit' labels — recorded as units 1-5. | Printed typos kept: 'majored values' (measured), 'Data basis' (databases), 'MAN- Machine', 'multicontrol', 'Torsten Cergrell', 'Kusic ,,' (double comma), 'B. Woolenberg'. | Semester VIII scheme slot 'Departmental Elective-VI' (EEE-061- EEE-064); printed under section header 'ELECTIVE-VI' (p56).",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_print_ends_here;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

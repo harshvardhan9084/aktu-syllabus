@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S1379",
+    "subject_id": "game-design-lab",
+    "subject": "Game Design Lab",
+    "subject_name_print": "BCD651 Game Design Lab",
+    "primary_code": "BCD651",
+    "all_codes": [
+      "BCD651"
+    ],
+    "code_history_all": "BCD651 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the essential tools and software for game design ."
+      },
+      {
+        "no": 2,
+        "text": "Apply principles of game design by creating a basic game user interface (UI)."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the components of game environments and AI behaviors."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate the effectiveness of 3D modeling and environmental design techniques."
+      },
+      {
+        "no": 5,
+        "text": "Create a complete game prototype,"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K3\", \"K4\", \"K5\", \"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of tools like Unity, Maya, 3DS MAX, AR toolkit, Vuforia and Blender. Install and configure game design tools such as Unity, Blender, or Godot. Explore interfaces and basic navigation."
+      },
+      {
+        "no": 2,
+        "exp": "Designing a Basic Game UI in Unity: Create a main menu and HUD (health bar, score display). Script UI interactions."
+      },
+      {
+        "no": 3,
+        "exp": "Implementing AI in Unity: Create simple AI for NPCs (patrolling, detecting players). Script NPC behaviors and interactions."
+      },
+      {
+        "no": 4,
+        "exp": "Import and implement sound effects and background music. Script sound triggers based on game events."
+      },
+      {
+        "no": 5,
+        "exp": "Basic 3D Modeling in Blender: Create simple 3D objects like a cube, sphere, and cylinder. Apply transformations and export models."
+      },
+      {
+        "no": 6,
+        "exp": "Creating a Simple Game Environment in Unity: Set up terrain, lighting, and skybox in Unity. Import 3D models and arrange them in the environment."
+      },
+      {
+        "no": 7,
+        "exp": "Designing a 2D Game in Godot or Pygame: Design and prototype a simple 2D game including character design, storytelling, and levels."
+      },
+      {
+        "no": 8,
+        "exp": "Physics and Interactions in Unity: Add Rigid body and Colliders to objects. Implement basic interactions like jumping and collisions."
+      },
+      {
+        "no": 9,
+        "exp": "Integrating Animations in Unity: Import and apply animations to characters in Unity. Control animations using the Animator Controller."
+      },
+      {
+        "no": 10,
+        "exp": "Design and implement a simple 3D game including character design, storytelling, and levels using Unity or Blender."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted",
+    "source_scheme_line": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (BCD651 Game Design Lab)",
+    "source_history": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_csd_y3_syllabus_2024-25.pdf",
+    "notes": "Print quirks (btech_csd_y3_syllabus_2024-25.pdf): CO 1 prints 'game design .' with space before period — kept verbatim. | CO 5 prints 'Create a complete game prototype,' ending with a comma — kept verbatim. | Scheme row (p.3) prints L0 T0 P2, marks '50 50 100', Credit 1.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

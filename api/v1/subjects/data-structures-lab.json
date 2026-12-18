@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0753",
+    "subject_id": "data-structures-lab",
+    "subject": "Data Structures Lab",
+    "subject_name_print": "DATA STRUCTURES LAB",
+    "primary_code": "MCA-251",
+    "all_codes": [
+      "MCA-251",
+      "NMCA-251"
+    ],
+    "code_history_all": "MCA-251 (2008-09, sem-2) -> NMCA-251 (2013-14) - codes printed with detailed syllabus in mca_syllabus_2013-14.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2013-14",
+    "first_introduced_session": "2008-09",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"Write a Program in C or C++ for:\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Sorting: Bubble sort, Selection sort and Quick sort."
+      },
+      {
+        "no": 2,
+        "exp": "Searching : Linear Search and Binary Search."
+      },
+      {
+        "no": 3,
+        "exp": "Array implementation of Stack and Circular Queue."
+      },
+      {
+        "no": 4,
+        "exp": "Dynamic implementation of Stack, Linked List and Circularly Linked List."
+      },
+      {
+        "no": 5,
+        "exp": "to realize the creation of Binary Search Tree."
+      },
+      {
+        "no": 6,
+        "exp": "for post order tree traversal."
+      },
+      {
+        "no": 7,
+        "exp": "to realize graph  data structure."
+      },
+      {
+        "no": 8,
+        "exp": "to obtain minimum cost spanning tree of a given weighted graph."
+      },
+      {
+        "no": 9,
+        "exp": "to find shortest path using Warshall’s algorithm and Dijkstra algorithm."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted; mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted; mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted",
+    "source_scheme_line": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (DATA STRUCTURES LAB)",
+    "source_history": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (first ingestion 2008-09); mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (detailed syllabus ingested 2013-14); mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from mca_syllabus_2008-09.pdf; 2013-14: detailed syllabus ingested/verified from mca_syllabus_2013-14.pdf (L, T, experiments, objectives, session=2013-14, codes+NMCA-251); 2008-09: scheme-line corroboration from mca_y1_scheme-syllabus_2008-09.pdf (no field changes; provenance/history extended); W1(AUTH_TYPO_dijikstra): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (mca_syllabus_2008-09.pdf): Bullet points used for experiment list | Page number '18' printed at bottom | Title line has extra space before colon: 'MCA-251 : DATA STRUCTURES LAB' | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:data-structure-lab — kept separate; course boundaries are real. | Print quirks (mca_syllabus_2013-14.pdf): Experiment 7 contains double space in 'graph  data structure' | Typo 'Warshal’s' and 'Dijikstra' in experiment 9 as printed | Trailing note: 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner.' | Print quirks (mca_y1_scheme-syllabus_2008-09.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "corrected_AUTH_TYPO_dijikstra;corrected_AUTH_TYPO_warshal",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

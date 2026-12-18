@@ -6,26 +6,23 @@
     "slug": "bachelor-of-fashion-and-apparel-design",
     "branch_rows": 2,
     "institute_count": 2,
-    "institutes": [
+    "branch_pair_count": 1,
+    "subject_count": 0,
+    "branches": [
       {
-        "institute_code": "1211",
-        "institute_rr_id": "I01255",
-        "institute_name": "UTTAR PRADESH INSTITUTE OF DESIGN & RESEARCH",
+        "branch_rr_id": "B012001",
         "branch": "Bachelor of Fashion and Apparel Design",
-        "branch_rr_id": "B012001"
-      },
-      {
-        "institute_code": "720",
-        "institute_rr_id": "I01612",
-        "institute_name": "AXIS INSTITUTE OF FASHION TECHNOLOGY,KANPUR",
-        "branch": "Bachelor of Fashion and Apparel Design",
-        "branch_rr_id": "B012001"
+        "offering_institute_count": 2,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B012001.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
-    "count": 2
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
   }
 }

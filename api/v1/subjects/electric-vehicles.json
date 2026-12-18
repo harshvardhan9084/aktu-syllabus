@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0949",
+    "subject_id": "electric-vehicles",
+    "subject": "ELECTRIC VEHICLES",
+    "subject_name_print": "ELECTRIC VEHICLES",
+    "primary_code": "KOE090",
+    "all_codes": [
+      "KOE090",
+      "BOE092"
+    ],
+    "code_history_all": "KOE090 (2021-22, sem-8) -> BOE092 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction of Electric Vehicles: Concept of Electrified \ntransportation, Past, present status of electric vehicles, \nRecent developments and trends in electric vehicles, \nComparison of EVs and IC Engine vehicles, Understanding \nelectric vehicle components, Basic EV components and \narchitecture, Autonomy and vehicle computing needs."
+      },
+      {
+        "no": 2,
+        "text": "Electric Motor Drives for EV applications: Concept of EV \nmotors, Classification of EV motors, Comparison of Electric \nmotors for EV applications, Recent EV motors, BLDC and \nSRM, axial flux motor. Introduction to power electronics \nconverters, DC-DC converter, speed control of dc motor, \nBLDC motor driving schemes."
+      },
+      {
+        "no": 3,
+        "text": "EV Batteries and Battery Management System: EV batteries, \nLead Acid batteries – Basics, Characteristics, Lithium \nbatteries- Basics, Characteristics, Selection of battery for \nEVs, Smart battery pack design, Mechanical and reliability \naspects of Li Ion packs, UN38 regulation familiarity, Cell \nbalancing in Li Ion, Battery second life and usage in BESS \n(energy storage systems). BMS - Global price trends, \nvolumetric and gravimetric efficiency trends"
+      },
+      {
+        "no": 4,
+        "text": "Charging system design technology for EV applications:   \n Charging system design considerations, AC & DC Charging, \nCharging methods, On-board/Off-board chargers,Vehicle to \ncharger communication system, OCPP familiarity cloud and \ndevice side, metrology, billing and authentication types, \nunderstand the computing needs in a charging system, \nUnderstand internal major block diagrams and subsystems \nof low and high power chargers. IEC61850 and 61851 \nfamiliarities, \nIEC61000, \n60950/51, \nIEC62196 \nkey \nhighlights."
+      },
+      {
+        "no": 5,
+        "text": "EV Charging Facility Planning:  Identification of EV demand, \nImpact of EV charging on power grid, Energy generation \nscheduling, different power sources, centralized charging \nschemes, Energy storage integration into micro-grid, \nOverview and applicability of AI for the EV ecosystem, design \nof V2G aggregator, case studies."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "C.C. Chan, K.T. Chau. Modern Electric Vehicle Technology, Oxford University Press, NY 2001"
+      },
+      {
+        "no": 2,
+        "book": "M.Ehsani, Y.Gao, S.E.Gay, A.Emadi, Modern Electric, Hybrid Electric and Fuel Cell Vehicles – Fundamentals, Theory and Design, CRC Press, 2004"
+      },
+      {
+        "no": 3,
+        "book": "James Larminie, John Lowry. Electric Vehicle Technology Explained. Wiley 2012"
+      },
+      {
+        "no": 4,
+        "book": "NPTEL Course on Electric Vehicles – Part 1 by Dr. Amit Jain, IIT Delhi"
+      },
+      {
+        "no": 5,
+        "book": "Tests on Lithium-ion batteries. Available at: https://www.lithium-batterie-service.de/en/un-38.3-testseries"
+      },
+      {
+        "no": 6,
+        "book": "Handbook on Battery Energy Storage Systems- ADB, 2018"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "BLDC motor control experiment"
+      },
+      {
+        "no": 2,
+        "exp": "E-rickshaw commercial BLDC and driver based live demo"
+      },
+      {
+        "no": 3,
+        "exp": "Charge discharge characteristics of Li-Ion batteries and cells"
+      },
+      {
+        "no": 4,
+        "exp": "BMS function SoC, SoH and cell balancing demo"
+      },
+      {
+        "no": 5,
+        "exp": "PFC demo and waveform capture"
+      },
+      {
+        "no": 6,
+        "exp": "LLC (DCDC) demo and waveform capture"
+      },
+      {
+        "no": 7,
+        "exp": "CV, CC operation"
+      },
+      {
+        "no": 8,
+        "exp": "Tear down analysis of DC fast charger and AC fast charger"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (ELECTRIC VEHICLES)",
+    "source_history": "btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (first ingestion 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_y4s8_open-elective-3-4-list_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, P, refbooks, session=2025-26...)",
+    "notes": "Print quirks (btech_y4s8_open-elective-3-4-list_2021-22.pdf): Printed as 'Addition Practical Hand (Lab works)' | Print quirks (btech_y4s8_open-elective-3-4-list_2025-26.pdf): Page numbers included in text layer | Unit IV has unusual line breaks (IEC61000, 60950/51, IEC62196 key highlights on separate lines) | 'Addition Practical Hand' likely typo for 'Additional' | Trailing blank lines after experiments",
+    "quality_flags": "reviewed_print_ends_here",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

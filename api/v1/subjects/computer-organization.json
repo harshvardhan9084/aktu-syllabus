@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0632",
+    "subject_id": "computer-organization",
+    "subject": "Computer Organization",
+    "subject_name_print": "Computer Organization | detailed-doc print: BBC304: COMPUTER ORGANIZATION | detailed-doc print: Computer Organization",
+    "primary_code": "BBC304",
+    "all_codes": [
+      "BBC304"
+    ],
+    "code_history_all": "BBC304 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe functional units of digital system and explain how arithmetic and logical operations are performed by computers."
+      },
+      {
+        "no": 2,
+        "text": "Describe the operations of control unit and write sequence of instructions for carrying out simple operation."
+      },
+      {
+        "no": 3,
+        "text": "Describe various types of processor organization and addressing modes."
+      },
+      {
+        "no": 4,
+        "text": "Describe the various modes in which IO devices communicate with CPU and memory."
+      },
+      {
+        "no": 5,
+        "text": "Design various types of memory and its organization."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Register Transfer Language, Bus and Memory Transfers, Bus Architecture, Arithmetic Logic, Shift Microoperation, Arithmetic Logic Shift Unit, Design of Fast adders, Arithmetic Algorithms (addition, subtraction, Booth Multiplication)."
+      },
+      {
+        "no": 2,
+        "text": "Control Design: Hardwired & Micro Programmed (Control UNIT)-Fundamental Concepts (Register Transfers, performing of arithmetic or logical operations, fetching a word from memory, storing a word in memory), Execution of a complete instruction, Multiple-Bus organization, Hardwired Control, Micro programmed control(Microinstruction, Microprogram sequencing, Wide-Branch addressing, Microinstruction with Next-address field, Prefetching Microinstruction)."
+      },
+      {
+        "no": 3,
+        "text": "Processor Design: Processor Organization- General register organization, Stack organization, Addressing mode, Instruction format, Data transfer & manipulations, Program Control, Reduced Instruction Set Computer."
+      },
+      {
+        "no": 4,
+        "text": "Input-Output Organization: I/O Interface, Modes of transfer, Interrupts & Interrupt handling, Direct Memory access, Input-Output processor, Serial Communication."
+      },
+      {
+        "no": 5,
+        "text": "Memory Organization: Memory Hierarchy, Main Memory (RAM and ROM Chips), Auxiliary memory, Cache memory, Virtual Memory, Memory management hardware."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mano M., “Computer System Architecture”, Pearson."
+      },
+      {
+        "no": 2,
+        "book": "Hamacher C., Vranesic Z. and Zaky S., “Computer Organization”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Tanenbaum A. S., “Structured Computer Organization”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Stallings W., “Computer Organization and Architecture”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Hayes J. P., “Computer Architecture and Organization”, McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN4 | BBC304 | Computer Organization | 3 1 0 | CT:20 TA:10 CT+TA:30 ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (P, name_print); 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Unit 1 has no printed topic title prefix (starts directly with 'Register Transfer Language') — as printed. | Unit 2 prints '(Control UNIT)-Fundamental Concepts' and 'Micro programmed control(Microinstruction,' without space before parenthesis — as printed. | CO4 prints 'IO devices' (not 'I/O') — as printed. | Print quirks (bca_y2_syllabus_2025-26.pdf): Unit I has no printed topic title (starts directly with 'Register Transfer Language...'); Unit II prints '(Control UNIT)' with capital UNIT — as printed. | Entire syllabus (COs, units, books) prints on a single page (p.9). | W10c probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2 | W10c2 probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.None | W10f probe: code_found_no_header at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2; bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.9",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0136",
+    "subject_id": "aircraft-structure",
+    "subject": "Aircraft Structure",
+    "subject_name_print": "Aircraft Structure",
+    "primary_code": "KAE601",
+    "all_codes": [
+      "KAE601",
+      "RAE601",
+      "BAE601",
+      "NAE-701"
+    ],
+    "code_history_all": "KAE601 (2020-21, sem-6) -> RAE601 (2018-19) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2018-19.pdf -> BAE601 (2024-25) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2024-25.pdf -> NAE-701 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "Core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the different components of aircraft structure and the loads acting on them."
+      },
+      {
+        "no": 2,
+        "text": "Understand the common equations of solid mechanics using the theory of elasticity approach."
+      },
+      {
+        "no": 3,
+        "text": "Apply the suitable theories of failure while designing the aircraft structural components."
+      },
+      {
+        "no": 4,
+        "text": "Apply the basic concepts to design a new prototype of aircraft and able to present new layout or plan."
+      },
+      {
+        "no": 5,
+        "text": "Develop the ability to analyze bending, torsion and buckling problems to a practical level and not just rely on the simple approximations."
+      },
+      {
+        "no": 6,
+        "text": "Apply the vibration concepts to find out the mode shapes during vibration of multi-degree of freedom systems."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K3\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 9, '2': 8, '3': 9, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1             \n(9 Hours)\nIntroduction\nDifferent structural components of aircraft and their configuration, Types of loads acting on aircraft structure, V-n diagram and Gust envelope, Properties and selection of aircraft materials, Honeycomb structures, Use of thin-walled cross-sections in aircraft structural components.\n\nComposite Materials\nComposition and Types of composite materials, Effective modulus of composite laminates, Applications of composites."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2  \n(8 Hours)\nTheory of Elasticity\nStresses on inclined plane subjected to tri-axial loading, 3-D principal stresses and strains, Stress-displacement relations, Strain compatibility, Equilibrium equations, Generalized Hooke’s law, Types of materials based on elastic symmetry: anisotropic, orthotropic and isotropic materials. Plane stress and plane strain conditions, governing equations for plane elasticity, Compatibility relation in terms of stress components, Airy’s stress function, Solution of plane elasticity problems using Airy’s stress function."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-3  \n(9 Hours)\nTorsion\nSt.Venant’s torsion theory, Warping in shafts of circular and non-circular cross-sections, Difference between polar moment of inertia and torsional rigidity, Prandtl’s stress function, Torsion of open and closed thin-walled sections, Torsion of multi-cell closed sections, Torsional shear flow. \n\nUnsymmetrical Bending\nEuler-Bernoulli beam equation for unidirectional and bidirectional bending, Timoshenko beam equation, Deflection of cantilever beam using Euler-Bernoulli and Timoshenko beam theory, Bending of unsymmetrical cross-sections, Structural idealization."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-4  \n(8 Hours)\nFlexural Shear Stress\nTransverse shear stress in solid cross-sections, Transverse shear stress and shear flow in general symmetric and unsymmetrical thin-walled sections, Location of shear center in open and closed cross-sections, Shear flow in multi-cell thin-walled sections, Combined torsional and flexural shear flow.   \n\nBuckling of Columns and Plates\nDerivation of governing equation for column buckling, Euler’s and Rankine’s buckling load, Effect of end conditions on column buckling, buckling of thin plates."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-5  \n(8 Hours)\nVibration\nBasic concepts of vibration, Types of vibration, General governing equation for vibration, Un-damped and Damped free vibration, Forced vibration, Logarithmic decrement, Torsional vibrations, Vibration of Two Degree of Freedom System, Coordinate coupling, Semi-definite systems \n\nVibration of Continuous Systems\nTorsional vibration of shaft, longitudinal vibration of bars and lateral vibration of beams."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "C. T. Sun, Mechanics of Aircraft Structures, John Wiley and Sons"
+      },
+      {
+        "no": 2,
+        "book": "T.H.G. Megson, Aircraft Structures for Engineering Students, Butterworth-Heinemann"
+      },
+      {
+        "no": 3,
+        "book": "S. Timoshenko and J.N. Goodier, Theory of Elasticity, McGraw Hill Education."
+      },
+      {
+        "no": 4,
+        "book": "V. P. Singh, Mechanical Vibrations,DhanpatRai and Co."
+      },
+      {
+        "no": 5,
+        "book": "Singiresu S. Rao, Mechanical Vibrations, Pearson Education"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted; btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (1 KAE 601 Aircraft Structure 3 1 0 30 20 50 100 150 4)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2018-19: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2018-19.pdf (codes+RAE601); 2024-25: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co6, P, sessional_ct...); : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE-701); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ae_syllabus_2020-21.pdf): TOC (p.2) prints L-T-P/Credits \"3 0 0 / 3\" for this subject; subject page and the Semester-VI scheme print 3 1 0 / 4 (subject-page values recorded). | Print quirks (btech_ae_y3_syllabus_2018-19.pdf): printed unit lecture-hour markers: U1=10, U2=9, U3=8, U4=10, U5=8; heading-hour artifacts \"UNIT-110\"/\"UNIT-29\"/\"UNIT-38\" | print typos preserved verbatim: \"TerminologiesApplications\", \"Fabrication Processes. Fabrication Processes.\" (repeated), \"Arrystress function\", \"Guest loads\", \"Sear Flow\" (twice, for Shear Flow), \"Sear Flow inClosed Sections\", \"Bucking in Beam & Plates\", \"tensional buckling\", \"center of twistand\" | book typos preserved verbatim: \"?Flight Vehicle Structures\", \"Vol & II\", \"J,S, Newel\", \"S,A> Patel\", \"J. W Dallyand\", \"Woenowsky\" | single combined book list printed under 'Books and References:'; no separate reference-books list printed in this document | Print quirks (btech_ae_y3_syllabus_2024-25.pdf): locator: pp.28-29 | Semester VI section begins on p.28 with printed section header 'SEMESTER-VI'. | Subject title prints singular 'Aircraft Structure' (scheme table p.2 also prints 'Aircraft Structure'). | Combined book list printed under header 'Books and References:'; textbooks key left empty. | Printed oddity kept verbatim: CO-6 'muti-degree of freedom systems' (typo for multi-degree), 'Mechanical Vibrations,DhanpatRai and Co.' | Print quirks (btech_ae_y4_syllabus_2016-17.pdf): Scheme table shows code as 'NAE-701-' with trailing hyphen; detail page shows 'NAE‐701' | Scheme table name 'Aircraft Structure' vs detail page 'AIRCRAFT STRUCTURE' | Unit headings have inconsistent formatting: 'UNIT –I', 'UNIT- II', 'UNIT -III', 'UNIT- IV', 'UNIT –V' | Typos in unit text: 'Safelight' (sic), 'Guest loads' (sic, likely 'Gust'), 'Sear Flow' (sic, likely 'Shear Flow'), 'Bucking' (sic, likely 'Buckling'), 'tensional' (sic, likely 'torsional') | Unit 3 ends with unmatched parenthesis: '(Wagner's.' | Unit 3 has 'thin rectangular.thin' with period instead of space | Book 8 contains stray '?' in '?Flight Vehicle Structures' | Book 17 has 'J. W Dallyand' (sic) with missing comma | Books list header 'Text and Reference Books' does not separate textbooks from reference books | W12a (owner directive D2 2026-11-13): noted typo(s) muti-degree FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

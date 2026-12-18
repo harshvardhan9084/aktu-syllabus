@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S0769",
+    "subject_id": "database-management-system-mca",
+    "subject": "DATABASE MANAGEMENT SYSTEM",
+    "subject_name_print": "DATABASE MANAGEMENT SYSTEM | detailed-doc print: BMI402: DATABASE MANAGEMENT SYSTEMS",
+    "primary_code": "MCA304",
+    "all_codes": [
+      "MCA304",
+      "BMI402",
+      "RCAI-601",
+      "KCA204",
+      "BMC204",
+      "RCA-401",
+      "NMCA313"
+    ],
+    "code_history_all": "MCA304 (2004-05) -> BMI402 (2025-26) - codes printed with detailed syllabus in mca-integrated_y2_syllabus_2025-26.pdf -> RCAI-601 (2019-20) - codes printed with detailed syllabus in mca-integrated_y3_syllabus-cbcs_2019-20.pdf -> KCA204 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> BMC204 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf -> RCA-401 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCA313 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand:\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "The features of a database system and its representation through data models."
+      },
+      {
+        "no": 2,
+        "text": "Understanding of ER Model and basis of database constraints."
+      },
+      {
+        "no": 3,
+        "text": "Formulate solution to a query problem using SQL Commands, relational algebra, tuple calculus and domain calculus."
+      },
+      {
+        "no": 4,
+        "text": "Understanding of normalization, a given relation to the desired normal form."
+      },
+      {
+        "no": 5,
+        "text": "Understanding of transaction processing and concurrency control process."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Overview, Database System vs File System, Database System Concept and Architecture, Data Model Schema and Instances, Data Independence and Database Language and Interfaces, Data Definitions Language, DML, Overall Database Structure. Data Modeling Using the Entity Relationship Model: ER Model Concepts, Notation for ER Diagram, Mapping Constraints, Keys, Concepts of Super Key, Candidate Key, Primary Key, Generalization, Aggregation, Reduction of an ER Diagrams to Tables, Extended ER Model, Relationship of Higher Degree."
+      },
+      {
+        "no": 2,
+        "text": "Relational data Model and Language: Relational Data Model Concepts, Integrity Constraints, Entity Integrity, Referential Integrity, Keys Constraints, Domain Constraints, Relational Algebra, Relational Calculus, Tuple and Domain Calculus. Introduction to SQL: Characteristics of SQL, Advantage of SQL. SQL Data Type and Literals. Types of SQL Commands. SQL Operators and their Procedure. Tables, Views and Indexes. Queries and Sub Queries. Aggregate Functions. Insert, Update and Delete Operations, Joins, Unions, Intersection, Minus, Cursors, Triggers, Procedures in SQL/PL SQL"
+      },
+      {
+        "no": 3,
+        "text": "Data Base Design & Normalization: Functional dependencies, normal forms, first, second, third normal forms, BCNF, inclusion dependence, loss less join decompositions, normalization using FD, MVD, and JDs, alternative approaches to database design."
+      },
+      {
+        "no": 4,
+        "text": "Transaction Processing Concept: Transaction System, Testing of Serializability, Serializability of Schedules, Conflict & View Serializable Schedule, Recoverability, Recovery from Transaction Failures, Log Based Recovery, Checkpoints, Deadlock Handling. Distributed Database: Distributed Data Storage, Concurrency Control, Directory System"
+      },
+      {
+        "no": 5,
+        "text": "Concurrency Control Techniques: Concurrency Control, Locking Techniques for Concurrency Control, Time Stamping Protocols for Concurrency Control, Validation Based Protocol, Multiple Granularity, Multi Version Schemes, Recovery with Concurrent Transaction, Case Study of Oracle."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Silbertschatz A., Korth H. and Sudarshan S., “Database Concepts”, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Date C. J., “An Introduction to Database Systems”, Addison Wesley."
+      },
+      {
+        "no": 3,
+        "book": "Elmasri R. and Navathe S., “Fundamentals of Database Systems”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "O’Neil P., \"Databases\", Elsevier Publications."
+      },
+      {
+        "no": 5,
+        "book": "Ramakrishnan R.  and Gehrke J., \"Database Management Systems\", McGraw Hill."
+      },
+      {
+        "no": 6,
+        "book": "Leon A. and Leon M., “Database Management Systems”, Vikas Publishing House."
+      },
+      {
+        "no": 7,
+        "book": "Desai B.C., “An Introduction to Database Systems”, Galgotia Publications."
+      },
+      {
+        "no": 8,
+        "book": "Majumdar A. K. and Bhattacharya P., “Database Management System”, Tata McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted; mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (DATABASE MANAGEMENT SYSTEM)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (detailed syllabus ingested 2025-26); mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (detailed syllabus ingested 2019-20); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2025-26: detailed syllabus ingested/verified from mca-integrated_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: detailed syllabus ingested/verified from mca-integrated_y3_syllabus-cbcs_2019-20.pdf (codes+RCAI-601); 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (codes+KCA204); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (codes+BMC204); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-401); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCA313); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): L T P lines appear twice after references; ambiguous assignment to subjects | No semester/credit/marks printed | subject_id 'database-management-system' is owned by another course's row; id suffixed to 'database-management-system-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:database-management-system, MBA:database-management-system-mba — kept separate; course boundaries are real. | Print quirks (mca-integrated_y2_syllabus_2025-26.pdf): CO numbering printed as 'CO 1' through 'CO 5' with spaces | Lecture counts printed as '08' after each unit topic | Suggested readings section has inconsistent spacing and quote styles | Print quirks (mca-integrated_y3_syllabus-cbcs_2019-20.pdf): Code printed as 'RCAI- 601' with space before '601' on detail page; scheme table shows 'RCAI-601' without space | Missing spaces between words in unit text: 'DependenciesRules', 'ModificationsDefining', 'AlgorithmsEstimating' | Unit headings use mixed formats: 'UNIT I' (Roman) with trailing colon in title lines | Reference list header printed as 'References :' with space before colon | Print quirks (mca_y1_syllabus_2020-21.pdf): Subject name appears at bottom of previous page; detailed syllabus continues on next page. | Print quirks (mca_y1_syllabus_2024-25.pdf): Unit V text is split across pages: page 24 ends with 'Recovery with Concurrent' and page 25 begins with 'Transaction, Case Study of Oracle.' | Typo in textbook 1: 'Silbertschatz' instead of 'Silberschatz'. | Typo in textbook 2: 'Addision Wesley' instead of 'Addison Wesley'. | Textbook 5: 'Ramakrishnan R. Gehrke J.' missing comma between authors. | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Code printed as 'RCA- 401' with a space before the number. | Unit headings use inconsistent punctuation: 'UNIT I–INTRODUCTION:-', 'UNIT II - THE RELATIONAL DATA MODEL & ALGEBRA:', 'UNIT III-SQL:-', 'UNIT IV - INDEX STRUCTURE, QUERY PROCESSING:-', 'UNIT V - FAILURE RECOVERY AND CONCURRENCY CONTROL:-'. | In Unit I, 'RELATIONSHIP' appears in all caps with a leading space: 'The Entity- RELATIONSHIP DATA MODEL:'. | In Unit IV, 'Physical- QueryPlan' contains a space before 'QueryPlan'. | In Unit V, there are double spaces after 'Failures' and 'validation.'. | In reference 1, 'Pearson    Education' contains multiple spaces. | Print quirks (mca_y2_syllabus_2014-15.pdf): Scheme table lists subject as 'Database Management System' (singular) while detail page uses 'DATABASE MANAGEMENT SYSTEMS' (plural) | Reference list section is labeled 'References' (not 'Textbooks') | Vertical/rotated 'References' text appears at end of page 5 | Reference 8 contains typo 'Mnagement' (should be 'Management') - kept verbatim | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

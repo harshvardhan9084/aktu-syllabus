@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0850",
+    "subject_id": "digital-control-system",
+    "subject": "Digital Control System",
+    "subject_name_print": "Digital Control System | detailed-doc print: DIGITAL CONTROL SYSTEM | detailed-doc print: BEE063: DIGITAL CONTROL SYSTEM | detailed-doc print: DIGITAL CONTROL SYSTEM | detailed-doc print: BEE063: DIGITAL CONTROL SYSTEM | detailed-doc print: DIGITAL C",
+    "primary_code": "EEE-011",
+    "all_codes": [
+      "EEE-011",
+      "KEE 063",
+      "BEE063"
+    ],
+    "code_history_all": "EEE-011 (2009-10, sem-6) -> KEE 063 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEE063 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Control System",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Represent discrete time systems under the form of z-domain transfer functions and state-space models."
+      },
+      {
+        "no": 2,
+        "text": "Obtain the model of discrete-time systems by pulse transfer function."
+      },
+      {
+        "no": 3,
+        "text": "Analyze stability, transient response and steady state behaviour of linear discrete- time systems, analytically and numerically using tools such as MATLAB and Simulink"
+      },
+      {
+        "no": 4,
+        "text": "Design sampled data control systems."
+      },
+      {
+        "no": 5,
+        "text": "Describe Discrete state space model and test controllability and observability of systems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Signal Processing  in Digital Control: Basic digital control system, advantages of digital control and implementation problems, basic discrete time signals, z-transform and inverse z-transform, modeling of sample-hold circuit. pulse transfer function, solution of difference equation by z-Transform method. [TB 1,2 | Ch 2,3 | Lectures 7]"
+      },
+      {
+        "no": 2,
+        "text": "Design of Digital Control Algorithms: Steady state accuracy, transient response and frequency response specifications, digital compensator design using frequency response plots and root locus plots. [TB 1 | Ch 4,8,9 | Lectures 8]"
+      },
+      {
+        "no": 3,
+        "text": "State Space Analysis and Design: State space representation of digital control system, conversion of state variable models to transfer functions and vice versa, solution of state difference equations, controllability and observability, design of digital control system with state feedback. [TB 1,2 | Ch 10 | Lectures 8]"
+      },
+      {
+        "no": 4,
+        "text": "Stability of Discrete System: Stability on the z-plane and Jury stability criterion, bilinear transformation, Routh stability criterion on rth plane. [TB 1,2 | Ch 2,3 | Lectures 5] Lyapunou’s Stability in the sense of Lyapunou, stability theorems for continuous and discrete systems, stability analysis using Lyapunor’s method. [TB 1,2 | Ch 8 | Lectures 4]"
+      },
+      {
+        "no": 5,
+        "text": "Optimal digital control : Discrete Euler Lagrange equation, max. min. principle, otpimality & Dynamic programming, Different types of problem and their  solutions. [TB 1 | Ch 11 | Lectures 8]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.C.Kuo, “Digital Control System”,Saunders College Publishing."
+      },
+      {
+        "no": 2,
+        "book": "M.Gopal, “Digital Control and State Variable Methods”, Tata McGraw Hill."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "R.Leigh, “Applied Digital Control”, Prentice Hall, International"
+      },
+      {
+        "no": 4,
+        "book": "C.H. Houpis and G.B.Lamont, “Digital Control Systems:Theory, hardware, Software”,Mc Graw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (Digital Control System)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co3, sessional_ct, sessional_ta...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co3, sessional_ct, sessional_ta...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, co3, sessional_ct, sessional_ta, sessional_total...); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Reference book 4's publisher printed line-wrapped as '”,Mc' / '5. Graw Hill.' — a stray '5.' number wraps the publisher; no separate fifth reference exists in print; recorded as one entry with quirk. | Printed typos kept: 'Lyapunou’s'/'Lyapunor’s', 'otpimality', 'circuit.,'. | Elective-I pool (p8); Semester VI scheme slot 'Departmental Elective-I' (EEE-011- EEE-014); header printed in title case 'EEE – 011: Digital Control System'. | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): No Text Books section printed; books printed under the label 'References:' (recorded under reference_books). | Printed typos kept verbatim: 'B. C.Kuo', 'J. D.Powell', 'K. J.Astroms' (missing spaces), 'Mcgraw Hill', 'Pearson Education,Asia' (missing space). | Unit headings print as 'Unit 1:'..'Unit 5:' (with space) as printed. | Code printed with internal space 'KEE 063' in the p.3 DEPARTMENT ELECTIVE - III list (scheme slot prints 'KEE06*'); verbatim printed form kept. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): No Text Books section printed; only 'References:' (unnumbered-header list numbered 1-5). | CO table header printed 'Course Outcome' (singular) — kept verbatim. | CO3 prints 'discrete- time' with line-break hyphen — kept verbatim. | Printed typos kept verbatim: 'B. C.Kuo', 'J. D.Powell', 'K. J.Astroms', 'Pearson Education,Asia'. | Member subject of elective pool row 'BEE06* Departmental Elective-III' (p.3). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Books printed under the single combined label 'Text and References Books :' (one list of 5); recorded under textbooks, no separate reference_books list printed. | Unit headers printed 'Unit 1:'..'Unit 5:' (with space) as printed. | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table slot row (Sl. No. 4). | Code printed with internal space 'KEE 063' in the p.3 DEPARTMENT ELECTIVE - III list (scheme slot prints 'KE*06*'); verbatim printed form kept. | Printed typos kept verbatim: 'B. C.Kuo', 'J. D.Powell', 'K. J.Astroms', '2ne Edition', 'Control Systems,Prentice Hall', CO3 no trailing period. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Printed books heading is 'References:' only; no Text Books section printed - books recorded under reference_books. | Unit headings printed as 'Unit 1:'..'Unit 5:'; Unit 1/2 texts end without full stops - kept verbatim. | Reference book 1 prints 'B. C.Kuo'; book 4 prints 'J. D.Powell' and 'Education,Asia'; book 5 prints 'K. J.Astroms' (spacing, sic) - kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Table-format syllabus (printed columns: Unit No. | Topic Name | Text Book No | Chapter No. | No. of Lectures); topic text kept verbatim and the mapping numbers printed on the corresponding table lines are reproduced in printed order inside square brackets as [TB x | Ch y | Lectures n] (transcribed from the laid-out page, RULES §6). | Unit 4 carries two printed mapping rows (one per printed sub-topic) — both reproduced in order. | Reference books numbered 3-4 continuing from text books 1-2, as printed. | Print typos kept: ‘Lyapunou’s’/‘Lyapunor’s’, ‘otpimality’, ‘sample-hold circuit.,’.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

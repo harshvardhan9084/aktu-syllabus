@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2963",
+    "subject_id": "underground-coal-mining-lab",
+    "subject": "Underground Coal Mining Lab",
+    "subject_name_print": "UNDERGROUND COAL MINING LAB",
+    "primary_code": "BMN-552",
+    "all_codes": [
+      "BMN-552"
+    ],
+    "code_history_all": "BMN-552 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze and Differentiate Mining Layouts: Differentiate and analyze the various layouts employed in Board and Pillar mining, distinguishing between systems with and without panel development."
+      },
+      {
+        "no": 2,
+        "text": "Evaluate Longwall Mining Systems: Evaluate and compare the layouts and operational considerations of both Longwall Advancing and Longwall Retreating mining systems."
+      },
+      {
+        "no": 3,
+        "text": "Understand Pillar Extraction Techniques: Comprehend and identify various lines of extraction utilized for pillar recovery in underground mining."
+      },
+      {
+        "no": 4,
+        "text": "Propose Solutions for Challenging Roof Conditions: Propose and assess stook extraction methods specifically adapted for mining under difficult roof conditions."
+      },
+      {
+        "no": 5,
+        "text": "Describe Thick Seam Mining Methods: Describe and explain specialized methods for thick seam mining, such as sublevel caving."
+      },
+      {
+        "no": 6,
+        "text": "Recognize Advanced Mining Techniques: Recognize and describe the layouts and principles of advanced mining techniques including Blasting Gallery, Hydraulic Mining, and Coal Bed Methane (CBM) extraction."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of layouts of Board and Pillar development working by without panel system."
+      },
+      {
+        "no": 2,
+        "exp": "Study of layouts of Board and Pillar development working by panel system."
+      },
+      {
+        "no": 3,
+        "exp": "Study of layout of long wall Advancing system."
+      },
+      {
+        "no": 4,
+        "exp": "Study of layout of Longwall Retreating system."
+      },
+      {
+        "no": 5,
+        "exp": "Study of various line of extraction used for pillar extraction."
+      },
+      {
+        "no": 6,
+        "exp": "Study of stook extraction methods under difficult roof conditions."
+      },
+      {
+        "no": 7,
+        "exp": "Study of sublevel caving method of thick seam mining."
+      },
+      {
+        "no": 8,
+        "exp": "Study of layout of Blasting Gallery method."
+      },
+      {
+        "no": 9,
+        "exp": "Study of layout of Hydraulic Mining."
+      },
+      {
+        "no": 10,
+        "exp": "Study of Coal Bed Methane extraction."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (UNDERGROUND COAL MINING LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. Heading 'List of Experiments:' precedes experiments; COs follow with preamble 'Course outcomes: Upon successful completion of this course, students will be able to:'. | Experiments print 'Board and Pillar' (theory unit BMN-502 prints 'BORD AND PILLAR METHOD') - spelling variance kept verbatim. | L-T-P, credit and marks from the Vth-semester course-structure row (p.2): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

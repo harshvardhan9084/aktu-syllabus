@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1412",
+    "subject_id": "geology-for-mining-engineers-lab",
+    "subject": "Geology For Mining Engineers Lab",
+    "subject_name_print": "BMN-452 GEOLOGY FOR MINING ENGINEERS LAB",
+    "primary_code": "BMN452",
+    "all_codes": [
+      "BMN452"
+    ],
+    "code_history_all": "BMN452 (2024-25, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Principles and Practices of Coal Mining by R D Singh"
+      },
+      {
+        "no": 2,
+        "book": "SME Mining Engineering Handbook, 3rd Edition by Peter Darling"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Minerals under handspecimen"
+      },
+      {
+        "no": 2,
+        "exp": "Rocks under handspecimen"
+      },
+      {
+        "no": 3,
+        "exp": "Geomorphic models"
+      },
+      {
+        "no": 4,
+        "exp": "Crystal models under handspecimen"
+      },
+      {
+        "no": 5,
+        "exp": "Geological succession of India and available minerals"
+      },
+      {
+        "no": 6,
+        "exp": "Plotting of geological section along given section line in the given geologic map, Plotting Indian geological formations & mineral deposits."
+      },
+      {
+        "no": 7,
+        "exp": "Plotting of earthquake/ seismic belts of world and India, Plotting of volcanic belts of World and India."
+      },
+      {
+        "no": 8,
+        "exp": "Plotting of Physiographic maps of India, Plotting of structure/ tectonic map of India."
+      },
+      {
+        "no": 9,
+        "exp": "Structural models under hand specimen."
+      },
+      {
+        "no": 10,
+        "exp": "Interpretation of Ariel photographs with the help of stereoscope, Interpretation of the satellite imagery."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN7 | BMN452 | Geology For Mining Engineers Lab | P | PC | 0 0 2 | CT:- TA:50 CT+TA:50 TE/PE:50 | Total:100 | Cr:1)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (L, T); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_subject,experiments_only_no_units,detailed_experiment_list_printed,reference_books_printed_for_lab | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Heading prints dashed code variant 'BMN-452'. | 'Ariel photographs' printed (for Aerial) and 'hand specimen' vs 'handspecimen' inconsistency kept verbatim. | No 'List of Experiments:' header printed; Reference Books list printed after the experiments — unusual for a lab section but as printed.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

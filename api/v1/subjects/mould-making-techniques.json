@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S2012",
+    "subject_id": "mould-making-techniques",
+    "subject": "MOULD MAKING TECHNIQUES",
+    "subject_name_print": "Mould Making Techniques. (DE-II lists pp.5/p.38) / EPL 026: MOULD MAKING TECHNIQUES (syllabus page)",
+    "primary_code": "EPL026",
+    "all_codes": [
+      "EPL026"
+    ],
+    "code_history_all": "EPL026 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": "8/8/7/7",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to numerical control system – CNC machine – lathe – milling – EDM – types of control system for CNC machine – CNC processing – co- ordinate system – CNC axis and motion – CNC milling – CNC tuming – CNC EDM – machining concepts – concepts of CNC program – tool motion – canned cycles – CNC interface with CAD – CNC stimulation softwares."
+      },
+      {
+        "no": 2,
+        "text": "CNC milling – programming, linear & circular interpolation – cutter diameter compensation – commands for CNC milling and standard milling cycles – selection of cutters and programming."
+      },
+      {
+        "no": 3,
+        "text": "CNC lathe – CNC turning – linear & circular interpolation – tool nose radius compensation – commands for CNC lathe – multiple/ repetitive cycles – selection of cutters and programming."
+      },
+      {
+        "no": 4,
+        "text": "CNC EDM – selection of electrode – electrode nolding devices, axis movement, and spark gap – size of electrode – accuracy level and finish. CNC wire EDM – selection of wire – programming for wire EDM – application of wire EDM."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "CAD/CAM HP Groover & EW Zimmers, Jr. Prentice Hall India Ltd."
+      },
+      {
+        "no": 2,
+        "book": "CAD/CAM Theory and Practice Ibrahim Zeid & R Sivasubramaniam McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Automation, Production Systems and Computer Integrated Manufacturing by Mikell P. Groover"
+      },
+      {
+        "no": 4,
+        "book": "Computer Aided Manufacturing by Kundra and Rao"
+      },
+      {
+        "no": 5,
+        "book": "Computer control of Manufacturing systems by Koren"
+      },
+      {
+        "no": 6,
+        "book": "NC Machine Tools by S.J. Martin."
+      },
+      {
+        "no": 7,
+        "book": "NC Machines by Koren"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted",
+    "source_scheme_line": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (Mould Making Techniques. (DE-II lists pp.5/p.38) / EPL 026: MOULD MAKING TECHNIQUES (syllabus page))",
+    "source_history": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_plastic_syllabus_2009-10.pdf",
+    "notes": "flags: missing_unit_V_printed | Print quirks (btech_plastic_syllabus_2009-10.pdf): Only Units I-IV printed (no Unit-V); hour numbers 8/8/7/7 recorded in lectures_per_unit. | Typos kept verbatim: 'tuming' (turning), 'nolding devices' (moulding), 'stimulation softwares' (simulation), 'co- ordinate'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

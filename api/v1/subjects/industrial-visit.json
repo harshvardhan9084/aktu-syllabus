@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S1599",
+    "subject_id": "industrial-visit",
+    "subject": "Industrial Visit",
+    "subject_name_print": "INDUSTRIAL VISIT",
+    "primary_code": "KPE453",
+    "all_codes": [
+      "KPE453"
+    ],
+    "code_history_all": "KPE453 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": "The student will have to visit the plastic processing and testing industries and record their observations in the same semester. The students will be evaluated on the basis of viva and technical report.",
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_y2_model-curriculum_2019-20.pdf#dc50e72083d2b628 pp.1-16 (cover p.1; scheme tables p.2; detailed syllabus pp.3-16)",
+    "source_scheme_line": "btech_plastic_y2_model-curriculum_2019-20.pdf#dc50e72083d2b628 pp.1-16 (cover p.1; scheme tables p.2; detailed syllabus pp.3-16) (INDUSTRIAL VISIT)",
+    "source_history": "btech_plastic_y2_model-curriculum_2019-20.pdf#dc50e72083d2b628 pp.1-16 (cover p.1; scheme tables p.2; detailed syllabus pp.3-16) (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_plastic_y2_model-curriculum_2019-20.pdf",
+    "notes": "flags: notes_only_no_units_printed | Print quirks (btech_plastic_y2_model-curriculum_2019-20.pdf): Name variant: scheme table (p.2) prints 'Industrial visit' (lowercase v); detailed heading (p.16) prints 'INDUSTRIAL VISIT' — both transcribed. | No units, COs, objectives or experiment list are printed; p.16 carries a single description/evaluation paragraph (recorded verbatim in evaluation_note) printed directly below the Plastics Processing-I Lab experiment list. | Course Outcomes not printed — cos omitted per zero-guessing; no books printed. | p.16 prints a single prose paragraph under the heading INDUSTRIAL VISIT (visit conduct + evaluation basis: viva and technical report) — the subject's entire printed detail; no units/COs/experiments printed anywhere; flagged notes_only_no_units_printed (verifier v17 evidence class) with this page citation.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

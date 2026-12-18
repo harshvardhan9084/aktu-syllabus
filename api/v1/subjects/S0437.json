@@ -1,0 +1,189 @@
+{
+  "data": {
+    "rr_id": "S0437",
+    "subject_id": "calculus-and-numerical-methods",
+    "subject": "Calculus and Numerical Methods",
+    "subject_name_print": "Calculus and Numerical Methods",
+    "primary_code": "AAS203F",
+    "all_codes": [
+      "AAS203F",
+      "AAS203E"
+    ],
+    "code_history_all": "AAS203F (2026-27, sem-2) -> AAS203E () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Understand advanced mathematical techniques such as series solutions, integral transforms, complex analysis, and applied linear algebra for solving engineering problems.\", \"2. Apply mathematical methods to model, analyze, and solve problems encountered in biotechnology, biochemical engineering, and life sciences.\", \"3. Develop analytical and computational skills for interpreting biological systems, signal processing, and experimental data.\", \"4. Utilize mathematical tools for research, simulation, optimization, and multidisciplinary applications in biotechnology.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply series solutions and Frobenius method to solve differential equations arising in biotechnology and biological systems."
+      },
+      {
+        "no": 2,
+        "text": "Use Laplace Transform techniques to solve differential equations encountered in biochemical processes and dynamic biological models."
+      },
+      {
+        "no": 3,
+        "text": "Apply Fourier Series and Fourier Transform techniques for analyzing biological signals and biomedical data."
+      },
+      {
+        "no": 4,
+        "text": "Utilize concepts of complex analysis to solve engineering and biological problems involving fluid flow, transport phenomena, and potential functions."
+      },
+      {
+        "no": 5,
+        "text": "Apply eigenvalue methods, matrix decompositions, and linear transformations to analyze biological datasets, bioinformatics problems, and computational models."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Series Solution & Special Functions: Ordinary and singular point, Series solution about an ordinary point, Solution of equation by Frobenius method to solve second order linear differential equation, formation of Indicial equation, Determination of indicial roots, cases of indicial roots: Distinct roots, equal roots, roots differ by an integer and not differ by an integer. Applications: Modeling enzyme kinetics using differential equations, Population growth and microbial growth models"
+      },
+      {
+        "no": 2,
+        "text": "Laplace Transform: Definition of Laplace Transform, Existence Conditions, Linearity Property, Laplace Transform of some standard functions, I and II Shifting theorems (without proof), Change of Scale Property, Laplace transform of derivatives and integrals, Periodic Functions, Unit Step Function, Inverse Laplace Transform, Partial Fraction Method, Convolution theorem (without proof), Application of Laplace transform to solve ordinary differential equation. Applications: Dynamic analysis of bioreactors, Pharmacokinetic and pharmacodynamic modeling."
+      },
+      {
+        "no": 3,
+        "text": "Fourier Series & Fourier Transform: Periodic function, even and odd function, Dirichlet’s Condition for the Existence of a Fourier Series, Fourier series expansion of a function in the interval c to c+2l, Change of Interval, Half Range Series: Half range sine and cosine series in the interval -l to l, Fourier Integral theorem, Fourier transform, Inverse Fourier Transform, Finite Fourier Sin and Cosine transform. Applications: ECG and EEG signal analysis, DNA and protein sequence signal processing."
+      },
+      {
+        "no": 4,
+        "text": "Numerical Methods I: Zeroes of transcendental and polynomial equations using Bisection method, Regula-falsi method and Newton-Raphson method, Rate of convergence of above methods. Interpolation: Finite differences, Newton’s forward and backward interpolation, Lagrange’s and Newton’s divided difference formula for unequal intervals. Applications: Enzyme Kinetics, Drug Concentration Estimation, Microbial Growth Analysis, Bioprocess Data Analysis"
+      },
+      {
+        "no": 5,
+        "text": "Numerical Methods II: Solution of system of linear equations, Matrix Decomposition method, Jacobi method, Gauss-Seidel method. Numerical differentiation, Numerical integration, Trapezoidal rule, Simpson’s one third and three-eight rules, Solution of ordinary differential equations by Picard’s and fourth-order Runge-Kutta methods. Applications: Pharmacokinetic Modeling, Population Growth Models, Nutrient Transport, Numerical Solution of Biological ODEs."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. Kreyszig, Advance Engineering Mathematics, John Wiley & Sons, 2005."
+      },
+      {
+        "no": 2,
+        "book": "B.V. Ramana, Higher Engineering Mathematics, Tata McGraw-Hill Publishing Company Ltd., 2008."
+      },
+      {
+        "no": 3,
+        "book": "B.S. Grewal, Higher Engineering Mathematics, Khanna Publisher, 2005."
+      },
+      {
+        "no": 4,
+        "book": "R.K. Jain & S.R.K. Iyenger, Advance Engineering Mathematics, Narosa Publishing-House, 2002"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peter V.O’ Neil, Advance Engineering Mathematics, Thomson (Cengage) Learning,2007."
+      },
+      {
+        "no": 2,
+        "book": "Maurice D. Weir, Joel Hass, Frank R. Giordano, Thomas, Calculus, Eleventh Edition, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "G.B Thomas, RL Finney, Calculus and Analytical Geometry, Ninth Edition Pearson, 2002."
+      },
+      {
+        "no": 4,
+        "book": "James Ward Brown and Ruel V Churchill, Fourier Series and Boundary Value Problems,8th Edition-McGraw-Hill"
+      },
+      {
+        "no": 5,
+        "book": "D. Poole, Linear Algebra: A Modern Introduction, 2nd Edition, Brooks/ Cole, 2005."
+      },
+      {
+        "no": 6,
+        "book": "Veerarajan T., Engineering Mathematics for first year, McGraw-Hill, New Delhi, 2008."
+      },
+      {
+        "no": 7,
+        "book": "Charles E Roberts Jr, Ordinary Diffrential Equations, Application, Model and Computing, CRC Press T&F Group."
+      },
+      {
+        "no": 8,
+        "book": "Ray Wylie C and Louis C Barret, Advanced Engineering Mathematics, 6th Edition, McGraw-Hill."
+      },
+      {
+        "no": 9,
+        "book": "James Ward Brown and Ruel V Churchill, Complex Variable and Applications, 8th Edition, McGraw-Hill."
+      },
+      {
+        "no": 10,
+        "book": "P. Sivaramakrishna Das and C. Vijaya kumari, Engineering Mathematics, 1st Edition, Pearson India Education Services Pvt. Ltd."
+      },
+      {
+        "no": 11,
+        "book": "Advanced Engineering Mathematics By Chandrika Prasad, Reena Garg Khanna Publishing House, Delhi."
+      },
+      {
+        "no": 12,
+        "book": "Laplace Transforms by Schaum’s series, 2005 Edition, Spiegel Publication."
+      },
+      {
+        "no": 13,
+        "book": "Dan Hamilton, Calculus 1 - Differentiation and Integration, Hamilton Education Guides 2018."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (Calculus and Numerical Methods)",
+    "source_history": "btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (first ingestion 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bt_course-structure_2026-27.pdf; : detailed syllabus ingested/verified from  (codes+AAS203E); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_bt_course-structure_2026-27.pdf): Detail page does not print L-T-P; L-T-P 3-1-0 taken from scheme-table row 2 (Sem-II). | CO4 references complex analysis and CO5 references eigenvalue methods though no corresponding unit is printed (units cover series/Laplace/Fourier/numerical methods) — printed as-is. | Reference book 13 'Dan Hamilton, Calculus 1 - Differentiation and Integration, Hamilton Education Guides 2018.' printed without list number. | Printed typo kept verbatim: 'Ordinary Diffrential Equations' (Reference Book 7); 'Simpson’s one third and three-eight rules' (Unit-5). | Print quirks (): Stray checkmark glyphs in Main Focus section. | Unit descriptions contain line breaks within phrases (e.g., 'Equations (Cartesian and Polar Form)' split across lines). | Footer line 'Back to Course Structure & Evaluation Scheme' appears at end. | NCrF Hours value 60 is printed but not part of standard fields.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

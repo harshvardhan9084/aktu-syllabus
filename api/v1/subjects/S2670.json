@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S2670",
+    "subject_id": "simulation-modeling-and-analysis",
+    "subject": "Simulation Modeling and Analysis",
+    "subject_name_print": "SIMULATION MODELING AND ANALYSIS | detailed-doc print: Simulation Modelling and Analysis | detailed-doc print: SIMULATION MODELING AND ANALYSIS",
+    "primary_code": "RME604",
+    "all_codes": [
+      "RME604"
+    ],
+    "code_history_all": "RME604 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Simulation: Simulation, advantages, Disadvantages, Areas of application, System environment, components of a system, Model of a system, types of models, steps in a simulation study. Random Numbers: Properties, Generations methods, Tests for Random numbers - Frequency test, Runs test, Autocorrelation test, Gap test, Poker test."
+      },
+      {
+        "no": 2,
+        "text": "Simulation Examples: Simulation of Queuing systems, Simulation of Inventory System, Monte Carlo simulation, General Principles, Concepts in discrete - events simulation, event scheduling / Time advance algorithm."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Probability distributions: Weibull, Triangular, Erlang and Gamma distributions and their applications (No analytical treatment) Random Variate Generation: Inverse Transform Technique- Exponential, Uniform, Weibull, Triangular distributions, Direct transformation for Normal and lognormal Distributions Convolution Method – Erlang distribution Acceptance and Rejection technique – Poisson and Gamma distributions"
+      },
+      {
+        "no": 4,
+        "text": "Input Modeling: List of steps involved in input modeling – no analytical treatment Selecting input models without data, Multivariate and time series input models – Covariance and correlation, multivariate input models, time series input models . Verification and Validation of Simulation Model: Model Building, Verification and validation, Verification of simulation models, Calibration and Validation of Models, Naylor and Finger’s validation process."
+      },
+      {
+        "no": 5,
+        "text": "Output analysis for a single model: types of simulations, stochastic nature of output data, Output analysis of terminating simulations, Output analysis of steady state simulations Optimization via simulation: What does “optimization via simulation” mean? Why is optimization so difficult? Basic GA and TS."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jerry Banks, John S Carson, II, Berry L Nelson, David M Nicol -Discrete Event system Simulation, III Edition, Pearson Education, Asia, ISBN - 81- 7808 – 505 - 4."
+      },
+      {
+        "no": 2,
+        "book": "Narsingh Deo -Systems Simulation with Digital Computer; PHI Publication (EEE), ISBN – 0-87692-028-8"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Averill M Law, W David Kelton -Simulation Modeling & Analysis, McGraw Hill International Editions – Industrial Engineering series, ISBN – 0-07-100803-9."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted; btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted; btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (SIMULATION MODELING AND ANALYSIS)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19); btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted (detailed syllabus ingested 2018-19); btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_mfg-tech_y3_syllabus_2018-19.pdf (unit1, unit3, unit4, unit5, P, textbooks, name_print); 2018-19: detailed syllabus ingested/verified from btech_pe-ipe_y3_syllabus_2018-19.pdf (unit1, unit3, unit4, unit5, name_print); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): books section headers printed 'Text books:' and 'Reference:' | extraction joins kept verbatim: 'Pokertest', 'Gammadistributions', 'NarsinghDeo-Systems' | Print quirks (btech_mfg-tech_y3_syllabus_2018-19.pdf): scheme name 'Simulation Modelling' (double-l) vs body title 'SIMULATION MODELING AND ANALYSIS' (single-l) — both printed | Print quirks (btech_pe-ipe_y3_syllabus_2018-19.pdf): subject page title prints 'SIMULATION MODELING AND ANALYSIS' ('Modeling'); scheme row (p.17) prints 'Simulation Modelling and Analysis' ('Modelling') (recorded in scheme_name_print) | books headings print 'Text books:' and 'Reference:' (as printed) | no COs/K-levels printed for this subject | W9a2 probe: print_garbled @ textbooks_structured[1] at btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d p.19 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

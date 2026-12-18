@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2009",
+    "subject_id": "mould-design-manufacturing-lab",
+    "subject": "Mould Design & Manufacturing Lab",
+    "subject_name_print": "Mould  Design & Manufacturing Lab",
+    "primary_code": "KMT751",
+    "all_codes": [
+      "KMT751"
+    ],
+    "code_history_all": "KMT751 (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply knowledge & basics of Design and Manufacturing."
+      },
+      {
+        "no": 2,
+        "text": "Apply the concepts of various measurement systems & standards with regards to realistic applications."
+      },
+      {
+        "no": 3,
+        "text": "Use of CNC Programming for Mould Manufacturing."
+      },
+      {
+        "no": 4,
+        "text": "Apply basic principles Manufacturing Techniques & Processes"
+      }
+    ],
+    "co_kls": "[\"K4\", \"K4\", \"K3\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study the design of hot runner mould."
+      },
+      {
+        "no": 2,
+        "exp": "To study the design of compression mould."
+      },
+      {
+        "no": 3,
+        "exp": "To study the design of blow transfer mould."
+      },
+      {
+        "no": 4,
+        "exp": "Two plate injection mould design for automotive components."
+      },
+      {
+        "no": 5,
+        "exp": "Three plate injection mould design for industrial components."
+      },
+      {
+        "no": 6,
+        "exp": "Manufacturing of mould base."
+      },
+      {
+        "no": 7,
+        "exp": "Manufacturing of mould accessories."
+      },
+      {
+        "no": 8,
+        "exp": "Manufacturing of 2- Plate mould."
+      },
+      {
+        "no": 9,
+        "exp": "Manufacturing of 3- Plate mould."
+      },
+      {
+        "no": 10,
+        "exp": "Manufacturing of compression mould."
+      },
+      {
+        "no": 11,
+        "exp": "CNC programming for manufacturing of core & cavity of mould."
+      },
+      {
+        "no": 12,
+        "exp": "Mould flow analysis for multi cavity mould."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_y4_syllabus_2021-22.pdf#b3c1767fa66cb1cb pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_y4_syllabus_2021-22.pdf#b3c1767fa66cb1cb pp.as-drafted (Mould  Design & Manufacturing Lab)",
+    "source_history": "btech_mfg-tech_y4_syllabus_2021-22.pdf#b3c1767fa66cb1cb pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_mfg-tech_y4_syllabus_2021-22.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_mfg-tech_y4_syllabus_2021-22.pdf): p.3 title prints 'Mould  Design & Manufacturing Lab' with a double space between 'Mould' and 'Design' (also in the Sem-VII scheme row 5, p.2). | p.3 experiment intro printed verbatim as 'Minimum 8 experiments out of following (or such experiment) are to be performed:'. | CO labels printed as 'CO1'...'CO4' (no hyphen); CO table intro prints 'Course outcomes: The students will be able to' with column header 'Blooms Taxonomy'. | CO4 prints without a trailing period. | Marks from Sem-VII scheme row 5 (p.2): PS 25 / PE 25 / Total 50; CT/TA/sessional-Total/TE printed blank (verified via printed word coordinates).",
+    "quality_flags": "corrected_KLS_FORMAT_NORMALIZE;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

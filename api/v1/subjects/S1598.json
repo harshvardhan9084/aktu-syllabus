@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S1598",
+    "subject_id": "industrial-trg",
+    "subject": "INDUSTRIAL TRG.",
+    "subject_name_print": "INDUSTRIAL TRG.",
+    "primary_code": "NME-753",
+    "all_codes": [
+      "NME-753"
+    ],
+    "code_history_all": "NME-753 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (INDUSTRIAL TRG.)",
+    "source_history": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf): scheme-row-only subject: printed ONLY as the p.1 Sem-VII scheme table row '7 | NME-753 | INDUSTRIAL TRG. | 0 0 2 | - 50 50 | - | 50 | 1'; no syllabus detail page (units/COs/books) printed anywhere in the PDF | CT and ESE cells print '-' (dash): omitted from marks rather than invented | related printed note on p.1 (verbatim): 'Practical Training-1 & 2 (4-weeks each) done after 4th & 6th Semesters would be evaluated in 7th semester through report and viva voce etc.'",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

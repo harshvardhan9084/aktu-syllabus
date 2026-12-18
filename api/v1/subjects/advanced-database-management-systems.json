@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0046",
+    "subject_id": "advanced-database-management-systems",
+    "subject": "Advanced Database Management Systems",
+    "subject_name_print": "Advanced Database Management Systems | detailed-doc print: ADVANCED DATABASE MANAGEMENT SYSTEMS",
+    "primary_code": "MCAE23",
+    "all_codes": [
+      "MCAE23",
+      "NMCAE41",
+      "RCAI035"
+    ],
+    "code_history_all": "MCAE23 (2010-11) -> NMCAE41 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCAI035 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Query Processing and Optimization: Valuation of Relational Operations, Transformation of \nRelational Expressions, Indexing and Query Optimization, Limitations of Relational Data Model, Null \nValues and Partial Information."
+      },
+      {
+        "no": 2,
+        "text": "Objected Oriented and Object Relational Databases : Modeling Complex Data Semantics, \nSpecialization, Generalization, Aggregation and Association, Objects, Object Identity, Equality and \nObject Reference, Architecture of Object Oriented and Object Relational Databases"
+      },
+      {
+        "no": 3,
+        "text": "Parallel and Distributed Databases: Distributed Data Storage – Fragmentation & Replication, \nLocation and Fragment Transparency Distributed Query Processing and Optimization, Distributed \nTransaction Modeling and concurrency Control, Distributed Deadlock, Commit Protocols, Design of \nParallel Databases, Parallel Query Evaluation."
+      },
+      {
+        "no": 4,
+        "text": "Advanced Transaction Processing: Nested and Multilevel Transactions, Compensating Transactions \nand Saga, Long Duration Transactions, Weak Levels of Consistency, Transaction Work Flows, \nTransaction Processing Monitors."
+      },
+      {
+        "no": 5,
+        "text": "Multimedia Databases, Databases on the Web and Semi–Structured Data. Case Study- Oracle Xi."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Navathe E. and Gupta S., “Fundamentals of Database Systems”, 4th Edition, Pearson Education, \n2007."
+      },
+      {
+        "no": 2,
+        "book": "Garcia, Ullman, Widom, “Database Systems, The complete book”, Pearson Education, 2007."
+      },
+      {
+        "no": 3,
+        "book": "Ramakrishnan R., “Database Management Systems”, McGraw Hill International Editions, 1998."
+      },
+      {
+        "no": 4,
+        "book": "Date, Kannan, Swaminathan, “An Introduction to Database Systems”, 8th Edition Pearson \nEducation, 2007."
+      },
+      {
+        "no": 5,
+        "book": "Singh S.K., “Database System Concepts, design and application”, Pearson Education, 2006."
+      },
+      {
+        "no": 6,
+        "book": "Silberscatz, Korth and Sudarshan, “Database System Concepts”, Mcgraw Hill, 6th Edition, 2006."
+      },
+      {
+        "no": 7,
+        "book": "Kim W., “Modern Database Systems”, 1995, ACM Press, Addison – Wesley."
+      },
+      {
+        "no": 8,
+        "book": "Maier D., “The Theory of Relational Databases”, Computer Science Press, Rokville, 1993, \nMaryland."
+      },
+      {
+        "no": 9,
+        "book": "Ullman J. D., “Principals of database systems”, Galgotia Publications, 1999."
+      },
+      {
+        "no": 10,
+        "book": "Oracle Xi Reference Manual."
+      },
+      {
+        "no": 11,
+        "book": "Dietrich and Urban, “An Advanced Course in Database Systems”, Pearson, 2008."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (Advanced Database Management Systems)",
+    "source_history": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (first ingestion 2010-11); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from mca_y3_syllabus_2010-11.pdf; 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y3_syllabus_2010-11.pdf): Inconsistent unit heading formats: UNIT-I, UNIT –II, UNIT  III, UNIT –IV, UNIT V | Typo in unit II: 'serializablity' | Typo in unit I: 'Cascadeless' | References have inconsistent punctuation and missing quotes | Print quirks (mca_y3_syllabus_2015-16.pdf): Unit headings have inconsistent formatting: UNIT-I, UNIT –II, UNIT  III, UNIT –IV, UNIT V | Reference entries have stray/inconsistent apostrophes (e.g., 'Database System Concept’', 'Gehrke,’', 'Widom,’') | Print quirks (mca_y5_syllabus_2021-22.pdf): Unit II heading prints 'Objected Oriented' (verbatim typo in source) | Unit V uses 'Semi–Structured' with en-dash | Unit V prints 'Case Study- Oracle Xi' with hyphen | Page header prints 'RCAI035:' with colon after code | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

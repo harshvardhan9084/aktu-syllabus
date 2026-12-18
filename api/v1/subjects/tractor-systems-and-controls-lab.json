@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S2936",
+    "subject_id": "tractor-systems-and-controls-lab",
+    "subject": "Tractor Systems and Controls Lab",
+    "subject_name_print": "Tractor Systems and Controls Lab (EAG-654)     2(0+2) | detailed-doc print: Tractor Systems and Controls",
+    "primary_code": "EAG-654",
+    "all_codes": [
+      "EAG-654",
+      "NAG-653"
+    ],
+    "code_history_all": "EAG-654 (2011-12, sem-6) -> NAG-653 (2015-16) - codes printed with detailed syllabus in btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to transmission systems and components"
+      },
+      {
+        "no": 2,
+        "exp": "Study of clutch functioning, parts and design problem on clutch system"
+      },
+      {
+        "no": 3,
+        "exp": "Study of different types of gear box,"
+      },
+      {
+        "no": 4,
+        "exp": "Calculation of speed ratios, design problems on gear box;"
+      },
+      {
+        "no": 5,
+        "exp": "Study on differential and final driveand planetory gears;"
+      },
+      {
+        "no": 6,
+        "exp": "Study of brake systems and some design problems;"
+      },
+      {
+        "no": 7,
+        "exp": "Steering geometryand adjustments;"
+      },
+      {
+        "no": 8,
+        "exp": "Study of hydraulic systems in a tractor,"
+      },
+      {
+        "no": 9,
+        "exp": "Hydraulic trailer and some design problems;"
+      },
+      {
+        "no": 10,
+        "exp": "Traction performance of a tractor wheel;"
+      },
+      {
+        "no": 11,
+        "exp": "Finding C.G. of a tractor by weighing technique;"
+      },
+      {
+        "no": 12,
+        "exp": "Finding CG of a tractor using suspension/balancing techniques;"
+      },
+      {
+        "no": 13,
+        "exp": "Finding moment of Inertia of a tractor;"
+      },
+      {
+        "no": 14,
+        "exp": "Appraisal of various controls in different makes tractors in relation to anthropometric measurements."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted; btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (Tractor Systems and Controls Lab (EAG-654)     2(0+2))",
+    "source_history": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (first ingestion 2011-12); btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ag_syllabus_2011-12.pdf; 2015-16: detailed syllabus ingested/verified from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf (L, T, P, name_print, codes+NAG-653)",
+    "notes": "Print quirks (btech_ag_syllabus_2011-12.pdf): experiment 5 prints 'final driveand planetory gears' (kept verbatim) | experiment 7 prints 'Steering geometryand adjustments' (kept verbatim) | scheme table p.2 prints subject name 'Tractor System & Control Lab' | Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Heading (p.12) prints 'Tractor Systems and Controls' without the word 'Lab'; identified as the NAG-653 practical from the Sem-VI scheme table row '9 NAG 653 Tractor System Control 0 0 3 10 10 20 30 50 1' (p.3). | Page prints credit notation '2(0+2)'. | Typos kept verbatim: 'driveand', 'planetory' (exp 5); 'geometryand' (exp 7); exp 3 ends with a trailing comma. | Exps 13-14 printed on p.13. | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (Tractor Systems and Controls Lab ( )     2(0+2)) (provenance-quote; btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 p.17) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S0356",
+    "subject_id": "biomedical-signal-processing-lab",
+    "subject": "BIOMEDICAL SIGNAL PROCESSING LAB",
+    "subject_name_print": "BIOMEDICAL SIGNAL PROCESSING LAB",
+    "primary_code": "RBM652",
+    "all_codes": [
+      "RBM652",
+      "RBM-652"
+    ],
+    "code_history_all": "RBM652 (2017-18, sem-6) / RBM-652 (2017-18, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Realization of signal-continuous & discrete by using MATLAB."
+      },
+      {
+        "no": 2,
+        "exp": "Write a MATLAB program to perform convolution of two signals."
+      },
+      {
+        "no": 3,
+        "exp": "Write a short program to perform (a) DFT (b) Inverse DFT (c) FFT By using MATLAB."
+      },
+      {
+        "no": 4,
+        "exp": "By using toolbox(MATLAB) simulate (a) FIR Filter (b) IIR Filter"
+      },
+      {
+        "no": 5,
+        "exp": "Data acquisition of EEG & ECG signals by using DSP kit."
+      },
+      {
+        "no": 6,
+        "exp": "Noise removal from EEG & ECG signals"
+      },
+      {
+        "no": 7,
+        "exp": "Power spectrum analysis of EEG signals."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (BIOMEDICAL SIGNAL PROCESSING LAB)",
+    "source_history": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_bme_y3_syllabus_2017-18.pdf",
+    "notes": "Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Code prints 'RBM-652' (with dash) in the Sem VI scheme table and 'RBM652' on the syllabus page; both printed forms recorded. | In the print, item 6 runs on immediately after item 5 ('...DSP kit. 6.Noise removal from EEG & ECG signals') — items 5 and 6 split as printed numbering. | Printed note after the experiment list: 'Important: Five Experiments should be added in above as per the requirement of the relevant subject.'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

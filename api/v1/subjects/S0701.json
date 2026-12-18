@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0701",
+    "subject_id": "cryptography-and-its-application-lab",
+    "subject": "Cryptography and its Application Lab",
+    "subject_name_print": "Cryptography and its Application Lab",
+    "primary_code": "BCY451",
+    "all_codes": [
+      "BCY451"
+    ],
+    "code_history_all": "BCY451 (2026-27, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze classical cryptographic techniques and mathematical algorithms by implementing encryption, decryption, and number-theoretic computations for secure communication."
+      },
+      {
+        "no": 2,
+        "text": "Evaluate the performance of symmetric key cryptographic algorithms and stream ciphers for secure data encryption and decryption."
+      },
+      {
+        "no": 3,
+        "text": "Analyze and evaluate public key cryptographic algorithms, key exchange mechanisms, and hash functions."
+      },
+      {
+        "no": 4,
+        "text": "Design and implement secure communication techniques to identify and mitigate security threats."
+      },
+      {
+        "no": 5,
+        "text": "Design and develop real-world cryptographic applications by integrating encryption, authentication, and security techniques to address practical cybersecurity challenges."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Implement Caesar Cipher, Playfair Cipher, and Vigenère Cipher"
+      },
+      {
+        "no": 2,
+        "exp": "Implement Euclidean Algorithm and Extended Euclidean Algorithm."
+      },
+      {
+        "no": 3,
+        "exp": "Implement Miller–Rabin Primality Test and Chinese Remainder Theorem for cryptographic computations."
+      },
+      {
+        "no": 4,
+        "exp": "Implement DES algorithms to perform secure encryption and decryption of text files."
+      },
+      {
+        "no": 5,
+        "exp": "Implement AES algorithms to perform secure encryption and decryption of text files."
+      },
+      {
+        "no": 6,
+        "exp": "Implement RC4 stream cipher."
+      },
+      {
+        "no": 7,
+        "exp": "Implement RSA Algorithm"
+      },
+      {
+        "no": 8,
+        "exp": "Implement secure key exchange using Diffie–Hellman for a given problem."
+      },
+      {
+        "no": 9,
+        "exp": "Calculate the message digest of a text using the SHA-1 algorithm."
+      },
+      {
+        "no": 10,
+        "exp": "Implement text steganography techniques and perform user authentication using cryptographic methods."
+      },
+      {
+        "no": 11,
+        "exp": "Automated Attack and Penetration Tools Exploring N-Stalker, a Vulnerability Assessment Tool"
+      },
+      {
+        "no": 12,
+        "exp": "Design and implement a mini-project demonstrating cryptographic techniques for any applications."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted",
+    "source_scheme_line": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (Cryptography and its Application Lab)",
+    "source_history": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cyber-security_y2_syllabus_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): lab subject WITH a printed CO table (CO1-CO5, K4/K5/K4/K4/K6) — unusual for labs | experiments printed under “Detailed Syllabus:” (Experiment No. | Experiment columns) | printed note under experiments: “Note: The Instructor may add/delete/modify experiments, wherever he/she feels in a justified manner.”",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010111",
+        "branch": "Cyber Security",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

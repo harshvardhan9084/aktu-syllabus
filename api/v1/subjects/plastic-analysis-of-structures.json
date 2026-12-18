@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S2310",
+    "subject_id": "plastic-analysis-of-structures",
+    "subject": "Plastic Analysis of Structures",
+    "subject_name_print": "Plastic Analysis of Structures | detailed-doc print: NCE – 042 Plastic Analysis of Structures",
+    "primary_code": "ECE042",
+    "all_codes": [
+      "ECE042",
+      "NCE042"
+    ],
+    "code_history_all": "ECE042 (2010-11, sem-7) -> NCE042 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3;4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, Historical review, plastic failure, plastic moment, capacity of a cross‐section, shape factor, concept of load factor."
+      },
+      {
+        "no": 2,
+        "text": "Plastic hinge and collapse Mechanisms. Analysis of beams and frames."
+      },
+      {
+        "no": 3,
+        "text": "Semi Graphical method and Mechanism method."
+      },
+      {
+        "no": 4,
+        "text": "Plastic moment distribution for multi‐storey and multi‐bay frames."
+      },
+      {
+        "no": 5,
+        "text": "Analysis for deflections at collapse. Effect of axial force and shear."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Plastic Analysis of Structures by P G Hodge, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Plastic Analysis and Design of steel structures by M Bill Wong"
+      },
+      {
+        "no": 3,
+        "book": "Inelastic Analysis of Structures by M Jirasek & Z P Bazant, John Wiley"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (Plastic Analysis of Structures)",
+    "source_history": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (first ingestion 2010-11); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_ce_syllabus_2010-11.pdf; 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (P, lpu, name_print, codes+NCE042); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_syllabus_2010-11.pdf): subject page prints no L-T-P and no marks; values from VII Sem scheme Dept Elective-IV row | book list under label 'Books :' (3 items); item 3 prints 'M Bill Wong' | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): TEXT-LAYER JUMBLE RESOLVED: default PyMuPDF extraction interleaves NCE-042 and NCE-043 blocks on p.14; unit-to-text association here follows word-coordinate (y-sort) extraction. Printed order: Unit-1 'Introduction, Historical review...'; Unit-2 'Plastic hinge and collapse Mechanisms...'; Unit-3 'Semi Graphical method...'; Unit-4 'Plastic moment distribution...'; Unit-5 'Analysis for deflections at collapse...'. | Single list headed 'Books:' (no Text/Reference split). | No COs/K-levels, objectives, eligibility or prerequisites printed. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "3;4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

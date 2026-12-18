@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S1222",
+    "subject_id": "farm-machinery",
+    "subject": "Farm Machinery",
+    "subject_name_print": "Farm Machinery",
+    "primary_code": "NAG-303",
+    "all_codes": [
+      "NAG-303",
+      "EAG-302"
+    ],
+    "code_history_all": "NAG-303 (2014-15, sem-3) -> EAG-302 (2009-10) - codes printed with detailed syllabus in btech_ag_y3-4_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Objectives of farm mechanization. Classification of farm machines. Materials of construction & heat treatment. Principles of operation and selection of machines used for production of crops. Field capacities & economics."
+      },
+      {
+        "no": 2,
+        "text": "Tillage; primary and secondary tillage equipment, Zero and conservation tillage equipment Forces acting on tillage tools, Hitching systems and controls, Measurement of forces of tillage tools, Draft measurement of tillage equipment Types of dynamometer; spring, hydraulic, and strain gauge types."
+      },
+      {
+        "no": 3,
+        "text": "Earth moving equipment - their construction & working principles viz Bulldozer, Elevators, Scraper and Digger. Sowing, planting & transplanting equipment, various type Zero till ferti-drill Seed and planting metering devices, their calibration and adjustments. Furrow openers and covering devices. Fertilizer application equipment and their metering devices."
+      },
+      {
+        "no": 4,
+        "text": "Weed control and Plant protection equipment - sprayers and dusters, their calibration, selection, constructional features of different components and adjustments."
+      },
+      {
+        "no": 5,
+        "text": "Crop harvesting machinery, Principles & types of cutting mechanisms. Construction & adjustments of shear & impact-type cutting mechanisms. Brief description of mowers, windrowers, reapers, reaper binders and forage harvesters. Forage chopping & handling equipment. Description working principle of threshing machineries, grain and straw combine."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Principle of Farm Machinery, R.A Kepner, Roy Bainer;: CBS Publication"
+      },
+      {
+        "no": 2,
+        "book": "Agricultural Engineering; Radhey Lal: Saroj Publication"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted; btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (Farm Machinery)",
+    "source_history": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (first ingestion 2014-15); btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ag_y2_syllabus_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ag_y3-4_syllabus_2009-10.pdf (codes+EAG-302)",
+    "notes": "Print quirks (btech_ag_y2_syllabus_2014-15.pdf): Detail heading (p.6) prints 'NAG-303: Farm Machinery 4 (3+1)'. | The 'Text Book' block (p.7) is printed immediately after the NAG-353 Farm Machinery Lab experiment list and before the NAG-304 heading; attached here to the paired theory subject NAG-303. | Print kept verbatim in Unit-3: 'various type Zero till ferti-drill Seed and planting metering devices' (run-on line break in print). | Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Detailed credit print '4 (3+1)' (p5). | Scheme table (p2) prints name as 'Farm Machinary'; detailed section (p5) prints 'Farm Machinery'. | Text Book block prints after EAG-352 lab (p6) continuing onto p7; recorded here for the Farm Machinery group. | Book entries print glued punctuation verbatim: 'Principle of Farm Machinery,R.A Kepner, Roy Bainer;: CBS Publication' (p6); 'Agricultural Engineering;Radhey Lal: Saroj Publication' (p7). | Unit-4 prints 'adjustments.Principles' (p6); Unit-5 prints 'combines, .' (p6) - as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

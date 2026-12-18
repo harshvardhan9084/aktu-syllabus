@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0047",
+    "subject_id": "advanced-dbms",
+    "subject": "Advanced DBMS",
+    "subject_name_print": "NCS-069 Advanced DBMS",
+    "primary_code": "NCS069",
+    "all_codes": [
+      "NCS069"
+    ],
+    "code_history_all": "NCS069 (2015-16, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Transaction and schedules, Concurrent Execution of transaction, Conflict and View Serializability, Testing for Serializability, Concepts in Recoverable and Cascadeless schedules."
+      },
+      {
+        "no": 2,
+        "text": "Lock based protocols, time stamp based protocols, Multiple Granularity and Multiversion Techniques, Enforcing serializability by Locks, Locking system with multiple lock modes, architecture for Locking scheduler"
+      },
+      {
+        "no": 3,
+        "text": "Distributed Transactions Management, Data Distribution,fragmentation and Replication Techniques,Distributed Commit, Distributed Locking schemes, Long duration transactions,Moss Concurrency protocol."
+      },
+      {
+        "no": 4,
+        "text": "Issues of Recovery and atomicity in Distributed Databases, Traditional recovery techniques, Log based recovery, Recovery with Concurrent Transactions, Recovery in Message passing systems,Checkpoints, Algorithms for recovery line, Concepts in Orphan and Inconsistent Messages."
+      },
+      {
+        "no": 5,
+        "text": "Distributed Query Processing, Multiway Joins, Semi joins, Cost based query optimization for distributed database, Updating replicated data, protocols for Distributed Deadlock Detection, Eager and Lazy Replication Techniques"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz, Korth and Sudershan, Database System Concept’, Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna and Gehrke,’ Database Management System, Mc Graw Hill"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Garcia-Molina, Ullman,Widom,’ Database System Implementation’ Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Ceei and Pelagatti,’Distributed Database’, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Singhal and Shivratri, ’Advance Concepts in Operating Systems’ MC Graw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (5 |  | Departmental Elective-II | 2 | 1 | 0 | 15 | 10 | 25 | 50 | 75 | 3)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Page header prints 'Advanced DBMS' while the elective pool (p.3) prints 'Advance DBMS'. | Units I-V are identical to NCS-067 Distributed Database units in the source print (duplicated content of the university document). | Printed run-ons kept verbatim: 'Distribution,fragmentation', 'Techniques,Distributed Commit', 'transactions,Moss', 'systems,Checkpoints'; typo 'serializablity'. | The DE-II scheme row (p.3 row 5) prints no course code — marks/credit taken from that printed row. | W12a (owner directive D2 2026-11-13): noted typo(s) serializablity FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

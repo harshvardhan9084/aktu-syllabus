@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0242",
+    "subject_id": "artificial-intelligence-machine-learning",
+    "subject": "Artificial Intelligence & Machine Learning",
+    "subject_name_print": "Artificial Intelligence & Machine Learning",
+    "primary_code": "BBC501",
+    "all_codes": [
+      "BBC501"
+    ],
+    "code_history_all": "BBC501 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain basic concepts, foundation areas, historical development, applications of Artificial intelligence and intelligent agents."
+      },
+      {
+        "no": 2,
+        "text": "Apply uniformed, informed and local search techniques for solving AI problems"
+      },
+      {
+        "no": 3,
+        "text": "Understand, apply and analyze knowledge representation and reasoning techniques to create knowledge base of an intelligent machine."
+      },
+      {
+        "no": 4,
+        "text": "Identify fundamental concepts, types, issues and application areas of machine learning and data preprocessing."
+      },
+      {
+        "no": 5,
+        "text": "Apply and evaluate machine learning algorithms to solving real-world problems Introduction, types, components of learning process, issues, application areas and performance measurement criteria of learning algorithm."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Artificial Intelligence: Introduction, historical development, foundation areas, tasks and application areas. Intelligent Agents: Introduction, types and structure of intelligent agents. Computer Vision, Natural language processing."
+      },
+      {
+        "no": 2,
+        "text": "Searching Techniques: Introduction, Problem solving by searching, Searching for solutions, Uniformed and Informed searching techniques. Local search algorithms, Adversarial search methods, Search techniques used in games, Alpha-Beta pruning."
+      },
+      {
+        "no": 3,
+        "text": "Knowledge Representation and Reasoning: Propositional logic, Predicate logic, First order logic, Inference in first order logic, Clause form conversion, Resolution. Chaining: Concept, forward chaining and backward chaining, Utility theory and Probabilistic reasoning."
+      },
+      {
+        "no": 4,
+        "text": "Machine Learning: Introduction, types, components of learning process, issues, application areas and performance measurement criteria of learning algorithm, Data preprocessing, Data transformation, Scaling training and test data. Supervised Learning: Introduction, operations, types of learning algorithms, Regression, Classification algorithms – Decision tree, Support vector machine, K-Nearest Neighbors, Naïve Bayes."
+      },
+      {
+        "no": 5,
+        "text": "Unsupervised learning: Introduction, types, working, issues, application areas, clustering algorithms (K-means, Hierarchical), Association rule learning and dimensionality reduction. Reinforcement learning: Introduction, components, types, working, issues and application areas."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Russell S. and Norvig P., “Artificial Intelligence – A Modern Approach”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Rich E. and Knight K., “Artificial Intelligence”, McGraw Hill Publications."
+      },
+      {
+        "no": 3,
+        "book": "Charnik E. and McDermott D., “Introduction to Artificial Intelligence”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Patterson D. W., “Artificial Intelligence and Expert Systems”, PHI Publications."
+      },
+      {
+        "no": 5,
+        "book": "Khemani D., “A First Course in Artificial Intelligence”, McGraw Hill."
+      },
+      {
+        "no": 6,
+        "book": "Winston P. H., “Artificial Intelligence”, Pearson Education."
+      },
+      {
+        "no": 7,
+        "book": "Mitchell T.M., “Machine Learning”, McGraw Hill."
+      },
+      {
+        "no": 8,
+        "book": "Alpaydin E. “Introduction to Machine Learning”, MIT Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Artificial Intelligence & Machine Learning)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.3: CO5 cell prints an extra sentence duplicating the Unit-V intro ('Introduction, types, components of learning process, issues, application areas and performance measurement criteria of learning algorithm.') before its K3; transcribed verbatim inside CO5 text. | p.4: book 3 author printed 'Charnik E.' (likely Charniak); kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

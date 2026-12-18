@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S0612",
+    "subject_id": "computer-concepts-and-principles-of-programming",
+    "subject": "COMPUTER CONCEPTS AND PRINCIPLES OF PROGRAMMING",
+    "subject_name_print": "COMPUTER CONCEPTS AND PRINCIPLES OF PROGRAMMING",
+    "primary_code": "RCA101",
+    "all_codes": [
+      "RCA101"
+    ],
+    "code_history_all": "RCA101 (2016-17, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 1,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT 1:                                                                                                                                 08 Hours \nIntroduction to Computers: \nGenerations of Computer, Classification of Computers on various Parameters viz. Size, Purpose, Number \nof Users, Software, Application and System Software, Computer Hardware, Storage Devices, Memory \nHierarchy,  Magnetic Tape, Flash Memory, Cache and its Levels,  SSD. \nNumber System: Binary, Octal and Hexadecimal Number Systems, Inter-Conversions in Various \nNumbers Systems, BinaryArithmetic. \nUNIT 1:                                                                                                                                  06 Hours \nIntroduction to Operating System, Its Various Functions, Popular Operating Systems— Android, \nWindows, Difference between Linux and Unix, iOS, Google Chrome, Modern Computing Models: Cloud \nComputing Model and Its Benefits, Grid Computing, Green Computing, Internet of Things (IoT), Big \nData Analytics, Modern Applications of IT  \nUNIT 1:                                                                                                                                  10 Hours \nA Short History of Programming Languages, Development of Early Languages, Evolution of Software \nArchitectures, Role of Programming Languages, Attributes of a Good Language?Approaches to Problem \nSolving, Concept of Algorithm andFlow Charts, Machine Language, Assembly Language and High Level \nLanguage, Concept of Assembler, Compiler, Loader and Linker. \nLanguage Standardization and InternationalizationTranslators and Virtual Architectures,  Binding Times, \nSyntactic Elements of a Programming Language, Program-Sub Program Structure, Stages in Translation, \nAnalysis of Source Program, Synthesis of Object Program, Introduction to Python Programming. \nUNIT 1:                                                                                                                                  08 Hours \nData Objects, Variables and Constants, Data Types, Declarations, Type Checking and Type Conversion, \nAssignment and Initialization, Condition Checking, Looping, Structured Data Types, Arrays, Records, \nLists, Executable Objects, Methods  \nUNIT 1:                                                                                                                                  08 Hours \nNaming and Referencing Environments, Recursive Sub Programs,Static and Dynamic Scope, \nEncapsulation, Abstraction, Abstract Data Types, Classes, Inheritance, Objects and Message Passing,"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Programming Languages: Design and Implementation by Terrance W. Pratt, Marvin V. \nZalkowitz, T. V. Gopal, Fourth Edition, Pearson"
+      },
+      {
+        "no": 2,
+        "book": "Fundamentals of Computers, V. Raja Raman and Neeharika Adabala, Sixth Edition, PHI"
+      },
+      {
+        "no": 3,
+        "book": "Concepts, Techniques and Models of Computer Programming by Peter Van Roy and Seif Haridi, \nMIT Press"
+      },
+      {
+        "no": 4,
+        "book": "Computer Concepts: Introductory by June Jamrich Parsons & Dam Oja Eighth Edition Cengage \nLearning"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Programming Languages: Design and Implementation,Terrence W. Pratt, Prentice Hall Publishers"
+      },
+      {
+        "no": 2,
+        "book": "Computer Science- A Structured Programming Approach Using C, by Behrouz A. Forouzan, \nRichard F. Gilberg, Thomson, Third Edition [India Edition], 2007."
+      },
+      {
+        "no": 3,
+        "book": "Object- Oriented Programming with C++ by E. Balagurusamy"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted",
+    "source_scheme_line": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (COMPUTER CONCEPTS AND PRINCIPLES OF PROGRAMMING)",
+    "source_history": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca_y1_scheme_2016-17.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W8a §6b correction (W2/BOOK_NUMART entry-start numbering strip)",
+    "notes": "Print quirks (mca_y1_scheme_2016-17.pdf): All unit headings are printed as 'UNIT 1' instead of Unit-1, Unit-2, etc. | Reference book list contains duplicated numbering ('2. 2.' and '3. 3.'). | The scheme table spells the subject as 'Computer Concepts & Principals of Programming' while the detail page uses 'COMPUTER CONCEPTS AND PRINCIPLES OF PROGRAMMING'. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "reviewed_book_block;corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

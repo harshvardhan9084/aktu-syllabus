@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S2540",
+    "subject_id": "quality-toolkit-for-managers",
+    "subject": "Quality Toolkit For Managers",
+    "subject_name_print": "QUALITY TOOLKIT FOR MANAGERS",
+    "primary_code": "KMBOM03",
+    "all_codes": [
+      "KMBOM03"
+    ],
+    "code_history_all": "KMBOM03 (2019-20)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Learning Objective: This course is designed to help students understand the concepts of Quality\", \"Management &Control.  It is also intended to help the students develop sufficient level of\", \"competency to apply the quality improvement tools and techniques in organizations.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Quality Concepts : Evolution of Quality Management, Concepts of Product and Service Quality, \nDimensions of Quality, Quality Philosophies: Deming’s, Juran’s, Crosby’s Quality Philosophy, \nQuality Cost,  Quality Leadership"
+      },
+      {
+        "no": 2,
+        "text": "Process Quality Improvement : Graphical & statistical techniques, 7 QC tools, Regression \nControl charts, Process capability analysis, Measurement system Analysis, Design and Analysis \nof Experiment (DOE), Acceptance sampling  plan, Process failure mode and effect analysis \n(PFMEA).  SERVQUAL Model with application, case studies."
+      },
+      {
+        "no": 3,
+        "text": "Product Quality Improvement : Quality Function Deployment, Robust Design and Taguchi \nMethod, Design Failure Mode & Effect Analysis, Product Reliability Analysis."
+      },
+      {
+        "no": 4,
+        "text": "Quality Management : Quality Circles, TQM, Six Sigma, Six sigma for Process Improvement, \nSix Sigma in Product Development, Design for Six Sigma."
+      },
+      {
+        "no": 5,
+        "text": "Quality Standards : ISO-9000 and it concept of Quality management, ISO 14001, ISO 22000, \nISO 27001, OHSAS 18001 and QS 9000, Indian Quality standards, Benchmarking, Quality Audit, \nQuality Awards."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mitra A., Fundamentals of Quality Control and Improvement, PHI, 2nd Ed., 1998."
+      },
+      {
+        "no": 2,
+        "book": "Lt. Gen. H. Lal, “Total Quality Management”, Eastern Limited, 1990."
+      },
+      {
+        "no": 3,
+        "book": "Greg Bounds, “Beyond Total Quality Management”, McGraw Hill, 1994"
+      },
+      {
+        "no": 4,
+        "book": "Menon, H.G, “TQM in New Product manufacturing”, McGraw Hill 1992."
+      },
+      {
+        "no": 5,
+        "book": "D. C. Montgomery, Introduction to Statistical Quality Control, John Wiley & Sons, 3rd Edition."
+      },
+      {
+        "no": 6,
+        "book": "J Evans and W Linsay, The Management and Control of Quality, 6'th Edition, Thomson, 2005"
+      },
+      {
+        "no": 7,
+        "book": "Besterfield, D H et al., Total Quality Management, 3rd Edition, Pearson Education, 2008."
+      },
+      {
+        "no": 8,
+        "book": "D. C. Montgomery and G C Runger, Applied Statistics and Probability for Engineers, John Wiley & Sons, 4th Edition."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 pp.as-drafted",
+    "source_scheme_line": "mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 pp.as-drafted (QUALITY TOOLKIT FOR MANAGERS)",
+    "source_history": "mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from mba_y2_model-curriculum-rev-aicte_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_y2_model-curriculum-rev-aicte_2019-20.pdf): Double spaces present in several places (e.g., 'Quality Cost,  Quality Leadership', 'sampling  plan', '&Control.  It') | Missing space in 'Management &Control' (printed as '&Control') | Typo '6'th Edition' instead of '6th Edition' | Unit headings have multiple blank lines before the hour counts | Inconsistent spacing around '&' in 'Management &Control' | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: no_header_above at mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 p.6 | W10c2 probe: no_header_above at mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 p.None | W10f probe: code_found_no_header at mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 p.6; mba_y2_model-curriculum-rev-aicte_2019-20.pdf#a3e860282b02d1d6 p.69",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

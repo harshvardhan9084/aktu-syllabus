@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1986",
+    "subject_id": "mobile-application-development",
+    "subject": "Mobile Application Development",
+    "subject_name_print": "MOBILE APPLICATION DEVELOPMENT",
+    "primary_code": null,
+    "all_codes": [
+      "NOE-075"
+    ],
+    "code_history_all": "NOE-075 (2016-17, sem-7); NOE075 re-assigned by AKTU to Micro and Smart Systems per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model) -> NOE-075 (2016-17) - codes printed with detailed syllabus in btech_it_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 5, '2': 10, '3': 10, '4': 10, '5': 10}",
+    "units": [
+      {
+        "no": 1,
+        "text": "5 INTRODUCTION: Introduction to mobile applications – Embedded systems - Market and business drivers for mobile applications – Publishing and delivery of mobile applications – Requirements gathering and validation for mobile applications"
+      },
+      {
+        "no": 2,
+        "text": "10 BASIC DESIGN: Introduction – Basics of embedded systems design – Embedded OS - Design constraints for mobile applications, both hardware and software related – Architecting mobile applications – User interfaces for mobile applications – touch events and gestures – Achieving quality constraints – performance, usability, security, availability and modifiability."
+      },
+      {
+        "no": 3,
+        "text": "10 ADVANCED DESIGN: Designing applications with multimedia and web access capabilities – Integration with GPS and social media networking applications – Accessing applications hosted in a cloud computing environment – Design patterns for mobile applications."
+      },
+      {
+        "no": 4,
+        "text": "10 TECHNOLOGY I – ANDROID:  Introduction – Establishing the development environment – Android architecture – Activities and views – Interacting with UI – Persisting data using SQLite – Packaging and deployment – Interaction with server side applications – Using Google Maps, GPS and Wifi – Integration with social media applications."
+      },
+      {
+        "no": 5,
+        "text": "10 TECHNOLOGY II – iOS: Introduction to Objective C – iOS features – UI implementation – Touch frameworks – Data persistence using Core Data and SQLite – Location aware applications using Core Location and Map Kit – Integrating calendar and address book with social media application – Using Wifi - iPhone marketplace. Swift: Introduction to Swift, features of swift."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Charlie Collins, Michael Galpin and Matthias Kappler, “Android in Practice”, DreamTech, 2012"
+      },
+      {
+        "no": 2,
+        "book": "AnubhavPradhan, Anil V Despande  Composing Mobile Apps,Learn,explore,apply"
+      },
+      {
+        "no": 3,
+        "book": "James Dovey and Ash Furrow, “Beginning Objective C”, Apress, 2012"
+      },
+      {
+        "no": 4,
+        "book": "Jeff McWherter and Scott Gowell, \"Professional Mobile Application Development\", Wrox, 2012"
+      },
+      {
+        "no": 5,
+        "book": "David Mark, Jack Nutting, Jeff LaMarche and Frederic Olsson, “Beginning iOS 6 Development: Exploring the iOS SDK”, Apress, 2013."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (MOBILE APPLICATION DEVELOPMENT)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; NOE075 ownership transferred to micro-and-smart-systems per newest printed scheme/syllabus evidence (recorded B3 remedy); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, refbooks, codes+NOE-075); NOE075 ownership recorded per the 2016-17 print (code-reassigned NOE075: owned by micro-and-smart-systems; name identity -> mobile-application-development); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Open Elective I' (scheme row p.1, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL LECTURE: 45'. | Per-unit lecture-hour numbers printed on separate lines between UNIT heading and body; recorded in lectures_per_unit. | Printed typo 'AnubhavPradhan' (missing space) in reference book 2. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL LECTURE: 45'. | Hour counts print before unit bodies (leading '5'/'10' transcribed inline). | Book 2 prints without title quotes/publisher: 'AnubhavPradhan , Anil V Despande  Composing Mobile Apps,Learn ,explore,apply'. | Book list headed 'REFERENCES:' only (no separate textbooks). | Marks/credit from Sem-VII scheme slot row 'Open Elective I' (p.1). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0957",
+    "subject_id": "electrical-instrumentation-and-process-control",
+    "subject": "Electrical Instrumentation and Process Control",
+    "subject_name_print": "ELECTRICAL INSTRUMENTATION AND PROCESS CONTROL",
+    "primary_code": "EEE-504",
+    "all_codes": [
+      "EEE-504",
+      "EEN-701"
+    ],
+    "code_history_all": "EEE-504 (2009-10, sem-5) -> EEN-701 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Transducer – I: Definition, advantages of electrical transducers, classification, characteristics, factors affecting the choice of transducers, Potentiometers, Strain guages, Resistance thermometer, Thermistors, Thermocouples, LVDT,RVDT"
+      },
+      {
+        "no": 2,
+        "text": "Transducer – II : Capacitive, Piezoelectric Hall effect and opto electronic transducers. Measurement of Motion, Force pressure, temperature, flow and liquid level."
+      },
+      {
+        "no": 3,
+        "text": "Telemetry : General telemetry system, land line & radio frequency telemetering system, transmission channels and media, receiver & transmitter. Data Acquisition System: Analog data acquisition system, Digital data acquisition system, Modern digital data acquisition system."
+      },
+      {
+        "no": 4,
+        "text": "Display Devices and Recorders: Display devices, storage oscilloscope, spectrum analyzer, strip chart & x-y recorders, magnetic tape & digital tape recorders. Recent Developments: Computer aided measurements, fibre optic transducers, microsessors, smart sensors, smart transmitters."
+      },
+      {
+        "no": 5,
+        "text": "Process Control : Principle, elements of process control system, process characteristics, proportional (P), integral (I), Derivative (D), PI, PD and PID control modes. Electronic, Pneumatic & digital controllers."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A.K.Sawhney, “Advanced Measurements & Instrumentation”, Dhanpat Rai & Sons"
+      },
+      {
+        "no": 2,
+        "book": "B.C. Nakra & K.Chaudhry, “Instrumentation, Measurement and Analysis”, Tata Mc Graw Hill 2nd Edition."
+      },
+      {
+        "no": 3,
+        "book": "Curtis Johns, “Process Control Instrumentation Technology”, Prentice Hall"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 4,
+        "book": "E.O. Decblin, “Measurement System – Application & design”, Mc Graw Hill."
+      },
+      {
+        "no": 5,
+        "book": "W.D. Cooper and A.P. Beltried, “Electronics Instrumentation and Measurement Techniques” Prentice Hall International"
+      },
+      {
+        "no": 6,
+        "book": "Rajendra Prasad,”Electronic Measurement and Instrumentation Khanna Publisher"
+      },
+      {
+        "no": 7,
+        "book": "M.M.S. Anand, “Electronic Instruments and Instrumentation Technology” PHI International."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (ELECTRICAL INSTRUMENTATION AND PROCESS CONTROL)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (P, refbooks, codes+EEN-701)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed typos kept: 'Strain guages', 'microsessors', 'Curtis Johns', 'E.O. Decblin', 'A.P. Beltried'. | Scheme table prints 'Electrical Instrumentation & Process Control'; detailed header prints 'ELECTRICAL INSTRUMENTATION AND PROCESS CONTROL'. | Print quirks (btech_en_syllabus_2009-10.pdf): Scheme pairs codes ‘EEN-701/ EEE-504’ against this subject; both printed codes recorded. | Print typos kept: ‘Strain guages’, ‘microsessors’ (for microsensors), ‘Decblin’ (for Doebelin), ‘Beltried’, ‘LVDT,RVDT’ (missing space). | Reference books numbered 4-7 continuing from text books 1-3, as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

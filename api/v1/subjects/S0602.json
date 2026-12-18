@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0602",
+    "subject_id": "computer-based-numerical-and-statistical-techniques-lab",
+    "subject": "Computer Based Numerical and Statistical Techniques Lab",
+    "subject_name_print": "COMPUTER BASED NUMERICAL AND \nSTATISTICAL TECHNIQUES LAB | detailed-doc print: COMPUTER BASED NUMERICAL AND STATISTICAL TECHNIQUES LAB",
+    "primary_code": "MCA-252",
+    "all_codes": [
+      "MCA-252",
+      "NMCA-252"
+    ],
+    "code_history_all": "MCA-252 (2008-09, sem-2) -> NMCA-252 (2013-14) - codes printed with detailed syllabus in mca_syllabus_2013-14.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2013-14",
+    "first_introduced_session": "2008-09",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "to demonstrate the errors produced during numerical computations with floating point numbers."
+      },
+      {
+        "no": 2,
+        "exp": "to find roots of algebraic / trancedental equations using Bisection, Newton Raphson, regul-falsi \nmethods."
+      },
+      {
+        "no": 3,
+        "exp": "to determine interpolating polynomial using Langrange method, Newton’s divided difference method \nof interpolation"
+      },
+      {
+        "no": 4,
+        "exp": "to implement method of least square curve fitting."
+      },
+      {
+        "no": 5,
+        "exp": "to determine numerical differentiation."
+      },
+      {
+        "no": 6,
+        "exp": "to implement numerical integration using Trapezoidal rule and Simpson’s 3/8 rules."
+      },
+      {
+        "no": 7,
+        "exp": "to implement Runge-Kutta second order and fourth order method for solving differential equations"
+      },
+      {
+        "no": 8,
+        "exp": "to implement Predictor-Corrector method for solving differential equations"
+      },
+      {
+        "no": 9,
+        "exp": "to display various types of frequency chart"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted; mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted; mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted",
+    "source_scheme_line": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (COMPUTER BASED NUMERICAL AND \nSTATISTICAL TECHNIQUES LAB)",
+    "source_history": "mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (first ingestion 2008-09); mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (detailed syllabus ingested 2013-14); mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from mca_syllabus_2008-09.pdf; 2013-14: detailed syllabus ingested/verified from mca_syllabus_2013-14.pdf (L, T, experiments, session=2013-14, name_print, codes+NMCA-252); 2008-09: scheme-line corroboration from mca_y1_scheme-syllabus_2008-09.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (mca_syllabus_2008-09.pdf): Subject name printed split across two lines in header: 'COMPUTER BASED NUMERICAL AND' / 'STATISTICAL TECHNIQUES LAB' | Typo in experiment 3: 'trancedental' (likely 'transcendental') | Typo in experiment 3: 'conversions' (likely 'convergence') in 'rate of conversions of roots' | Typo in experiment 4: 'Bessels' (likely 'Bessel's') | Typo in experiment 4: 'Langranges' (likely 'Lagrange's') | Experiment 3 lacks a bullet marker in the PDF text layer; it appears as standalone text between bullets | NOTE printed after experiment list: 'Institutions are required to add four more experiments as per available expertise with them' | Print quirks (mca_syllabus_2013-14.pdf): Typo 'trancedental' for 'transcendental' | Typo 'regul-falsi' for 'regula-falsi' | Typo 'Langrange' for 'Lagrange' | Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner. | Print quirks (mca_y1_scheme-syllabus_2008-09.pdf): scheme table row only (p.2); detailed syllabus not printed in this document",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

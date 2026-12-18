@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S1871",
+    "subject_id": "maths-iv-engg-science-course",
+    "subject": "Maths IV/Engg. Science Course",
+    "subject_name_print": "Maths IV/Engg. Science Course",
+    "primary_code": null,
+    "all_codes": [
+      "KAS402"
+    ],
+    "code_history_all": "KAS402 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted; #54f982d6912f1431 pp.as-drafted",
+    "source_scheme_line": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted (Maths IV/Engg. Science Course)",
+    "source_history": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted (first ingestion 2019-20); #54f982d6912f1431 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_textile-chemistry_y2_model-curriculum_2019-20.pdf; : detailed syllabus ingested/verified from  (codes+KAS402); KAS402 ownership recorded per the  print (code-reassigned KAS402: owned by maths-iv; name identity -> maths-iv-engg-science-course)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_textile-chemistry_y2_model-curriculum_2019-20.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | Code KAS402 prints on this subject in the 2019-20 scheme, but the code is owned by maths-iv from its 2019-20 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.45 < 0.84 = different subject, not a print variant) | Print quirks (): scheme-row extraction empty | scheme table paired-cell print: the cell names TWO alternative subjects (member subjects own their own rows via their own docs); recorded B33/B37 SKIP_SLOT_PRINT class | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (full text layer probed) | W10f probe: no_primary_code",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

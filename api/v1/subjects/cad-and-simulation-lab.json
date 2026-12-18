@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S0421",
+    "subject_id": "cad-and-simulation-lab",
+    "subject": "CAD and Simulation Lab",
+    "subject_name_print": "CAD and Simulation Lab",
+    "primary_code": "NCH652",
+    "all_codes": [
+      "NCH652"
+    ],
+    "code_history_all": "NCH652 (2015-16, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of dynamic behavior of simple systems like tank in series, double effect evaporators, etc."
+      },
+      {
+        "no": 2,
+        "exp": "Design of simple flow network consisting of fittings and piping"
+      },
+      {
+        "no": 3,
+        "exp": "Design of complex flow network consisting of fittings, pumps and (horizontal, vertical & inclined) piping"
+      },
+      {
+        "no": 4,
+        "exp": "Design of CSTR reactor without heat transfer"
+      },
+      {
+        "no": 5,
+        "exp": "Design of CSTR reactor with heat transfer"
+      },
+      {
+        "no": 6,
+        "exp": "Working out VLE data for a multicomponent mixture"
+      },
+      {
+        "no": 7,
+        "exp": "Design of multicomponent distillation column (Fenske- Underwood- Gilliland approach)"
+      },
+      {
+        "no": 8,
+        "exp": "Design of TEMA type shell and tube heat exchanger (no phase change)"
+      },
+      {
+        "no": 9,
+        "exp": "Design of TEMA type shell and tube heat exchanger (with phase change)"
+      },
+      {
+        "no": 10,
+        "exp": "Steady state flowsheeting of a specific process"
+      },
+      {
+        "no": 11,
+        "exp": "Dynamic simulation of simple process systems with controllers"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (8 NCH652 CAD and Simulation Lab L0 T0 P2 CT10 TA10 Total20 ESE30 Subject50 Credits1)",
+    "source_history": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_che_syllabus_2015-16.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_che_syllabus_2015-16.pdf): Lab subject: printed experiment list only, no unit theory printed (complete as printed) | Note prints “Hysis” (sic, Hysys) and “softwares” (sic); experiment 7 prints “Fenske- Underwood- Gilliland” with spaced hyphens",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

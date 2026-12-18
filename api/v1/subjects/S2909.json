@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2909",
+    "subject_id": "thermodynamics-ii",
+    "subject": "Thermodynamics II",
+    "subject_name_print": "Thermodynamics II",
+    "primary_code": "NCH504",
+    "all_codes": [
+      "NCH504"
+    ],
+    "code_history_all": "NCH504 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "An Introduction to vapour-Liquid Equilibria, qualitative behaviour of the vapour-liquid equilibria (VLE), Simple models for vapourliquid, equilibria: Raoult’s and henry’s laws, dew point and bubble point calculations, VLE by modified raoult’s law and K-value correlations. Flash calculations."
+      },
+      {
+        "no": 2,
+        "text": "Solution Thermodynamics, theory fundamental property relation. The chemical potential and phase equilibria. Partial properties, equations relating molar and partial molar properties, partial properties in binary solutions, relations among partial properties, ideal gas mixtures, fugacity and fugacity coefficient for pure species, VLE for pure species, fugacity of a pure liquid, fugacity and fugacity coefficient for species in solution, the fundamental residual property relation, fugacity coefficients from the virial equation of state and generalized correlations, the ideal solution, the Lewis/Randall rule, excess properties. The excess Gibbs energy and the activity coefficient, the nature of excess properties."
+      },
+      {
+        "no": 3,
+        "text": "Solution Thermodynamics, Applications Liquid phase properties from VLE data. Fugacity. Activity coefficient. Excess Gibbs energy. Data reduction. Thermodynamic consistency. Models for the excess Gibbs energy. Local composition models. Property changes of mixing. Heat effects of mixing processes. Heats of solution. Enthalpy-Concentration diagrams."
+      },
+      {
+        "no": 4,
+        "text": "Chemical Reaction Equilibria, The reaction coordinate. Multi reaction stoichiometry. Application of equilibrium criteria to chemical reactions. The standard Gibbs energy change and equilibrium constant. Effect of temperature on the equilibrium constant. Evaluation of equilibrium constants. Relation of equilibrium constants to composition. Gas-phase and liquid-phase reactions. Equilibrium conversions for single reactions. Single phase reactions. Reactions in heterogeneous systems. Multi reaction equilibria. Fuel cells."
+      },
+      {
+        "no": 5,
+        "text": "Topics in Phase Equilibria The gamma/phi formulation of VLE. VLE from cubic equations of state. Equilibrium and stability. Liquid-liquid equilibrium. Vapour-liquid-liquid equilibrium. Solid-liquid equilibrium. Osmotic equilibrium and osmotic pressure."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Smith, J. M., H. C. Van Ness & M. M. Abbot; Introduction to chemical engineering thermodynamics."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bevan Ott. and Juliana Boerio-Goates; Chemical Thermodynamics Principles and Applications, Elsevier (India Print 2006)"
+      },
+      {
+        "no": 2,
+        "book": "Gopinath Halder; Introduction to Chemical Engineering Thermodynamics, PHI Learning Pvt. Ltd. 2009"
+      },
+      {
+        "no": 3,
+        "book": "J. Richard Elliott & Carl T. Lira; Introductory Chemical Engineering Thermodynamics, II Ed. Pearson"
+      },
+      {
+        "no": 4,
+        "book": "Thomas Engel & Philip Reid, Thermodynamics, Statistical Thermodynamics and Kinetics, Pearson"
+      },
+      {
+        "no": 5,
+        "book": "J. Rajaram & J. C. Kuriacose, Chemical Thermodynamics Classical, Statistical and Irreversible, Pearson"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (4 NCH504 Thermodynamics II L3 T1 P0 CT30 TA20 Total50 ESE100 Subject150 Credits4)",
+    "source_history": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_che_syllabus_2015-16.pdf",
+    "notes": "Print quirks (btech_che_syllabus_2015-16.pdf): Unit-1 prints run-together “vapourliquid” and lowercase “raoult’s law”, “henry’s laws” | Unit-2 opens “Solution Thermodynamics, theory fundamental property relation.” (sic; likely ‘theorem’) | Unit-5 opens “Topics in Phase Equilibria The gamma/phi formulation” with no punctuation after ‘Equilibria’ | Textbook prints “Abbot” (sic, commonly Abbott)",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

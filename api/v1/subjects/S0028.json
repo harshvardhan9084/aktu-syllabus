@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0028",
+    "subject_id": "advance-textile-chemistry-lab",
+    "subject": "Advance Textile Chemistry Lab",
+    "subject_name_print": "Advance Textile Chemistry Lab",
+    "primary_code": "RCT 653",
+    "all_codes": [
+      "RCT 653"
+    ],
+    "code_history_all": "RCT 653 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "Core Deptt.",
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Dyeing of woolen yarn with Levelling acid dyes"
+      },
+      {
+        "no": 2,
+        "exp": "Dyeing of woolen yarn Milling acid dyes"
+      },
+      {
+        "no": 3,
+        "exp": "Dyeing of woolen yarn chrome dyes"
+      },
+      {
+        "no": 4,
+        "exp": "Dyeing of woolen yarn 1:2 Metal Complex dyes"
+      },
+      {
+        "no": 5,
+        "exp": "Dyeing of silk yarn with Levelling acid dyes and 1:2 Metal Complex dyes"
+      },
+      {
+        "no": 6,
+        "exp": "Determination of Light fastness of Carpet"
+      },
+      {
+        "no": 7,
+        "exp": "Determination of Washing Fastness of carpet"
+      },
+      {
+        "no": 8,
+        "exp": "Determination of Rubbing Fastness of Carpet yarn."
+      },
+      {
+        "no": 9,
+        "exp": "Studies on various kinds of carpet finishes."
+      },
+      {
+        "no": 10,
+        "exp": "Printing of textile fabric with reactive dyes."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted (Advance Textile Chemistry Lab)",
+    "source_history": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_carpet-textile_y3_syllabus_2018-19.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH. THIRD YEAR (CARPET AND TEXTILE TECHNOLOGY)' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py)",
+    "notes": "Print quirks (btech_carpet-textile_y3_syllabus_2018-19.pdf): Scheme table p.14 row for RCT653 prints NO subject name in the text layer (only code, dept, L-T-P, marks, credit); the subject name 'Advance Textile Chemistry Lab' is taken from the subject's own detailed page (p.25) — pairing RCT653 (scheme Sl. No. 9) with this lab is positional inference, page image unavailable to confirm the scheme cell. | Experiments 5-8 printed with number+text on separate lines in the text layer — joined. | No NOTE block printed after the experiment list. | Lab marks: printed 50/50/100; second 50 recorded as sessional_ta=50 (CT-vs-TA sub-column not resolvable from text layer; page image unavailable; aligned with prior 2018-19 registry convention, cf. RME552).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

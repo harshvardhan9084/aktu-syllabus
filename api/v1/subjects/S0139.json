@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S0139",
+    "subject_id": "aircraft-system-lab",
+    "subject": "Aircraft System Lab",
+    "subject_name_print": "AIRCRAFT SYSTEM LAB",
+    "primary_code": "RAE751",
+    "all_codes": [
+      "RAE751",
+      "NAE-751"
+    ],
+    "code_history_all": "RAE751 (2019-20, sem-7) -> NAE-751 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Familiarization with various avionics systems such as High Frequency receiver. Very High Frequency receiver."
+      },
+      {
+        "no": 2,
+        "exp": "Functional Test of aircraft landing gear retraction system and its relevant indications in the cockpit."
+      },
+      {
+        "no": 3,
+        "exp": "Familiarization with pressure devices such as Pitot static system, Altimeters. Vertical speed indicator."
+      },
+      {
+        "no": 4,
+        "exp": "Familiarization with direct reading temperature indicating system."
+      },
+      {
+        "no": 5,
+        "exp": "Familiarization with Artificial horizons. Slip indicators and Direction gyros."
+      },
+      {
+        "no": 6,
+        "exp": "Familiarization with Magnetic compass and direct reading compass."
+      },
+      {
+        "no": 7,
+        "exp": "Familiarization with Fuel quantity indicating system."
+      },
+      {
+        "no": 8,
+        "exp": "Familiarization with Air speed indicator /Mach meter and Altitude reporting / alerting system."
+      },
+      {
+        "no": 9,
+        "exp": "Familiarization with Automatic Direction-finding system. VHF Omni Rang/Instrument Landing systems."
+      },
+      {
+        "no": 10,
+        "exp": "Functional Test of Aircraft Pressurization System on aircraft."
+      },
+      {
+        "no": 11,
+        "exp": "Identification of various components, pipelines with color coding on aircraft."
+      },
+      {
+        "no": 12,
+        "exp": "Study of hydraulic systems of various aircraft."
+      },
+      {
+        "no": 13,
+        "exp": "Study of pneumatic systems of various aircraft."
+      },
+      {
+        "no": 14,
+        "exp": "Study of brake systems of various aircraft."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (AIRCRAFT SYSTEM LAB)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE-751)",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Lab instruction line printed verbatim: 'Minimum 10 out of following such Experiments (or such experiments)'. | Scheme table prints ESE 50 and TA 50; CT cell printed blank. | Print quirks (btech_ae_y4_syllabus_2016-17.pdf): Typo: 'Rang' should be 'Range' in 'VHF Omni Rang/Instrument Landing systems.' | Typo: 'principals' should be 'principles' in heading 'Familiarization with gyroscopic principals' | The list is grouped under bullet-point headings; the numbered items restart within each group. | The instruction 'Say minimum 10 out of following (or such Experiments)' is printed before the list.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

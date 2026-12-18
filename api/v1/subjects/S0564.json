@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S0564",
+    "subject_id": "computational-biology",
+    "subject": "Computational Biology",
+    "subject_name_print": "COMPUTATIONAL BIOLOGY",
+    "primary_code": "BBI303",
+    "all_codes": [
+      "BBI303"
+    ],
+    "code_history_all": "BBI303 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Recall the historical contributions, scope, and basic tools  (NCBI, file formats) used in bioinformatics."
+      },
+      {
+        "no": 2,
+        "text": "Understand the structure and purpose of various biological databases and describe their applications in biological research."
+      },
+      {
+        "no": 3,
+        "text": "Apply methods of sequence alignment using scoring matrices and interpret results from multiple sequence alignment tools."
+      },
+      {
+        "no": 4,
+        "text": "Analyze predictive methods like gene/protein prediction, molecular visualization, and phylogenetic analysis."
+      },
+      {
+        "no": 5,
+        "text": "Explain and analyze the stages of the drug discovery pipeline including target identification, lead optimization, and chemical libraries."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "HISTORY, SCOPE AND IMPORTANCE -aims and tasks of Bioinformatics-applications of Bioinformatics - challenges and opportunities - introduction to NCBI data model- Various file formats for biological sequences"
+      },
+      {
+        "no": 2,
+        "text": "DATABASES - TOOLS AND THEIR USES: Importance of databases - Biological databases-primary sequence databases- Composite sequence databases- Secondary databases- nucleic acid sequence databases - Protein sequence data bases - structure databases - bibliographic databases"
+      },
+      {
+        "no": 3,
+        "text": "SEQUENCEALIGNMENTMETHODS: Sequence analysis of biological data-Significance of sequence alignment- pairwise sequence alignment methods-Use of scoring matrices and gap penalties in sequence alignments- multiple sequence alignment methods - Tools and application of multiple sequence alignment."
+      },
+      {
+        "no": 4,
+        "text": "PREDICTIVE METHODS USING DNA AND PROTEIN SEQUENCES: Gene predictions strategies - protein prediction strategies - molecular visualization tools phylogenetic analysis: Concept of trees- phylogenetic trees and multiple alignments"
+      },
+      {
+        "no": 5,
+        "text": "DRUG DISCOVERY PROCESS: Discovering a drug-target identification and validation-identifying the lead compound- optimization of lead compound-chemical libraries."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S.C. Rastogi & others, “Bioinformatics- Concepts, Skills, and Applications”, CBS Publishing, 2003."
+      },
+      {
+        "no": 2,
+        "book": "Andreas D Baxevanis & BF Francis,\"Bioinformatics- Apracticalguide to analysis of Genes & Proteins\",John Wiley, 2000."
+      },
+      {
+        "no": 3,
+        "book": "TK Attwood, DJ Parry-Smith, ”Introduction to Bioinformatics”, Pearson Education, 1stEdition, 11th Reprint 2005."
+      },
+      {
+        "no": 4,
+        "book": "CSV Murthy,”Bioinformatics”,Himalaya PublishingHouse,1st Edition 2003"
+      },
+      {
+        "no": 5,
+        "book": "David W.Mount“Bioinformatics sequence andgenomeanalysis, Cold spring harbor laboratory press, 2004."
+      },
+      {
+        "no": 6,
+        "book": "S.Ignacimuthu,S.J.“Basic Bioinformatics’,Narosa Publishing House, 1995."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (COMPUTATIONAL BIOLOGY)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.6) prints the code with a space: 'BBI 303'; scheme table (p.2) prints 'BBI303'. | Unit III heading prints run-together 'SEQUENCEALIGNMENTMETHODS' — kept verbatim. | CO1 prints a double space before '(NCBI, file formats)' — kept verbatim. | Textbook heading prints 'Text Book (s)'. | Textbook 2 prints 'Apracticalguide' run together and ASCII double quotes — kept verbatim. | Textbook 3 prints '1stEdition' run together — kept verbatim. | Textbook 4 prints 'PublishingHouse' run together — kept verbatim. | Textbook 5 prints 'andgenomeanalysis' run together with unclosed quote — kept verbatim. | Textbook 6 prints mismatched quotes '“Basic Bioinformatics’' — kept verbatim. | Each unit prints 'Proposed Lecture 08'. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

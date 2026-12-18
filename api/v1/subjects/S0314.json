@@ -1,0 +1,195 @@
+{
+  "data": {
+    "rr_id": "S0314",
+    "subject_id": "big-data-mca",
+    "subject": "Big Data",
+    "subject_name_print": "Big Data",
+    "primary_code": "KCA022",
+    "all_codes": [
+      "KCA022",
+      "BMC022",
+      "NMCAE44",
+      "RCA-E45",
+      "RCAI025"
+    ],
+    "code_history_all": "KCA022 (2021-22, sem-3) -> BMC022 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> NMCAE44 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCA-E45 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf -> RCAI025 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate knowledge of Big Data Analytics concepts and its applications in \nbusiness."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate functions and components of Map Reduce Framework and HDFS."
+      },
+      {
+        "no": 3,
+        "text": "Develop queries in NoSQL environment."
+      },
+      {
+        "no": 4,
+        "text": "Explain process of developing Map Reduce based distributed processing \napplications."
+      },
+      {
+        "no": 5,
+        "text": "Explain process of developing applications using HBASE, Hive, Pig etc."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Big Data: Types of digital data, history of Big Data innovation, \nintroduction to Big Data platform, drivers for Big Data, Big Data architecture and \ncharacteristics, 5 Vs of Big Data, Big Data technology components, Big Data \nimportance and applications, Big Data features – security, compliance, auditing and \nprotection, Big Data privacy and ethics, Big Data Analytics, Challenges of \nconventional systems, intelligent data analysis, nature of data, analytic processes \nand tools, analysis vs reporting, modern data analytic tools."
+      },
+      {
+        "no": 2,
+        "text": "Hadoop: History of Hadoop, Apache Hadoop, the Hadoop Distributed File System, \ncomponents of Hadoop, data format, analyzing data with Hadoop, scaling out, \nHadoop streaming, Hadoop pipes, Hadoop Echo System. \nMap-Reduce: Map-Reduce framework and basics, how Map Reduce works, \ndeveloping a Map Reduce application, unit tests with MR unit, test data and local \ntests, anatomy of a Map Reduce job run, failures, job scheduling, shuffle and sort, \ntask execution, Map Reduce types, input formats, output formats, Map Reduce \nfeatures, Real-world Map Reduce"
+      },
+      {
+        "no": 3,
+        "text": "HDFS (Hadoop Distributed File System): Design of HDFS, HDFS concepts, \nbenefits and challenges, file sizes, block sizes and block abstraction in HDFS, data \nreplication, how does HDFS store, read, and write files, Java interfaces to HDFS, \ncommand line interface, Hadoop file system interfaces, data flow, data ingest with \nFlume and Scoop, Hadoop archives, Hadoop I/O: Compression, serialization, Avro \nand file-based data structures. Hadoop Environment: Setting up a Hadoop cluster, \ncluster specification, cluster setup and installation, Hadoop configuration, security in \nHadoop, administering Hadoop, HDFS monitoring & maintenance, Hadoop \nbenchmarks, Hadoop in the cloud"
+      },
+      {
+        "no": 4,
+        "text": "Hadoop Eco System and YARN: Hadoop ecosystem components, schedulers, fair \nand capacity, Hadoop 2.0 New Features – Name Node high availability, HDFS \nfederation, MRv2, YARN, Running MRv1 in YARN. \nNoSQL Databases: Introduction to NoSQL MongoDB: Introduction, data types, \ncreating, updating and deleing documents, querying, introduction to indexing, capped \ncollections \nSpark: Installing spark, spark applications, jobs, stages and tasks, Resilient \nDistributed Databases, anatomy of a Spark job run, Spark on YARN \nSCALA: Introduction, classes and objects, basic types and operators, built-in control \nstructures, functions and closures, inheritance."
+      },
+      {
+        "no": 5,
+        "text": "Hadoop Eco System Frameworks: Applications on Big Data using Pig, Hive and \nHBase \nPig : Introduction to PIG, Execution Modes of Pig, Comparison of Pig with \nDatabases, Grunt, Pig Latin, User Defined Functions, Data Processing operators, \nHive - Apache Hive architecture and installation, Hive shell, Hive services, Hive \nmetastore, comparison with traditional databases, HiveQL, tables, querying data and \nuser defined functions, sorting and aggregating, Map Reduce scripts, joins & \nsubqueries. \nHBase – Hbase concepts, clients, example, Hbase vs RDBMS, advanced usage, \nschema design, advance indexing, Zookeeper – how it helps in monitoring a cluster, \nhow to build applications with Zookeeper. IBM Big Data strategy, introduction to \nInfosphere, BigInsights and Big Sheets, introduction to Big SQL."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Michael Minelli, Michelle Chambers, and Ambiga Dhiraj, \"Big Data, Big Analytics: Emerging \nBusiness Intelligence and Analytic Trends for Today's Businesses\", Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Big-Data Black Book, DT Editorial Services, Wiley."
+      },
+      {
+        "no": 3,
+        "book": "Dirk deRoos, Chris Eaton, George Lapis, Paul Zikopoulos, Tom Deutsch, \"Understanding Big \nData Analytics for Enterprise Class Hadoop and Streaming Data\", McGrawHill."
+      },
+      {
+        "no": 4,
+        "book": "Thomas Erl, Wajid Khattak, Paul Buhler, \"Big Data Fundamentals: Concepts, Drivers and \nTechniques\", Prentice Hall."
+      },
+      {
+        "no": 5,
+        "book": "Bart Baesens \"Analytics in a Big Data World: The Essential Guide to Data Science and its \nApplications (WILEY Big Data Series)\", John Wiley & Sons"
+      },
+      {
+        "no": 6,
+        "book": "Arshdeep Bahga, Vijay Madisetti, \"Big Data Science & Analytics: A Hands On Approach \", VPT"
+      },
+      {
+        "no": 7,
+        "book": "Anand Rajaraman and Jeffrey David Ullman, \"Mining of Massive Datasets\", CUP"
+      },
+      {
+        "no": 8,
+        "book": "Tom White, \"Hadoop: The Definitive Guide\", O'Reilly."
+      },
+      {
+        "no": 9,
+        "book": "Eric Sammer, \"Hadoop Operations\", O'Reilly."
+      },
+      {
+        "no": 10,
+        "book": "Chuck Lam, \"Hadoop in Action\", MANNING Publishers"
+      },
+      {
+        "no": 11,
+        "book": "Deepak Vohra, \"Practical Hadoop Ecosystem: A Definitive Guide to Hadoop-Related \nFrameworks and Tools\", Apress"
+      },
+      {
+        "no": 12,
+        "book": "E. Capriolo, D. Wampler, and J. Rutherglen, \"Programming Hive\", O'Reilly"
+      },
+      {
+        "no": 13,
+        "book": "Lars George, \"HBase: The Definitive Guide\", O'Reilly."
+      },
+      {
+        "no": 14,
+        "book": "Alan Gates, \"Programming Pig\", O'Reilly."
+      },
+      {
+        "no": 15,
+        "book": "Michael Berthold, David J. Hand, \"Intelligent Data Analysis\", Springer."
+      },
+      {
+        "no": 16,
+        "book": "Bill Franks, \"Taming the Big Data Tidal Wave: Finding Opportunities in Huge Data Streams with \nAdvanced Analytics\", John Wiley & sons."
+      },
+      {
+        "no": 17,
+        "book": "Glenn J. Myatt, \"Making Sense of Data\", John Wiley & Sons"
+      },
+      {
+        "no": 18,
+        "book": "Pete Warden, \"Big Data Glossary\", O'Reilly"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (Big Data)",
+    "source_history": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (first ingestion 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y2_syllabus_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit2, unit3, unit4, unit5, co3, L, T, P...); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCAE44); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (codes+RCA-E45); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (codes+RCAI025); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y2_syllabus_2021-22.pdf): CO numbering printed as CO1, CO2, etc. without space. | CO5 KL printed as 'K2,K5' without space after comma. | Unit II contains 'Hadoop Echo System' (likely typo for 'Ecosystem'). | Unit IV contains 'deleing' (likely typo for 'deleting'). | Unit IV contains 'Resilient Distributed Databases' (likely intended 'Resilient Distributed Datasets'). | Unit III contains 'Scoop' (likely intended 'Sqoop'). | Unit V text is split across pages 22 and 23. | Suggested Readings list has 18 items, numbered 1-18. | subject_id 'big-data' is owned by another course's row; id suffixed to 'big-data-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:big-data — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2025-26.pdf): Scheme table (page 2) shows LTP 3-1-0 with credit 3 for Elective-2, but detailed syllabus header prints 4-0-0 | Unit IV contains 'deleing' (likely typo for 'deleting') | CO5 KL printed as 'K2,K5' without space after comma | Print quirks (mca_y3_syllabus_2015-16.pdf): LTP '3 1 0' printed on separate line before unit table | Odd double spaces in text e.g., 'big  data', 'Crowd sourcing  analytics', 'sharding and  replication', 'partitioning and  combining', 'Avro  file-based' | 'inter and trans firewall analytics' appears as printed (possibly intended 'inter and trans firewall analytics') | Print quirks (mca_y3_syllabus_2018-19.pdf): Reference numbering is out of order: printed sequence is 1, 2, 3, 4, 7, 5, 6, 7, 8, 9 (7 appears twice; 5 and 6 appear after 7) | Stray '3.' glyph appears on the continuation line of reference 2 (wrapped cell artifact): '3. Polyglot Persistence\"', Addison-Wesley Professional, 2012.' | Header printed as 'REFRENCES' (misspelled) | Extra spaces preserved: 'big data and   algorithmic trading', 'Crowd  sourcing   Analytics' | Possible typo 'oppression' (likely 'compression') in Unit III | Spacing oddities around commas: 'risk and big data ,credit', 'distribution models ,sharing', 'scaling out , Hadoop', etc. | Print quirks (mca_y5_syllabus_2021-22.pdf): space before UNIT-II heading | risk and big data ,credit — space before comma | oppression (printed; likely compression) | sharing (printed; likely sharding) | Cassandra clients , Hadoop integration — space before comma | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (Big Data) (mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c p.23) | W10g probe: no_print_found @ cited scheme docs scanned (mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826, mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1, mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3) — no printed scheme row recoverable",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

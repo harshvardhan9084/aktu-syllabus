@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0555",
+    "subject_id": "complexity-theory-mca",
+    "subject": "Complexity Theory",
+    "subject_name_print": "Complexity Theory",
+    "primary_code": "NBC-8051",
+    "all_codes": [
+      "NBC-8051"
+    ],
+    "code_history_all": "NBC-8051 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Models of Computation, resources (time and space), algorithms, computability, complexity."
+      },
+      {
+        "no": 2,
+        "text": "Complexity classes, P/NP/PSPACE, reduction s, hardness, completeness, hierarchy, relationships between \ncomplexity classes."
+      },
+      {
+        "no": 3,
+        "text": "Randomized computation and complexity; Logical characterizations, incompleteness; Approximability."
+      },
+      {
+        "no": 4,
+        "text": "Circuit complexity, lower bounds; Parallel computation and complexity; Counting problems; Interactive \nproofs."
+      },
+      {
+        "no": 5,
+        "text": "Probabilistically checkable proofs; Communication complexity; Quantum computation"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Christos H. Papadimitriou. Combinatorial Optimization: Algorithms and Complexity, Prentice-Hall"
+      },
+      {
+        "no": 2,
+        "book": "Sanjeev Arora and Boaz Barak, Complexity Theory: A Modern Approach, Cambridge University Press"
+      },
+      {
+        "no": 3,
+        "book": "Steven Homer, Alan L. Selman, Computability and Complexity Theory, Springer"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (Complexity Theory)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Unit II contains 'reduction s' which appears to be a printed typo for 'reductions' | No reference books are listed for this subject | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'complexity-theory' is owned by another course's row; id suffixed to 'complexity-theory-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:complexity-theory — kept separate; course boundaries are real. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S1838",
+    "subject_id": "mass-transfer-operations-i",
+    "subject": "MASS TRANSFER OPERATIONS - I",
+    "subject_name_print": "MASS TRANSFER OPERATIONS - I | detailed-doc print: Mass Transfer Operations I (DE-IV lists pp.6/p.49, codes EPL-044 / ECH 501) / ECH 501 / EPL 044: Mass Transfer Operations - I (syllabus page)",
+    "primary_code": "ECH501",
+    "all_codes": [
+      "ECH501",
+      "EPL044"
+    ],
+    "code_history_all": "ECH501 (2009-10, sem-5) -> EPL044 (2009-10) - codes printed with detailed syllabus in btech_plastic_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Diffusion Molecular and turbulent diffusion, diffusion coefficient. Fick's Law of diffusion, measurement and estimation of diffusivity. Diffusion in multi component gas mixtures. Diffusion in solids: Molecular, Knud sen and surface diffusion. Inter phase mass transfer: Mass Transfer Coefficients, diffusion between phases, equilibrium solubility of gases in liquids. Mass Transfer theories. Mass transfer in fluidized beds."
+      },
+      {
+        "no": 2,
+        "text": "Adsorption and Stripping Equipments, gas-liquid equilibria, Henry's Law, selection of solvent, adsorption in tray column, graphical and analytical methods. Adsorption in packed columns. HTU, NTU &HETP concepts, design equations for packed column."
+      },
+      {
+        "no": 3,
+        "text": "Humidification and Dehumidification Vapour liquid equilibrium and enthalpy for a pure substance, vapour-pressure-temperature curve, vapour gas mixtures, definitions and derivatives of relationships related with humidity, fundamental concept of humidification, dehumidification and water cooling, wet bulb temperature, adiabatic and non-adiabatic operation, evaporation cooling, classification and design of cooling towers."
+      },
+      {
+        "no": 4,
+        "text": "Drying Solid-gas equilibria, definition of moisture contents, types of batch and continuous dryers, rate of batch drying, time of drying, mechanism of batch drying, continuous drying."
+      },
+      {
+        "no": 5,
+        "text": "Crystallization Equilibrium yield of crystallization, heat and mass transfer rates in Crystallization, theories of crystallization. Classification and design of crystallizers."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Treybal, R \"Mass Transfer Operations\", 3rd ed. New York: McGraw-Hill, (1980)."
+      },
+      {
+        "no": 2,
+        "book": "Sherwood T. K., Pigford R. L. and ilke P. \"Mass Transfer\" McGraw Hill (1975)."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Foust A. S. et.al. \"Principles of Unit Operations\" John Wiley (1980)."
+      },
+      {
+        "no": 2,
+        "book": "Geankoplis, C.J.. \"Transport Processes and Unit Operations\", 3rd ed. Prentice Hall. (1993)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (MASS TRANSFER OPERATIONS - I)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10); btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_plastic_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, P, lpu, textbooks...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Scheme (p.4) prints 'MassTransfer Operations-I' (missing space); syllabus heading prints 'MASS TRANSFER OPERATIONS - I' | Printed garble kept verbatim: book 2 author 'ilke P.' (Wilke printed correctly in ECH601's copy of same book); 'crystallization,Theories', 'crystal.,' | Print quirks (btech_plastic_syllabus_2009-10.pdf): DE-IV list p.6 prints 'ECH 501' vs p.49 list 'ECH 501 / EPL 044'; syllabus heading 'ECH 501 / EPL 044'. | Typos kept verbatim: 'Knud sen', 'ilke P.' (Wilke), '&HETP', 'C.J..' double period, Unit-II heading prints 'Adsorption' (for Absorption/Stripping context) kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

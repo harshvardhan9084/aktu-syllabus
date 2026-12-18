@@ -1,0 +1,276 @@
+{
+  "data": {
+    "rr_id": "S0254",
+    "subject_id": "automation-and-robotics",
+    "subject": "Automation and Robotics",
+    "subject_name_print": "AUTOMATION AND ROBOTICS",
+    "primary_code": "BOE302",
+    "all_codes": [
+      "BOE302",
+      "BOE402",
+      "BOE302H",
+      "BOE402H",
+      "NOE084",
+      "EOE-084",
+      "NME-044",
+      "KMT053",
+      "RPI701",
+      "ROE-075",
+      "KOE091",
+      "BOE093"
+    ],
+    "code_history_all": "BOE302 (2023-24) / BOE402 (2023-24) / BOE302H (2023-24) / BOE402H (2023-24) -> NOE084 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf -> EOE-084 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NME-044 (2016-17) - codes printed with detailed syllabus in btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf -> KMT053 (2020-21) - codes printed with detailed syllabus in btech_mfg-tech_syllabus_2020-21.pdf -> RPI701 (2019-20) - codes printed with detailed syllabus in btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf -> ROE-075 () - codes printed with detailed syllabus in  -> KOE091 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE093 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2023-24",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concept of automation, its classification and terminology"
+      },
+      {
+        "no": 2,
+        "text": "Understand the concept of basic principles of Robots."
+      },
+      {
+        "no": 3,
+        "text": "Understand and interpret the components of Industrial Automation"
+      },
+      {
+        "no": 4,
+        "text": "Understand the basic elements of Automation in manufacturing."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Automation & Robotics in different industrial applications"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Automation: Definition, Advantages, goals, types, need, \nlaws \nand \nprinciples \nof \nAutomation. \nElements \nof \nAutomation. Fluid power and its elements, application of \nfluid power, Pneumatics vs. Hydraulics, benefit and \nlimitations of pneumatics and hydraulics systems, Role of \nRobotics in Industrial Automation."
+      },
+      {
+        "no": 2,
+        "text": "Manufacturing Automation: Classification and type of \nautomatic transfer machines; Automation in part handling \nand feeding, Analysis of automated flow lines, design of \nsingle model, multimode and mixed model production \nlines. Programmable Manufacturing Automation CNC \nmachine tools, Machining centers, Programmable robots, \nRobot time estimation in manufacturing operations."
+      },
+      {
+        "no": 3,
+        "text": "Robotics: Definition, Classification of Robots - Geometric \nclassification and Control classification, Laws of Robotics, \nRobot Components, Coordinate Systems, Power Source. \nRobot anatomy, configuration of robots, joint notation \nschemes, work volume, manipulator kinematics, position \nrepresentation, forward and reverse transformations, \nhomogeneous transformations in robot kinematics, D-H \nnotations, kinematics equations, introduction to robot arm \ndynamics."
+      },
+      {
+        "no": 4,
+        "text": "Robot Drives and Power Transmission Systems: Robot drive \nmechanisms: Hydraulic/Electric/Pneumatics, servo & \nstepper motor drives, Mechanical transmission method: \nGear transmission, Belt drives, Rollers, chains, Links, \nLinear to Rotary motion conversion, Rotary-to-Linear \nmotion conversion, Rack and Pinion drives, Lead screws, \nBall Bearings. Robot end Effectors: Classification of End \neffectors – active and passive grippers, Tools as end \neffectors, Drive system for rippers. Mechanical, vacuum \nand magnetic grippers. \nGripper force analysis and gripper design."
+      },
+      {
+        "no": 5,
+        "text": "Robot \nSimulation: \nMethods of \nrobot \nprogramming, \nSimulation concept, Off-line programming, advantages of \noffline \nprogramming. \nRobot \nApplications: \nRobot \napplications in manufacturing-Material transfer and \nmachine loading/unloading, Processing operations like \nWelding & painting, Assembly operations, Inspection \nautomation, Limitation of usage of robots in processing \noperation. Robot cell design and control, Robot cell layouts-\nMultiple robots & Machine interference."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "An Introduction to Robot Technology, by Coifet Chirroza, Kogan Page."
+      },
+      {
+        "no": 2,
+        "book": "Robotics for Engineers, by Y. Koren, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Robotic: Control, Sensing, Vision and Intelligence, by Fu, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Introduction to Industrial Robotics, by Nagrajan, Pearson India."
+      },
+      {
+        "no": 5,
+        "book": "Robotics, by J.J. Craig, Addison-Wesley."
+      },
+      {
+        "no": 6,
+        "book": "Industrial Robots, by Groover, McGraw Hill."
+      },
+      {
+        "no": 7,
+        "book": "Robotic Engineering - An Integrated Approach : Richard D. Klafter Thomas A."
+      },
+      {
+        "no": 8,
+        "book": "Robots & Manufacturing Automation, by Asfahl, Wiley."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Introduction to Robotics (Mechanics and control), J.J.Craig Pearson Education Asia 2002."
+      },
+      {
+        "no": 2,
+        "book": "Program logic controllers, W.Bolton,Elsevier 2009."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except ME and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted; btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted; btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted; btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted; btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted; btech_open-electives-science_2009-10.pdf#db1f836f585af9c4 pp.as-drafted; btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted; #cff8a21a7f52052f pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (2. BOE302/ BOE402 BOE302H/BOE402H Automation and Robotics — Any Engg. Branch except ME and allied branches)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_env_y4_syllabus_2016-17.pdf#c2eff0f0adde9801 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (detailed syllabus ingested 2009-10); btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (detailed syllabus ingested 2016-17); btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted (detailed syllabus ingested 2019-20); btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted (detailed syllabus ingested 2020-21); btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted (detailed syllabus ingested 2019-20); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17); btech_open-electives-science_2009-10.pdf#db1f836f585af9c4 pp.as-drafted (detailed syllabus ingested 2009-10); btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted (detailed syllabus ingested 2019-20); #cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested ); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested 2020-21); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (codes+NOE084); 2016-17: scheme-line corroboration from btech_cse_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EOE-084); 2016-17: scheme-line corroboration from btech_ece_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2009-10: scheme-line corroboration from btech_ee_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_env_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2009-10: scheme-line corroboration from btech_ft_syllabus-rev_2009-10.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ft_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_it_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf (codes+NME-044); 2019-20: scheme-line corroboration from btech_me_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_mfg-tech_syllabus_2020-21.pdf (codes+KMT053); 2019-20: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf (codes+RPI701); 2016-17: scheme-line corroboration from btech_mfg-tech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2009-10: scheme-line corroboration from btech_open-electives-science_2009-10.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+ROE-075); : scheme-line corroboration from  (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_y4_open-electives_2020-21.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (codes+KOE091); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); : scheme-line corroboration from btech_ee_y4_syllabus.pdf (no field changes; provenance/history extended); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks: Text Books item 2 prints a stray '5.' inline before 'Richard Zurawski' ('…PHI, New Delhi, 2011. 5.Richard Zurawski…'); item 5 (R K Mittal and I J Nagrath) is separately numbered — span-verified genuine print | Reference list heading prints singular 'Reference book' | Run-on kept verbatim: 'Transducers &sensors' | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): Text Books item 2 prints a stray '5.' inline before 'Richard Zurawski' ('…PHI, New Delhi, 2011. 5.Richard Zurawski…'); item 5 (R K Mittal and I J Nagrath) is separately numbered — span-verified genuine print | Reference list heading prints singular 'Reference book' | Run-on kept verbatim: 'Transducers &sensors' | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): NO Unit-I..V headings are printed; the subject prints six numbered topics ('1.' to '6.'). Topics transcribed under units keys 1-6 verbatim; no lecture counts printed. | Book list headed 'Text/Reference Books:'. | Printed typos kept verbatim: 'Seroo system', 'material handing', 'Coifet Chirroza', 'Gonzalez Y& CSG Lee', 'Nagel Octrey', 'Wily Eastern', 'Mcgraw Hill'. | No COs/K-levels, objectives, eligibility or prerequisites printed. | Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Open Elective II' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | No UNIT headings are printed for this subject — content is a numbered topic list (1-6); the full list is stored under units key '1' for schema compliance. | No per-unit lecture hours and no TOTAL line printed for this subject. | Reference book 6 is truncated in the print itself: '6. Asfahl, “Robots & Manufacturing Automat' — no closing quote or continuation on the page (verified against page image). | Printed heading 'Text/Reference Books:' is a combined list; stored under reference_books. | Printed typos kept: 'Seroo system' (Servo), 'material handing' (handling), 'Coifet Chirroza', 'Grover' (Grover/Nagel author line), 'Nagel Octrey'. | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): scheme-row-only; detailed syllabus not printed in this document | printed in the '** Open Electives-II' footnote pool (p.2); semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '1. EOE 08* Open Elective-II** 3 1 0 30 20 50 100 150 4' (p.2) | subject_type from printed scheme row label 'Open Elective-II**' | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): scheme-row-only; detailed syllabus not printed in this document. | Printed only in the pool footnote list (code printed with hyphen 'NOE-084'); L-T-P/marks/credit taken from pool slot row 'NOE 08* Open Elective-II**' p.2 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); individual marks row not printed. | Print quirks (btech_ee_syllabus_2009-10.pdf): scheme-row-only; detailed syllabus not printed in this document | OPEN ELECTIVE-II list (p9); Sem VIII scheme slot row 1 prints 'EEE-081- EOE-084 Open Elective-II' (p7; 'EEE-081' likely printed typo for EOE-081); slot marks 30/20/50/100/150, credit 4, L-T-P 3-1-0. | Print quirks (btech_env_y4_syllabus_2016-17.pdf): Pool list (p5) prints code with internal space 'NOE -084'; scheme row (p3) prints 'NOE084' as the second code line of the Open Elective-II row. | Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Detailed syllabus NOT printed — the subject appears only as code+name in the p.7 Open Elective-II pool note and in the Sem VIII pool scheme row. | p.7 scheme note: '@Open Elective – II    EOE 081: Non Conventional energy Resources      EOE 082: Non linear Dynamic Systems / EOE 083: Product Development / EOE 084 Automation and Robotics' | Sem VIII scheme row (p.7): '1 EOE 081- EOE 084 Open elective -II @ 3 1 0 30 20 50 100 150 4' | Detailed-syllabus section (p.34) prints only the pool heading 'EOE 081- EOE 084: OPEN ELECTIVE – II  L : T: P 3 : 1: 0' with no units — individual elective syllabi not printed. | Print quirks (btech_ft_syllabus_2016-17.pdf): Six units  | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

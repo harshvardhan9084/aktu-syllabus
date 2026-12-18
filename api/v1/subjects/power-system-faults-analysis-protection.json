@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2370",
+    "subject_id": "power-system-faults-analysis-protection",
+    "subject": "Power System Faults: Analysis & Protection",
+    "subject_name_print": "POWER SYSTEM FAULTS: ANALYSIS & PROTECTION",
+    "primary_code": "BEEZ701",
+    "all_codes": [
+      "BEEZ701"
+    ],
+    "code_history_all": "BEEZ701 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze the behavior of constituent components and sub-systems in power systems and networks under balanced and unbalanced fault conditions."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the load flow in an electrical power network and determine load flow solutions."
+      },
+      {
+        "no": 3,
+        "text": "Understand steady-state and transient stability concepts in power systems under various operating conditions."
+      },
+      {
+        "no": 4,
+        "text": "Describe the operating principles of relays, their applications, and various protective schemes."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate protective schemes for major power system components and equipment and the use, operation, testing, and types of various circuit breakers."
+      }
+    ],
+    "co_kls": "[\"K4\", \"K4\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I: Fault Analysis in Power System Symmetrical Components: Significance of positive, negative and zero sequence components, Average 3-phase power in terms of symmetrical components, sequence impedances and sequence networks. Fault Calculations: Fault calculations, sequence network equations, single line to ground fault, line to line fault, double line to ground fault, three-phase faults, faults on power systems, faults with fault impedance, reactors and their location, short circuit capacity of a bus."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II: Load Flow Analysis Introduction, Need for load flow, load dispatch centers and operating strategies, Formation of ZBUS and YBUS, development of load flow equations, load flow solution using Gauss-Seidel and Newton-Raphson method, Comparison of Gauss-Seidel and Newton-Raphson Method, fast decoupled method, introduction to forward backward sweep load flow for radial network."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III: Stability in Power System Power flow through a transmission line, Stability and Stability limit, Steady state stability study, derivation of Swing equation, transient stability studies by equal area criterion. Factors affecting steady state and transient stability and methods of improvement."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV: Protection Scheme-I Need for Protective systems, Evolution of protective relays - Zones of protection - Primary and Back -up Protection - Essential qualities of Protection - Classification of Protective schemes Basic Terminology: Relay, Energizing Quantity, setting, Pickup, drop out, Flag, fault clearing time, Relay time, Breaker time, Overreach, Underreach; Classification of Relays according to applications, according to time. Over current Relay, Distance Protection, Differential Protection. Relays: Operating Principle of a general relay, Electromagnetic, attracted and induction type relays, thermal relay, gas actuated relay, design considerations of electromagnetic relay. over current relays, directional relay, distance relays, differential relays. Relay Application and Characteristics."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V: Protection Scheme-II Types & detection of faults and their effects, alternator protection scheme (stator, rotor, reverse power protection etc.) - Power transformer protection (external and internal faults protection), generator- transformer unit protection scheme, bus bar protection - Transmission line protection (current/time grading, distance), Pilot relaying schemes, power line carrier protection. Circuit Breakers: Classification, Arc Phenomenon, Arc Extinction and its Methods, Restriking Voltage & Recovery Voltage."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Hadi Sadat, “Power System Analysis”, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "D.P. Kothari & I.J. Nagrath, “Modern Power System Analysis” McGraw Hill, 3rd Edition."
+      },
+      {
+        "no": 3,
+        "book": "W. D. Stevenson, “Elements of Power System Analysis”, McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "S. S. Rao, “Switchgear and Protection”, Khanna Publishers."
+      },
+      {
+        "no": 5,
+        "book": "B. Ravindranath and M. Chander, Power system Protection and Switchgear, Wiley Eastern Ltd."
+      },
+      {
+        "no": 6,
+        "book": "B. Ram and D. N. Vishwakarma, “Power System Protection and Switchgear”, Mc. Graw Hill"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted",
+    "source_scheme_line": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted (POWER SYSTEM FAULTS: ANALYSIS & PROTECTION)",
+    "source_history": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_elce_y4_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_elce_y4_syllabus_2025-26.pdf): Scheme table (p.2) prints 'Power System Faults: Analysis & Protection'; syllabus heading (p.4) prints all-caps 'POWER SYSTEM FAULTS: ANALYSIS & PROTECTION'. | Intra-line spacing preserved verbatim from text layer: 'Back -up Protection', 'generator- transformer unit protection scheme'. | Six Text Books printed; no Reference Books section printed for this subject.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010134",
+        "branch": "Electrical & Computer Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

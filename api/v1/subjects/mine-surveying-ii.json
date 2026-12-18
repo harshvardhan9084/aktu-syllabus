@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S1962",
+    "subject_id": "mine-surveying-ii",
+    "subject": "Mine Surveying – II",
+    "subject_name_print": "BMN401 MINE SURVEYING II",
+    "primary_code": "BMN401",
+    "all_codes": [
+      "BMN401"
+    ],
+    "code_history_all": "BMN401 (2024-25, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Learn control survey techniques, triangulation, and astronomical direction measurement.\", \"Understand Gyro-theodolite principles and correlation methods in shaft surveys.\", \"Study development and stope surveys in mining for direction and gradient control.\", \"Explore slope monitoring and GPS applications in mine surveying.\", \"Familiarize with automation, surveying software, GIS, and remote sensing in surveying.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct triangulation and direction measurement using astronomical observations."
+      },
+      {
+        "no": 2,
+        "text": "Apply Gyro-theodolite methods for shaft surveying and correlation."
+      },
+      {
+        "no": 3,
+        "text": "Perform development and stope surveys in mining environments."
+      },
+      {
+        "no": 4,
+        "text": "Monitor slopes in mines using GPS, remote sensing, and stability techniques."
+      },
+      {
+        "no": 5,
+        "text": "Use surveying software, GIS, and automation for data collection and earthwork calculation."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Control Surveys: Triangulation – classification; Reconnaissance; Procedures for angles and baseline measurement; Comparison with precise EDM traversing.\nDirection Measurement by Astronomical observation: Definition of astronomical terms; Time systems; Determination of true bearing of a survey line by astronomical observations."
+      },
+      {
+        "no": 2,
+        "text": "Gyro-North Determination: Principle of Gyro-theodolite/Gyromat; Determination of Gyro-north.\nCorrelation: Methods of correlation – direct traversing in inclined shaft, correlation in vertical shaft – single and two shafts, Gyro-Laser combination; Shaft depth measurement."
+      },
+      {
+        "no": 3,
+        "text": "Development Surveys: Control of direction and gradient in drifts, tunnels, raises, winzes. Stope Surveying: Purpose; Methods of survey in moderately and steeply inclined ore bodies, flat and vertical ore bodies/seams."
+      },
+      {
+        "no": 4,
+        "text": "Slope Monitoring in Opencast Mines: Geodetic and Remote Sensing Methods, Slope Stability Radars\nGPS: Principle of GPS; Instrument; Errors and working with GPS; Application of GPS in mine surveying; Developments in satellite based Navigation system."
+      },
+      {
+        "no": 5,
+        "text": "Application of Automation & IT in surveying: Data acquisitions; Preparation of plans and sections; Calculation of earth works\nIntroduction to Surveying softwares\nApplication of GIS and Remote Sensing in Surveying."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Punmia, B. C. (2005), Surveying Vol. 1 and II"
+      },
+      {
+        "no": 2,
+        "book": "Schofield, W. and Breach M. (2006), Engineering Surveying"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bannister, A. and Raymond S., Surveying"
+      },
+      {
+        "no": 2,
+        "book": "Advances in Surveying technology: Lecture Notes by faculty"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN3 | BMN401 | Mine Surveying – II | T | PC | 3 1 0 | CT:20 TA:10 CT+TA:30 TE/PE:70 | Total:100 | Cr:4)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (P); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: units_cos_books_printed | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Heading prints 'BMN401 MINE SURVEYING II' without en-dash; 'Course Objectives:' runs inline with the heading in the text flow ('BMN401 MINE SURVEYING II Course Objectives:'). | 'Text Books' header runs inline after Unit-V text ('...Remote Sensing in Surveying. Text Books') in the text layer; Unit headers 'UNIT I (8 Hours)'.. run inline in text flow. | Reference book 2 prints 'Advances in Surveying Technology' with lowercase 'technology' here vs capital 'Technology' in BMN303 — verbatim. | Newline placement inside Unit-IV ('Slope Stability Radars / GPS:') and Unit-V lines kept as printed line breaks. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

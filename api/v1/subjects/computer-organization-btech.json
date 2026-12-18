@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S0637",
+    "subject_id": "computer-organization-btech",
+    "subject": "Computer Organization",
+    "subject_name_print": "ECS-401 : COMPUTER ORGANIZATION",
+    "primary_code": "ECS-401",
+    "all_codes": [
+      "ECS-401"
+    ],
+    "code_history_all": "ECS-401 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Number representation; fixed and floating point number representation, IEEE standard for floating point representation. Error detection and correction codes: Hamming code. Digital computer generation, computer types and classifications, functional units and their interconnections, buses, bus architecture, types of buses and bus arbitration. Register, bus and memory transfer."
+      },
+      {
+        "no": 2,
+        "text": "Central Processing Unit: Addition and subtraction of signed numbers, look ahead carry adders. Multiplication: Signed operand multiplication, Booths algorithm and array multiplier. Division and logic operations. Floating point arithmetic operation Processor organization, general register organization, stack organization and addressing modes."
+      },
+      {
+        "no": 3,
+        "text": "Control Unit: Instruction types, formats, instruction cycles and subcycles ( fetch and execute etc), micro-operations, execution of a complete instruction. Hardwire and microprogrammed control: microprogramme sequencing, wide branch addressing, microinstruction with next address field, pre-fetching microinstructions, concept of horizontal and vertical microprogramming."
+      },
+      {
+        "no": 4,
+        "text": "Memory: Basic concept and hierarchy, semiconductor RAM memories, 2D & 2 1/2D memory organization. ROM memories. Cache memories: concept and design issues 9 performance, address mapping and replacement) Auxiliary memories: magnetic disk, magnetic tape and optical disks Virtual memory: concept implementation."
+      },
+      {
+        "no": 5,
+        "text": "Input / Output: Peripheral devices, I/O interface, I/O ports, Interrupts: interrupt hardware, types of interrupts and exceptions. Modes of Data Transfer: Programmed I/O, interrupt initiated I/O and Direct Memory Access. I/O channels and processors. Serial Communication: Synchronous & asynchronous communication, standard communication interfaces."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Patterson, Computer Organisation and Design, Elsevier Pub. 2009"
+      },
+      {
+        "no": 2,
+        "book": "William Stalling, “ Computer Organization”, PHI"
+      },
+      {
+        "no": 3,
+        "book": "Vranesic,Hamacher & Zaky, “Computer Organization”, TMH"
+      },
+      {
+        "no": 4,
+        "book": "Mano,” Computer System Architecture”, PHI"
+      },
+      {
+        "no": 5,
+        "book": "John P Hays, “ Computer Organization”, McGraw Hill"
+      },
+      {
+        "no": 6,
+        "book": "Tanenbaum,” Structured Computer Organization’, PHI"
+      },
+      {
+        "no": 7,
+        "book": "P Pal chaudhry, ‘ Computer Organization & Design’, PHI"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (ECS-401 : COMPUTER ORGANIZATION)",
+    "source_history": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (first ingestion 2009-10); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_cse_y2_scheme-syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, P); W1(AUTH_TYPO_vravice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Unit-IV prints 'concept and design issues 9 performance, address mapping and replacement)' — the '9' and the trailing ')' are as printed (the '9' likely a mis-rendered opening parenthesis); text-layer glyph confirmed. | Book list printed under the single label 'Books' (no separate reference list). | Book quote marks malformed as printed: items 4 and 6 open with a closing curly quote, item 6 closes with an apostrophe, item 7 uses single curly quotes. | Names as printed: 'William Stalling', 'Vravice,Hamacher & Zaky', 'John P Hays', 'P Pal chaudhry'. | Printed under the title: 'Fourth Semester B.Tech CSE & IT'. | L-T-P printed on the syllabus page as '3 1 0'. | Scheme row (p.3, Sem-IV row 4): ECS-401 | Computer Organization | 3 1 0 | 30 20 50 100 150 | Credits 4; syllabus p.12. | subject_id 'computer-organization' is owned by another course's row; id suffixed to 'computer-organization-btech' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:computer-organization — kept separate; course boundaries are real. | Print quirks (btech_it_y2_scheme-syllabus_2009-10.pdf): Unit-IV prints 'Cache memories: concept and design issues 9 performance, address mapping and replacement)' — stray '9' and closing paren, probable print garble; kept verbatim, zero guessing. | Unit-V prints 'Direct Memory Access., I/O channels' — period+comma as printed. | Typos as printed: 'Booths algorithm', 'Hardwire and microprogrammed control', 'microprogramme sequencing', 'subcycles ( fetch and execute etc) ,'. | Book list printed under single generic heading 'Books' (7 items, no separate reference list) — recorded under textbooks; book-list anomalies verbatim: 'William Stalling', 'Vravice,Hamacher & Zaky', 'John P Hays', 'Tannenbaum,' Structured Computer Organization'', 'P Pal chaudhry', mismatched quote marks. | Heading subtitle 'Fourth Semester B.Tech CSE & IT' printed (shared CSE & IT print). | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_AUTH_TYPO_vravice",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

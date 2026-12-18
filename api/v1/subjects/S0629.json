@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0629",
+    "subject_id": "computer-networks-bca",
+    "subject": "Computer Networks",
+    "subject_name_print": "Computer Networks",
+    "primary_code": "BBC503",
+    "all_codes": [
+      "BBC503"
+    ],
+    "code_history_all": "BBC503 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain basic concepts, OSI reference model, services and role of each layer of OSI model and TCP/IP, networks devices and transmission media, Analog and digital data transmission."
+      },
+      {
+        "no": 2,
+        "text": "Apply channel allocation, framing, error and flow control techniques."
+      },
+      {
+        "no": 3,
+        "text": "Describe the functions of Network Layer i.e. Logical addressing, sub netting & Routing Mechanism."
+      },
+      {
+        "no": 4,
+        "text": "Explain the different Transport Layer function i.e. Port addressing, Connection Management, Error control and Flow control mechanism."
+      },
+      {
+        "no": 5,
+        "text": "Explain the functions offered by session and presentation layer and their Implementation. Explain the different protocols used at application layer i.e. HTTP, SNMP, SMTP, FTP, TELNET and VPN."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introductory Concepts: Goals and applications of networks, Categories of networks, Organization of the Internet, ISP, Network structure and architecture (layering principles, services, protocols and standards), The OSI reference model, TCP/IP protocol suite, Network devices and components. Physical Layer: Network topology design, Types of connections, Transmission media, Signal transmission and encoding, Network performance and transmission impairments, Switching techniques and multiplexing."
+      },
+      {
+        "no": 2,
+        "text": "Data Link layer: Framing, Error Detection and Correction, Flow control (Elementary Data Link Protocols, Sliding Window protocols). Medium Access Control and Local Area Networks: Channel allocation, Multiple access protocols, LAN standards, Link layer switches & bridges (learning bridge and spanning tree algorithms)."
+      },
+      {
+        "no": 3,
+        "text": "Network Layer: Point-to-point networks, Logical addressing, Basic internetworking (IP, CIDR, ARP, RARP, DHCP, ICMP), Routing, forwarding and delivery, Static and dynamic routing, Routing algorithms and protocols, Congestion control algorithms, IPv6"
+      },
+      {
+        "no": 4,
+        "text": "Transport Layer: Process-to-process delivery, Transport layer protocols (UDP and TCP), Multiplexing, Connection management, Flow control and retransmission, Window management, TCP Congestion control, Quality of service."
+      },
+      {
+        "no": 5,
+        "text": "Application Layer: Domain Name System, World Wide Web and Hyper Text Transfer Protocol, Electronic mail, File Transfer Protocol, Remote login, Network management, Data compression, Cryptography – Basic concepts."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Behrouz Forouzan, “Data Communication and Networking”, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Andrew Tanenbaum “Computer Networks”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "William Stallings, “Data and Computer Communication”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Kurose and Ross, “Computer Networking- A Top-Down Approach”, Pearson."
+      },
+      {
+        "no": 5,
+        "book": "Peterson and Davie, “Computer Networks: A Systems Approach”, Morgan Kaufmann"
+      },
+      {
+        "no": 6,
+        "book": "W. A. Shay, “Understanding Communications and Networks”, Cengage Learning."
+      },
+      {
+        "no": 7,
+        "book": "D. Comer, “Computer Networks and Internets”, Pearson."
+      },
+      {
+        "no": 8,
+        "book": "Behrouz Forouzan, “TCP/IP Protocol Suite”, McGraw Hill"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Computer Networks)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "RULES 1b course boundary: same-name subject(s) computer-networks (BTech) in other course(s) kept separate; this row is BCA-only",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

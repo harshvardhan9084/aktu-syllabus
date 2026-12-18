@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S0533",
+    "subject_id": "communication-engineering-laboratory",
+    "subject": "Communication Engineering Laboratory",
+    "subject_name_print": "COMMUNICATION ENGINEERING LABORATORY",
+    "primary_code": "EEC-658",
+    "all_codes": [
+      "EEC-658"
+    ],
+    "code_history_all": "EEC-658 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study amplitude modulation using a transistor and determine depth of modulation."
+      },
+      {
+        "no": 2,
+        "exp": "To study generation of DSB-SC signal using balanced modulator."
+      },
+      {
+        "no": 3,
+        "exp": "To study generation of SSB signal"
+      },
+      {
+        "no": 4,
+        "exp": "To study envelop detector for demodulation of AM signal and observe diagonal peak  clipping effect."
+      },
+      {
+        "no": 5,
+        "exp": "To study super heterodyne AM receiver and measurement of sensitivity, selectivity and fidelity."
+      },
+      {
+        "no": 6,
+        "exp": "To study frequency modulation using voltage controlled oscillator."
+      },
+      {
+        "no": 7,
+        "exp": "To detect FM signal using Phase Locked Loop."
+      },
+      {
+        "no": 8,
+        "exp": "To measure noise figure using a noise generator."
+      },
+      {
+        "no": 9,
+        "exp": "To study PAM, PWM and PPM."
+      },
+      {
+        "no": 10,
+        "exp": "To realize PCM signal using ADC and reconstruction using DAC and 4 bit/8bit system. Observe quantization noise in each case."
+      },
+      {
+        "no": 11,
+        "exp": "To study Delta Modulation and Adaptive Delta Modulation."
+      },
+      {
+        "no": 12,
+        "exp": "To study PSK-modulation system."
+      },
+      {
+        "no": 13,
+        "exp": "To study FSK-modulation system."
+      },
+      {
+        "no": 14,
+        "exp": "To study sampling through a Sample-Hold circuit and reconstruction of the sampled  signal and observe the effect of sampling rate & the width of the sampling pulses."
+      },
+      {
+        "no": 15,
+        "exp": "To study functioning of colour television"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (COMMUNICATION ENGINEERING LABORATORY)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed note: 'Note: A minimum of 10 experiments is to be performed.'; the line 'Observe quantization noise in each case.' is printed as a continuation under item 10 — kept merged with item 10.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

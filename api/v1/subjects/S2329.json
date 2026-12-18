@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2329",
+    "subject_id": "plastics-technology",
+    "subject": "PLASTICS TECHNOLOGY",
+    "subject_name_print": "Plastic Technology. (DE-I lists pp.5/p.32) / EPL 014: PLASTICS TECHNOLOGY (syllabus page)",
+    "primary_code": "EPL014",
+    "all_codes": [
+      "EPL014"
+    ],
+    "code_history_all": "EPL014 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Plastics Materials Plastics as a material, their load bearing capacity, effect of temperature, sunlight, load/stress, humidity, oxidation etc. on plastics."
+      },
+      {
+        "no": 2,
+        "text": "Advantages of plastics Advantages of using plastics in comparison with other conventional materials (wood, steel) such as, reduction in weight by using spec fic weight concept, reduction in number of parts during construction, increased possibilities in number of shapes, new products, cost effectiveness and aesthetics, reusability."
+      },
+      {
+        "no": 3,
+        "text": "Plastics Applications Applications of plastics in various areas such as agriculture, packaging, electrical and electronics, automobile, construction, sports, medical engineering and household etc"
+      },
+      {
+        "no": 4,
+        "text": "Plastics Conversion Preliminary ideas of extrusion, injection molding, blow, molding, rotational molding, compression and transfer molding taking examples of commonly used products made by each process."
+      },
+      {
+        "no": 5,
+        "text": "Plastics Storage Storage and handling of plastics and chemicals used in plastics industry (such as resins, solvents, plasticisers, pigments etc), and problems such as flammability, toxic fumes, limitation of working under heat etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 4,
+        "book": "lrwin rubin \"Hand book of Plastic Materials and technology\""
+      },
+      {
+        "no": 5,
+        "book": "Berins, \"Plastics engineering hand book\" - society of the Plastics industry"
+      },
+      {
+        "no": 6,
+        "book": "William, J.P., Plastics Technology, Tarapore Vela sons pub."
+      },
+      {
+        "no": 7,
+        "book": "Allen, WS & baker, pn \"Hand book of Plastics technology"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted",
+    "source_scheme_line": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (Plastic Technology. (DE-I lists pp.5/p.32) / EPL 014: PLASTICS TECHNOLOGY (syllabus page))",
+    "source_history": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_plastic_syllabus_2009-10.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "flags: books_numbering_starts_at_4 | Print quirks (btech_plastic_syllabus_2009-10.pdf): Books numbering prints 4-7 (starts at 4, no items 1-3); printed numbers kept. | Typos kept verbatim: 'spec fic weight', 'Tarapore Vela sons pub', unterminated quote in Allen & Baker title, 'blow, molding' comma. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

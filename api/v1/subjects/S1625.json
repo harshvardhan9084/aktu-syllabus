@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S1625",
+    "subject_id": "integrated-circuits",
+    "subject": "Integrated Circuits",
+    "subject_name_print": "INTEGRATED CIRCUITS",
+    "primary_code": "BEC501",
+    "all_codes": [
+      "BEC501",
+      "BEC-501",
+      "NEC-501R",
+      "EEC-501",
+      "REC501",
+      "KEC-501",
+      "REC501A",
+      "KECZ-501"
+    ],
+    "code_history_all": "BEC501 (2025-26, sem-5) / BEC-501 (2025-26, sem-5) -> NEC-501R (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> EEC-501 (2010-11) - codes printed with detailed syllabus in btech_bme_syllabus_2009-10.pdf -> REC501 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf -> KEC-501 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC501A (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-501 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain complete internal analysis of Op-Amp 741-IC."
+      },
+      {
+        "no": 2,
+        "text": "Examine and design Op-Amp based circuits and basic components of ICs such as various types of filters."
+      },
+      {
+        "no": 3,
+        "text": "Implement the concept of Op-Amp to design Op-Amp based non-linear applications and wave-shaping circuits."
+      },
+      {
+        "no": 4,
+        "text": "Analyse and design basic digital IC circuits using CMOS technology."
+      },
+      {
+        "no": 5,
+        "text": "Describe the functioning of application specific ICs such as 555 timer, VCO IC 566 and PLL."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "The 741 IC Op-Amp: General operational amplifier stages (bias circuit, the input stage, the second stage, the output stage, short circuit protection circuitry), device parameters, DC and AC analysis of input stage, second stage and output stage, gain, frequency response of 741, a simplified model, slew rate, relationship between ft and slew rate."
+      },
+      {
+        "no": 2,
+        "text": "Linear Applications of IC Op-Amps: Op-Amp based V-I and I-V converters, instrumentation amplifier, generalized impedance converter, simulation of inductors. Active Analog filters: Sallen Key second order filter, Designing of second order lowpass and high pass Butterworth filter, Introduction to band pass and band stop filter, all pass active filters, KHN Filters. Introduction to design of higher order filters."
+      },
+      {
+        "no": 3,
+        "text": "Frequency Compensation & Nonlinearity: Frequency Compensation, Compensation of two stage Op-Amps, Slewing in two stage Op-Amp. Nonlinearity of Differential Circuits, Effect of Negative feedback on Nonlinearity. Non-Linear Applications of IC Op-Amps: Basic Log–Anti Log amplifiers using diode and BJT, temperature compensated Log-Anti Log amplifiers using diode, peak detectors, sample and hold circuits. Op-amp as a comparator and zero crossing detector, astable multivibrator & monostable multivibrator. Generation of triangular waveforms, analog multipliers and their applications."
+      },
+      {
+        "no": 4,
+        "text": "Digital Integrated Circuit Design: An overview, CMOS logic gate circuit’s basic structure, CMOS realization of inverters, AND, OR, NAND and NOR gates. Latches and Flip flops: the latch, CMOS implementation of SR flip-flops, a simpler CMOS implementation of the clocked SR flip-flop, CMOS implementation of J-K flip- flops, D flip- flop circuits."
+      },
+      {
+        "no": 5,
+        "text": "Integrated Circuit Timer: Timer IC 555 pin and functional block diagram, Monostable and Astable multivibrator using the 555 IC. Voltage Controlled Oscillator: VCO IC 566 pin and functional block diagram and applications. Phase Locked Loop (PLL): Basic principle of PLL, block diagram, working, Ex-OR gates and multipliers as phase detectors, applications of PLL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Microelectronic Circuits, Sedra and Smith, 7th Edition, Oxford, 2017."
+      },
+      {
+        "no": 2,
+        "book": "Behzad Razavi: Design of Analog CMOS Integrated Circuits, TMH"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Gayakwad: Op-Amps and Linear Integrated Circuits, 4th Edition Prentice Hall of India, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Franco, Analog Circuit Design: Discrete & Integrated, TMH, 1st Edition."
+      },
+      {
+        "no": 3,
+        "book": "Salivahnan, Electronics Devices and Circuits, TMH, 3rd Edition, 2015"
+      },
+      {
+        "no": 4,
+        "book": "Millman and Halkias: Integrated Electronics, TMH, 2nd Edition, 2010"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; #6d5edf4f56798d9b pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (INTEGRATED CIRCUITS)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (detailed syllabus ingested 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested ); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NEC-501R); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_bme_syllabus_2009-10.pdf (codes+EEC-501); 2011-12: scheme-line corroboration from btech_bme_syllabus_2011-12.pdf (no field changes; provenance/history extended); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (codes+REC501); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-501); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (codes+REC501A); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_ei_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2018-19: scheme-line corroboration from btech_ei_y3_scheme-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-501); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Unit-III Lectures column prints two tokens '4' and '8' (sub-topic-wise: Frequency Compensation & Nonlinearity 4, Non-Linear Applications of IC Op-Amps 8); Units I-II print 8, Units IV-V print 6; total printed lectures 40. | Text layer prints hyphenated compounds with embedded spaces at line breaks (e.g. 'flip- flops', 'D flip- flop'); transcribed as in text layer. | Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Reference books 1-4 printed on p.4; reference books 5-9 (TI data sheets / application notes / ASLK Pro Manual) continue on p.5. | Print shows 'Cascode current Mirror The 741 IC Op-Amp' with no period after 'Mirror' (unit I, p.4). | Text layer renders quotation marks as ― and ‖ smart-quote artifacts; visible print shows quoted titles. | Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | '(Revised)' printed above the title line 'EEC 501 INTEGRATED CIRCUITS' with '3 1 0' printed on the title line (p.8). | Scheme prints name 'Integrated Circuit' (singular); subject page prints 'INTEGRATED CIRCUITS'. | Reference books printed numbered [2] and [3] (text book is [1]); numbering kept as printed. | 'Between ft and SR' - subscript f_t artifact kept verbatim; '12.5 12.9' missing comma as printed; '6.5 of Ref [2]' chapter ref verbatim (Unit V). | Bracketed chapter/section and lecture counts are printed table columns of p.8; uniform 8 lectures per unit. | Printed pp.8-9 (reference book [3] printed on p.9). | Print quirks (btech_bme_syllabus_2011-12.pdf): Chapter/Section column header area prints a stray 'From Text [1]' - kept in quirks; Unit V references '6.5 of Ref [2]'. | Unit I prints 'Relationship Between ft and SR' - f_t subscript flattened by text layer. | 'BP BS' (Band Pass, Band Stop) printed as-is; 'Simple and Hold Circuits' printed as-is (Sample and Hold); 'Milliman' typo kept verbatim. | Printed 'Text Book:' line runs inline into 'Reference Books:' after 'Oxford University Press.'; Text Book = [1], Reference Books = [2],[3] per printed numbering. | Scheme row (p.4) prints name 'Integrated Circuit' (singular). | '3 1 0' L-T-P is printed above the title on the syllabus page (orphan line). | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Scheme table (p.2) and the DEPTT. ELECTIVE COURSE-1 list print the name 'Integrated Circuit' (singular); the syllabus page prints 'INTEGRATED CIRCUITS'. | Unit-III embeds textbook section numbers '13.2-13.3' in the printed text, as printed. | Unit-IV prints 'Simple and Hold Circuits' as printed. | Text Book / Reference Books numbering runs continuously [1],[2],[3] across the two lists; reference book numbers 2 and 3 are as printed. | Reference book 3 prints 'Jacob Milliman' as printed. | Print quirks (btech_ece_syllabus_2009-10.pdf): The word '(Revised)' is printed above the subject header on p.16. | Unit-table column header on p.16 prints an extra column label 'From Text [1]'. | Reference book [3] prints 'Jacob Milliman' (p.16) while EEC 401 reference prints 'Jacob Millman' (p.11) — each kept verbatim as printed. | Reference numbering starts at [2] (text book is [1]). | Scheme row (p.4): 'EEC 501 Integrated Circuits'. | Print quirks (btech_ece_syllabus_2016-17.pdf): Printed '6thEdition' (no space) and superscript '2nd' flattened from print ('2nd Edition' with nd superscript) in Text Books; kept verbatim. | Unit IV prints 'Simple and Hold Circuits' (as printed; likely Sample-and-Hold) and 'Op- amp', 'multi vibrator' spacing kept verbatim. | Unit I ends 'Cascode current Mirror The 741 IC Op-Amp:' with no period in print (line break in print). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): pp.4-5: reference-book list numbered 1-5 on p.4 continues 6-9 at top of p.5 (same list). | Superscript ordinals print as '6thEdition' (no space) and 'PHI, 2 nd Edition.' ",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "data": {
+    "rr_id": "S1018",
+    "subject_id": "embedded-system-design-lab",
+    "subject": "Embedded System Design Lab",
+    "subject_name_print": "EMBEDDED SYSTEM DESIGN LAB",
+    "primary_code": "KIC-651",
+    "all_codes": [
+      "KIC-651",
+      "BIC-651"
+    ],
+    "code_history_all": "KIC-651 (2020-21, sem-6) -> BIC-651 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the building blocks of embedded system."
+      },
+      {
+        "no": 2,
+        "text": "To learn the concept of interfacing with different devices."
+      },
+      {
+        "no": 3,
+        "text": "To relate the concept of memory map and memory interface."
+      },
+      {
+        "no": 4,
+        "text": "To discover the characteristics of real time system and to validate the process using know input-\noutput parameters."
+      },
+      {
+        "no": 5,
+        "text": "To understand the basis work of microcontroller and learn the working."
+      },
+      {
+        "no": 6,
+        "text": "Demonstrate knowledge of programs environment and executing variety of programs."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To develop and verify the interfacing ADC and DAC with LPC 2148 Arm Micro Controller."
+      },
+      {
+        "no": 2,
+        "exp": "Interfacing of LED and PWM with Micro Controller. (ARM-) using embedded C program."
+      },
+      {
+        "no": 3,
+        "exp": "Interfacing of serial port with Am processor using embedded C-program."
+      },
+      {
+        "no": 4,
+        "exp": "Interfacing of key board and LCD with Arm processor using embedded C-Program."
+      },
+      {
+        "no": 5,
+        "exp": "To develop and verify Embedded C program mailbox using ARM."
+      },
+      {
+        "no": 6,
+        "exp": "To implement zigbee protocol with ARM program."
+      },
+      {
+        "no": 7,
+        "exp": "Implement the lighting and winking LEDs of the ARM I/O port via programming."
+      },
+      {
+        "no": 8,
+        "exp": "ARM programming in C language using KEIL IDE."
+      },
+      {
+        "no": 9,
+        "exp": "Demonstrate the TIMING concept of real time application using RTOS on ARM microcontroller kit."
+      },
+      {
+        "no": 10,
+        "exp": "Demonstrate the Multi-Tasking concept of real time application using RTOs on ARM microcontroller."
+      },
+      {
+        "no": 11,
+        "exp": "Demonstrate the RS 232 serial communication using RTOS on ARM microcontroller kit."
+      },
+      {
+        "no": 12,
+        "exp": "ISR (Interrupt Service Routine) programming in ARM based system with I/O port."
+      },
+      {
+        "no": 13,
+        "exp": "Write a program for temperature & to display on intelligent LCD display."
+      },
+      {
+        "no": 14,
+        "exp": "Write a program to generate a Ram waveform using DAC with micro controller."
+      },
+      {
+        "no": 15,
+        "exp": "Write a program to Interface GPIO port in C using MSP430 (blinking LEDs, push buttons)"
+      },
+      {
+        "no": 16,
+        "exp": "Write a program Interface potentiometer with GPIO."
+      },
+      {
+        "no": 17,
+        "exp": "Write a program of PWM based Speed Controller of Motor controlled by potentiometer connected to\nGPIO."
+      },
+      {
+        "no": 18,
+        "exp": "Write a program of PWM generation using Timer on MSP430 GPIO."
+      },
+      {
+        "no": 19,
+        "exp": "Write a program to Interface an accelerometer."
+      },
+      {
+        "no": 20,
+        "exp": "Write a program using USB (Sending data back and forth across a bulk transfer-mode USB\nconnection.)"
+      },
+      {
+        "no": 21,
+        "exp": "https://www.soe.uoguelph.ca/webfiles/engg4420/EmbeddedSystemsAndLabsForARM-V1.1.pdf"
+      },
+      {
+        "no": 22,
+        "exp": "https://profile.iiita.ac.in/bibhas.ghoshal/IEMB_2018/Lectures/ES_basics.pdf"
+      },
+      {
+        "no": 23,
+        "exp": "https://nptel.ac.in/courses/108/102/108102045/"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (EMBEDDED SYSTEM DESIGN LAB)",
+    "source_history": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (first ingestion 2020-21); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ei_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (co4, L, T, experiments, codes+BIC-651)",
+    "notes": "Print quirks (btech_ei_syllabus_2020-21.pdf): Lab marks print under scheme columns PS 25 / PE 25 with grand Total 50 (CT/TA/TE blank) — recorded verbatim in marks. | Scheme table (p.3) prints title 'Embedded  System Design Lab' (double space) vs syllabus header 'EMBEDDED SYSTEM DESIGN LAB' — verbatim. | Experiment list is printed in three parts: 'Part A: Based on ARM Process:' (items 1-12 above), 'Part B: Based on MSP 430' (items 13-20), 'Part C: Virtual Lab Platform' (no numbered items; prints three URLs: https://www.soe.uoguelph.ca/webfiles/engg4420/EmbeddedSystemsAndLabsForARM-V1.1.pdf ; https://profile.iiita.ac.in/bibhas.ghoshal/IEMB_2018/Lectures/ES_basics.pdf ; https://nptel.ac.in/courses/108/102/108102045/). Part labels omitted from the flat numbering; nothing reworded. | The outcome block is captioned 'Practical Outcome The Student able to:' (not 'Course Outcomes') — its 6 items are recorded as cos; 'know input-output parameters' and 'basis work' printed verbatim. | Print quirks kept verbatim: exp 2 '(ARM-)'; exp 3 'Am processor'; exp 10 'RTOs'; exp 14 'Ram waveform'. | Exp 13 line-wrap 'input-\\noutput' re-joined to the printed compound 'input-output parameters' (compound also printed unsplit on p.25); nothing else altered. | Print quirks (btech_y3_syllabus_2024-25.pdf): Part A header reads 'Based on ARM Process:' (likely typo for 'Processor') | Experiment 2 has stray '(ARM-)' with trailing hyphen | Experiment 3 says 'Am processor' instead of 'ARM processor' | Experiment 10 says 'RTOs' instead of 'RTOS' | Part B experiment 2 says 'Ram waveform' instead of 'RAM waveform' | Practical outcome 4 says 'know input-output' instead of 'known input-output' | Practical outcome 5 says 'basis work' instead of 'basic work' | Practical outcome 6 says 'programs environment' instead of 'program environment' | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

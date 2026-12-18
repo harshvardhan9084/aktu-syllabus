@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S1021",
+    "subject_id": "embedded-systems-design",
+    "subject": "Embedded Systems Design",
+    "subject_name_print": "EMBEDDED SYSTEMS DESIGN",
+    "primary_code": "KIC-601",
+    "all_codes": [
+      "KIC-601",
+      "BIC601"
+    ],
+    "code_history_all": "KIC-601 (2020-21, sem-6) -> BIC601 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the advance concept of 8051 architectures and AVR family architecture and compare them for different applications."
+      },
+      {
+        "no": 2,
+        "text": "To demonstrate the basics of MSP430x5x Microcontroller"
+      },
+      {
+        "no": 3,
+        "text": "To execute the I/O interfacing and peripheral devices associated with Microcontroller SoC (system on chip)."
+      },
+      {
+        "no": 4,
+        "text": "Explain the advance concept Arm Cortex-M4 Processor Architecture."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate the ability to do Demonstrate the basics of Embedded Systems, IoT and its application and design IoT based projects on Arm based development boards"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Advanced concepts in 8051 architecture: \nReview of 8051 architecture, concept of synchronous serial communication, SPI and I2C \ncommunication protocols, study of SPI port on 89LP 51RD2, study of SAR ADC/DAC \nMCP3304 / MCP 33, interfacing concepts for SPI based ADC/DAC, study of watchdog \ntimer, study of PCA timer in different modes like capture mode, PWM generation mode, \nHigh speed output toggle mode Embedded ‘C’ programming for the above peripherals."
+      },
+      {
+        "no": 2,
+        "text": "MSP430x5x Microcontroller: series block diagram, address space, on-chip peripherals \n(analog and digital), and Register sets. Instruction set, instruction formats, and various \naddressing modes of 16-bit microcontroller; Sample embedded system on MSP430 \nmicrocontroller. Memory Mapped Peripherals, programming System registers, I/O pin \nmultiplexing, pull up/down registers, GPIO control. Interrupts and interrupt programming."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Embedded Systems: Describe what an embedded system is and its main \ncomponents, Outline the different options available for building embedded systems, \nExplain the benefits, functions, and attributes of embedded systems, Examine the \nconstraints specific to embedded systems and their impact Introduction to the Arm \nCortex-M4 Processor Architecture, Identify key features of Arm architectures and \nprocessors, Explain the features and layout of the Arm Cortex-M4 processor. Explain the \nstructure and purpose of specific registers in the Arm Cortex-M4 processor. \nIntroduction to Arm Cortex-M4 Programming, Compare the C and Assembly \nprogramming languages, Explain program-generation flow, including compilation and \nprogram images, Describe and compare different data formats and how they are stored in \nmemory, Explain how mixed assembly and C programming can be performed, Introduction \nto the Mbed Platform and CMSIS."
+      },
+      {
+        "no": 4,
+        "text": "Digital Input and Output (IO): Explain the relationship between electrical voltages \nand logic values, Describe the key features of GPIOs (General Purpose I/O pins) and how \nthey can be used to control peripherals, Explain the key elements of GPIO design in \nrelation to microcontrollers. Compare register-level GPIO programming to GPIO \nprogramming with the Mbed API. Interrupts and Low Power Features: Interrupts and Low \nPower Features, Serial Communication \n Introduction to the Internet of Things (IoT): Describe the concepts of IoT and \nunderstand the key elements of an IoT device, Outline the evolution of IoT, Describe \nthe main technologies that enable IoT, Identify the key challenges facing IoT systems, \nand Evaluate the opportunities and risks that emerge with IoT adoption."
+      },
+      {
+        "no": 5,
+        "text": "Hardware Platforms for IoT: Identify the concepts of hardware platform and the factors \ninfluencing its design, Differentiate between various types of memory, Explain the \nprinciples of sensors and the role of I/O \nIoT Connectivity: Identify the concept of Bluetooth technology, Identify key features of \nthe Bluetooth and Bluetooth Low Energy protocols, Explain how a Bluetooth connection \nis secured, Outline the new features that are introduced in the Bluetooth 5 specification, \nExplain the architecture and protocol stack used in ZigBee."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mazidi Ali Muhammad, Mazidi Gillispie Janice, and Mc Kinlay Rolin D “The 8051 Microcontroller and Embedded Systems using Assembly and C”, Pearson Publication,2006"
+      },
+      {
+        "no": 2,
+        "book": "John H Davies, “MSP430 Microcontroller Basics” Newnes Publication,2008."
+      },
+      {
+        "no": 3,
+        "book": "Embedded Systems Fundamentals on Arm Cortex-M based Microcontrollers: A Practical Approach by Alexander G. Dean https://www.arm.com/resources/education/textbooks/efficient- embedded-systems"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "TI MSP430x5xx and MSP430x6xx Family User's Guide, Revised 2018."
+      },
+      {
+        "no": 2,
+        "book": "The Definitive Guide to ARM® Cortex®-M3 and Cortex®-M4 Processors, Third Edition by Joseph Yiu."
+      },
+      {
+        "no": 3,
+        "book": "Cortex-A Series Programmer's Guide for ARMv7-A by Arm from http://infocenter. arm.com/ help/topic/com.arm.doc.den0013d/index.html"
+      },
+      {
+        "no": 4,
+        "book": "White Paper: Cortex-M for Beginners - An overview of the Arm Cortex-M processor family and comparison: https://community.arm.com/developer/ip-products/processors/b/processors-ip- blog/posts/white-paper-cortex-m-for-beginners-an-overview-of-the-arm-cortex-m-processor-family- and-comparison."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (EMBEDDED SYSTEMS DESIGN)",
+    "source_history": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (first ingestion 2020-21); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ei_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...)",
+    "notes": "Print quirks (btech_ei_syllabus_2020-21.pdf): Scheme table (p.3) prints title 'Embedded System Design' vs syllabus header 'EMBEDDED SYSTEMS DESIGN' — both verbatim. | Unit-table spans pp.22-23 (Text Books + COs print on p.23). | Print quirks kept verbatim: Unit I runs 'High speed output toggle mode' directly into 'Embedded ‘C’ programming for the above peripherals.' across a line break; Unit III 'systems,Explain' (no space) and 'program images , Describe' (space before comma); Unit IV 'logic values , Describe' and the doubled caption 'Interrupts and Low Power Features: Interrupts and Low Power Features, Serial Communication'; Unit V 'design,Differentiate' and 'technology,Identify' (no spaces). | CO 5 prints the doubled verb phrase 'Demonstrate the ability to do Demonstrate the basics of...'; CO 1 references 'AVR family architecture' although no AVR content is printed in the units — verbatim, no correction. | Text Books 3 and Reference Books 3-4 embed URLs verbatim (Ref 3 URL prints with an internal space: 'http://infocenter. arm.com/ help/topic/...'). | Print quirks (btech_y3_syllabus_2024-25.pdf): Code printed as 'BIC-601' with hyphen | Unit IV contains duplicated phrase 'Interrupts and Low Power Features' | CO5 contains duplicated phrase 'Demonstrate the ability to do Demonstrate' | Textbook 3 URL contains space in 'efficient- embedded-systems' | Reference book 3 URL contains spaces: 'infocenter. arm.com/ help/topic' | Reference book 4 URL broken across lines with spaces | Unit IV has leading space before 'Introduction to the Internet of Things' | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: print_garbled @ textbooks_structured[2] at btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 p.25 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S2691",
+    "subject_id": "software-engineering-management",
+    "subject": "Software Engineering & Management",
+    "subject_name_print": "SOFTWARE ENGINEERING & MANAGEMENT",
+    "primary_code": "RMI063",
+    "all_codes": [
+      "RMI063"
+    ],
+    "code_history_all": "RMI063 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "The Product and the Process: The product - Evolving role of Software, Characteristics, Components, and Applications. The Process - Software process, Models - Linear, sequential, Prototype, RAD, Process Technology, Software Development Life cycle."
+      },
+      {
+        "no": 2,
+        "text": "Software Project Management Concepts: The Management Specification, People, Problem,Process. Software Project Planning :Objectives, Scope, Resources, Project estimation, Decomposition Techniques, Empirical Estimation Models, Make-buy decision, Automated estimation tools."
+      },
+      {
+        "no": 3,
+        "text": "Risk Management :Reactive v/s Proactive Risk Strategies, Software Risks, Risk identification, Risk projection, Monitoring. Software Project Scheduling and Tracking: Basic concepts, defining a task set selection, Defining Scheduling, Project Plan."
+      },
+      {
+        "no": 4,
+        "text": "Software Quality Assurance/Quality Control: Quality assurance concept, Cost impact of software defects, Technical review, statistical Quality assurance, software reliability, ISO 9000 Quality standards. System Analysis Concept and Principles: Requirement analysis, Principles, software prototyping, specifications, Data Modeling, Functional Modeling and Information Flow, Structured Analysis, Data Dictionary."
+      },
+      {
+        "no": 5,
+        "text": "System Design Concepts and Principles: Design Process Concept, Modular design, Documentation Design Methods, Data Design, Interface Design, Procedural Design, Design for Real Time Systems, Considerations in Real Time systems, Analysis and Simulation of Real Time Systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Roger S. Pressman -Software Engineering: A Practitioner’s Approach, Software Engg. Series, McGraw-Hill International Editions, 4th Ed."
+      },
+      {
+        "no": 2,
+        "book": "Nasib Singh Gill, Software Engineering, Khanna Publishing House"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Somerville -Software Engineering, Adison Wesley publications, 8th edition"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (SOFTWARE ENGINEERING & MANAGEMENT)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): books headers printed 'Text Book:' and 'Reference:' | printed typos kept verbatim: 'Somerville' (Sommerville), 'Adison' (Addison) | extraction joins kept verbatim: 'People, Problem,Process.' | elective list (p.18) prints 'Software Engineering andManagement' (missing space) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

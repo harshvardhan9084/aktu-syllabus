@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S2841",
+    "subject_id": "telemedicine",
+    "subject": "TELEMEDICINE",
+    "subject_name_print": "EBM 802 TELEMEDICINE | detailed-doc print: TELEMEDICINE",
+    "primary_code": "EBM-802",
+    "all_codes": [
+      "EBM-802",
+      "RBM074"
+    ],
+    "code_history_all": "EBM-802 (2011-12, sem-8) -> RBM074 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamental concepts – Significance, Principle, functional blocks of Telemetry and Telecontrol system- Methods of telemetry – Electrical, Pneumatic, Hydraulic and Optical Telemetry – State of the art-Telemetry standards."
+      },
+      {
+        "no": 2,
+        "text": "Clinical network, Clinical parameters, Cardiology, Dermatology, Tele-radiology, EMI emergency medicine, Gastroenterology, Homecare, Neurology, Oncology, Ophthalmology, Mental health, Tele-rehabilitation, Tele-pathology & Tele-surgery."
+      },
+      {
+        "no": 3,
+        "text": "Use of computers in distance mode of healthcare delivery, Web technology, Satellite communication systems; hypertext, voice & image transfer protocols, Medical image scanning, Data compression and Transfer, Capturing of medical signals, Analog to digital conversion, Video conferencing, Remote sensing, Rural primary setups, Referral and Super speciality centers, Societal medico legal aspects, Networking (local, national & global)."
+      },
+      {
+        "no": 4,
+        "text": "Video conferencing hardware/software, Video production, Editing and Broadcasting, Tele-medical workstations, DSL equipments, Cable modem, POTS line, Fast switches ethernet, Fiber optic equipment, Router, Hubs, Monitoring devices, Vital sign monitoring devices, Respiratory monitoring devices, Neurological monitoring devices, Video scopes, Robotics and virtual reality devices"
+      },
+      {
+        "no": 5,
+        "text": "Legal and ethical issues, Duty of care, Malpractice and liability, Licensure and accreditation, Security and confidentiality, Ethical standards, Intellectual property rights"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.D. Gupta, “Introducing Telemedicine (Applications, challenges, needs and benefits, components and infrastructure)”"
+      },
+      {
+        "no": 2,
+        "book": "A.C. Norris, “Essentials of Telemedicine and Telecare”"
+      },
+      {
+        "no": 3,
+        "book": "Marlene Maheu, Pamela Whitten, Ace Allen, “E-health, Telehealth and Telemedicine”"
+      },
+      {
+        "no": 4,
+        "book": "Marilyn J. Field, Telemedicine: A Guide to Assessing Telecommunications for Health Care, National Academic Press, 1996"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Charles J. Amlaner (Author), David W. Macdonald (Author), A Handbook on Biotelemetry and Radio Tracking, Pergamon Press; 1st edition (January 1, 1980)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 802 TELEMEDICINE)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (unit1, P, sessional_ct, sessional_ta, ese_te_pe, total_marks, name_print, codes+RBM074)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Unit 2 prints 'EMI emergency medicine' as printed (likely ER/tele-emergency; kept verbatim). | Unit 4 and Unit 5 end without a full stop as printed. | Textbook entries printed without trailing publishers for items 1-3 - kept verbatim. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): Printed 'EMI emergency medicine' (UNIT-II) kept verbatim (possibly 'ER'/'A&E' intended; not corrected). | 'Tele-pathology' hyphenated across a line break in print, joined here. | UNIT-IV and UNIT-V end without full stops as printed. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308, btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "data": {
+    "rr_id": "S0845",
+    "subject_id": "differential-calculus-and-linear-algebra",
+    "subject": "Differential Calculus and Linear Algebra",
+    "subject_name_print": "Differential Calculus and Linear Algebra",
+    "primary_code": "AAS103A",
+    "all_codes": [
+      "AAS103A",
+      "AAS103G",
+      "AAS103C",
+      "AAS103B"
+    ],
+    "code_history_all": "AAS103A (2026-27, sem-1) -> AAS103G (2026-27) - codes printed with detailed syllabus in btech_che_course-structure_2026-27.pdf -> AAS103C (2026-27) - codes printed with detailed syllabus in btech_ece_course-structure_2026-27.pdf -> AAS103B (2026-27) - codes printed with detailed syllabus in btech_me_course-structure_2026-27.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Apply matrix methods to solve engineering problems in machine design and mechanical systems.\", \"2. Use differential calculus to analyze and optimize mechanical engineering systems and processes.\", \"3. Apply multiple integrals to determine area, volume, and engineering quantities in mechanical applications.\", \"4. Understand vector spaces and linear transformations for modeling mechanical systems and engineering analysis.\", \"5. Apply vector calculus concepts to analyze fluid flow, heat transfer, and mechanical field problems.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply matrix algebra to solve engineering problems in machine design and mechanical systems."
+      },
+      {
+        "no": 2,
+        "text": "Use differential calculus for optimization and analysis in mechanical engineering."
+      },
+      {
+        "no": 3,
+        "text": "Apply multiple integrals to compute area, volume, and engineering quantities."
+      },
+      {
+        "no": 4,
+        "text": "Use vector spaces and linear transformations to analyze mechanical systems and CAD models."
+      },
+      {
+        "no": 5,
+        "text": "Apply vector calculus to solve problems in fluid flow, aerodynamics, and mechanical engineering."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Matrix Algebra: Introduction to Matrices, Elementary Transformation, Inverse by E- transformation, Rank of a Matrix by Echelon Form, Solution of system of linear Equations by direct method (Gauss Elimination Method), and Iterative method (Gauss Seidel Method), Eigen Values & Eigen Vectors, Diagonalization, Applications : Machine Design, Finite Element Analysis, Dynamics of Mechanical Systems."
+      },
+      {
+        "no": 2,
+        "text": "Differential Calculus : Introduction of Limits, continuity and differentiability for function of two variables, Partial derivatives, Composite functions, Total derivative, Euler’s Theorem for homogeneous functions, Taylor’s and Maclaurin’s expansion for function of two variables, Jacobians, properties of Jacobian (without proof), Maxima & Minima for a function of up to two variables. Applications: Optimization and Machine Design, Fluid Mechanics, Control Systems, Stress and Strain Analysis."
+      },
+      {
+        "no": 3,
+        "text": "Multiple Integrals: Evaluation of double and triple integrals, change of order of integration, Change of variable (double -integral).Beta and Gamma functions, Properties of Beta and Gamma function. Dirichlet’s Integral. Application of double integrals and triple integral to find area and volume. Applications: Area of Irregular Surfaces, Volume of Solids, Fluid Mechanics, Heat Transfer."
+      },
+      {
+        "no": 4,
+        "text": "Vector Spaces: Vector spaces (over the field of real numbers), Subspaces, Spanning set, Linear independence, Basis and Dimension. Linear transformations, Range and Null space, Rank- Nullity theorem, Matrix of a linear transformation. Applications: Force & Moment Analysis, Mechanics of Machines, Mechanical Vibrations, CAD."
+      },
+      {
+        "no": 5,
+        "text": "Vector Calculus : Scalar point function, Vector point function, Gradient of a scalar field, Directional derivatives, Divergence and curl of a vector function and their application to solenoidal and irrotational vectors respectively .Integration of Vectors, Stokes Theorem and Gauss Divergence Theorem (Without Proof) . Applications: Fluid flow analysis, Aerodynamics, Drone navigation systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. Kreyszig, Advance Engineering Mathematics, John Wiley & Sons, 2005."
+      },
+      {
+        "no": 2,
+        "book": "B.V. Ramana, Higher Engineering Mathematics, Tata McGraw-Hill Publishing Company Ltd., 2008."
+      },
+      {
+        "no": 3,
+        "book": "B.S. Grewal, Higher Engineering Mathematics, Khanna Publisher, 2005."
+      },
+      {
+        "no": 4,
+        "book": "R.K. Jain & S.R.K. Iyenger, Advance Engineering Mathematics, Narosa Publishing-House, 2002"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peter V.O’ Neil, Advance Engineering Mathematics, Thomson (Cengage) Learning,2007."
+      },
+      {
+        "no": 2,
+        "book": "Maurice D. Weir, Joel Hass, Frank R. Giordano, Thomas, Calculus, Eleventh Edition, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "G.B Thomas, RL Finney, Calculus and Analytical Geometry, Ninth Edition Pearson, 2002."
+      },
+      {
+        "no": 4,
+        "book": "James Ward Brown and Ruel V Churchill, Fourier Series and Boundary Value Problems,8th Edition-McGraw-Hill"
+      },
+      {
+        "no": 5,
+        "book": "D. Poole, Linear Algebra: A Modern Introduction, 2nd Edition, Brooks/ Cole, 2005."
+      },
+      {
+        "no": 6,
+        "book": "Veerarajan T., Engineering Mathematics for first year, McGraw-Hill, New Delhi, 2008."
+      },
+      {
+        "no": 7,
+        "book": "Charles E Roberts Jr, Ordinary Diffrential Equations, Application, Model and Computing, CRC Press T&F Group."
+      },
+      {
+        "no": 8,
+        "book": "Ray Wylie C and Louis C Barret, Advanced Engineering Mathematics, 6th Edition, McGraw-Hill."
+      },
+      {
+        "no": 9,
+        "book": "James Ward Brown and Ruel V Churchill, Complex Variable and Applications, 8th Edition, McGraw-Hill."
+      },
+      {
+        "no": 10,
+        "book": "P. Sivaramakrishna Das and C. Vijaya kumari, Engineering Mathematics, 1st Edition, Pearson India Education Services Pvt. Ltd."
+      },
+      {
+        "no": 11,
+        "book": "Advanced Engineering Mathematics By Chandrika Prasad, Reena Garg Khanna Publishing House, Delhi."
+      },
+      {
+        "no": 12,
+        "book": "Laplace Transforms by Schaum’s series, 2005 Edition, Spiegel Publication."
+      },
+      {
+        "no": 13,
+        "book": "Dan Hamilton, Calculus 1 - Differentiation and Integration, Hamilton Education Guides 2018."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted",
+    "source_scheme_line": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (Differential Calculus and Linear Algebra)",
+    "source_history": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (first ingestion 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ce_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ce_course-structure_2026-27.pdf): Print typos kept verbatim: 'Inverse by E- transformation', 'Transportation Engineering .' (trailing space before period), '(double -integral).Beta', 'Advance Engineering Mathematics', 'Ordinary Diffrential Equations', 'Peter V.O’ Neil'. | Course Objectives bullet glyphs render as blank in text layer (visible bullets in print). | Print quirks (btech_che_course-structure_2026-27.pdf): CO-PO Articulation Matrix printed (p.17) — values not transcribed (no field in draft spec). | No Evaluation Pattern section printed on the detail page (marks from scheme row). | Unit 5 print contains spacing typo 'respectively .Integration' and 'Theorem(Without Proof)' — kept verbatim. | Teaching-Learning Methodology section not printed for this course. | Print quirks (btech_ece_course-structure_2026-27.pdf): Semester 1 from scheme table (Semester-I only; Sem-II uses AAS203C). | subject_type 'BSC' taken from scheme row; detail page prints no Course Category and no L-T-P (L-T-P 3-1-0 from scheme row). | Print typos kept verbatim: 'Advance Engineering Mathematics' (for Advanced), 'Diffrential Equations' (for Differential), 'Peter V.O’ Neil' spacing, 'respectively .Integration' spacing in Unit 5. | Print typos in reference list kept verbatim: 'Vijaya kumari', 'G.B Thomas, RL Finney'. | Unit 4 Applications sentence ends with truncated word 'image.' as printed. | Print quirks (btech_ee_course-structure_2026-27.pdf): Reference Books list spans pp.16-17 (13 items). | Detail page does not print L-T-P; 3-1-0 taken from scheme row (p.2). | Ref-7 prints 'Ordinary Diffrential Equations' (typo kept verbatim). | Print quirks (btech_me_course-structure_2026-27.pdf): Reference book 7 print typo 'Diffrential' kept verbatim (p.17). | Ref 1 prints 'Learning,2007.' without space after comma; ref 3 prints '(double -integral).Beta' spacing quirks kept verbatim. | CO-PO Articulation Matrix printed (p.16) — not transcribed, standard 5x12 matrix.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010144",
+        "branch": "Environmental Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

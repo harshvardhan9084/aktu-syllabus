@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S2528",
+    "subject_id": "python-programming-mca",
+    "subject": "Python Programming",
+    "subject_name_print": "Python Programming",
+    "primary_code": "BMI502",
+    "all_codes": [
+      "BMI502",
+      "RCAI-801",
+      "BMC301"
+    ],
+    "code_history_all": "BMI502 (2026-27, sem-5) -> RCAI-801 (2020-21) - codes printed with detailed syllabus in mca-integrated_y4_syllabus_2020-21.pdf -> BMC301 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Interpret the fundamental Python syntax and semantics and be \nfluent in the use of Python control flow statements."
+      },
+      {
+        "no": 2,
+        "text": "Express proficiency in the handling of strings and functions"
+      },
+      {
+        "no": 3,
+        "text": "Determine the methods to create and manipulate Python \nprograms by utilizing the data structures like lists, dictionaries, \ntuples and sets."
+      },
+      {
+        "no": 4,
+        "text": "Use OO concepts while programming in Python"
+      },
+      {
+        "no": 5,
+        "text": "Work with Python using GUI."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Python: Introduction and Basics; Setting up \npath Python Data Variables & Operators: Data Variables and its \ntypes, id() and type() functions, Coding Standards;  \nControl Structures: if-else, elif, Nested if, Iteration Control \nstructures, Break, Continue & Pass, Loops,  \nPython Classes and Objects."
+      },
+      {
+        "no": 2,
+        "text": "String Manipulation: Accessing Strings, Basic Operations, String \nslices, Function and Methods.  \nLists: Introduction, Accessing list, Operations, Working with lists, \nFunction and Methods. \nTuple: Introduction, accessing tuples, Operations, Working, \nFunctions and Methods."
+      },
+      {
+        "no": 3,
+        "text": "Dictionaries: Introduction, accessing values in dictionaries, \nWorking with dictionaries, Properties, Functions.  \nFunctions: Defining & Calling a function, Passing arguments to \nfunctions – Mutable & Immutable Data Types, Different types of \narguments, Recursion, Scope of variables;"
+      },
+      {
+        "no": 4,
+        "text": "Modules and Packages: User-defined modules and Standard \nLibrary: random, numpy, scipy, sys, Math Module, String Module, \nList Module, Date & Time Module, Regular Expressions: match, \nsearch, replace;  \nInput-Output: Printing on screen, Reading data from keyboard, \nOpening and closing file, Reading and writing files, Functions."
+      },
+      {
+        "no": 5,
+        "text": "Exception Handling: Exception, Exception Handling, Except \nclause, Try? finally clause, User Defined Exceptions.  \nBasics of Python for Data Analysis, Introduction to series and data \nframes & Python"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Basin Harsh, “Python For Beginners”, New Age International \nPublishers."
+      },
+      {
+        "no": 2,
+        "book": "Ramalho Luciano, “Fluent Python”, SPD."
+      },
+      {
+        "no": 3,
+        "book": "Severance Charles, “Python For Everybody”,SPD."
+      },
+      {
+        "no": 4,
+        "book": "Brown Martin C., “The Complete Reference”, Mc Graw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Kanetkar Yashavant, Kanetkar Aditya, “Let Us Python”, Bpb."
+      },
+      {
+        "no": 6,
+        "book": "Lutz Mark, “Learning Python”, SPD."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted; mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (Python Programming)",
+    "source_history": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (first ingestion 2026-27); mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from mca-integrated_y3_syllabus_2026-27.pdf; 2020-21: detailed syllabus ingested/verified from mca-integrated_y4_syllabus_2020-21.pdf (codes+RCAI-801); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (codes+BMC301); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca-integrated_y3_syllabus_2026-27.pdf): Unit V contains 'Try? finally clause' with a question mark, likely a typo for 'try...finally' | subject_id 'python-programming' is owned by another course's row; id suffixed to 'python-programming-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:python-programming, BCA:python-programming-bca — kept separate; course boundaries are real. | Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Subject name printed as 'PROGRAMMING WITH PYTHON' (double M, misspelling). | Code printed with a space before colon: 'RCAI-801 :PROGRAMMING'. | Unit III heading has no space after 'Functions:' (printed as 'Functions:Defining'). | Unit V heading has no space after 'Classes and Objects:' (printed as 'Classes and Objects:Classes'). | References section has two spaces after colon: 'References:  '. | Print quirks (mca_y2_syllabus_2025-26.pdf): Unit V contains 'Try? finally clause' which appears to be a printed typo for 'Try-finally clause' | Unit I 'Setting up path Python Data' appears to have a missing word or line break artifact",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

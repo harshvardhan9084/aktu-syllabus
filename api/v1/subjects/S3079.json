@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S3079",
+    "subject_id": "yarn-technology-iii-lab",
+    "subject": "Yarn Technology III Lab",
+    "subject_name_print": " YARN TECHNOLOGY III Lab",
+    "primary_code": "RCT-551",
+    "all_codes": [
+      "RCT-551"
+    ],
+    "code_history_all": "RCT-551 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "Core Deptt.",
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study the various parts of willow machine and their function, waste%."
+      },
+      {
+        "no": 2,
+        "exp": "Study the various parts and the settings, driving arrangements, waste% extracted the production/hr of a woollen cum semi worsted card."
+      },
+      {
+        "no": 3,
+        "exp": "Study the various parts of woollen ring frame and their function, twist constant of woolen ring frame and calculation of twist per inch in yarn.determine the production per spindle/hour in a woollen ring frame."
+      },
+      {
+        "no": 4,
+        "exp": "Study the waste % extracted in a semi worsted card."
+      },
+      {
+        "no": 5,
+        "exp": "Gilling machine and their function, the draft constant, total draft and distribution of draft in a gillingmachine. production/hour of a gilling machine."
+      },
+      {
+        "no": 6,
+        "exp": "Study the various parts of rubbing frame and their function, drive and production/hr of a rubbing frame."
+      },
+      {
+        "no": 7,
+        "exp": "study the various parts of semi worsted R/F (with drafting) and their function, production per spindle hour of a semi worsted ring frame (with drafting), total draft, distribution of draft and draft constant of ring frame, data collection on machine parameters & process parameters from industry."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted ( YARN TECHNOLOGY III Lab)",
+    "source_history": "btech_carpet-textile_y3_syllabus_2018-19.pdf#c891df6c0f371cb2 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_carpet-textile_y3_syllabus_2018-19.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH. THIRD YEAR (CARPET AND TEXTILE TECHNOLOGY)' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_carpet-textile_y3_syllabus_2018-19.pdf): Code printed 'RCT-551' on subject page (p.11); scheme table prints 'RCT 551' (dash variant, same normalized code). | Printed typos preserved: 'yarn.determine' (exp 3), 'gillingmachine.' (exp 5), lowercase 'study' (exp 7). | Lab marks: printed 50/50/100; second 50 recorded as sessional_ta=50 (CT-vs-TA sub-column not resolvable from text layer; page image unavailable; aligned with prior 2018-19 registry convention, cf. RME552). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

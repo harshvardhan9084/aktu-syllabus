@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S2553",
+    "subject_id": "r-programming-for-bioinformatics",
+    "subject": "R Programming for Bioinformatics",
+    "subject_name_print": "R Programming for Bioinformatics",
+    "primary_code": "BBI503",
+    "all_codes": [
+      "BBI503"
+    ],
+    "code_history_all": "BBI503 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Recall and explain the basics of R programming, environment setup, and representation of biological sequences."
+      },
+      {
+        "no": 2,
+        "text": "Apply conditional and looping constructs to develop simple biological programs (e.g. nucleotide counting, GC content)."
+      },
+      {
+        "no": 3,
+        "text": "Use data structures and functions to handle biological datasets and perform string operations."
+      },
+      {
+        "no": 4,
+        "text": "Apply file handling techniques to import/export biological data and analyze FASTA sequences."
+      },
+      {
+        "no": 5,
+        "text": "Apply bioinformatics packages, statistics, visualization, and basic machine learning techniques for biological data analysis."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO R: Introduction to R and its applications in bioinformatics, installation of R and RStudio, R environment, variables, constants, data types, operators, and basic R programs. Representation of DNA, RNA, and protein sequences."
+      },
+      {
+        "no": 2,
+        "text": "PROGRAM FLOW CONTROL: Conditional statements (if, if-else), looping statements (for, while), break and next statements. Simple biological programs such as nucleotide counting and GC content calculation."
+      },
+      {
+        "no": 3,
+        "text": "DATA STRUCTURES AND FUNCTIONS: Vectors, matrices, lists, data frames, factors, string operations, built-in functions, user-defined functions, and handling biological datasets."
+      },
+      {
+        "no": 4,
+        "text": "FILE HANDLING: Reading and writing text and CSV files, importing biological data, working with FASTA files, and simple sequence analysis."
+      },
+      {
+        "no": 5,
+        "text": "PACKAGES, STATISTICS AND VISUALIZATION: Introduction to packages like ggplot2 and Bioconductor, basic statistics, graphs, charts, and introduction to clustering and classification Machine Learning algorithms in bioinformatics."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Grolemund, G. (2014). Hands-On Programming with R. O'Reilly Media."
+      },
+      {
+        "no": 2,
+        "book": "Wickham, H., & Grolemund, G. (2017). R for Data Science: Import, Tidy, Transform, Visualize, and Model Data. O'Reilly Media."
+      },
+      {
+        "no": 3,
+        "book": "Matloff, N. (2011). The Art of R Programming: A Tour of Statistical Software Design. No Starch Press."
+      },
+      {
+        "no": 4,
+        "book": "Peng, R. D. (2016). R Programming for Data Science. Leanpub."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Detailed-syllabus locator: pp.9-10.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

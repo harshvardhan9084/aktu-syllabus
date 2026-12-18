@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S2797",
+    "subject_id": "switching-theory-and-logic-design",
+    "subject": "Switching Theory and Logic Design",
+    "subject_name_print": "SWITCHING THEORY AND LOGIC DESIGN",
+    "primary_code": "NEC-304",
+    "all_codes": [
+      "NEC-304"
+    ],
+    "code_history_all": "NEC-304 (2014-15, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital system and binary numbers: Signed binary numbers, binary codes. Gate-level minimization: The map method up to four variable, don’t care conditions, POS simplification, NAND and NOR implementation, Quine McCluskey method (Tabular method)."
+      },
+      {
+        "no": 2,
+        "text": "Combinational Logic: Combinational circuits, analysis procedure, design procedure, binary adder-subtractor, decimal adder, binary multiplier, magnitude comparator, decoders, encoders, multiplexers"
+      },
+      {
+        "no": 3,
+        "text": "Synchronous Sequential logic: Sequential circuits, storage elements: latches, flip flops, analysis of clocked sequential circuits, state reduction and assignments, design procedure. Asynchronous Sequential logic: Analysis procedure, circuit with latches, design procedure, reduction of state and flow table, race free state assignment, hazards."
+      },
+      {
+        "no": 4,
+        "text": "Registers and counters: Shift registers, ripple counter, synchronous Counter, other counters. Memory and programmable logic: RAM, ROM, PLA, PAL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Morris Mano and M. D. Ciletti, “Digital Design”, 4th Edition, Pearson Education"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Hill & Peterson, “Switching Circuit & Logic Design”, Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Mohammad A. Karim and Xinghao Chen, “Digital Design-Basic concepts and Principles”, CRC Press Taylor & Francis group, 2010."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted",
+    "source_scheme_line": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (SWITCHING THEORY AND LOGIC DESIGN)",
+    "source_history": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (first ingestion 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ece-group_y2_syllabus_2014-15.pdf",
+    "notes": "Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Only FOUR units (I-IV) are printed for this subject — no Unit-V in the document. | Scheme table (p.2) prints name 'Switching Theory & Logic Design'; detail page (p.7) prints 'SWITCHING THEORY AND LOGIC DESIGN'. | Unit-IV Chapter/Section cell prints '7.5to 7.7' (missing space after 7.5); kept verbatim. | Unit-I prints 'Quine Mc-Clusky method' (sic). | W12a (owner directive D2 2026-11-13): noted typo(s) Mc-Clusky FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

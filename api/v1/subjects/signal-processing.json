@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S2661",
+    "subject_id": "signal-processing",
+    "subject": "Signal Processing",
+    "subject_name_print": "SIGNAL PROCESSING",
+    "primary_code": "KIC-052",
+    "all_codes": [
+      "KIC-052"
+    ],
+    "code_history_all": "KIC-052 (2020-21, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design and describe different types of realizations of digital systems (IIR and FIR) and their utilities."
+      },
+      {
+        "no": 2,
+        "text": "Select design parameters of analog IIR digital filters (Butterworth and Chebyshev filters) and implement various methods such as impulse invariant transformation and bilinear transformation of conversion of analog to digital filters."
+      },
+      {
+        "no": 3,
+        "text": "Design FIR filter using various types of window functions."
+      },
+      {
+        "no": 4,
+        "text": "Define the principle of discrete Fourier transform & its various properties and concept of circular and linear convolution. Also, students will be able to define and implement FFT i.e. a fast computation method of DFT."
+      },
+      {
+        "no": 5,
+        "text": "Define the concept of decimation and interpolation. Also, they will be able to implement it in various practical applications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "LTI Systems: Definition, representation, impulse response, derivation for the output sequence, concept of convolution, graphical, analytical and overlap add methods to compute convolution supported with examples, properties of convolution, interconnections of LTI systems with physical interpretations, stability and causality conditions, recursive and non-recursive systems."
+      },
+      {
+        "no": 2,
+        "text": "Realisation of Digital Linear Systems: IIR Filter Realization: Direct form, cascade realization, parallel form realization, Ladder structures- continued fraction expansion of H(z). FIR Filter Realization: Direct, Cascade, FIR Linear Phase Realization"
+      },
+      {
+        "no": 3,
+        "text": "Discrete Fourier Transform: Concept and relations for DFT/IDFT, Twiddle factors and their properties, computational burden on direct DFT, DFT/IDFT as linear transformations, DFT/IDFT matrices, computation of DFT/IDFT by matrix method, multiplication of DFTs, circular convolution, computation of circular convolution by graphical, DFT/IDFT and matrix methods, linear filtering using DFT, aliasing error, filtering of long data sequences – Overlap-Save and Overlap-Add methods with examples. Fast Fourier Transform: Radix-2 algorithm, decimation-in-time, decimation-in-frequency algorithms, signal flow graphs, Butterflies, computations in one place, bit reversal, examples for DIT & DIF FFT Butterfly computations with examples."
+      },
+      {
+        "no": 4,
+        "text": "Filter Design: Basic concepts of IIR and FIR filters, difference equations, design of Butterworth IIR analog filter using impulse invariant and bilinear transforms, frequency transformation. Design of FIR filters using windowing technique, Examples of Filter Designs Using Windows (Rectangular and Hamming windows)."
+      },
+      {
+        "no": 5,
+        "text": "Digital Signal Processors Introduction, Architecture, Features, Addressing Formats, Functional modes. Introduction to Commercial Digital Signal Processors."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John G Prokias, Dimitris G Manolakis, Digital Signal Processing. Pearson, 4th Edition, 2007"
+      },
+      {
+        "no": 2,
+        "book": "Johnny R. Johnson, Digital Signal Processing, PHI Learning Pvt Ltd., 2009."
+      },
+      {
+        "no": 3,
+        "book": "S. Salivahanan, A. Vallavaraj, Digital Signal Processing, TMH, 4th Edition 2017."
+      },
+      {
+        "no": 4,
+        "book": "Oppenheim & Schafer, Digital Signal Processing. Pearson Education 2015"
+      },
+      {
+        "no": 5,
+        "book": "S.K. Mitra, ‘Digital Signal Processing–A Computer Based Approach, TMH, 4th Edition."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34",
+    "source_scheme_line": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (SIGNAL PROCESSING)",
+    "source_history": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ei_syllabus_2020-21.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ei_syllabus_2020-21.pdf): Print quirks: Text Book 1 'John G Prokias' (sic) and 'Pearson , 4th Edition' (space before comma); Text Book 5 opens with a single quote that is never closed; Unit 2 ends 'FIR Linear Phase Realization' without a full stop; Unit 5 runs 'Digital Signal Processors Introduction' with no separator punctuation (line wrap). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S2635",
+    "subject_id": "satellite-radar-systems",
+    "subject": "Satellite & RADAR Systems",
+    "subject_name_print": "REC083 SATELLITE & RADAR SYSTEMS",
+    "primary_code": "REC083",
+    "all_codes": [
+      "REC083",
+      "NEC 045"
+    ],
+    "code_history_all": "REC083 (2019-20, sem-8) -> NEC 045 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Become familiar with satellites and satellite services.\", \"Understand satellite orbits and launching.\", \"Identify earth segment and space segment components.\", \"Identify satellite access by various users.\", \"Study DTH and compression standards.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the orbital and functional principles of satellite communication systems"
+      },
+      {
+        "no": 2,
+        "text": "Architect, interpret, and select appropriate technologies for implementation of specified satellite communication systems"
+      },
+      {
+        "no": 3,
+        "text": "Analyse  and  evaluate  a  satellite  link  and  suggest  enhancements  to  improve  the  link performance."
+      },
+      {
+        "no": 4,
+        "text": "Select an appropriate modulation, multiplexing, coding and multiple access schemes for a given satellite communication link."
+      },
+      {
+        "no": 5,
+        "text": "Specify, design, prototype and test analog and digital satellite communication systems as per given specifications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Elements of Satellite Communication, Orbital mechanics, look angle and orbit determination, launches and lauch vehicle, orbital effects, Introduction to geo-synchronous and geo-stationary satellites."
+      },
+      {
+        "no": 2,
+        "text": "Satellite sub-systems: Attitude and Orbit control systems, Telemetry, Tracking and command control system, Power supply system, Introduction to satellite link design, basic transmission theory, system noise temperature and G/T ratio, design of down link and uplink, design of satellite links for specified C/N, satellite data communication protocols."
+      },
+      {
+        "no": 3,
+        "text": "Direct broadcast satellite television and radio, satellite navigation and the global positioning systems, GPS position location principle, GPS receivers and codes, Satellite Signal Acquisition, GPS navigation Message, GPS Signal Levels, Timing Accuracy, GPS Receiver Operation."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to radar, radar block diagram and operation, radar frequencies, Applications of radar, The Radar Equation: Detection of signals in noise, Receiver noise and the signal to noise ratio, Probabilities of detection and false alarm, Integration of Radar Pulses, Radar cross section of targets, Radar cross section fluctuations, Transmitter Power, Pulse Reception Frequency, Antenna Parameters, System Losses."
+      },
+      {
+        "no": 5,
+        "text": "Tracking Radar: sequential lobbing, conical scan, mono-pulse Tracking, low angle tracking, tracking in range. MTI and Pulse Doppler Radar: Introduction to Doppler and MTI Radar, Delay Line cancellers, Staggered Pulse Reception Frequencies, Doppler Filter Banks, Digital MTI Processing, Moving Target Detector, Limitations to MTI Performance."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Merrill I. Skolnik “Introduction to Radar Systems”, Mc Graw- Hill."
+      },
+      {
+        "no": 2,
+        "book": "J.C.Toomay, Paul J. Hannen “Principles of Radar”, PHI Learning."
+      },
+      {
+        "no": 3,
+        "book": "B.Pratt, A.Bostian, “Satellite Communications”, Wiley India."
+      },
+      {
+        "no": 4,
+        "book": "D. Roddy, “Satellite Communications”, McGrawhill Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (REC083 SATELLITE & RADAR SYSTEMS)",
+    "source_history": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (first ingestion 2019-20); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ece_y4_syllabus-rev_2019-20.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 045); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): unit I prints 'lauch vehicle' (sic) | books printed under a combined heading 'Text / Reference Books:' — all four recorded in textbooks | name spelled 'SATELLITE & RADAR SYSTEMS' on detail page vs 'Satellite & RADAR systems' in the p.3 elective list (both kept) | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-IV option 5 (elective list p.3 prints 'Satellite &  RADAR systems' — lowercase 'systems', double space; heading on p.22 prints 'SATELLITE & RADAR SYSTEMS'). | Marks/credit from pool scheme row 'NEC 04* Departmental Elective-IV' p.2 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | Books printed under combined label 'Text / Reference Books:' (4 entries) — recorded under textbooks. | Printed artifacts kept verbatim: 'signals in noise ,', 'Pulse Reception Frequency ,', mismatched quote '”Satellite Communications' in D.Roddy entry, 'Mc Graw- Hill'. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

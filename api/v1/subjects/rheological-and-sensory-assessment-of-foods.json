@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S2607",
+    "subject_id": "rheological-and-sensory-assessment-of-foods",
+    "subject": "Rheological and Sensory Assessment of Foods",
+    "subject_name_print": "RHEOLOGICAL AND SENSORY ASSESSMENT OF FOODS",
+    "primary_code": "RFT082",
+    "all_codes": [
+      "RFT082"
+    ],
+    "code_history_all": "RFT082 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Mechanical properties of foods. Mechanical models to visualize behaviour of foods. Basic and applied rheological considerations and their application to foods."
+      },
+      {
+        "no": 2,
+        "text": "Food Microstructure and its study by light, Scanning and Transmission Electron microscopy. Implications of micro-structure in determining mechanical and sensory characteristics of foods."
+      },
+      {
+        "no": 3,
+        "text": "Requirement of test systems for measuring food texture. Types of texture Instrument and their operating mechanisms, Calibration, Performance of test and measurements of test parameters. Interpretation of test results."
+      },
+      {
+        "no": 4,
+        "text": "Textural properties of fruits & vegetables; Dough, Pasta and Baked products; dairy products; Meat; Fat and fat products; and their instrumental Measurements."
+      },
+      {
+        "no": 5,
+        "text": "Rheology of chocolate, Textural characteristics of food emulsions, Functions of emulsifiers in relation to food texture, Sensory measurement of food texture and texture profile."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "J.M.DeMan :Rheology and Texture in Food Quality, A V I Publishing Company, Incorporated"
+      },
+      {
+        "no": 2,
+        "book": "M.A. Amerine Principles of Sensory Analysis of Foods, Academic Press, NY"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "Birch GC, breman JG and parker KJ, Sensory Properties of Food,Allied Publishers"
+      },
+      {
+        "no": 4,
+        "book": "Meilgard M, Civile GV and Carr BT Sensory evaluation Techniques by CRC Press Inc."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted",
+    "source_scheme_line": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted (RHEOLOGICAL AND SENSORY ASSESSMENT OF FOODS)",
+    "source_history": "btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ft_y4_syllabus-cbcs_2019-20.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ft_y4_syllabus-cbcs_2019-20.pdf): Books 1-2 print under 'Text Books :' on p.10 and books 3-4 continue under the same list on p.11 — single printed list split across the page boundary; items 3-4 recorded under reference_books only for convenience, printed list is unlabelled beyond 'Text Books :'. | Textbook 3 prints 'breman JG and parker KJ' lowercase surnames — verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9a2 probe: print_garbled @ textbooks_structured[1] at btech_ft_y4_syllabus-cbcs_2019-20.pdf#20fff6bb71f7c146 p.7 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "data": {
+    "rr_id": "S0965",
+    "subject_id": "electrical-machines-controls-lab",
+    "subject": "Electrical Machines & Controls Lab",
+    "subject_name_print": "REE459: ELECTRICAL MACHINES & CONTROLS LAB",
+    "primary_code": "REE459",
+    "all_codes": [
+      "REE459"
+    ],
+    "code_history_all": "REE459 (2017-18, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "group": "A. Electrical Machines",
+        "exp": "To obtain speed-torque characteristics and efficiency of a dc shunt motor by direct loading."
+      },
+      {
+        "no": 2,
+        "group": "A. Electrical Machines",
+        "exp": "To obtain efficiency of a dc shunt machine by no load test."
+      },
+      {
+        "no": 3,
+        "group": "A. Electrical Machines",
+        "exp": "To obtain speed control of dc shunt motor using (a) armature voltage control (b) field control."
+      },
+      {
+        "no": 4,
+        "group": "A. Electrical Machines",
+        "exp": "To determine polarity and voltage ratio of single phase and three phase transformers."
+      },
+      {
+        "no": 5,
+        "group": "A. Electrical Machines",
+        "exp": "To obtain efficiency and voltage regulation by performing O.C. and S.C. tests on a single phase transformer at full load and 0.8 p.f. loading."
+      },
+      {
+        "no": 6,
+        "group": "A. Electrical Machines",
+        "exp": "To obtain 3-phase to 2-phase conversion using Scott connection."
+      },
+      {
+        "no": 7,
+        "group": "A. Electrical Machines",
+        "exp": "To perform load test on a 3-phase induction motor and determine (a) speed- torque characteristics (b) power factor v/s line current characteristics."
+      },
+      {
+        "no": 8,
+        "group": "A. Electrical Machines",
+        "exp": "To study speed control of a 3-phase induction motor using (a) Voltage Control (b) Constant (Voltage/ frequency) control."
+      },
+      {
+        "no": 9,
+        "group": "A. Electrical Machines",
+        "exp": "To perform open circuit and short circuit test on a 3-phase synchronous machine and determine voltage regulation at full load and unity, 0.8 lagging and 0.8 leading power factor using synchronous impedance method."
+      },
+      {
+        "no": 10,
+        "group": "A. Electrical Machines",
+        "exp": "To determine V-curve of a 3-phase synchronous motor at no load, half load and full load."
+      },
+      {
+        "no": 1,
+        "group": "B. Control Systems:",
+        "exp": "To determine transient response of a second order system for step input for various values of constant ‘K’ using linear simulator unit and compare theoretical and practical results."
+      },
+      {
+        "no": 2,
+        "group": "B. Control Systems:",
+        "exp": "To study P, PI and PID temperature controller for an oven and compare their performance."
+      },
+      {
+        "no": 3,
+        "group": "B. Control Systems:",
+        "exp": "To determine speed – torque characteristics of an a.c. 2-phase servo motor."
+      },
+      {
+        "no": 4,
+        "group": "B. Control Systems:",
+        "exp": "To study and calibrate temperature using Resistance Temperature Detector( RTD)"
+      },
+      {
+        "no": 5,
+        "group": "B. Control Systems:",
+        "exp": "To study dc servo position control system within P and PI configurations."
+      },
+      {
+        "no": 6,
+        "group": "B. Control Systems:",
+        "exp": "To study synchro transmitter and receiver system and determine output V/s input characteristics."
+      },
+      {
+        "no": 7,
+        "group": "B. Control Systems:",
+        "exp": "To study open loop and closed loop control of a dc separately excited motor."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me_y2_scheme-syllabus_2017-18.pdf#15ccfbe9a0ef83e4 pp.as-drafted",
+    "source_scheme_line": "btech_me_y2_scheme-syllabus_2017-18.pdf#15ccfbe9a0ef83e4 pp.as-drafted (7. REE459 Electrical Machines and Controls Lab 0-0-2 50 30 20 100 1)",
+    "source_history": "btech_me_y2_scheme-syllabus_2017-18.pdf#15ccfbe9a0ef83e4 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_me_y2_scheme-syllabus_2017-18.pdf",
+    "notes": "flags: lab_subject,name_conflict_scheme_vs_detail | Print quirks (btech_me_y2_scheme-syllabus_2017-18.pdf): Name conflict scheme-vs-detail: scheme row (p.3) prints 'Electrical Machines and Controls Lab' (and), detail heading (p.15) prints 'ELECTRICAL MACHINES & CONTROLS LAB' (&) — kept verbatim. | Printed note above the lists: 'Note: To perform at least 7 experiments of Electrical Machines and 3 experiments of Control Systems' (no closing full stop) — kept verbatim. | Experiments print in two lettered groups 'A. Electrical Machines' 1-10 and 'B. Control Systems:' 1-7 with restarting numbers; group heading kept per entry (group B prints a trailing colon, group A does not). | Group B experiment 1 prints constant ‘K’ in curly quotes; experiment 3 prints 'speed – torque' with spaced en-dash; experiment 4 prints 'Detector( RTD)' (no space before the bracket) — kept verbatim. | Group A experiment 7 prints 'speed- torque' (space after hyphen) and experiment 8 prints '(Voltage/ frequency)' (space after slash) — kept verbatim. | No book list printed for this lab.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010153",
+        "branch": "Mechanical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010157",
+        "branch": "Production Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010107",
+        "branch": "Automobile Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

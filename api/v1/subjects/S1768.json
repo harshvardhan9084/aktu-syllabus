@@ -1,0 +1,90 @@
+{
+  "data": {
+    "rr_id": "S1768",
+    "subject_id": "machine-design-ii-lab",
+    "subject": "Machine Design-II Lab",
+    "subject_name_print": "EAU-653 : MACHINE DESIGN-II Lab | detailed-doc print: EME-652 : MACHINE DESIGN-II Lab (detail heading p.36) | scheme p.6 row 9 & p.7 row 9: 'EME-652 | Machine Design-II Lab'",
+    "primary_code": "EAU653",
+    "all_codes": [
+      "EAU653",
+      "EME-652"
+    ],
+    "code_history_all": "EAU653 (2009-10, sem-6) -> EME-652 (2009-10) - codes printed with detailed syllabus in btech_me-pe_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 1,
+    "P": 2,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 3,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "A. Computer and Language : students are required to learn the basics of computer language such as C and C++ so that they should be able to write the computer programme (3practical turns)"
+      },
+      {
+        "no": 2,
+        "text": "B. Writing Computer programme for conventional design: Students are required to write computer program and validate it for the design of machine components done in theory subject (5practical turns)"
+      },
+      {
+        "no": 3,
+        "text": "C. Mini Project: Each student will be given a real life problem for the complete design of a subsystem/system using either manual calculation with the help of design handbook or through computer programme, if needed. This will be done as home assignment to be submitted at the end of the semester."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU-653 : MACHINE DESIGN-II Lab)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (L, credit, name_print, codes+EME-652)",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Name mismatch: syllabus page (p.29) prints 'EAU-653 : MACHINE DESIGN-II Lab'; scheme (p.5) row 7 prints 'EAU - 653 Design of automotive components Lab' 0-0-3 credit 2. | L-T-P mismatch: syllabus page prints 'L T P 0 1 2'; scheme prints 0-0-3. | Content printed as A/B/C practical turns, recorded as units 1-3. | Print quirks (btech_me-pe_syllabus_2009-10.pdf): L-T-P conflict: detail section (p.36) prints 'L T P 0 1 2' while the scheme rows print 0-0-2 — ltp recorded from the subject's own detailed section; both prints quoted. | Lab content printed as three lettered parts A/B/C — recorded verbatim as units 1-3. | Printed typos kept verbatim: '(3practical turns)', '(5practical turns)' (missing spaces). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

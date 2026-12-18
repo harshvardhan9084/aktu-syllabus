@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S2742",
+    "subject_id": "statistical-quality-control",
+    "subject": "Statistical Quality Control",
+    "subject_name_print": "STATISTICAL QUALITY CONTROL",
+    "primary_code": "EMT-052",
+    "all_codes": [
+      "EMT-052"
+    ],
+    "code_history_all": "EMT-052 (2010-11, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction:  \n\nConcept and evoluation of quality control Measurement & Metrology, Precision vs accuracy. Process capability, standrdisation & Interchangeability. \n\n\nInspection and Gauges:  \n\nInspection methods. Types of Gauges. Limits Fits and Tolerances. Non-Destructive Testings & Evaluation."
+      },
+      {
+        "no": 2,
+        "text": "Control Charts for SQC: Statistical Quality Control (SQC). Control charts for variables such as X, R charts and control charts for attributes such as p-charts, c-chart. Construction & use of the control charts. Process capability."
+      },
+      {
+        "no": 3,
+        "text": "Acceptance Sampling for SQC: Principle of acceptance sampling. Producer's and consumer's risk. Sampling plans - Single, double & sequential. Sampling by attributes and variables."
+      },
+      {
+        "no": 4,
+        "text": "Reliability:  \n\nIntroduction to reliability, bath-tub curve. Life expectancy. Reliability based design. Series & Parallel system.\n\n\n\n\n\n\nDefect Diagnosis and prevention:  \n\nBasic causes of failure, curve/control of failure. MTBF. Maintainability, Condition monitoring and diagnostic techniques.\nValue Engineering: Elements of value analysis, Techniques."
+      },
+      {
+        "no": 5,
+        "text": "TQM: Inspection, Quality control, Quality Assurance and Quality Management and Total Quality Management. Implementation of TQM. ISO 9000 and its series, Zero defect. Quality circle. Taguchi Method.\n\n\n\n\nOther Factors in Quality: Human Factors such as attitude and errors. Material-Quality. Machine Capability and Manufacturing process limitations. Quality in sales & service. Methods for improving accuracy & quality."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Statistical Quality Control by Grant and Leavarworth McGraw HIll."
+      },
+      {
+        "no": 2,
+        "book": "Maintenance for Reliability by Rao."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (STATISTICAL QUALITY CONTROL)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.26 subject page prints 'EMT-052' then (after whitespace) 'STATISTICAL QUALITY CONTROL' and 'L  T  P  3  1  0'; p.5 'Department Elective-V' scheme row prints 'EMT-052 Statistical Quality Control' 3-1-0 marks 30/20/50/100/150 | p.5 Sem-VIII scheme table prints no Credits column values; credit omitted (printed blank) | p.26-27 unit hour figures (3,5,8,8,4,4,5,3) printed detached after topic bodies | p.26-27 printed-typos kept verbatim: 'evoluation', 'standrdisation', 'Inspection and Gauges', 'Grant and Leavarworth', 'McGraw HIll' | patch-b30: the per-unit lecture-hour digits (U1: 3/5, U2: 8, U3: 8, U4: 4/4, U5: 5/3) print as separate column values between unit headings and bodies in this E-era print (doc-wide layout; p.6/p.20 page-image attested, visible print authoritative RULES §6) — moved to this quirk, unit texts kept verbatim-only (B28 doc-04 marker-hygiene class).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

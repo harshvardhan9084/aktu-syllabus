@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1773",
+    "subject_id": "machine-learning",
+    "subject": "MACHINE LEARNING",
+    "subject_name_print": "MACHINE LEARNING | detailed-doc print: Machine Learning | detailed-doc print: Machine Learning | detailed-doc print: Machine Learning | detailed-doc print: MACHINE LEARNING | detailed-doc print: MACHINE LEARNING | detailed-doc print: MACHINE LEARNING",
+    "primary_code": "KOE073",
+    "all_codes": [
+      "KOE073",
+      "RCS080",
+      "KME074",
+      "ROE083",
+      "BOE073"
+    ],
+    "code_history_all": "KOE073 (2021-22, sem-7) -> RCS080 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> KME074 (2020-21) - codes printed with detailed syllabus in btech_me-ind_syllabus_2020-21.pdf -> ROE083 (2019-20) - codes printed with detailed syllabus in btech_open-electives_2019-20.pdf -> BOE073 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Course Objective: The objective of this course is to provide a comprehensive\", \"understanding of core machine learning concepts, algorithms, and models,\", \"enabling students to design, implement, and evaluate learning systems across\", \"various paradigms including neural networks, Bayesian methods, and\", \"reinforcement learning.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and analyze fundamental concepts of machine \nlearning, including the design of learning systems and the \nrole of hypothesis space and inductive bias."
+      },
+      {
+        "no": 2,
+        "text": "Apply and evaluate concept learning algorithms such as \nFind-S, Candidate Elimination, and decision tree learning, \nwhile addressing related issues and biases."
+      },
+      {
+        "no": 3,
+        "text": "Design and implement artificial neural networks using \nperceptrons, Adaline, and backpropagation, and assess their \nconvergence and generalization capabilities"
+      },
+      {
+        "no": 4,
+        "text": "Utilize probabilistic models including Bayesian learning, \nNaïve Bayes classifiers, belief networks, and EM algorithm \nfor accurate hypothesis evaluation and prediction."
+      },
+      {
+        "no": 5,
+        "text": "Analyze and implement advanced learning paradigms such \nas instance-based learning, genetic algorithms, first-order \nrule learning, and reinforcement learning including Q- \nlearning."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION – Well defined learning problems, Designing a \nLearning System, Issues in Machine  Learning;  THE \nCONCEPT  LEARNING  TASK  - General-to-specific    ordering \nof   hypotheses,   Find-S,   List   then   eliminate algorithm, \nCandidate elimination algorithm, Inductive bias."
+      },
+      {
+        "no": 2,
+        "text": "DECISION  TREE  LEARNING  -  Decision  tree  learning \nalgorithm Inductive bias- Issues in Decision tree learning; \nARTIFICIAL NEURAL NETWORKS – Perceptrons, Gradient \ndescent and the Delta rule, Adaline, Multilayer networks, \nDerivation  of  backpropagation  rule  Backpropagation \nAlgorithm Convergence, Generalization."
+      },
+      {
+        "no": 3,
+        "text": "Evaluating  Hypotheses:  Estimating  Hypotheses  Accuracy, \nBasics of sampling Theory, Comparing Learning Algorithms; \nBayesian  Learning: Bayes theorem, Concept  learning,  Bayes \nOptimal  Classifier,  Naïve  Bayes classifier,  Bayesian belief \nnetworks, EM algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Computational Learning Theory: Sample Complexity for Finite \nHypothesis spaces, Sample Complexity for Infinite Hypothesis \nspaces, The Mistake Bound Model of Learning; INSTANCE- \nBASED LEARNING – k-Nearest Neighbour Learning, Locally \nWeighted Regression, Radial basis function networks, Case- \nbased learning."
+      },
+      {
+        "no": 5,
+        "text": "Genetic  Algorithms: an illustrative example, Hypothesis space \nsearch, Genetic Programming,  Models  of Evolution  and \nLearning;  Learning  first order rules- sequential    covering \nalgorithms-General \nto \nspecific \nbeam \nsearch-FOIL; \nREINFORCEMENT LEARNING- The Learning Task, Q learning."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tom M.  Mitchell,―Machine  Learning,  McGraw-Hill   Education  (India) \nPrivate Limited, 2013."
+      },
+      {
+        "no": 2,
+        "book": "Ethem \nAlpaydin,―Introduction \nto \nMachine \nLearning \n(Adaptive \nComputation and Machine Learning), The MIT Press 2004."
+      },
+      {
+        "no": 3,
+        "book": "Stephen  Marsland, ―Machine  Learning:  An Algorithmic  Perspective, \nCRC Press, 2009."
+      },
+      {
+        "no": 4,
+        "book": "Bishop, C., Pattern Recognition and Machine Learning. Berlin: \nSpringer- Verlag."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_me-ind_syllabus_2020-21.pdf#ac5aa46cc1cddded pp.as-drafted; btech_me-ind_y4_syllabus_2021-22.pdf#a664da8df2b68ed7 pp.as-drafted; btech_me_syllabus_2020-21.pdf#be2a8d8948a6c2d6 pp.as-drafted; btech_me_y4_syllabus_2021-22.pdf#3cf7784768f67986 pp.as-drafted; btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted; btech_pe-ipe_syllabus_2020-21.pdf#749493b449640e50 pp.as-drafted; btech_pe-ipe_y4_syllabus_2021-22.pdf#4f647475caff2c67 pp.as-drafted; #cff8a21a7f52052f pp.as-drafted; #db9295d089de9858 pp.as-drafted; #7e25b41673d2a508 pp.as-drafted; btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted; btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted; btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted",
+    "source_scheme_line": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (MACHINE LEARNING)",
+    "source_history": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (first ingestion 2021-22); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_me-ind_syllabus_2020-21.pdf#ac5aa46cc1cddded pp.as-drafted (detailed syllabus ingested 2020-21); btech_me-ind_y4_syllabus_2021-22.pdf#a664da8df2b68ed7 pp.as-drafted (detailed syllabus ingested 2021-22); btech_me_syllabus_2020-21.pdf#be2a8d8948a6c2d6 pp.as-drafted (detailed syllabus ingested 2020-21); btech_me_y4_syllabus_2021-22.pdf#3cf7784768f67986 pp.as-drafted (detailed syllabus ingested 2021-22); btech_open-electives_2019-20.pdf#3ad2353279d419ea pp.as-drafted (detailed syllabus ingested 2019-20); btech_pe-ipe_syllabus_2020-21.pdf#749493b449640e50 pp.as-drafted (detailed syllabus ingested 2020-21); btech_pe-ipe_y4_syllabus_2021-22.pdf#4f647475caff2c67 pp.as-drafted (detailed syllabus ingested 2021-22); #cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested ); #db9295d089de9858 pp.as-drafted (detailed syllabus ingested ); #7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested ); btech_y4_open-electives_2020-21.pdf#cff8a21a7f52052f pp.as-drafted (detailed syllabus ingested 2020-21); btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_common_y4_hsmc-courses_2021-22.pdf; 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS080); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_me-ind_syllabus_2020-21.pdf (codes+KME074); 2021-22: detailed syllabus ingested/verified from btech_me-ind_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: scheme-line corroboration from btech_me_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_me_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, name_print); 2019-20: detailed syllabus ingested/verified from btech_open-electives_2019-20.pdf (codes+ROE083); 2020-21: scheme-line corroboration from btech_pe-ipe_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_pe-ipe_y4_syllabus_2021-22.pdf (unit2, unit3, unit4, unit5, name_print); : scheme-line corroboration from  (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+BOE073); 2020-21: scheme-line corroboration from btech_y4_open-electives_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_y4s7_open-elective-2_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, session=2025-26, name_print)",
+    "notes": "Print quirks (btech_common_y4_hsmc-courses_2021-22.pdf): No COs, no course objectives printed for this subject; no marks/evaluation scheme printed in document. | Unit II printed run-on word 'AlgorithmConvergence' kept verbatim (no space between 'Algorithm' and 'Convergence'). | Book entries use U+2015 horizontal-bar character '―' in place of opening quotes (e.g. 'Mitchell,―Machine  Learning'); kept verbatim. | Book 4 hyphenated 'Springer- Verlag' (hyphen+space) kept verbatim; heavy multi-space justification preserved as single spaces. | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Scheme slot row (CS Elective-5, VIII sem) prints L-T-P '3--1--0' and Credit 4; the detailed syllabus header for this subject prints '3-0-0'. Recorded ltp from the detailed header, credit/marks from the printed scheme slot row. | Unit-II prints 'Backpropagation AlgorithmConvergence' (missing space) — verbatim. | Elective list prints 'Machine Learning' with MOOC mapping: https://onlinecourses.nptel.ac.in/noc17_cs17/preview https://onlinecourses.nptel.ac.in/noc17_cs26/preview (recorded in non_subject_rows). | Textbooks print '―' (horizontal bar) as opening quote, unbalanced; item 2 'The MIT Press 2004' without comma — verbatim. | Print quirks (btech_it_y4_syllabus-cbcs_2019-20.pdf): Elective code RCS080 from Departmental Electives list IT-ELECTIVE-5 (p.3); detailed syllabus page (p.14) prints no code. | Credit 4 and marks 70/20/10/100 from IT Elective-5 slot row (p.2, VIII semester, L-T-P 3-1-0). | Elective list (p.3) prints MOOC mapping for this subject: 'Mapping with MOOCS: https://onlinecourses.nptel.ac.in/noc17_cs17/preview https://onlinecourses.nptel.ac.in/noc17_cs26/preview'. | Print typos kept verbatim: 'Backpropagation AlgorithmConvergence' (missing space), '―' quote-mark artifacts in book titles, book 4 printed with two leading spaces after '4.'. | No course outcomes (COs), objectives, eligibility or prerequisites printed in this document. | Print quirks (btech_me-ind_syllabus_2020-21.pdf): p.62: unit hour markers print '(6Hours)' style without space (verbatim) | p.62 unit 1 prints 'Learning,AI' and unit 3 'Analysis,Multidimensional' (missing spaces, verbatim) | p.63: Text Book prints 'Alpaydın' (dotless ı, verbatim); Reference Book list has second title without number (verbatim) | Print quirks (btech_me-ind_y4_syllabus_2021-22.pdf): Printed header (p.13): \"Semester – VII: Departmental Elective – V: Specialization – Automation and Industry 4.0\" — Departmental Elective-V, Specialization-2 Automation and Industry 4.0 (p.3 elective table). Subject header block: \"Subject Code: KME 074 Machine Learning L T P : 3 0 0 Credits: 3\". | Semester-VII scheme row (p.2) prints 3 0 0 | CT 30 TA 20 Total 50 | PS/PE blank | TE 100 | Total 150 | Credit 3. | Unit hour tags print without space \"(6Hours)\"/\"(9Hours)\"/\"(7Hours)\" — verbatim: Unit 1 (6Hours), Unit 2 (9Hours), Unit 3 (9Hours), Unit 4 (9Hours), Unit 5 (7Hours). | p.14: book list headed \"Text Book:\" though 4 books numbered 1-4; titles print typographic dash quotes with unbalanced closing quotes — verbatim. | CO 5 \"Apply the Algorithms to real-world problems\" prints K4 (verbatim). | Print quirks (btech_me_syllabus_2020-21.pdf): Printed banner: 'Semester – VII: Departmental Elective – V: Specialization – Automation and Industry 4.0'. | Reference Book list: item 1 numbered; the second title ('“Machine Learning for Absolute Beginner’s”...') printed on the next line without a number — recorded as an unnumbered reference entry (no=null). | Printed extra block: 'Suggested topics for project based learning: Weather Forecasting using Machine Learning, House Price Prediction using Machine Learning, Signal Processing using Machine Learning, and Automatic robot control using machine learning.' | Printed typos kept verbatim: 'Alpaydın', 'Common software’s for ML', 'Analysis,Multidimensional Scaling', 'Models,Model Selection in HMM'. | Print quirks (btech_me_y4_syllabus_2021-22.pdf): marks/credit taken from pr",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

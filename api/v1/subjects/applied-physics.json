@@ -1,0 +1,77 @@
+{
+  "data": {
+    "rr_id": "S0222",
+    "subject_id": "applied-physics",
+    "subject": "Applied Physics",
+    "subject_name_print": "Applied Physics/ Applied Chemistry (Both are Stream Specific)",
+    "primary_code": "AAS101",
+    "all_codes": [
+      "AAS101",
+      "AAS201"
+    ],
+    "code_history_all": "AAS101 (2026-27, sem-1) / AAS201 (2026-27, sem-1) - AAS101 = Sem-I scheme-row code (p.2); AAS201 = Sem-II scheme-row code (p.7); per-stream variant codes printed in the stream-variant tables (pp.3-4, 9-10)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "BSC",
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "IA (TS/PS) (CT+TA): 30; EA (TE/PE): 70; Total Marks (IA+EA): 100; Credits: 03",
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21)",
+    "source_scheme_line": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (1 BSC AAS101/ AAS102 Applied Physics/ Applied Chemistry (Both are Stream Specific) AS&H 3-0-0, 45 Hrs., IA 30, EA 70, To)",
+    "source_history": "btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_course-structure_2026-27.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: no_detailed_syllabus_printed,paired_scheme_row_split | Print quirks (btech_course-structure_2026-27.pdf): Scheme row prints two alternative courses ('Applied Physics/ Applied Chemistry'); split into two subject rows per the subject-first registry (RULES §3/§11); the full printed row title is kept verbatim in name_print. | Stream-variant code tables (pp.3-4 Sem-I, pp.9-10 Sem-II) print per-stream codes/names for this subject — recorded verbatim in stream_variants and in non_subject_rows (kind stream_variant_code_list), not in codes[] (the per-stream subjects are established as their own rows by the branch course-structure docs btech_ag/bt/ce/che 2026-27). | Variant-table names print stream tags with mixed case ('CE stream', 'ME stream' lowercase; 'Biotechnology Stream' capitalized) — verbatim kept in non_subject_rows.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

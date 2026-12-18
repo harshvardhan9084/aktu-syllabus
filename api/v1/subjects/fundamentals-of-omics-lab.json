@@ -1,0 +1,158 @@
+{
+  "data": {
+    "rr_id": "S1372",
+    "subject_id": "fundamentals-of-omics-lab",
+    "subject": "Fundamentals of Omics Lab",
+    "subject_name_print": "Fundamentals of Omics Lab",
+    "primary_code": "BBI552",
+    "all_codes": [
+      "BBI552"
+    ],
+    "code_history_all": "BBI552 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate knowledge of open biological databases and AI based tools."
+      },
+      {
+        "no": 2,
+        "text": "Retrieve and process genomic, transcriptomic, and proteomic data using web servers."
+      },
+      {
+        "no": 3,
+        "text": "Apply alignment, clustering, and prediction methods with AI support."
+      },
+      {
+        "no": 4,
+        "text": "Apply computational tools to identify protein structures, motifs, and gene expression patterns."
+      },
+      {
+        "no": 5,
+        "text": "Explain AI applications in healthcare and multi-omics integration."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Retrieve DNA sequences from NCBI and visualize basic sequence features."
+      },
+      {
+        "no": 2,
+        "exp": "Primer designing."
+      },
+      {
+        "no": 3,
+        "exp": "Perform gene prediction using AUGUSTUS (web server demo)."
+      },
+      {
+        "no": 4,
+        "exp": "Explore mutation detection using DeepVariant demo dataset."
+      },
+      {
+        "no": 5,
+        "exp": "Load RNA-Seq sample data in Galaxy and generate expression plots."
+      },
+      {
+        "no": 6,
+        "exp": "Cluster transcriptomic data using Orange Data Mining (drag-and-drop)."
+      },
+      {
+        "no": 7,
+        "exp": "Retrieve protein sequences from UniProt and analyze domains using InterPro."
+      },
+      {
+        "no": 8,
+        "exp": "Predict protein secondary structure using SOPMA/PSIPRED online tools."
+      },
+      {
+        "no": 9,
+        "exp": "Phosphorylation site prediction using NetPhos."
+      },
+      {
+        "no": 10,
+        "exp": "Peptide structural characterization by Bioinformatics tool."
+      },
+      {
+        "no": 11,
+        "exp": "Identify motifs in protein sequences using HMMER web server."
+      },
+      {
+        "no": 12,
+        "exp": "Map genes/proteins to pathways using KEGG Mapper."
+      },
+      {
+        "no": 13,
+        "exp": "Run a simple neural network in Google Colab to classify DNA vs. protein sequences."
+      },
+      {
+        "no": 14,
+        "exp": "Apply K-means clustering on demo gene expression data (Orange/Colab)."
+      },
+      {
+        "no": 15,
+        "exp": "Case study: Use Orange’s built-in healthcare dataset to train a decision tree classifier."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Sem-V scheme row (p.2) prints CT/TA blank, sessional Total 50, PE 50, Total 100 — differs from sibling BBI551 row print; recorded verbatim. | Detailed-syllabus locator: p.27.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

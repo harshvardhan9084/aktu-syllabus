@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S2368",
+    "subject_id": "power-system-dynamics-and-control",
+    "subject": "Power System dynamics and Control",
+    "subject_name_print": "POWER SYSTEM DYNAMICS AND CONTROL",
+    "primary_code": "KEE076",
+    "all_codes": [
+      "KEE076"
+    ],
+    "code_history_all": "KEE076 (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Electrical Machines-II, Power System-I, Power System-II, Control Systems",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental dynamic behavior and controls of power systems to perform basic stability analysis."
+      },
+      {
+        "no": 2,
+        "text": "Describe modeling of Synchronous Machine and per  unit quantities-Equivalent circuits."
+      },
+      {
+        "no": 3,
+        "text": "Describe modeling of main power system components, such as synchronous machines, excitation systems and calculation of Initial conditions"
+      },
+      {
+        "no": 4,
+        "text": "Illustrate Small signal analysis, synchronizing and damping torque analysis."
+      },
+      {
+        "no": 5,
+        "text": "Explain the concept of Power System Stabilizers, Structure & tuning and dynamic compensator analysis."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Concepts: Power system stability states of operation and system security, system dynamics, problems system model analysis of steady State stability and transient stability, simplified representation of Excitation control."
+      },
+      {
+        "no": 2,
+        "text": "Modeling of Synchronous Machine: Synchronous machine, Park’s Transformation-analysis of steady state performance, per unit quantities-Equivalent circuits of synchronous machine determination of parameters of equivalent circuits."
+      },
+      {
+        "no": 3,
+        "text": "Excitation System: Excitation system modeling-excitation systems block Diagram – system representation by state equations, Dynamics of a synchronous generator connected to infinite bus, system model Synchronous machine model-stator equations rotor equations, Synchronous machine model with field circuit, one equivalent damper winding on q axis, calculation of Initial conditions."
+      },
+      {
+        "no": 4,
+        "text": "Analysis of Single Machine System: Small signal analysis with block diagram – Representation Characteristic equation and application of Routh Hurwitz criterion, synchronizing and damping torque analysis-small signal model, State equations."
+      },
+      {
+        "no": 5,
+        "text": "Application of Power System Stabilizers: Basic concepts in applying PSS, Control signals, Structure and tuning of PSS, Washout circuit, Dynamic compensator analysis of single machine infinite bus system with and without PSS."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. R. PADIYAR,” Power system dynamics “- B.S. Publications."
+      },
+      {
+        "no": 2,
+        "book": "P.M. Anderson and A. A. Fouad, “Power system control and stability”, IEEE Press"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "R. Ramanujam, “Power Systems Dynamics”- PHI Publications."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (POWER SYSTEM DYNAMICS AND CONTROL)",
+    "source_history": "btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ee_y4_syllabus_2021-22.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - V' pool list (p.2, 'KEE076: Power System dynamics and Control'); the detail page (p.16) does not print its own code | Reference section printed as 'REFERENCE:' with its single item numbered 3 (continuing Text Books numbering; kept verbatim) | Unit headings printed 'UNIT- I:', 'UNIT- II:', 'UNIT- IV:', 'UNIT – V:' (spacing variants kept) | CO1 row printed inline as 'CO1 Explain the fundamental dynamic behavior...' (table style differs from other subjects) | Printed artifacts kept verbatim: 'K. R. PADIYAR,” Power system dynamics “- B.S. Publications.' (quote style), 'per  unit' double space in CO2",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

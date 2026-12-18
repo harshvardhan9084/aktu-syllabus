@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S0913",
+    "subject_id": "down-stream-processing",
+    "subject": "Down Stream Processing",
+    "subject_name_print": "DOWN STREAM PROCESSING",
+    "primary_code": "EBT-701",
+    "all_codes": [
+      "EBT-701"
+    ],
+    "code_history_all": "EBT-701 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I An overview of Bioseparation. Role of Downstream Processing in Biotechnology. Problems and requirement of bioproduct purification.Cost cutting strategies."
+      },
+      {
+        "no": 2,
+        "text": "Unit II  Primary separation and Recovery Process:Cell, Disruption methods(Physical,chemical and Enzymatic) for intracellular prducts.Removal of insoluble, biomass. Separation techniques – Flocculation, Sedimentation, Centrifugation and Filtration.."
+      },
+      {
+        "no": 3,
+        "text": "Unit III     Product Isolation - Extraction and Adsorption methods, Solid- Liquid, Liquid -liquid    Separation, Distillation.Enrichment operation-Membrane based Separation -micro and ultrafiltration ( Theory, Design and Configuration of the Equipment), Precipitation methods- Ammonium, Sulphate, organic solvents, High molecular weight polymers."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV  Product Purification:   Electrophoresis and Chromatography principle for product purification, Different Electrophoresis technique –Isoelectric, focussing,chromatographic technique with   special reference to ion-exchange,affinity, GLC, HPLC"
+      },
+      {
+        "no": 5,
+        "text": "Unit V  Product Polishing: Crystallization, Drying.  A Few case studies: Citric acid, Glutamic acid, Penicillin G,Extracellular Enzymes, Intracellular enzymes, Antibodies"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Comprehensive biotechnology- Murray Moo-Young, Vol. II-latest ed., Pergan Publishers."
+      },
+      {
+        "no": 2,
+        "book": "H. J. Rehm and G. Reed, Biotechnology- Vol. 3, 4, 5, Verlag Publishers"
+      },
+      {
+        "no": 3,
+        "book": "Stanbury & Whitteker, Principles Of Fermentation Technology, Pergamon Press"
+      },
+      {
+        "no": 4,
+        "book": "A Biologist’s  Guide to Principles & Techniques of Practical Biochemistry- Wilson and Golding, Cambridge University Press"
+      },
+      {
+        "no": 5,
+        "book": "Humphrey, Aiba & Miller, Biochemical Engg. Academic Press."
+      },
+      {
+        "no": 6,
+        "book": "Biochemical Engg. -Bailly & Ollis, Academic Press.  "
+      },
+      {
+        "no": 7,
+        "book": "Product Recovery in Bioprocess Technology, Heinemann, Butterworth Publication."
+      },
+      {
+        "no": 8,
+        "book": "Electrophoresis in Practice, Westermeier- Wiley Publications."
+      },
+      {
+        "no": 9,
+        "book": "Handbook of Analytical techniques-H. Gunzler, Wiley Publications."
+      },
+      {
+        "no": 10,
+        "book": "International Methods of Analysis- Willard et al., CBS Publication."
+      },
+      {
+        "no": 11,
+        "book": "Bioseparation  Techniques, Sivasankar, Prentice-Hall of India, 2004."
+      },
+      {
+        "no": 12,
+        "book": "Bioseparations (Principles & techniques), B. Sivasankar, Prentice-Hall of India, 2005."
+      },
+      {
+        "no": 13,
+        "book": "Citric Acid Biotechnology, Linden, Ane/Rout Publishers."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (DOWN STREAM PROCESSING)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): L-T-P conflict: syllabus body prints '3 0 0' while scheme Sem-VII row prints 3-1-0 (body value used in ltp; scheme values recorded here). Books under heading 'Recommended Books:'. Typos kept: 'prducts', 'Filtration..', 'Pergan Publishers', 'Whitteker', 'Ane/Rout'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

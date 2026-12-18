@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0448",
+    "subject_id": "carpet-manufacture-lab",
+    "subject": "Carpet Manufacture Lab",
+    "subject_name_print": "LAB 3: BCT553 Carpet Manufacture Lab",
+    "primary_code": "BCT-553",
+    "all_codes": [
+      "BCT-553",
+      "BCT553",
+      "KCT-553"
+    ],
+    "code_history_all": "BCT-553 (2024-25, sem-5) / BCT553 (2024-25, sem-5) -> KCT-553 (2020-21) - codes printed with detailed syllabus in btech_carpet-textile_y3_model-curriculum_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PCS",
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To get knowledge about various types of carpets and raw materials used in manufacture\", \"To acquire knowledge about dyeing of yarn used in carpets\", \"To give an in depth knowledge about knotting and tufting of carpets\", \"To acquire knowledge about machine made carpets\", \"To develop an understanding on carpet washing and finishing\", \"To familiarize about the testing equipments.\", \"To get knowledge about data collection\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand about various types of carpets and raw materials used in manufacture"
+      },
+      {
+        "no": 2,
+        "text": "Understand the dyeing of yarn used in carpets"
+      },
+      {
+        "no": 3,
+        "text": "Understand the knotting and tufting of carpets"
+      },
+      {
+        "no": 4,
+        "text": "Understand the carpet washing and finishing"
+      },
+      {
+        "no": 5,
+        "text": "Understand the machine made carpets"
+      },
+      {
+        "no": 6,
+        "text": "Understand about the equipments used for testing and assessing the quality"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Identify various types of carpet and raw material used"
+      },
+      {
+        "no": 2,
+        "exp": "Seminar on carpet designing and quality of hand knotted carpet"
+      },
+      {
+        "no": 3,
+        "exp": "Demonstration of carpet yarn dyeing"
+      },
+      {
+        "no": 4,
+        "exp": "Practice of hand knotted and tufted carpet manufacturing."
+      },
+      {
+        "no": 5,
+        "exp": "Demonstration on machine made carpet"
+      },
+      {
+        "no": 6,
+        "exp": "Demonstration of carpet washing and finishing"
+      },
+      {
+        "no": 7,
+        "exp": "Demonstration of various carpet testing instruments in the lab."
+      },
+      {
+        "no": 8,
+        "exp": "Data collection of carpet export and report making"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y3_syllabus_2024-25.pdf#020ea64f9757080b pp.as-drafted; btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y3_syllabus_2024-25.pdf#020ea64f9757080b pp.as-drafted (8 BCT-553 Carpet Manufacture Lab P PCS 0 0 2 - 50 50 50 100 1)",
+    "source_history": "btech_carpet-textile_y3_syllabus_2024-25.pdf#020ea64f9757080b pp.as-drafted (first ingestion 2024-25); btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_carpet-textile_y3_syllabus_2024-25.pdf; 2020-21: detailed syllabus ingested/verified from btech_carpet-textile_y3_model-curriculum_2020-21.pdf (codes+KCT-553); B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH. THIRD YEAR / Carpet & Textile Technology' [Effective from the Session: 2024-25] (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y3_syllabus_2024-25.pdf): Lab subject: scheme row prints CT '-', TA 50, CT+TA 50, TE/PE 50, Total 100, Credit 1 — recorded as sessional_ct null. | No units/references printed for the lab; heading prints 'LAB 3: BCT553 ...' (code without hyphen). | Print quirks (btech_carpet-textile_y3_model-curriculum_2020-21.pdf): detailed page prints 'KCT 553 CARPET MANUFACTURE  LAB L:T:P::0:0:2 CREDIT 1' (name in capitals) | scheme table lab row prints CT/TA/Total blank; PS 25 and PE 25, Total 50 | practice list (1-8) printed without an 'Experiments' heading (recorded as experiments) | no K-levels (K1-K5) printed for course outcomes | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

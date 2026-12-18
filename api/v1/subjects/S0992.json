@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S0992",
+    "subject_id": "electronic-measurement-lab",
+    "subject": "Electronic Measurement Lab",
+    "subject_name_print": "ELECTRONIC MEASUREMENT LAB",
+    "primary_code": "NEC-454",
+    "all_codes": [
+      "NEC-454"
+    ],
+    "code_history_all": "NEC-454 (2014-15, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of semiconductor diode voltmeter and its us as DC average responding AC voltmeter ."
+      },
+      {
+        "no": 2,
+        "exp": "Study of L.C.R. bridge and determination of the value of the given components."
+      },
+      {
+        "no": 3,
+        "exp": "Study of distortion factor meter and determination of the % distortion of the given oscillator."
+      },
+      {
+        "no": 4,
+        "exp": "Study of the transistor tester and determination of the parameters of the given transistors."
+      },
+      {
+        "no": 5,
+        "exp": "Study of the following transducer (i) PT-100 trans (ii) J- type trans. (iii) K-type trans (iv) Presser trans"
+      },
+      {
+        "no": 6,
+        "exp": "Measurement of phase difference and frequency using CRO (lissajous figure)"
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of low resistance Kelvin’s double bridge."
+      },
+      {
+        "no": 8,
+        "exp": "Radio Receiver Measurements"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted",
+    "source_scheme_line": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (ELECTRONIC MEASUREMENT LAB)",
+    "source_history": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (first ingestion 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ece-group_y2_syllabus_2014-15.pdf",
+    "notes": "Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Scheme table (p.3) prints name 'Electronics Measurement Lab.' while lab page (p.14) prints 'ELECTRONIC MEASUREMENT LAB'. | Lab page header prints code with stray space: 'NEC- 454'. | Print typos kept verbatim: 'its us as DC average responding AC voltmeter .', 'PT-100 trans', 'J- type trans.', 'Presser trans', 'lissajous figure'. | No objective line printed for this lab.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

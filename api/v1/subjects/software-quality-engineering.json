@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2697",
+    "subject_id": "software-quality-engineering",
+    "subject": "Software Quality Engineering",
+    "subject_name_print": "SOFTWARE QUALITY ENGINEERING",
+    "primary_code": "NIT-081",
+    "all_codes": [
+      "NIT-081",
+      "EIT-061"
+    ],
+    "code_history_all": "NIT-081 (2016-17, sem-8) -> EIT-061 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction 8 Defining Software Quality, Software Quality Attributes and Specification, Cost of Quality, Defects, Faults, Failures, Defect Rate and Reliability, Defect Prevention, Reduction, and Containment, Overview of Different Types of Software Review, Introduction to Measurement and Inspection Process, Documents and Metrics."
+      },
+      {
+        "no": 2,
+        "text": "Software Quality Metrics 8 Product Quality Metrics: Defect Density, Customer Problems Metric, Customer Satisfaction Metrics, Function Points, In-Process Quality Metrics: Defect Arrival Pattern, Phase-Based Defect Removal Pattern, Defect Removal Effectiveness, Metrics for Software Maintenance: Backlog Management Index, Fix Response Time, Fix Quality, Software Quality Indicators."
+      },
+      {
+        "no": 3,
+        "text": "Software Quality Management and Models 8 Modeling Process, Software Reliability Models: The Rayleigh Model, Exponential Distribution and Software Reliability Growth Models, Software Reliability Allocation Models, Criteria for Model Evaluation, Software Quality Assessment Models: Hierarchical Model of Software Quality Assessment."
+      },
+      {
+        "no": 4,
+        "text": "Software Quality Assurance 12 Quality Planning and Control, Quality Improvement Process, Evolution of Software Quality Assurance (SQA), Major SQA Activities, Major SQA Issues, Zero Defect Software, SQA Techniques, Statistical Quality Assurance, Total Quality Management, Quality Standards and Processes."
+      },
+      {
+        "no": 5,
+        "text": "Software Verification, Validation & Testing: 8 Verification and Validation, Evolutionary Nature of Verification and Validation, Impracticality of Testing all Data and Paths, Proof of Correctness, Software Testing, Functional, Structural and Error-Oriented Analysis & Testing, Static and Dynamic Testing Tools, Characteristics of Modern Testing Tools."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jeff Tian, Software Quality Engineering (SQE), Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Stephen H. Kan, Metrics and Models in Software Quality Engineering, Addison-Wesley"
+      },
+      {
+        "no": 3,
+        "book": "M. Cotterell, Software Project Management, Tata McGraw-Hill Publication."
+      },
+      {
+        "no": 4,
+        "book": "Royce, Software Project Management, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Kieron Conway, Software Project Management, Dreamtech Press"
+      },
+      {
+        "no": 6,
+        "book": "S. A. Kelkar, Software Project Management, PHI Publication."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (SOFTWARE QUALITY ENGINEERING)",
+    "source_history": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (first ingestion 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_it_syllabus_2016-17.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-061)",
+    "notes": "Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   44 PERIODS'. | Hour counts: I=8, II=8, III=8, IV=12, V=8. | Unit-I heading prints 'UNIT-I: Introduction' and Unit-V 'Software Verification, Validation & Testing:' with trailing colon. | Marks/credit from Sem-VIII scheme slot row 'Departmental Elective VI' (p.2).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

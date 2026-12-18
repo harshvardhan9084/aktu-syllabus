@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S0019",
+    "subject_id": "advance-programming-in-c",
+    "subject": "Advance Programming in C",
+    "subject_name_print": "ADVANCE PROGRAMMING IN C",
+    "primary_code": "RCAI201",
+    "all_codes": [
+      "RCAI201"
+    ],
+    "code_history_all": "RCAI201 (2017-18, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Arrays: Array notation and representation, Declaring one-dimensional array, Initializing \narrays, Accessing array elements, Manipulating array elements, Arrays of unknown or \nvarying size, Passing arrays to functions, Two-dimensional arrays, Multidimensional arrays.  \nStrings: Introduction, Initializing strings, Accessing string elements, Array of strings, \nPassing strings to functions, String functions."
+      },
+      {
+        "no": 2,
+        "text": "Pointers:Fundamentals, Pointer declaration, * and & operators. void pointer, Pointer to \npointer, Operations on pointers, Pointers to functions, Pointers and array, Array of pointers, \nPointers and strings,  \nDynamic Memory Allocation: Introduction, Library functions – malloc, calloc, realloc and \nfree, Dynamic multi-dimensional arrays."
+      },
+      {
+        "no": 3,
+        "text": "Structure: Introduction, Initializing, defining and declaring structure, Accessing members, \nOperations on individual members, Operations on structures, Structure within structure, \nArray of structure, Array within structure, Nested structure, Passing arguments, Returning \nstructure for functions, Pointers to structure. \nUnion: Introduction, Declaring union, Usage of unions, Operations on union.Enumerated \ndata type."
+      },
+      {
+        "no": 4,
+        "text": "File Handling:Basics, File types, File operations, File pointer, File opening modes, File \nhandling functions, File handling through command line argument, Record I/O in files.  \nBit-wise Programming: Bit numbering and conversion, Bit operations- right shift, left shift, \nbitwise AND, bitwise OR, bitwise XOR, Bitwise compound assignment operator."
+      },
+      {
+        "no": 5,
+        "text": "The C Preprocessor: Preprocessor directives,Macro expansions, Conditional compilation, \nMulti-way command.  \nGraphics: Detection, Initialization and loading of graphics driver for the programs, Constant, \nData types and global variables used in graphics, Library functions used in drawing, GUI \ninteraction within the program."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Kanetkar Y., “Programming in C”, BPB Publications."
+      },
+      {
+        "no": 2,
+        "book": "Venugopal K.R. and Prasad S. R., “Mastering C”, McGraw Hill Education."
+      },
+      {
+        "no": 3,
+        "book": "Schildt H., “C- The Complete Reference”, TataMcGraw-Hill."
+      },
+      {
+        "no": 4,
+        "book": "Goyal K. K. and Pandey H., “Trouble free C”, University Science Press."
+      },
+      {
+        "no": 5,
+        "book": "Balagurusamy E., “Programming in ANSI C”, McGraw-Hill Publications."
+      },
+      {
+        "no": 6,
+        "book": "Salaria R.S., “Application Programming in C”, Khanna Book Publishing Company."
+      },
+      {
+        "no": 7,
+        "book": "Rajaraman V., “Computer Programming in C”, Prentice-Hall of India."
+      },
+      {
+        "no": 8,
+        "book": "Kanetkar Y., “Graphics Under C”, BPB Publications."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (ADVANCE PROGRAMMING IN C)",
+    "source_history": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca-integrated_y1_scheme-syllabus_2017-18.pdf",
+    "notes": "Print quirks (mca-integrated_y1_scheme-syllabus_2017-18.pdf): Unit-II: \"Pointers:Fundamentals\" missing space after colon | Unit-IV: \"File Handling:Basics\" missing space after colon | Unit-V: \"Preprocessor directives,Macro expansions\" missing space after comma | Unit-III: \"Operations on union.Enumerated\" missing space after period | Reference 3: \"TataMcGraw-Hill\" missing space in publisher name",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

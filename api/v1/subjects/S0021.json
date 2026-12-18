@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0021",
+    "subject_id": "advance-programming-in-engineering",
+    "subject": "Advance Programming in Engineering",
+    "subject_name_print": "REC073 ADVANCE PROGRAMMING IN ENGINEERING | detailed-doc print: ADVANCE PROGRAMMING IN ENGINEERING",
+    "primary_code": "REC073",
+    "all_codes": [
+      "REC073"
+    ],
+    "code_history_all": "REC073 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"COURSE OBJECTIVE: Students undergoing this course are expected:\", \"1. To understand interactive computation techniques and learn algorithm development in Matlab.\", \"2. To apply Matlab programming skills in communication engineering applications.\", \"3. To apply Matlab programming skills in control system applications.\", \"4. To apply Matlab application in neural networks and fuzzy logic.\", \"5. To apply Matlab programming skills in digital signal processing applications.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of Matlab programming as well as understand and apply advance level programming techniques for solving problems using numerical methods."
+      },
+      {
+        "no": 2,
+        "text": "Learn, apply, and investigate Matlab applications in advance communication systems."
+      },
+      {
+        "no": 3,
+        "text": "Apply and investigate stability of systems and processes using time domain and frequency domain stability criterions like Routh-Hurwitz, State-space representation, Bode plots and Root Locus techniques."
+      },
+      {
+        "no": 4,
+        "text": "Learn, apply, and investigate Matlab applications in neural networks and fuzzy logic."
+      },
+      {
+        "no": 5,
+        "text": "Learn, apply, and investigate Matlab applications in digital signal processing including multi-rate DSP algorithms."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction of MATLAB, MATLAB fundamental, Interactive Computation: Logical vectors, logical operations, logical functions, Matrix and Arrays, matrices, matrix operations, MATLAB Graphics: Basics 2-D plots, 3-D plots, handle graphics, Saving and printing graphs, Linear equations. Loops, Error and Pitfalls. Program design and algorithm development, MATLAB scripts and functions and data import-export utilities."
+      },
+      {
+        "no": 2,
+        "text": "MATLAB Applications in Communication Systems: Introduction, Generation and detection of AM, FM, and PM signals, Sampling of signals, Pulse modulation techniques (PAM, PWM, PPM), PCM, Digital modulation techniques (ASK, PSK, FSK, M-ary), OFDM, Spread-spectrum techniques"
+      },
+      {
+        "no": 3,
+        "text": "MATLAB Applications in control system: Introduction, Laplace and Inverse Laplace Transform, Transfer function, Zero, Poles and Pole – Zero map of a transfer function, State-Space representation, series/cascade, parallel and feedback Connections, Time response of control systems Routh Hurwitz Criteria. Root Locus, Frequency response Representation: Bode plots, Gain Margin, Phase Margin, Polar Plot, Nyquist Plot."
+      },
+      {
+        "no": 4,
+        "text": "MATLAB Application in Neural Networks: Introduction, salient features of artificial neural networks, ANN Architectures, Application using multilayer perceptron, ANN based control. MATLAB Application in Fuzzy Logic Systems: Introduction, Linguistic variables and membership functions, fuzzy operations, rule matrix, fuzzy inference systems, washing machine problem, fuzzy controller example (Water Bath)."
+      },
+      {
+        "no": 5,
+        "text": "MATLAB Application in Digital Signal Processing: Introduction, signal and systems classification, operations on discrete-time signals, Multirate signal processing functions, convolution, Z- Transform, Discrete Fourier Transform, Fast Fourier Transform, Discrete Cosine Transform, Digital Filtrer Design."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Raj Kumar Bansal, Ashok Kumar Goel and Manoj Kumar Sharma, “MATLAB and its Applications in Engineering ”, Pearson 14th impression,2014."
+      },
+      {
+        "no": 2,
+        "book": "Brian H. Hahn and Daniel T. Valentine, “Essential MATLAB for Engineering and Scientists”, Academic Press, Elsevier, 5th edition, 2013."
+      },
+      {
+        "no": 3,
+        "book": "Rudra Pratap, “MATLAB- A quick introduction for Scientists and Engineers”, Oxford University Press, 2013."
+      },
+      {
+        "no": 4,
+        "book": "www.mathworks.com"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (REC073 ADVANCE PROGRAMMING IN ENGINEERING)",
+    "source_history": "btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (first ingestion 2019-20); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ece_y4_syllabus-rev_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_ei_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit4, T, P, textbooks, objectives, name_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): unit V prints 'Digital Filtrer Design' (sic) | unit IV continues across page break pp.13-14 ('washing machine problem,' / 'fuzzy controller example (Water Bath).') | textbook 4 prints the URL 'www.mathworks.com' as a textbook | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Objectives header prints 'Students undergoing this course are expected:' (missing 'to', verbatim). | Unit-V ends 'Digital Filtrer Design' (typo, verbatim). | Textbook 4 printed as bare URL 'www.mathworks.com'. | Unit table header prints 'Topics' (plural). | No reference books printed for this subject. | Departmental Elective-III pool subject (p.2 list). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

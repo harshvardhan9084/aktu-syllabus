@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2525",
+    "subject_id": "python-programming-bca",
+    "subject": "Python Programming",
+    "subject_name_print": "Python Programming",
+    "primary_code": "BBC502",
+    "all_codes": [
+      "BBC502"
+    ],
+    "code_history_all": "BBC502 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Interpret the fundamental Python syntax and semantics and be fluent in the use of Python control flow statements."
+      },
+      {
+        "no": 2,
+        "text": "Express proficiency in the handling of strings and functions"
+      },
+      {
+        "no": 3,
+        "text": "Determine the methods to create and manipulate Python programs by utilizing the data structures like lists, dictionaries, tuples and sets."
+      },
+      {
+        "no": 4,
+        "text": "Use OO concepts while programming in Python"
+      },
+      {
+        "no": 5,
+        "text": "Work with Python using GUI."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Python: Introduction and Basics; Setting up path Python Data Variables & Operators: Data Variables and its types, id() and type() functions, Coding Standards; Control Structures: if-else, elif, Nested if, Iteration Control structures, Break, Continue & Pass, Loops, Python Classes and Objects."
+      },
+      {
+        "no": 2,
+        "text": "String Manipulation: Accessing Strings, Basic Operations, String slices, Function and Methods. Lists: Introduction, Accessing list, Operations, Working with lists, Function and Methods. Tuple: Introduction, accessing tuples, Operations, Working, Functions and Methods."
+      },
+      {
+        "no": 3,
+        "text": "Dictionaries: Introduction, accessing values in dictionaries, Working with dictionaries, Properties, Functions. Functions: Defining & Calling a function, Passing arguments to functions – Mutable & Immutable Data Types, Different types of arguments, Recursion, Scope of variables;"
+      },
+      {
+        "no": 4,
+        "text": "Modules and Packages: User-defined modules and Standard Library: random, numpy, scipy, sys, Math Module, String Module, List Module, Date & Time Module, Regular Expressions: match, search, replace; Input-Output: Printing on screen, Reading data from keyboard, Opening and closing file, Reading and writing files, Functions."
+      },
+      {
+        "no": 5,
+        "text": "Exception Handling: Exception, Exception Handling, Except clause, Try? finally clause, User Defined Exceptions. Basics of Python for Data Analysis, Introduction to series and data frames & Python"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Basin Harsh, “Python For Beginners”, New Age International Publishers."
+      },
+      {
+        "no": 2,
+        "book": "Ramalho Luciano, “Fluent Python”, SPD."
+      },
+      {
+        "no": 3,
+        "book": "Severance Charles, “Python For Everybody”,SPD."
+      },
+      {
+        "no": 4,
+        "book": "Brown Martin C., “The Complete Reference”, Mc Graw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Kanetkar Yashavant, Kanetkar Aditya, “Let Us Python”, Bpb."
+      },
+      {
+        "no": 6,
+        "book": "Lutz Mark, “Learning Python”, SPD."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Python Programming)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.5: Unit-V prints 'Try? finally clause' (misprint of try-finally); kept verbatim. | p.5: Unit-V ends 'Introduction to series and data frames & Python' as printed (sentence appears truncated in print); kept verbatim. | RULES 1b course boundary: same-name subject(s) python-programming (BTech) in other course(s) kept separate; this row is BCA-only",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

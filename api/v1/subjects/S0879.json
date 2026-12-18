@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0879",
+    "subject_id": "digital-signal-processing-lab",
+    "subject": "Digital Signal Processing Lab",
+    "subject_name_print": "DIGITAL SIGNAL PROCESSING LAB",
+    "primary_code": "BEC553",
+    "all_codes": [
+      "BEC553",
+      "BEC-553",
+      "KEC-553",
+      "REC553",
+      "KECZ-552",
+      "BECZ651"
+    ],
+    "code_history_all": "BEC553 (2025-26, sem-5) / BEC-553 (2025-26, sem-5) -> KEC-553 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC553 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-552 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ651 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Create and visualize various discrete/digital signals using MATLAB/Scilab."
+      },
+      {
+        "no": 2,
+        "text": "Implement and test the basic operations of Signal processing."
+      },
+      {
+        "no": 3,
+        "text": "Examine and analyse the spectral parameters of window functions."
+      },
+      {
+        "no": 4,
+        "text": "Design IIR and FIR filters for band pass, band stop, low pass and high pass filters."
+      },
+      {
+        "no": 5,
+        "text": "Design the signal processing algorithms using MATLAB/Scilab."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to MATLAB and or Open Source Software, Scilab (Using Spoken Tutorial MOOCs)."
+      },
+      {
+        "no": 2,
+        "exp": "Write a Program for the generation of basic signals such as unit impulse, unit step, ramp, exponential, sinusoidal and cosine."
+      },
+      {
+        "no": 3,
+        "exp": "Implement IIR Butterworth analog Low Pass for a 4 KHz cut off frequency."
+      },
+      {
+        "no": 4,
+        "exp": "Verify Blackman and Hamming windowing techniques."
+      },
+      {
+        "no": 5,
+        "exp": "Evaluate 4-point DFT of and IDFT of x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere."
+      },
+      {
+        "no": 6,
+        "exp": "Verify Linear convolution of two sequences using FFT"
+      },
+      {
+        "no": 7,
+        "exp": "Verify Circular Convolution of two sequences using FFT."
+      },
+      {
+        "no": 8,
+        "exp": "To verify FFT as sample interpolator."
+      },
+      {
+        "no": 9,
+        "exp": "To implement Tone Generation."
+      },
+      {
+        "no": 10,
+        "exp": "To implement floating point arithmetic."
+      },
+      {
+        "no": 11,
+        "exp": "To study about DSP Processors and architecture of TMS320C6713 DSP processor."
+      },
+      {
+        "no": 12,
+        "exp": "VIRTUAL Lab by NME-ICT available at: (Through Virtual Lab) a. Study of Discrete Fourier Transform (DFT) and its inverse. b. Study of FIR filter design using window method: Lowpass and highpass filter. c. Study of FIR filter design using window method: Bandpass and Bandstop filter. d. Study of Infinite Impulse Response (IIR) filter."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; #4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (DIGITAL SIGNAL PROCESSING LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-553); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (codes+REC553); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2018-19: scheme-line corroboration from btech_ei_y3_scheme-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-552); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (codes+BECZ651); : scheme-line corroboration from  (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): p19 prints a stray '.' line after the subject content (page furniture, recorded). | Experiment 5 prints 'Evaluate 4-point DFT of and IDFT of x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere.' — as printed. | Lab scheme row (p2) prints three '50' tokens before '100 1' (Sessional(SW) cell duplicated); recorded marks SW=50, ESE=50, Total=100. | Print quirks (btech_ece_syllabus_2020-21.pdf): No unit-wise theory is printed; only 'SUGGESTIVE LIST OF EXPERIMENTS'. | Lab marks cells print '25 25 50' with CT/TA blank; recorded PS 25 + PE 25 = Total 50 (see doc-level quirk). | Experiment 12 carries sub-items 12.1-12.4 (printed on separate lines). | A stray full stop is printed on its own line after the CO list (p.19). | Printed after the experiment list: 'Virtual Lab Link: http://vlabs.iitkgp.ernet.in/dsp/index.html#  http://vlabs.iitkgp.ernet.in/dsp/' and 'Available on: http://www.vlab.co.in/broad-area-electronics-and-communications' and 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | Verbatim kept: experiment 6 ends without a full stop; MOOCs note prints unbalanced quote before 'Course on Scilab'. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Experiment 5 prints set/inequality symbols 'x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere.' as printed. | Virtual Lab Link prints two URLs on successive lines (second without trailing punctuation): 'http://vlabs.iitkgp.ernet.in/dsp/index.html#' and 'http://vlabs.iitkgp.ernet.in/dsp/'. | Scheme row (p.2): CT/TA/CT+TA printed blank; Sessional (SW)(TS/PS)=50, ESE TE/PE=50, Total=100 (column mapping per table arithmetic; see document quirk). | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): Item 5 prints 'Evaluate 4 point DFT of and IDFT of x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere.' (kept verbatim). | MOOCs print (p.11): Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/) | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Code conflict: the subject's own page (p.19) prints 'KECZ-552 DIGITAL SIGNAL PROCESSING LAB' while the V-sem scheme table (p.2) row 9 prints 'KECZ-553 Digital Signal Processing Lab' (row 8 assigns KECZ-552 to Database Management System Lab). Both prints recorded in codes (subject-page print first); flagged needs_review — no code invented. | A stray full stop is printed after CO5 ('...MATLAB/Scilab.' followed by an isolated '.' line) — page furniture artifact. | Code adjudication (recorded B24 merge evidence): p.19 subject-page header 'KECZ-552 / DIGITAL SIGNAL PROCESSING LAB' + pool print 'Database Management Systems Lab (KECZ-553)' vs the p.2 table which swaps the two V-sem lab names — 2-vs-1 consensus, codes pinned to KECZ-552; the swapped table print kept as quirk evidence (RULES §4/§6). | Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): Lab row: CT/TA/Total(30-col) printed blank in scheme; PS 50, TE 50, Total 100 — marks recorded verbatim as ps/te/total. | Experiment 5 prints 'Evaluate 4-point DFT of and IDFT of x(n) = 1, 0 ≤ n ≤ 3; 0 elsewhere.' (wording kept verbatim). | Experiment 12 uses sub-numbering 12.1-12.4 for NME-ICT Virtual Lab items (kept verbatim inline). | MOOCs rule printed: 'Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)' with stray space after opening quote (kept verbatim). | CO2/CO5 texts print without trailing periods (kept verbatim). | Print quirks (): Subject name printed as 'DIGITAL SIGNAL PROCESSING LAB' (typo in 'DIGITAL') | Code printed as 'BEC-553' with hyphen | Experiment 6 missing trailing period | Experiment 12 contains sub-items a)-d) within a single experiment entry | Virtual Lab Link (http://vlabs.iitkgp.ernet.in/dsp/index.html# and http://vlabs.iitkgp.ernet.in/dsp/ and http://www.vlab.co.in/broad-area-electronics-and-communications) printed after experiment list | Spoken Tutorial (MOOCs) section printed after experiment ",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

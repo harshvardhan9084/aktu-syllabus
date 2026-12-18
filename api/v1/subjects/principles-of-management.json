@@ -1,0 +1,124 @@
+{
+  "data": {
+    "rr_id": "S2409",
+    "subject_id": "principles-of-management",
+    "subject": "PRINCIPLES OF MANAGEMENT",
+    "subject_name_print": "PRINCIPLES OF MANAGEMENT",
+    "primary_code": "BMBAI101",
+    "all_codes": [
+      "BMBAI101"
+    ],
+    "code_history_all": "BMBAI101 (2024-25)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration (Integrated)",
+    "course_rr_id": "C0112",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To understand and learn the foundations and principles of management.  \", \"2. To learn and develop managerial and leadership skills \", \"3. Ability to apply management and leadership skills to solve business problems. \"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I:  Fundamentals of Management (7Hrs) \nDefinitions, function and process of management; Scope and significance of management; Managerial roles; \nManagerial skills; Difference between management and administration; Contributions of Taylor and Fayol, \nHuman Relations & Behavioural Schools; Indian ethos in Management."
+      },
+      {
+        "no": 2,
+        "text": "UNIT II: Planning and Organizing (8Hrs) \nConcept of planning; Objectives of planning; Types of planning; Planning Premises; Planning Process; \nManagement by Objective; Concept of Organization, its nature and significance; Organizational structures; \nFormal and Informal Organizations; Hierarchy in the organisation; Line and staff relationships; Delegation and \nDecentralization; Span of Control; Case Analysis."
+      },
+      {
+        "no": 3,
+        "text": "UNIT III: Recruitment and Selection ( 7Hr) \nConcept, nature and significance of Staffing; Processes of Recruitment & Selection; Placement & Orientation"
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV: Directing and Decision Making (9Hrs) \nDirecting: Concept of Directing, Principles of Directing, Effective Directing, Elements of Directing: Effective \nSupervision, The Process and Techniques of Decision Making, Management By Exception (MBE); Concept of \nLeadership and its importance in management."
+      },
+      {
+        "no": 5,
+        "text": "UNIT V: Controlling (9Hrs) \nControlling and Coordinating- Elements of Managerial Control, Designing Control Systems, Management \nControl Techniques, Effective Control Systems, Coordination-Essence, Importance, Principles and Techniques \nof Coordination."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Principles of Management; Koontz H., Weihrich H. (2009); Tata Mc Graw Hill; 8th Edition."
+      },
+      {
+        "no": 2,
+        "book": "Principles of Management, Williams C (2009); South-Western/Cengage Learning; 5th Edition."
+      },
+      {
+        "no": 3,
+        "book": "Principles and Practice of Management by Prasad L.M, Sultan Chand & Sons, 20th Edition."
+      },
+      {
+        "no": 4,
+        "book": "Essentials of Management, Jaiswal B. & Maheshwari R.K. (2010),: NRBC."
+      },
+      {
+        "no": 5,
+        "book": "Management: A Global, Innovative and Entrepreneurial Perspective, Weihrich Heinz and Koontz \nHarold (2013); Mc Graw Hill; 14th Edition."
+      },
+      {
+        "no": 6,
+        "book": "The Essentials of Management: Everything you need to succeed as a New Manager. Andrew Leigh \n(2012);; Pearson UK; 2nd Edition."
+      },
+      {
+        "no": 7,
+        "book": "Principals of Management by Charles W L Hills, Steven L McShane, The Tata McGraw Hill, 2020"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba-integrated_y1_syllabus_2024-25.pdf#ed0723fd109c0d89 pp.as-drafted",
+    "source_scheme_line": "mba-integrated_y1_syllabus_2024-25.pdf#ed0723fd109c0d89 pp.as-drafted (PRINCIPLES OF MANAGEMENT)",
+    "source_history": "mba-integrated_y1_syllabus_2024-25.pdf#ed0723fd109c0d89 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mba-integrated_y1_syllabus_2024-25.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba-integrated_y1_syllabus_2024-25.pdf): Book 7 has typo 'Principals' instead of 'Principles'. | Book 3 has double comma after 'L.M'. | Book 4 has ':, NRBC.' with colon and comma. | Book 6 has double semicolon after '2012'. | Unit III header has '( 7Hr)' with space and singular Hr. | Extra blank lines in the text layer. | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_found_no_header at mba-integrated_y1_syllabus_2024-25.pdf#ed0723fd109c0d89 p.2; mba-integrated_y1_syllabus_2024-25.pdf#ed0723fd109c0d89 p.3",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0112",
+        "course": "Master of Business Administration (Integrated)",
+        "branch_rr_id": "B011201",
+        "branch": "Master of Business Administration (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

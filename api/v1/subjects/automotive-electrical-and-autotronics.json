@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0264",
+    "subject_id": "automotive-electrical-and-autotronics",
+    "subject": "Automotive Electrical and Autotronics",
+    "subject_name_print": "EAU022 AITTOMTIVE ELECTRICAL AND AUTORONICS",
+    "primary_code": "EAU022",
+    "all_codes": [
+      "EAU022"
+    ],
+    "code_history_all": "EAU022 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Storage Battery: Principles of lead acid cells and their characteristics, construction and working of lead acid battery. types of batteries, testing of batteries, effect of temperature on capacity and voltage, battery capacity, voltage, efficiency, charging of batteries, sulphation and desulphation, maintenance and servicing. Fault diagnosis. New developments in electrical storage."
+      },
+      {
+        "no": 2,
+        "text": "Ignition System: Conventional ignition system and study of its components. Types of ignition systems, spark advance and retarding mechanisms. Types of spark plugs, ignition timing, maintenance, servicing and fault diagnosis. Electronic ignition systems, programmed ignition, dislributorless ignition,  a) Starter motor: Construction and working of series and shunt automotive starter motor, types of device arrangement, solenoid switches, starter motor troubles and repairs. b) Electronic controls of carburetion, component of fuel injection systems, multipoint injection. Bosch Lvariation electronic control diesel fuel injection."
+      },
+      {
+        "no": 3,
+        "text": "Charging system: Principle of generation of direct current. Principle, construction and working of alternator generating systems. Maintenance, servicing and trouble shooting. Bosch com- compact alternator.    Wiring for auto electrical Systems: Earth return and insulated return systems, six volt and twelve volt systems, fusing of circuits, low and high voltage automotive cables, wiring diagram for typical automotive wiring systems, maintenance and servicing."
+      },
+      {
+        "no": 4,
+        "text": "Dash board units and electrical accessories: Principle of automobile illumination, head lamp construction and wiring, hom, wind screen wiper signalling devices, fog lamps, auxiliary lighting, temperature gauge, oil pressure gauge, fuel gauge, speedometer, odometer."
+      },
+      {
+        "no": 5,
+        "text": "Number system codes and data representation: Binary numbers, number base conversion, decimal, octal and hexadecimal numbers, BCD codes, memory representation of positive and negative integers, conversion real numbers, floating point notations and representations of floating point numbers, binary arithmetics, addition and subtraction of binary numbers, ones and two's complement method. Logic gates, arithmetic circuits and introduction to microprocessors: Study of basic and universal logic gates, study of X-OR and X-NOR gates, flip flop, S-R, S-J flip flop and counters.and shift resistance, half adders and subtracters."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Automotive Electrical auxiliary systems -By N R. Khatawale Digital"
+      },
+      {
+        "no": 2,
+        "book": "Logic and Computer Design by Mano, Prentice hall of India"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Automotive Electrical systems -By Young and Griffith, Butterworth"
+      },
+      {
+        "no": 2,
+        "book": "Basic automotive electrical systems -By C.P. Nakra, Dhanpat Rai."
+      },
+      {
+        "no": 3,
+        "book": "Automotive mechanics -By William H. Grouse, TMH."
+      },
+      {
+        "no": 4,
+        "book": "Modem Electrical Equipments -By A. W. Judge."
+      },
+      {
+        "no": 4,
+        "book": "Automotive Electrical Equipment -By P.I. Kohli, TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU022 AITTOMTIVE ELECTRICAL AND AUTORONICS)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; W2 book-entry hygiene per RULES §6b (BOOK_MERGED_SPLIT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Printed typos kept: title 'AITTOMTIVE ELECTRICAL AND AUTORONICS', 'dislributorless ignition', 'Bosch Lvariation', 'Bosch com- compact alternator', 'hom' (horn), 'counters.and shift resistance', reference 3 merges 'TMH 5. Modem Electrical Equipments -By A. W. Judge,' into one printed line. | Scheme (p.5) DE-II list item 2 prints 'EAU-022 Automotive electrical and autotronics'. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "BOOK_NUMART;corrected_BOOK_MERGED_SPLIT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S1988",
+    "subject_id": "mobile-application-development-mca",
+    "subject": "Mobile Application Development",
+    "subject_name_print": "MOBILE APPLICATION DEVELOPMENT | detailed-doc print: Modern Application Development | detailed-doc print: Modern Application Development",
+    "primary_code": "RCAI-E15",
+    "all_codes": [
+      "RCAI-E15",
+      "KCA044",
+      "BMC044",
+      "RCA-E25"
+    ],
+    "code_history_all": "RCAI-E15 (2020-21, sem-8) -> KCA044 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC044 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> RCA-E25 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamental of Kotlin Programing for Android Application Development."
+      },
+      {
+        "no": 2,
+        "text": "Describe the UI Layout and architecture of Android Operating System."
+      },
+      {
+        "no": 3,
+        "text": "Designing android application using Jetpack Library based on MVVM Architecture."
+      },
+      {
+        "no": 4,
+        "text": "Developing android application based on REST API using Volley and Retrofit Library."
+      },
+      {
+        "no": 5,
+        "text": "Ability to debug the Performance and Security of Android Applications."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Kotlin Fundamental: Introduction to Kotlin,Basic Syntax, Idioms, Coding \nConventions, Basics, Basic Types, Packages, Control Flow, Returns and Jumps, \nClasses and Objects, Classes and Inheritance, Properties and Fields, Interfaces, \nVisibility Modifiers, Extensions, Data Classes, Generics, Nested Classes, Enum \nClasses, Objects, Delegation, Delegated Properties, Functions and Lambdas, \nFunctions, Lambdas, Inline Functions, Higher-Order Functions, Scope Functions, \nCollections, Ranges, Type Checks and Casts, This expressions, Equality, Operator \noverloading, Null Safety, Exceptions, Annotations, Reflection."
+      },
+      {
+        "no": 2,
+        "text": "Android Fundamental: Android Architecture: Introduction to Android, \nLayouts, Views and Resources, Activities and Intents, Activity Lifecycle and \nSaving State, Implicit or Explicit Intents. \nUser Interaction and Intuitive Navigation: Material Design, Theme, Style and \nAttributes, Input Controls, Menus, Widgets, Screen Navigation, Recycler View, \nListView, Adapters,Drawables, Notifications."
+      },
+      {
+        "no": 3,
+        "text": "Storing, Sharing and Retrieving Data in Android Applications: Overview to \nstoring data, shared preferences, App settings, Store and query data in Android's \nSQLite database, Content Providers, Content Resolver, Loading data using \nloaders. \nJetpack Components : Fragments, Jetpack Navigation, Lifecycle, Lifecycle \nObserver, Lifecycle Owner, View Model, View Model Factory, View Model \nProvider, LiveData, Room API, Data Binding, View Binding, MVVM \nArchitecture Basics"
+      },
+      {
+        "no": 4,
+        "text": "Asynchronous Data Handling, Networking and Files: Asynchronous Task, \nCoroutines, API Handling, JSON Parsing, Volley Library, Retrofit Library, File \nHandling, HTML and XML Parsing, Broadcast receivers, Services"
+      },
+      {
+        "no": 5,
+        "text": "Permissions, Performance and Security: \nFirebase, AdMob, APK Singing, Publish App, Packaging and deployment, \nGoogle Maps, GPS and Wi-Fi, Download Manager, Work Manager, Alarms, \nLocation, Map and Sensors, APK Singing, Publish App"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Meier R.,\"Professionai Android 2 Application Development\", Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Hashimi S., KomatineniS. and MacLeanD. \"Pro Android 2\", Apress."
+      },
+      {
+        "no": 3,
+        "book": "Murphy M., \"Beginning Android 2\", Apress."
+      },
+      {
+        "no": 4,
+        "book": "Delessio C. and Darcey L., \"Android Application Development\", Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "DiMarzio J.F., \"Android a Programming Guide\", Tata McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (MOBILE APPLICATION DEVELOPMENT)",
+    "source_history": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (first ingestion 2020-21); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mca-integrated_y4_syllabus_2020-21.pdf; 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (codes+RCA-E25); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Unit V header printed as 'TechnologyII' without space between 'Technology' and 'II' | Unit I contains 'Mobile applications ,Embedded systems' with space before comma and missing space after comma | Unit IV contains 'Android architecture ,' with space before comma | Unit II and IV contain double spaces before 'Touch events' and 'Integration' respectively | subject_id 'mobile-application-development' is owned by another course's row; id suffixed to 'mobile-application-development-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:mobile-application-development — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2021-22.pdf): Typo 'Programing' in CO1 instead of 'Programming'. | Typo 'Singing' in Unit V (twice) instead of 'Signing'. | Typo 'Professionai' in textbook 1 instead of 'Professional'. | Unit V repeats 'APK Singing, Publish App' twice. | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y2_syllabus_2025-26.pdf): \"Programing\" typo in CO1 (should be \"Programming\") | \"APK Singing\" appears twice in Unit V (likely should be \"APK Signing\") | \"Professionai\" typo in textbook 1 (should be \"Professional\") | \"KomatineniS.\" missing space between name parts in textbook 2 | \"Adapters,Drawables\" missing space after comma in Unit II | \"Kotlin,Basic\" missing space after comma in Unit I | \"MVVM Architecture Basics\" split across lines in Unit III | Scheme table shows 3-0-0 for Elective-4 but detailed syllabus shows 3-1-0 | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y3_syllabus_2018-19.pdf): Unit-III lecture count printed as '98)' instead of '(8)' | Reference heading printed as 'REFRENCES' (typo for REFERENCES) | Reference 5 text split across lines: 'Beginning iOS' / '6 Development: Exploring the iOS SDK' | Unit-V heading printed in all caps: 'TECHNOLOGY II – IOS' | Scheme table on page 2 lists elective codes incompletely as 'RCA-' without full numbers; full code RCA-E25 appears in the page 3 elective list | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826, mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1, mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

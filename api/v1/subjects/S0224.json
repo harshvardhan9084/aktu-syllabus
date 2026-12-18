@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0224",
+    "subject_id": "applied-probability-and-statistics",
+    "subject": "Applied Probability and Statistics",
+    "subject_name_print": "APPLIED PROBABILITY AND STATISTICS",
+    "primary_code": "RMI502",
+    "all_codes": [
+      "RMI502"
+    ],
+    "code_history_all": "RMI502 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to statistics: Statistical Thinking, Collecting data, Statistical Modeling Frame work, measure of central tendency and variance, Importance of Data summary and Display, Tabular and Graphical display."
+      },
+      {
+        "no": 2,
+        "text": "Discrete Random Variables and Probability distributions: Discrete Random variables, Probability distributions and Probability mass functions, Cumulative distribution functions, Mean and Variance of a discrete random variable, discrete uniform distribution, Binominal distribution, Hyper Geometric distribution, Poisson distribution, Applications."
+      },
+      {
+        "no": 3,
+        "text": "Continuous Random Variables and Probability Distributions: Continuous random variables, Probability distributions and probability density functions, cumulative distribution functions, Mean and Variance of a continuous random variable, uniform distribution, Normal distribution, Normal approximation to Binominal and Poisson distribution, Exponential distribution."
+      },
+      {
+        "no": 4,
+        "text": "Testing of Hypothesis: estimation theory, Hypothesis testing, Inference on the mean of a population (variance known and unknown), Inference on the variance of a normal population, Inference on a population proportion, Testing for Goodness of Fit, Inference for a difference in Means, Variances known, Inference for a difference in means of two normal distributions, Variances unknown, Inference on the Variances of two normal populations, Inference on two population proportions."
+      },
+      {
+        "no": 5,
+        "text": "Simple Linear Regressions and Correlation: Simple Linear Regression, Properties of Least square Estimators and Estimation of variances, Transformations to a straight line, Correlation Multiple linear regressions : Multiple linear regressions model, least square estimation of parameters, Correlation- types, correlation coefficients, properties of least square estimators and estimation of variance."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "George C Runger -Applied statistics and Probability for Engineers, John Wiley and Sons, ISBN-0-471-17027-5, 2ndEdn."
+      },
+      {
+        "no": 2,
+        "book": "Richard I Levin, David S Rubin -Statistics for Management, Prentice Hall India, ISBN-81-203-0893-X, 6thEdn."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "William W Hines, Douglas C Montgomery -Probability and Statistics in Engineering, John Wiley and Sons, 2ndEdn."
+      },
+      {
+        "no": 2,
+        "book": "Douglas C. Montgomery, George C. Runger, Norma F. Hubele, “Engineering Statistics”, John Wiley and Sons, 5th Edn, ISBN-13: 978-0470631478 ISBN-10: 0470631473 year:2010"
+      },
+      {
+        "no": 3,
+        "book": "Schaum's Outline of Statistics, 5th Edition (Schaum's Outlines) March 14, 2014, ISBN-13: 978-0071822527 ISBN-10:0071822526"
+      },
+      {
+        "no": 4,
+        "book": "Daniel, Terrell -Business Statistics for Management and Economics, Houghton Mifflin Company, ISBN-0-395-62835-0, 6thEdn."
+      },
+      {
+        "no": 5,
+        "book": "Walpole & Mayer -Probability and Statistics, MacMillan Publishing Company,1989."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (APPLIED PROBABILITY AND STATISTICS)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): V-sem scheme table prints subject name as 'Applied Probability and Statics' (typo 'Statics'); syllabus heading prints 'APPLIED PROBABILITY AND STATISTICS' | 'Binominal' printed repeatedly (for Binomial) - kept verbatim",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

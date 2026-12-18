@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S2676",
+    "subject_id": "social-network-analytics",
+    "subject": "SOCIAL NETWORK ANALYTICS",
+    "subject_name_print": "Social Network Analytics",
+    "primary_code": "KDS062",
+    "all_codes": [
+      "KDS062"
+    ],
+    "code_history_all": "KDS062 (2022-23, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand a social network analysis"
+      },
+      {
+        "no": 2,
+        "text": "Understand the Web data and semantics in social network applications"
+      },
+      {
+        "no": 3,
+        "text": "Model and aggregate the social network data"
+      },
+      {
+        "no": 4,
+        "text": "Develop social–semantic applications"
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the social network extraction with case studies"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K2/K3\", \"K6\", \"K4/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Social Network Analysis: Network analysis- Development of Social network analysis- Key concepts and measures in network analysis –The global structure of networks – The macro-structure of social networks – Personal networks. Practical Component: To Searching for the keyword Paris using the geographic search of Flickr."
+      },
+      {
+        "no": 2,
+        "text": "Web Semantics in Social Network Applications: Electronic sources for network analysis – Electronic discussion networks – Blogs and online communities –Web-based networks – Knowledge Representation on the Semantic Web – Ontologies and their role in theSemantic Web Ontology languages for the Semantic Web – The Resource Description Framework (RDF)and RDF Schema – The Web Ontology Language (OWL) – Comparison to the Unified Modelling Language(UML) – Comparison to the Entity/Relationship (E/R) model and the relational model – Comparison to theExtensible Markup Language (XML) and XML Schema. Practical Component: Identify the features in web pages that can be used for social network extraction."
+      },
+      {
+        "no": 3,
+        "text": "Modelling and Aggregating Social Network Data: State-of-the-art in network data representation – Ontological representation of social individuals – Ontological representation of social relationships – Aggregating and reasoning with social network data – Representing identity – On the notion of equality – Determining equality – Reasoning with instance equality – Evaluating smushing Practical Component a. Add data to a Sesame repository using the web interface b. Query data through the web interface of Sesame and display the results."
+      },
+      {
+        "no": 4,
+        "text": "Developing Social-Semantic Applications Building Semantic Web applications with social network features –The generic architecture of Semantic Web applications –Sesame – Elmo – GraphUtil – The features of Flink – System design – open academia: distributed, semantic-based publication management – The features of open academia – System design. Practical Component: (Algorithm Implementation) 1. Creating and write out a FOAF profile Using Elmo."
+      },
+      {
+        "no": 5,
+        "text": "Evaluation of Social Network Analysis Evaluation of web-based social network extraction – Data collection – Preparing the data – Optimizing goodness of fit – Comparison across methods and networks – Predicting the  goodness of fit – Evaluation through analysis – Semantic-based Social Network Analysis in the sciences – Data acquisition –Representation, storage and reasoning- Visualization and Analysis – Results – Descriptive analysis – Structural and cognitive effects on scientific performance . Practical Component: (Algorithm Implementation) 1.Collect personal and social data using a custom-built online survey system which an online survey offers several advantages compared to a paper questionnaire 2. Draw the Histogram for the number of web pages per individual."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Peter Mika, Social Networks and the Semantics Web”,Springer, 2007"
+      },
+      {
+        "no": 2,
+        "book": "Borko Furht, “Handbook of Social Network Technologies and Applications”, 1st Edition, Springer, 2010."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (Social Network Analytics)",
+    "source_history": "B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (first ingestion 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (T, P); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Typos verbatim: 'theSemantic Web', '(RDF)and', 'theExtensible' (missing spaces, Unit-II); 'To Searching for the keyword Paris' (Unit-I practical); book 1 prints without an opening quote: 'Peter Mika , Social Networks and the Semantics Web”,Springer, 2007'. | Unit-V text and its Practical Component list are split across the page break pp.32→33 ('...Practical Component: (Algorithm Implementation)' on p.32, items 1-2 on p.33); joined at page break. | L-T-P/credit/marks recorded from the printed Deptt. Elective-III slot scheme row (p.3); subject's own DETAILED SYLLABUS prints 3-0-0 (p.32). | Departmental Elective-III membership: list printed on p.3 (3. KDS062 Social Network Analytics). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S1216",
+    "subject_id": "fabric-technology-ii-lab",
+    "subject": "Fabric Technology II Lab",
+    "subject_name_print": "FABRIC TECHNOLOGY-II LAB",
+    "primary_code": "KCT452",
+    "all_codes": [
+      "KCT452",
+      "RCT454"
+    ],
+    "code_history_all": "KCT452 (2019-20, sem-4) -> RCT454 (2017-18) - codes printed with detailed syllabus in btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 25,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To study on tappet shedding.\", \"2. To Study on overpick and undrpick mechanism.\", \"3. To study on sley beat up mechanism.\", \"4. To Study on loose and fast reed warp protector motion.\", \"5. To study on take up mechanism.\", \"6. To study on warp stop motion.\", \"7. To study the let off mechanism.\", \"8. To study the dobby mechanism.\", \"9. To study on jacquard mechanism.\"]",
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain primary, secondary and auxiliary motions of loom."
+      },
+      {
+        "no": 2,
+        "text": "Depict the working principle of cam dobby and climax dobby."
+      },
+      {
+        "no": 3,
+        "text": "Explain double lift double cylinder jacquard mechanism."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Tappet shedding."
+      },
+      {
+        "no": 2,
+        "exp": "Picking motion- over pick motion, under pick motion."
+      },
+      {
+        "no": 3,
+        "exp": "Sley beat up mech, calculation of sley eccentricity."
+      },
+      {
+        "no": 4,
+        "exp": "Loose and fast reed warp protector motion."
+      },
+      {
+        "no": 5,
+        "exp": "Warp Take up motion ."
+      },
+      {
+        "no": 6,
+        "exp": "Warp let-off mech."
+      },
+      {
+        "no": 7,
+        "exp": "Climax dobby and its card preparation"
+      },
+      {
+        "no": 8,
+        "exp": "Cam dobby and its card preparation."
+      },
+      {
+        "no": 9,
+        "exp": "Warp stop motion and setting, timing diagram."
+      },
+      {
+        "no": 10,
+        "exp": "Working principle of double lift double cylinder jacquard."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted; btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted (FABRIC TECHNOLOGY-II LAB)",
+    "source_history": "btech_carpet-textile_y2_model-curriculum_2019-20.pdf#85fc0a911e174919 pp.as-drafted (first ingestion 2019-20); btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf (codes+RCT454); B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'Carpet & Textile Technology' under 'B. TECH. SECOND YEAR' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y2_model-curriculum_2019-20.pdf): course code not printed on detailed syllabus page; code KCT452 from Semester IV scheme table (p.2) | detailed page prints 'FABRIC TECHNOLOGY-II LAB L T P 0 0 2 Credit: 1' (consistent with scheme) | objective 2 prints typo 'undrpick' verbatim | practice list printed under heading 'Syllabus' (recorded as experiments) | only 3 course outcomes printed | Print quirks (btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf): Printed heading 'RCT454: FABRIC TECHNOLOGY-II LAB'. 8 numbered experiments as printed. No COs/objectives printed. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

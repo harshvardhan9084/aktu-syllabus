@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S2554",
+    "subject_id": "r-programming-for-bioinformatics-lab",
+    "subject": "R Programming for Bioinformatics Lab",
+    "subject_name_print": "R Programming for Bioinformatics Lab",
+    "primary_code": "BBI553",
+    "all_codes": [
+      "BBI553"
+    ],
+    "code_history_all": "BBI553 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Write simple R programs using variables, operators, and input/output statements for biological data representation."
+      },
+      {
+        "no": 2,
+        "text": "Implement conditional and looping constructs to solve biological problems such as nucleotide counting and GC content calculation."
+      },
+      {
+        "no": 3,
+        "text": "Create and manipulate data structures (vectors, matrices, lists, data frames) and develop user-defined functions for biological datasets."
+      },
+      {
+        "no": 4,
+        "text": "Perform file handling operations to read/write CSV and FASTA files and conduct basic sequence analysis."
+      },
+      {
+        "no": 5,
+        "text": "Apply statistical methods and visualization techniques (plots, graphs, clustering) to analyze and interpret biological data."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write simple R programs using variables, operators, and basic input-output statements."
+      },
+      {
+        "no": 2,
+        "exp": "Implement programs using conditional statements (if, if-else) for simple biological decision-making problems."
+      },
+      {
+        "no": 3,
+        "exp": "Write programs using loops (for, while) for repetitive biological calculations."
+      },
+      {
+        "no": 4,
+        "exp": "Create and manipulate vectors and matrices for storing DNA sequences and biological data."
+      },
+      {
+        "no": 5,
+        "exp": "Implement programs using lists and data frames for organizing gene or sample information."
+      },
+      {
+        "no": 6,
+        "exp": "Write user-defined functions for simple biological operations."
+      },
+      {
+        "no": 7,
+        "exp": "Write a program to count nucleotide frequency (A, T, G, C) in a DNA sequence."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to calculate GC content and sequence length of a DNA sequence."
+      },
+      {
+        "no": 9,
+        "exp": "Read biological data from CSV/text files and perform basic data analysis."
+      },
+      {
+        "no": 10,
+        "exp": "Read and analyze sequence data from FASTA files."
+      },
+      {
+        "no": 11,
+        "exp": "Perform basic statistical analysis such as mean, median, standard deviation, and correlation on biological datasets."
+      },
+      {
+        "no": 12,
+        "exp": "Create graphical representations such as bar plots, histograms, scatter plots, and gene expression plots using R."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Sem-V scheme row (p.2) prints CT/TA blank, sessional Total 50, PE 50, Total 100 — differs from sibling BBI551 row print; recorded verbatim. | Detailed-syllabus locator: p.28.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

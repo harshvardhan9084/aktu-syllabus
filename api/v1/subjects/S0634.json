@@ -1,0 +1,213 @@
+{
+  "data": {
+    "rr_id": "S0634",
+    "subject_id": "computer-organization-and-architecture-lab",
+    "subject": "Computer Organization and Architecture Lab",
+    "subject_name_print": "Computer Organization and Architecture Lab | detailed-doc print: BCS352- Computer Organization Lab | detailed-doc print: BCS352- Computer Organization Lab | detailed-doc print: Computer Organization Lab | detailed-doc print: Computer Organization Lab",
+    "primary_code": "BCS352",
+    "all_codes": [
+      "BCS352"
+    ],
+    "code_history_all": "KCS352 'Computer Organization Lab' (2021-22, sem-3) -> BCS352 (2023-24, sem-3) - KCS352 slot print owned by computer-organization-lab per the 2021-22 era scheme (primary-code claimant, newest session (B06-prep rule 2/3)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2021-22",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: labs carry sessional (SW) 50 + end-term (TE/PE) 50 = 100.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Implementing HALF ADDER, FULL ADDER using basic logic gates"
+      },
+      {
+        "no": 2,
+        "exp": "Implementing Binary -to -Gray, Gray -to -Binary code conversions."
+      },
+      {
+        "no": 3,
+        "exp": "Implementing 3-8 line DECODER."
+      },
+      {
+        "no": 4,
+        "exp": "Implementing 4x1 and 8x1 MULTIPLEXERS."
+      },
+      {
+        "no": 5,
+        "exp": "Verify the excitation tables of various FLIP-FLOPS."
+      },
+      {
+        "no": 6,
+        "exp": "Design of an 8-bit Input/ Output system with four 8-bit Internal Registers."
+      },
+      {
+        "no": 7,
+        "exp": "Design of an 8-bit ARITHMETIC LOGIC UNIT."
+      },
+      {
+        "no": 8,
+        "exp": "Design the data path of a computer from its register transfer language description."
+      },
+      {
+        "no": 9,
+        "exp": "Design the control unit of a computer using either hardwiring or microprogramming based on its register transfer language description."
+      },
+      {
+        "no": 10,
+        "exp": "Implement a simple instruction set computer with a control unit and a data path."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.8; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted; btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.2 SN-7 (0-0-2 / 1 cr)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#e502b74f4c4b p.8 (identical 10 experiments), p.2 SN-7; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (detailed syllabus ingested 2021-22); B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "Override 2021-22 -> 2023-24: content IDENTICAL (same 10 experiments, same order); name expanded 'Computer Organization Lab' -> 'Computer Organization and Architecture Lab'; marks 50 -> 100 (50 sessional + 50 end-term).; 2021-22: scheme-line corroboration from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf (no field changes; provenance/history extended); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (sessional_ta, experiments, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2026-10-29T07:06:17+00:00: baseline G2 repair — code KCS352 dropped to narrative (owner: computer-organization-lab); 2026-27: detailed syllabus ingested/verified from btech_cyber-security_y2_syllabus_2026-27.pdf (name_print); 2025-26: detailed syllabus ingested/verified from btech_ds_y2_syllabus_2025-26.pdf (name_print); BCS352 ownership recorded per the 2026-27 print (code-reassigned BCS352: owned by computer-organization-and-architecture-lab; name identity -> computer-organiz)",
+    "notes": "Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Experiment print typos kept verbatim: 'Binary -to -Gray, Gray -to -Binary' (spaced hyphens), 'Input/ Output' (space after slash). | No course-outcome table, unit table or book list is printed for this lab; marks print as PS 25 + PE 25, Total 50, Credit 1. | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Lab heading prints 'BCS352- Computer Organization Lab' while the scheme name cell prints 'Computer Organization and Architecture Lab' — heading omits 'and Architecture'; both verbatim. | Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): p.11 title prints “BCS352- Computer Organization Lab” while the Semester-III scheme table (p.2) prints subject name “Computer Organization and Architecture Lab” — both kept verbatim | experiments printed under “List of Experiments (Indicative & not limited to)” | Print quirks (btech_ds_y2_syllabus_2025-26.pdf): Detailed-syllabus page title prints 'BCS352- Computer Organization Lab' while the Semester-III scheme row prints 'Computer Organization and Architecture Lab' (name_print from the detailed page). | Experiment 2 prints 'Binary -to -Gray, Gray -to -Binary' (spaced hyphens).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 13
+  }
+}

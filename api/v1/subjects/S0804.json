@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rr_id": "S0804",
+    "subject_id": "design-and-analysis-of-algorithms-lab",
+    "subject": "Design and analysis of algorithms Lab",
+    "subject_name_print": "NCS 551 Design and analysis of algorithms Lab",
+    "primary_code": "NCS551",
+    "all_codes": [
+      "NCS551"
+    ],
+    "code_history_all": "NCS551 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"Objective :-\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Program for Recursive Binary & Linear Search."
+      },
+      {
+        "no": 2,
+        "exp": "Program for Heap Sort."
+      },
+      {
+        "no": 3,
+        "exp": "Program for Merge Sort."
+      },
+      {
+        "no": 4,
+        "exp": "Program for Selection Sort."
+      },
+      {
+        "no": 5,
+        "exp": "Program for Insertion Sort."
+      },
+      {
+        "no": 6,
+        "exp": "Program for Quick Sort."
+      },
+      {
+        "no": 7,
+        "exp": "Study of NP-Complete theory."
+      },
+      {
+        "no": 8,
+        "exp": "Study of Cook’s theorem."
+      },
+      {
+        "no": 9,
+        "exp": "Study of Sorting network."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (7 | NCS 551 | Design and Analysis of Algorithm Lab | 0 | 0 | 3 | 10 | 10 | 20 | 30 | 50 | 1)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; 2015-16: detailed syllabus ingested/verified from btech_it_syllabus_2015-16.pdf (L, T)",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Page header prints 'Design and analysis of algorithms Lab' (lowercase 'analysis'); scheme row prints 'Design and Analysis of Algorithm Lab'. | Items 7-9 are printed as '7.Study of...' (no space after the number). | Print quirks (btech_it_syllabus_2015-16.pdf): list printed under label 'Objective :-' (p.9); recorded as the lab's experiment list | scheme table p.2 prints subject name 'Design and Analysis of Algorithm Lab' vs p.9 heading 'Design and analysis of algorithms Lab' | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (7 |   | Design and Analysis of Algorithm Lab | 0 | 0 | 3 | 10 | 1 (provenance-quote; provenance-pipe) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "formula_variance_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

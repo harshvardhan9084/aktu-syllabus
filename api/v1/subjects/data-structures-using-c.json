@@ -1,0 +1,164 @@
+{
+  "data": {
+    "rr_id": "S0754",
+    "subject_id": "data-structures-using-c",
+    "subject": "Data Structures Using C",
+    "subject_name_print": "ECS-302 : DATA STRUCTURES USING - C | detailed-doc print: Data Structures Using C",
+    "primary_code": "ECS-302",
+    "all_codes": [
+      "ECS-302",
+      "NCS301"
+    ],
+    "code_history_all": "ECS-302 (2009-10, sem-3) -> NCS301 (2014-15) - codes printed with detailed syllabus in btech_it_y2_syllabus-rev_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Algorithm, Efficiency of an Algorithm, Time and Space Complexity, Asymptotic notations: Big-Oh, Time-Space trade-off. Abstract Data Types (ADT) Arrays: Definition, Single and Multidimensional Arrays, Representation of Arrays: Row Major Order, and Column Major Order, Application of arrays, Sparse Matrices and their representations. Linked lists: Array Implementation and Dynamic Implementation of Singly Linked Lists, Doubly Linked List, Circularly Linked List, Operations on a Linked List. Insertion, Deletion, Traversal, Polynomial Representation and Addition,Generalized Linked List ."
+      },
+      {
+        "no": 2,
+        "text": "Stacks: Abstract Data Type, Primitive Stack operations: Push & Pop, Array and Linked Implementation of Stack in C, Application of stack: Prefix and Postfix Expressions, Evaluation of postfix expression, Recursion, Tower of Hanoi Problem, Simulating Recursion, Principles of recursion,Tail recursion, Removal of recursion Queues, Operations on Queue: Create, Add, Delete, Full and Empty, Circular queues, Array and linked implementation of queues in C, Dequeue and Priority Queue."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Basic terminology, Binary Trees, Binary Tree Representation: Array Representation and Dynamic Representation, CompleteBinary Tree, Algebraic Expressions, Extended Binary Trees, Array and Linked Representation of Binary trees, Tree Traversal algorithms: Inorder, Preorder and Postorder, Threaded Binary trees, Traversing Threaded Binary trees, Huffman algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Graphs: Terminology, Sequential and linked Representations of Graphs: Adjacency Matrices, Adjacency List, Adjacency Multi list, Graph Traversal : Depth First Search and Breadth First Search, Connected Component, Spanning Trees, Minimum Cost Spanning Trees: Prims and Kruskal algorithm. Transitive Closure and Shortest Path algorithm: Warshall Algorithm and Dijkstra Algorithm, Introduction to Activity Networks"
+      },
+      {
+        "no": 5,
+        "text": "Searching : Sequential search, Binary Search, Comparison and Analysis Internal Sorting: Insertion Sort, Selection, Bubble Sort, Quick Sort, Two Way Merge Sort, Heap Sort, Radix Sort, Practical consideration for Internal Sorting. Search Trees: Binary Search Trees(BST), Insertion and Deletion in BST, Complexity of Search Algorithm, AVL trees, Introduction to m-way Search Trees, B Trees & B+ Trees . Hashing: Hash Function, Collision Resolution Strategies Storage Management: Garbage Collection and Compaction."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Aaron M. Tenenbaum, Yedidyah Langsam and Moshe J. Augenstein “Data Structures Using C and C++”, PHI"
+      },
+      {
+        "no": 2,
+        "book": "Horowitz and Sahani, “Fundamentals of Data Structures”, Galgotia Publication"
+      },
+      {
+        "no": 3,
+        "book": "Jean Paul Tremblay and Paul G. Sorenson, “An Introduction to Data Structures with applications”, McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "R. Kruse etal, “Data Structures and Program Design in C”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Lipschutz, “Data Structures” Schaum’s Outline Series, TMH"
+      },
+      {
+        "no": 6,
+        "book": "G A V Pai, “Data Structures and Algorithms”, TMH"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Aaron M. Tenenbaum,YedidyahLangsam and Moshe J. Augenstein “Data Structures Using C and C++”, PHI Learning Private Limited, Delhi India"
+      },
+      {
+        "no": 2,
+        "book": "Horowitz and Sahani, “Fundamentals of Data Structures”, Galgotia Publications Pvt Ltd Delhi India."
+      },
+      {
+        "no": 3,
+        "book": "A.K. Sharma,Data Structure Using C, Pearson Education India."
+      },
+      {
+        "no": 4,
+        "book": "Rajesh K. Shukla, “Data Structure Using C and C++” Wiley Dreamtech Publication."
+      },
+      {
+        "no": 5,
+        "book": "Lipschutz, “Data Structures” Schaum’s Outline Series, Tata Mcgraw-hill Education (India) Pvt. Ltd ."
+      },
+      {
+        "no": 6,
+        "book": "Michael T. Goodrich, Roberto Tamassia, David M. Mount “Data Structures and Algorithms in C++”, Wiley India."
+      },
+      {
+        "no": 7,
+        "book": "P.S. Deshpande, “C and Datastructure”, Wiley Dreamtech Publication."
+      },
+      {
+        "no": 8,
+        "book": "R. Kruse etal, “Data Structures and Program Design in C”, Pearson Education"
+      },
+      {
+        "no": 9,
+        "book": "Berztiss, A.T.: Data structures, Theory and Practice :, Academic Press."
+      },
+      {
+        "no": 10,
+        "book": "Jean Paul Tremblay and Paul G. Sorenson, “An Introduction to Data Structures with applications”, McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted; btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (ECS-302 : DATA STRUCTURES USING - C)",
+    "source_history": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (first ingestion 2009-10); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10); btech_it_y2_syllabus-rev_2014-15.pdf#43eec64d11cdf3e2 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_cse_y2_scheme-syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, P); 2014-15: detailed syllabus ingested/verified from btech_it_y2_syllabus-rev_2014-15.pdf (unit1, unit2, unit3, unit5, refbooks, name_print, codes+NCS301); W1(AUTH_TYPO_dijikstra): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_transistive): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_trembley): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_deshpandey): primary-field correction per RULES §6b — before-form preserved in corrections_json; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Book list printed under the single label 'Text books and References:' (not split into separate Text/Reference lists). | Printed typos kept verbatim: 'Transistive Closure', 'Warshal Algorithm', 'Dijikstra Algorithm', 'R. Kruse etal', 'Generalized Linked List .' (space before period). | L-T-P printed on the syllabus page as '3 1 0'. | Scheme row (p.2, Sem-III row 4): ECS-302 | Data Structures Using C | 3 1 0 | 30 20 50 100 150 | Credits 4; syllabus pp.6-7. | Print quirks (btech_it_y2_scheme-syllabus_2009-10.pdf): Book list printed under single combined heading 'Text books and References:' (no separate reference list) — all 6 items recorded under textbooks. | Typos as printed: 'Transistive Closure', 'Warshal Algorithm', 'Dijikstra Algorithm', 'Horowitz and Sahani', 'R. Kruse etal', 'Generalized Linked List .' trailing period after space. | Print quirks (btech_it_y2_syllabus-rev_2014-15.pdf): Detailed-syllabus heading prints 'NCS-301: DATA STRUCTURES USING – C' (en dash); scheme table p.2 prints 'Data Structures Using C' | Book list printed under label 'References :'; typos kept verbatim: 'YedidyahLangsam' (no space), 'Horowitz and Sahani', 'P.S. Deshpandey, “C and Datastructure”', 'R. Kruse etal,', unit 1 'and Addition,Generalized Linked List .' (missing space after comma), unit 3 'CompleteBinary Tree' (no space), unit 4 'Transistive Closure', 'Warshal Algorithm', 'Dijikstra Algorithm' (sic) | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_AUTH_TYPO_dijikstra;corrected_AUTH_TYPO_warshal;corrected_AUTH_TYPO_transistive;corrected_AUTH_TYPO_trembley;corrected_AUTH_TYPO_deshpandey;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

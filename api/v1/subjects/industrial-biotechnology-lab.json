@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1557",
+    "subject_id": "industrial-biotechnology-lab",
+    "subject": "Industrial Biotechnology Lab",
+    "subject_name_print": "Industrial Biotechnology Lab",
+    "primary_code": "KBT751D",
+    "all_codes": [
+      "KBT751D"
+    ],
+    "code_history_all": "KBT751D (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Knowledge of Microbiology, Biochemistry",
+    "objectives_print": "[\"To produce various bioproducts from cells and tissues.\", \"To isolate the industrially important microorganisms.\", \"To study techniques for isolation and purification of bioproducts.\", \"To provide the knowledge about determining the various important characteristic of industrially important enzymes.\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the production of bioproducts like amylase and citric acid and ethanol."
+      },
+      {
+        "no": 2,
+        "text": "Isolate the amylolytic microorganism."
+      },
+      {
+        "no": 3,
+        "text": "Purify the industrially important enzymes and proteins."
+      },
+      {
+        "no": 4,
+        "text": "Can perform the enzymatic assay."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Glazer AN, Nikaido H : Microbial Biotechnology: Fundamentals of Applied Microbiology Eisenthal, R. & Danson N.J. (Eds) Enzyme Assays: “APractical Approach”, IRI Press, Oxford, UK",
+        "year": "1992"
+      },
+      {
+        "no": 2,
+        "book": "Industrial Biotechnology: Products and Processes",
+        "year": "2016"
+      },
+      {
+        "no": 3,
+        "book": "Laboratory Manual In Industrial Biotechnology By P. Chellapandi",
+        "year": "2007"
+      },
+      {
+        "no": 4,
+        "book": "Practical Manual on Fermentation Technology by S. Kulandaivelu, S. Janarthanan",
+        "year": "2012"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Production and partial purification of Amylase in shake flask culture."
+      },
+      {
+        "no": 2,
+        "exp": "Isolation of amylolytic microorganisms."
+      },
+      {
+        "no": 3,
+        "exp": "Production of Citric acid using Aspergillus species."
+      },
+      {
+        "no": 4,
+        "exp": "Protein precipitation and membrane based separation using dialysis."
+      },
+      {
+        "no": 5,
+        "exp": "Purification of Enzyme by ammonium sulphate fractionation."
+      },
+      {
+        "no": 6,
+        "exp": "Comparative studies of ethanol production using different substrates."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of cellulolytic activity by DNS method."
+      },
+      {
+        "no": 8,
+        "exp": "Enzyme assay; activity and specific activity determination of amylase."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted",
+    "source_scheme_line": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted (Industrial Biotechnology Lab)",
+    "source_history": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_bt_y4_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_bt_y4_syllabus_2021-22.pdf): p.23 Ref book 1 prints two titles merged into one entry ('...Fundamentals of Applied Microbiology Eisenthal, R. & Danson N.J. (Eds) Enzyme Assays...'); kept verbatim as one book. | p.3 lab list prints 'KBT751D: Industrial Biotechnology Lab'. | Scheme row (p.2) prints pool-style code 'KBT751X LAB-1'; End-Semester block prints PS=25, PE=25, Total=50, Credit=1 (column positions verified from PDF word coordinates). | CO bullets printed without K-levels (document-wide). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: no_print_found @ reference_books_structured[0] — no printed books-list entry recovered (text-layer + OCR + corpus index), 23 page(s) probed",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_BOOK_TRUNC_restored_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

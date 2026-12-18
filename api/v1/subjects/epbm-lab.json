@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rr_id": "S1155",
+    "subject_id": "epbm-lab",
+    "subject": "EPBM Lab",
+    "subject_name_print": "EPBM Lab",
+    "primary_code": "NAG-554",
+    "all_codes": [
+      "NAG-554"
+    ],
+    "code_history_all": "NAG-554 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of shape & size of agricultural Products."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of volume and density."
+      },
+      {
+        "no": 3,
+        "exp": "Measurement of roundness."
+      },
+      {
+        "no": 4,
+        "exp": "Measurement of sphericity."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of surface area of leaf."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of thermal conductivity & thermal diffusivity."
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of viscosity of jam and jelly."
+      },
+      {
+        "no": 8,
+        "exp": "Measurement of texture of biscuits & confectionery."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of angle of repose & internal friction."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (EPBM Lab)",
+    "source_history": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf",
+    "notes": "Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Lab heading (p.9) prints no subject code; code NAG-554 taken from the Sem-V scheme table row '10 NAG 554 EPBM 0 0 3 10 10 20 30 50 1' (p.2). | Page prints credit notation '2(0+2)'. | W12a (owner directive D2 2026-11-13): noted typo(s) confectionary FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S0987",
+    "subject_id": "electronic-devices-and-circuits",
+    "subject": "Electronic Devices and Circuits",
+    "subject_name_print": "ELECTRONIC DEVICES AND CIRCUITS",
+    "primary_code": "REC302",
+    "all_codes": [
+      "REC302"
+    ],
+    "code_history_all": "REC302 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Energy Bands and Charge Carrier in Semiconductor: Bonding forces and energy bands in solids, Charge Carriers in Semiconductors, Carrier Concentrations, Drift Mechanism. Excess carriers in Semiconductors: Optical Absorption, Carrier Lifetime: Direct Recombination, Steady State Carrier Generation, Quasi-Fermi Level, Diffusion of carriers and Einstein relation."
+      },
+      {
+        "no": 2,
+        "text": "Junctions: Equilibrium Conditions, Forward and Reveres Biased Junctions; Steady State Conditions. Optoelectronic Devices: Photodiode V-I characteristic, Photodetector, Solar Cells, Light Emitting Diode."
+      },
+      {
+        "no": 3,
+        "text": "MOSFET: Device structure and its operation in equilibrium, V-I characteristics. Circuits at DC, MOSFET as Amplifier and switch, Biasing in MOS amplifier circuits, small-signal operation and models, single stage MOS amplifier, MOSFET internal capacitances and high frequency model, frequency response of CS amplifier"
+      },
+      {
+        "no": 4,
+        "text": "BJT: Review of device structure operation and V-I characteristics, BJT circuits at DC, BJT as amplifier and switch, biasing in BJT amplifier circuit, small-signal operation and models, single stage BJT amplifier, BJT internal capacitances and high frequency model, frequency response of CE amplifier."
+      },
+      {
+        "no": 5,
+        "text": "Feedback: The general feedback structure, properties of negative feedback, the four basic feedback topologies, the series-shunt feedback amplifier, the series-series feedback amplifier, the shunt-shunt and shunt series feedback amplifier. Oscillators: Basic principles of sinusoidal oscillators, op-amp RC oscillator circuits, LC oscillator."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "AS Sedra and K. C. Smith, “Microelectronic Circuits”, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "Millman Jacob, Christos Halkias, Satyabrata Jit, “Electronic Devices and Circuits”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "BG Streetman and S. Banerjee “Solid State Electronics Devices”, Prentice Hall of India."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Donald A. Neamen “Semiconductor Physics & Devices”, Tata McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Alok K. Dutta, “Semiconductor Devices and Circuits”, Oxford University Press."
+      },
+      {
+        "no": 3,
+        "book": "Jacob Millman and Arvin Grabel, “Microelectronics”, Tata McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (5. REC302 | Electronic Devices and Circuits | 3-1-0 | 70 | 20 | 10 | 100 | 4 (PDF p.2))",
+    "source_history": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ece_y2_syllabus_2017-18.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Unit II prints 'Forward and Reveres Biased Junctions' (sic; 'Reveres') — transcribed verbatim. | Unit III ends without a full stop in print — transcribed verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_header_above at btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 p.2 | W10c2 probe: no_header_above at btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 p.None | W10f probe: code_found_no_header at btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 p.2; btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 p.6",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

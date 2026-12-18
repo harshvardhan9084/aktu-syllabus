@@ -1,0 +1,171 @@
+{
+  "data": {
+    "rr_id": "S0532",
+    "subject_id": "communication-engineering-lab",
+    "subject": "Communication Engineering Lab",
+    "subject_name_print": "Communication Engineering Lab | detailed-doc print: COMMUNICATION ENGINEERING LAB | detailed-doc print: Communication Engineering Lab",
+    "primary_code": "KEC451",
+    "all_codes": [
+      "KEC451",
+      "BEC451"
+    ],
+    "code_history_all": "KEC451 (2019-20, sem-4) -> BEC451 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze and compare different analog modulation schemes for their modulation factor and power."
+      },
+      {
+        "no": 2,
+        "text": "Study pulse amplitude modulation."
+      },
+      {
+        "no": 3,
+        "text": "Analyze different digital modulation schemes and can compute the bit error performance."
+      },
+      {
+        "no": 4,
+        "text": "Study and simulate the Phase shift keying."
+      },
+      {
+        "no": 5,
+        "text": "Design a front end BPSK modulator and demodulator."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study DSB/ SSB amplitude modulation & determine its modulation factor & power in side bands."
+      },
+      {
+        "no": 2,
+        "exp": "To study amplitude demodulation by linear diode detector."
+      },
+      {
+        "no": 3,
+        "exp": "To study frequency modulation and determine its modulation factor."
+      },
+      {
+        "no": 4,
+        "exp": "To study sampling and reconstruction of pulse amplitude modulation system."
+      },
+      {
+        "no": 5,
+        "exp": "To study pulse amplitude modulation. a) Using switching method b) By sample and hold circuit"
+      },
+      {
+        "no": 6,
+        "exp": "To demodulate the obtained PAM signal by 2nd order LPF."
+      },
+      {
+        "no": 7,
+        "exp": "To study pulse width modulation and pulse position modulation."
+      },
+      {
+        "no": 8,
+        "exp": "To study pulse code modulation and demodulation technique."
+      },
+      {
+        "no": 9,
+        "exp": "To study delta modulation and demodulation technique."
+      },
+      {
+        "no": 10,
+        "exp": "To construct a square wave with the help of fundamental frequency and its harmonic component."
+      },
+      {
+        "no": 11,
+        "exp": "Study of amplitude shift keying modulator and demodulator."
+      },
+      {
+        "no": 12,
+        "exp": "Study of frequency shift keying modulator and demodulator."
+      },
+      {
+        "no": 13,
+        "exp": "Study of phase shift keying modulator and demodulator."
+      },
+      {
+        "no": 14,
+        "exp": "Study of single bit error detection and correction using hamming code."
+      },
+      {
+        "no": 15,
+        "exp": "Study of quadrature phase shift keying modulator and demodulator."
+      },
+      {
+        "no": 16,
+        "exp": "To simulate differential phase shift keying technique using MATLAB software."
+      },
+      {
+        "no": 17,
+        "exp": "To simulate M-ary Phase shift keying technique using MATLAB software (8PSK, 16PSK) and perform BER calculations."
+      },
+      {
+        "no": 18,
+        "exp": "Design a front end BPSK modulator and demodulator."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted",
+    "source_scheme_line": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (Communication Engineering Lab)",
+    "source_history": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (first ingestion 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bme_y2_model-curriculum_2019-20.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. SECOND YEAR BIOMEDICAL ENGINEERING AS PER AICTE MODEL CURRICULUM' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (L, T, sessional_ta, sessional_total, ese_te_pe, total_marks, experiments, type...); 2019-20: detailed syllabus ingested/verified from btech_ece-ei_y2_model-curriculum_2019-20.pdf (total_marks, experiments, name_print)",
+    "notes": "Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Lab marks columns printed as PS=25, PE=25, Total=50 with CT/TA/Total/TE cells blank; draft marks keys use printed column names sessional_ps/ese_pe. | SUGGESTIVE LIST OF EXPERIMENTS heading printed; experiments are the printed list 1-18 (experiment 5 has printed sub-items a), b), preserved with line breaks). | Course Outcomes preamble printed as 'At the end of this course students will demonstrate the ability to' (no colon), as printed; COs without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Experiment 17 prints 'M-array Phase shift keying' (sic) — kept verbatim. | Lab scheme row prints '50 50 50 100 1': coordinate decode = CT blank, TA=50, CT+TA=50, TE/PE=50, Total=100, Cr=1 (CT+TA header x-range overlaps the 'Sessional (SW) (TS/PS)' header in the printed table). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): No unit-wise theory; only 'SUGGESTIVE LIST OF EXPERIMENTS' printed. | Experiment 1 prints 'DSB/ SSB' (space after slash); experiment 5 prints sub-items 'a) Using switching method b) By sample and hold circuit' on separate printed lines. | CO lead line prints without a trailing colon: '...demonstrate the ability to'. | No K-levels printed against COs in this document. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (Communication Engineering Lab) (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 p.13) | W10g probe: accepted-print @ total_marks at btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 p.3 newest-print-wins printed[L=0.0 P=2.0 T=0.0 sessional_ta=50.0 sessional_total=50.0] row=SN Subject Code Subject Type Category Periods Sessional Componen t Sessional (SW) (TS/PS) End Semester Examina",
+    "quality_flags": "kls_not_printed;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

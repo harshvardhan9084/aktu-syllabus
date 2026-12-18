@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S1669",
+    "subject_id": "introduction-to-aerospace-propulsion",
+    "subject": "Introduction to Aerospace Propulsion",
+    "subject_name_print": "INTRODUCTION TO AEROSPACE PROPULSION",
+    "primary_code": "RAE051",
+    "all_codes": [
+      "RAE051",
+      "RAE011"
+    ],
+    "code_history_all": "RAE051 (2018-19, sem-5) / RAE011 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Course Intro & Historical development of flightsEarly development of aircraft propulsive devicesDevelopment of Jet propulsion for aircraft Introduction to thermodynamics, Scope and method, Basic concepts: system, surroundings, property, intensive and extensive, state, equilibrium and state postulate, process, path and cycleQuasi-static processes, zeroth law of thermodynamics and temperature, concept of energy and its various forms, internal energy, enthalpySpecific heats at constant pressure and volume Work and heat transfers."
+      },
+      {
+        "no": 2,
+        "text": "First law of thermodynamics for closed systems.Processes.Second law of thermodynamics, heat engines, refrigerators and heat pumps, Kelvin-Planck and Clausius statement of second law of thermodynamics.Reversible and irreversible processes, concept of entropy.Increase of entropy principle, third law of thermodynamics, absolute entropy, perpetual motion machines. Carnot cycle, Carnot principle, thermodynamic temperature scale.Energy, availability and second law efficiency"
+      },
+      {
+        "no": 3,
+        "text": "Cycles Analysis:Gas and vapor power cycles, Otto cycle, Diesel cycle, Dual cycle.Rankin cycle, Brayton cycle, Sterling and Ericsson cycles. Thermodynamic property relations, Jacobean and Legendre transformations, Maxwell’s equations.Properties of gas and vapor mixtures. One- dimensional compressible flows, isentropic flows.Flows with friction and heat transfer, normal and oblique shocks"
+      },
+      {
+        "no": 4,
+        "text": "IC Enginesand Jet Engines for aircraft workingand application.Performance parameters of IC engines. Supercharging of aircraft IC engines.Propeller fundamentals, Propeller aerodynamic theories – I.Propeller aerodynamic theories –II. Ideal cycles for Jet engines.Ideal cycles for variants of jet engines.Fundamentals of Ramjets and Pulsejets.Fundamentals of Rocket engines.Fundamentals of Missile engines.Various space vehicles and their engines."
+      },
+      {
+        "no": 5,
+        "text": "Combustion in S.I. Engine: Normal combustion in S.I. engine, Auto ignition of end charge,Knock and detonation, Pre-ignition and post-ignition. Pressure-specific volume (p.v.) and pressure- time(p.t.) diagrams for normal combustion.P.T. and rate diagrams with detonation. Effect of engine operating variables on knock, Knock rating of S.I. Fuels, Antiknock agents, Knock and S.I. engine performance. Ignition: Ignition timing and performance. Effect of ignition timing on output. Factors effectingspark advance.Ignition timing and cylinder temperature. Location of spark plug, battery ignition system. Magneto ignition Aircraft engine plugs. Altitude effects on ignition apparatus."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Obert, E.F., Internal Combustion Enginers, Edn. 3, International Text Book Company, 1969."
+      },
+      {
+        "no": 2,
+        "book": "Judge, AW, Modern Petrol Engine, Edn. 2, Chapman and Hall Ltd., 1955."
+      },
+      {
+        "no": 3,
+        "book": "Regowski, AR. Elements of Internal-Combustion Engines, McGraw Hill Book Co Inc. 1953."
+      },
+      {
+        "no": 4,
+        "book": "Lichty L.C., Internal Combustion Engines, Edn. 6, McGraw Hill Book Co., Inc. 1951."
+      },
+      {
+        "no": 5,
+        "book": "Pye, D.R., The Internal Combustion Engine, Vol; I and Vol. II, Oxford University Press,1953."
+      },
+      {
+        "no": 6,
+        "book": "Morley, AW, Aircraft Propulsion - Theory and Performance, Longmans, Green and Co., 1953."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted",
+    "source_scheme_line": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (INTRODUCTION TO AEROSPACE PROPULSION)",
+    "source_history": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ae_y3_syllabus_2018-19.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ae_y3_syllabus_2018-19.pdf): printed above header: \"DEPARTMENT ELECTIVE-1\" | header prints \"RAE-011:INTRODUCTION TO AEROSPACE PROPULSION\" - code RAE-011 conflicts with scheme/elective-list code RAE051; both recorded | printed unit lecture-hour markers: U1=8, U2=8, U3=9, U4=9, U5=10; heading-hour artifacts \"UNIT-39\"/\"UNIT-49\"/\"UNIT- 510\" | missing-space print artifacts preserved verbatim: \"flightsEarly development\", \"devicesDevelopment of Jet propulsion\", \"IC Enginesand Jet Engines\", \"workingand application\", \"effectingspark advance\", \"processes.Reversible\" | prints \"Rankin cycle\" (sic) and \"Sterling and Ericsson cycles\" (sic) | single combined book list printed under 'Books and References:'; no separate reference-books list printed in this document",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

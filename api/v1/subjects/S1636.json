@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S1636",
+    "subject_id": "intelligent-database-system",
+    "subject": "Intelligent Database System",
+    "subject_name_print": "INTELLIGENT DATABASE SYSTEM | detailed-doc print: Intelligent Database System | detailed-doc print: INTELLIGENT DATABASE SYSTEM | detailed-doc print: Intelligent Database System | detailed-doc print: INTELLIGENT DATABASE SYSTEM",
+    "primary_code": "KAI053",
+    "all_codes": [
+      "KAI053"
+    ],
+    "code_history_all": "KAI053 'Intelligent Database System' (2022-23 CSE-AI, sem-5 Dept. Elective-II member, 3-0-0 slot, 3 cr) - first print in registry",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": "2022-23 scheme (elective slot): sessional CT 30 + TA 20 (=50), ESE 100, total 150.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concepts of Intelligent database."
+      },
+      {
+        "no": 2,
+        "text": "Make study of the Database installation then create the database with user and apply SQL."
+      },
+      {
+        "no": 3,
+        "text": "Understand the concepts of knowledge-based systems and apply with AI"
+      },
+      {
+        "no": 4,
+        "text": "Design and create the small applications"
+      },
+      {
+        "no": 5,
+        "text": "Analyze and Implement for various real-time applications in Intelligent Database System"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K3\", \"K2/K3\", \"K5/K6\", \"K4/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to IDBS- Informal definition of the domain - General characteristics of IDBSs - Data models and the relational data model - A taxonomy of intelligent database systems - Guidelines for using intelligent database systems. Practical Component: (a) Install the LAMP (b) Configure and setup the Connection between back end & Front End."
+      },
+      {
+        "no": 2,
+        "text": "Semantic Data Models Nested and semantic data models – Introduction - The nested relational model - Semantic models - Hyper-semantic data models - Object-oriented approaches to semantic data modeling – Objectoriented database systems - Basic concepts of a core object-oriented data model - Comparison with other data models - Query languages and query processing - Operational aspects – Systems – The ODMG standard - The object-relational data model - Java and databases – Conclusions – Active database systems - Basic concepts – Issues – Architectures - Research relational prototypes—the Starburst Rule System - Commercial relational approaches. Practical Component: (a) Design & create the DB user in database. (b) Using SQL - create sample DB for Language –DDL, DML and DCL. (c) Create sample java/PHP pages with database access."
+      },
+      {
+        "no": 3,
+        "text": "Knowledge-Based Systems- AI Context Characteristics and classification of the knowledge-based systems – Introduction - The resolution principle - Inference by inheritance – Conclusion - Deductive database systems - Basic concepts - DATALOG language - Deductive database systems and logic programming systems—differences - Architectural approaches - Research prototypes - Updates in deductive databases - Integration of deductive database and object database technologies - Constraint databases - Conclusions. Practical Component: 1. Working on basic commands on datalog 2. Practice on projection and Selection in datalog 3. Write a program that uses + and - from racket/base as external queries using DATALOG language"
+      },
+      {
+        "no": 4,
+        "text": "Advanced Knowledge-Based Systems Introduction - Architectural solutions - The 'general bridge' solution - Extending a KBS with components proper to a DBMS - The 'tight coupling' approach – Conclusion - Advanced solutions: Introduction - A 'knowledge level' approach to the interaction with an IAS- TELOS - a language for implementing very large 'integral approach' systems- The CYC project - Other projects based on a 'conceptual representation' approach - Lexical approaches to the construction of large KBs. Practical Component: Implement the techniques to manage knowledge-based systems."
+      },
+      {
+        "no": 5,
+        "text": "Applications in IDBS Introduction - Temporal databases - Basic concepts - Temporal data models - Temporal query languages – Ontologies -Ontology theoretical foundations - Environments for building ontologies - Structured, semi-structured and unstructured data - Multimedia database - Semi-structured data - Mediators – Motivation – Architecture - Application of mediators to heterogeneous systems –Proposals - Multi-Agents systems - Main issues in designing a multi-agent system - Open problems. Internet indexing and retrieval - Basic indexing methods - Search engines or meta-searchers – Internet spiders - Data mining - Data mining tasks - Data mining tools - Medical and legal information systems - Medical information systems - Legal information systems – Conclusions. Practical Component: 1. Implement the temporal databases. 2. Design and develop a project using medical information system."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Elisa Bertino, Barbara Catania, GianPieroZarri, “Intelligent Database Systems”,Collection ACM Press."
+      },
+      {
+        "no": 2,
+        "book": "Ngoc ThanhNguyen, RadoslawKatarzyniak,andShyi-MingChen (Eds.), \"Advances in Intelligent Information andDatabase Systems \", Springer, 2010."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE2-CSEAI-3Y",
+    "choice_group_policy": "Departmental Elective-II (Sem-V): the five printed members (KML051, KAI052, KCS056, KAI053, KCS502) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.16-17; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-5 (Dept. Elective-II slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-II list, member 4)",
+    "source_history": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-II member) with full detailed syllabus (5 COs, 5 units incl. printed Practical Components, 2 textbooks).; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (unit1, unit2, unit3, unit4, unit5, lpu, textbooks, kls); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print); 2022-23: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (unit5, co5, textbooks, name_print)",
+    "notes": "Unit III heading prints 'AI Ccontext' and unit II '(c)' prints as '(C)' in the extraction ('(c) Create sample java/PHP pages') - '(c)' adopted from the page layout; 'Ccontext', 'Objectoriented' and 'andDatabase' are printed spacing typos kept as-is. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 4 under the printed 'Departmental Elective-II' pool on p.3. | Subject spans pp.16-17: Unit-IV topic prints on p.16 with its 'Practical Component' at the top of p.17; Unit-V prints on p.17. | Unit-2 Practical Component prints '©' (copyright sign) where '(c)' is expected; kept verbatim. | Printed typos kept verbatim: 'AI Ccontext' (Unit-III heading), 'Objectoriented', 'GianPieroZarri', 'ThanhNguyen', 'RadoslawKatarzyniak,and', 'andDatabase'. | Practical Component sub-items use mixed numbering (a) (b) © in Unit-2 vs 1. 2. 3. in Units 3/5) as printed. | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Unit-III heading printed 'Knowledge-Based Systems- AI Ccontext' ('Ccontext' typo) - verbatim (p.20). | Typos verbatim in books: 'GianPieroZarri', 'Ngoc ThanhNguyen, RadoslawKatarzyniak,and Shyi-MingChen', 'andDatabase Systems' (missing spaces). | Unit-IV text split across page break pp.20→21 ('...The CYC project - Other' / 'projects based on...'); joined at page break. | L-T-P/credit/marks recorded from the printed Dept. Elective-II slot scheme row (p.2); subject's own DETAILED SYLLABUS prints 3-0-0 (p.20). | Departmental Elective-II membership: list printed on p.3 (5. KAI053). | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Each unit embeds a 'Practical Component:' block inside the topic text (kept verbatim within units, not split out) | Unit III header prints 'Knowledge-Based Systems- AI Ccontext' (typo for 'AI Context', kept verbatim); Unit II prints 'Objectoriented' without space | Text books print 'GianPieroZarri' without space and 'Ngoc ThanhNguyen, RadoslawKatarzyniak,andShyi-MingChen' without spaces; book 2 title prints 'andDatabase Systems ' (missing space, trailing space kept) | Unit IV practical text is followed by several blank lines before the lecture count '08' in the text layer (layout artifact) | W12a (owner directive D2 2026-11-13): noted typo(s) Ccontext FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

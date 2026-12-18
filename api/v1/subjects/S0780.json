@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0780",
+    "subject_id": "deep-learning",
+    "subject": "Deep Learning",
+    "subject_name_print": "Deep Learning | detailed-doc print: Deep Learning (KCS078) | detailed-doc print: Deep Learning | detailed-doc print: Deep Learning | detailed-doc print: BAI701                                             Deep Learning",
+    "primary_code": "KDS078",
+    "all_codes": [
+      "KDS078",
+      "BAI701",
+      "KCS078",
+      "RCS086"
+    ],
+    "code_history_all": "KDS078 (2024-25, sem-7) -> BAI701 (2025-26) - codes printed with detailed syllabus in btech_ai-ds_y4_syllabus_2025-26.pdf -> KCS078 (2024-25) - codes printed with detailed syllabus in btech_csd_y4_syllabus_2024-25.pdf -> RCS086 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To present the mathematical, statistical and computational challenges of building neural networks"
+      },
+      {
+        "no": 2,
+        "text": "To study the concepts of deep learning"
+      },
+      {
+        "no": 3,
+        "text": "To introduce dimensionality reduction techniques"
+      },
+      {
+        "no": 4,
+        "text": "To enable the students to know deep learning techniques to support real-time applications"
+      },
+      {
+        "no": 5,
+        "text": "To examine the case studies of deep learning techniques"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION : Introduction to machine learning- Linear models (SVMs and Perceptrons, logistic regression)- Intro to Neural Nets: What a shallow network computes- Training a network: loss functions, back propagation and stochastic gradient descent- Neural networks as universal function approximates"
+      },
+      {
+        "no": 2,
+        "text": "DEEP NETWORKS : History of Deep Learning- A Probabilistic Theory of Deep Learning- Backpropagation and regularization, batch normalization- VC Dimension and Neural Nets-Deep Vs Shallow Networks-Convolutional Networks- Generative Adversarial Networks (GAN), Semi-supervised Learning"
+      },
+      {
+        "no": 3,
+        "text": "DIMENSIONALITY REDUCTION 9 Linear (PCA, LDA) and manifolds, metric learning - Auto encoders and dimensionality reduction in networks - Introduction to Convnet - Architectures – AlexNet, VGG, Inception, ResNet - Training a Convnet: weights initialization, batch normalization, hyper parameter optimization"
+      },
+      {
+        "no": 4,
+        "text": "OPTIMIZATION AND GENERALIZATION : Optimization in deep learning– Non-convex optimization for deep networks- Stochastic Optimization Generalization in neural networks- Spatial Transformer Networks- Recurrent networks, LSTM - Recurrent Neural Network Language Models- Word-Level RNNs & Deep Reinforcement Learning - Computational & Artificial Neuroscience"
+      },
+      {
+        "no": 5,
+        "text": "CASE STUDY AND APPLICATIONS : Image net- Detection-Audio Wave Net-Natural Language Processing Word2Vec - Joint Detection-Bioinformatics- Face Recognition- Scene Understanding- Gathering Image Captions"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Cosma Rohilla Shalizi, Advanced Data Analysis from an Elementary Point of View, 2015."
+      },
+      {
+        "no": 2,
+        "book": "Deng & Yu, Deep Learning: Methods and Applications, Now Publishers, 2013."
+      },
+      {
+        "no": 3,
+        "book": "Ian Goodfellow, Yoshua Bengio, Aaron Courville, Deep Learning, MIT Press, 2016."
+      },
+      {
+        "no": 4,
+        "book": "Michael Nielsen, Neural Networks and Deep Learning, Determination Press, 2015."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted; btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted; btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted; btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (Deep Learning)",
+    "source_history": "btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (first ingestion 2024-25); btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (detailed syllabus ingested 2025-26); btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted (detailed syllabus ingested 2025-26); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y4_syllabus_2024-25.pdf; 2025-26: detailed syllabus ingested/verified from btech_ai-ds_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); 2025-26: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2025-26.pdf (unit1, unit4); 2024-25: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2024-25.pdf (unit1, unit2, unit4, unit5, sessional_ct, sessional_ta, sessional_total, ese_te_pe...); 2025-26: detailed syllabus ingested/verified from btech_cse-ai_y4_syllabus_2025-26.pdf (unit2, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-aiml_y4_syllabus_2025-26.pdf (unit2, name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-ds_y4_syllabus_2025-26.pdf (name_print); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS086); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.13 Unit-III: 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)' — stray '9' token printed/extracted between 'REDUCTION' and 'Linear' (likely bullet glyph); 'DIMENTIONALITY' typo kept verbatim. | p.13 Unit-I printed 'universal function approximates' kept verbatim. | Print quirks (btech_ai-ds_y4_syllabus_2025-26.pdf): p.3 Unit III prints 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)' — stray '9' where ':' expected; verified in visible print via 600-dpi render ink-density check (glyph is not a colon). | 'DIMENTIONALITY' printed for DIMENSIONALITY — kept verbatim. | Unit I prints 'universal function approximates' (for approximators) — kept verbatim. | Scheme table (p.2) prints T='-' P='-' for BAI701 while detailed syllabus prints L-T-P 3-0-0; credit 3 and marks taken from the scheme table row. | Print quirks (btech_ai-ml_y4_syllabus_2025-26.pdf): Unit-III heading printed 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)...' — separator printed as '9' (both text layer and page parse agree); likely intended ':' — kept verbatim. | Unit-I prints 'function approximates' (sic, not 'approximators') — kept verbatim. | Unit-III prints 'Architectures – AlexNet' and Unit-IV 'deep learning– Non-convex' with en-dash as printed. | Sem-VII scheme row prints T and P as '-' for this subject. | Unit headings 'Image net', 'Audio Wave Net' spaced as printed. | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Unit III prints 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)' — stray '9' in print (verified on page image OCR) — kept verbatim. | Unit II line-end hyphen wrap 'Semi- supervised' rejoined as 'Semi-supervised' (compound broken across lines in print). | A printed line after Text books: 'Mapping with MOOCS: https://onlinecourses.nptel.ac.in/noc18_cs41/preview' — recorded here as printed note attached to this subject. | CO 5 prints KL 'K3, K6'. | Print quirks (btech_cse-ai_y4_syllabus_2025-26.pdf): Unit-III heading printed as 'DIMENTIONALITY REDUCTION 9' — a stray '9' appears where a ':' is expected; 'DIMENTIONALITY' printed as such (typo kept verbatim). | Scheme row prints T and P as '-' while the detailed-syllabus page prints '3-0-0'. | Print quirks (btech_cse-aiml_y4_syllabus_2025-26.pdf): Unit III prints 'DIMENTIONALITY REDUCTION 9 Linear' — '9' printed where a colon is expected, and 'DIMENTIONALITY' misspelled (kept verbatim) | Unit I prints 'Neural networks as universal function approximates' (kept verbatim) | Scheme row p.2 prints T and P as '-' while detailed page prints L-T-P 3-0-0 | Print quirks (btech_cse-ds_y4_syllabus_2025-26.pdf): p.3 Unit-III prints 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)...' — a '9' is printed where a colon is expected; verbatim | p.3 Unit-I prints 'Neural networks as universal function approximates' — verbatim | p.3 Unit-III prints 'Auto encoders' and 'hyper parameter' as split words, en-dash in 'Architectures – AlexNet'; Unit-IV prints en-dash after 'deep learning–' — verbatim | p.3 Unit-V prints 'Image net- Detection-Audio Wave Net-Natural Language Processing' — spacing verbatim | p.3 CO table preamble prints 'At the end of course, the student will be able:' (missing 'to') — verbatim | Scheme row prints T '-' / P '-' while the detailed syllabus prints 3-0-0 — both verbatim | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Unit-III prints 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)...' — typo 'DIMENTIONALITY' and stray inline '9' (lecture-count bleed) — verbatim. | Unit-I ends 'universal function approximates' (as printed); Unit-II 'Semi- supervised' hyphen-space from line break; Unit-IV 'learning– Non-convex' no space after dash — verbatim. | Elective list carries MOOC mapping: https://onlinecourses.nptel.ac.in/noc18_cs41/preview (recorded in non_subject_rows). | Print quirks (btech_cse_y4_syllabus_2021-22.pdf): Unit III prints 'DIMENTIONALITY REDUCTION 9 Linear (PCA, LDA)' (sic — '9' printed where '&' is expected; kept verbatim). | Unit I ends 'univers | W12a (owner directive D2 2026-11-13): noted typo(s) DIMENTIONALITY FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

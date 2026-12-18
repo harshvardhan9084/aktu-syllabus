@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0778",
+    "subject_id": "dbms-lab-mca",
+    "subject": "DBMS LAB",
+    "subject_name_print": "DBMS LAB | detailed-doc print: DBMS Lab | detailed-doc print: DATABASE MANAGEMENT SYSTEMS LAB",
+    "primary_code": "MCA371",
+    "all_codes": [
+      "MCA371",
+      "MCA351",
+      "BMC253",
+      "NMCA-351"
+    ],
+    "code_history_all": "MCA371 (2004-05) -> MCA351 (2009-10) - codes printed with detailed syllabus in mca_y1_scheme-syllabus_2009-10.pdf -> BMC253 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf -> NMCA-351 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2004-05",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"The programme to be implemented using SQL\"]",
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "Use the Concept of Data Abstraction and Encapsulation in C++ \nprograms."
+      },
+      {
+        "no": 2,
+        "text": "Write SQL commands to query a database."
+      },
+      {
+        "no": 3,
+        "text": "Write PL/SQL programs for implementing stored procedures, stored \nfunctions, cursors, trigger and packages."
+      }
+    ],
+    "co_kls": "[\"K6\", \"K3\", \"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Install oracle/ MYSQL."
+      },
+      {
+        "no": 2,
+        "exp": "Create Entity-Relationship Diagram using case tools."
+      },
+      {
+        "no": 3,
+        "exp": "Write SQL statements Using ORACLE /MYSQL: \na) Write basic SQL SELECT statements. \nb) Restrict and sort data. \nc) Display data from multiple tables. \nd) Aggregate data using group function. \ne) Manipulate data. \nf) Create and manage tables."
+      },
+      {
+        "no": 4,
+        "exp": "Normalization."
+      },
+      {
+        "no": 5,
+        "exp": "Create cursor."
+      },
+      {
+        "no": 6,
+        "exp": "Create procedure and functions."
+      },
+      {
+        "no": 7,
+        "exp": "Create packages and triggers."
+      },
+      {
+        "no": 8,
+        "exp": "Design and implement payroll processing system."
+      },
+      {
+        "no": 9,
+        "exp": "Design and implement Library Information System."
+      },
+      {
+        "no": 10,
+        "exp": "Design and implement Student Information System."
+      },
+      {
+        "no": 11,
+        "exp": "Automatic Backup of Files and Recovery of Files"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (DBMS LAB)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (detailed syllabus ingested 2009-10); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2009-10: detailed syllabus ingested/verified from mca_y1_scheme-syllabus_2009-10.pdf (session=2009-10, name_print, codes+MCA351); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (co1, co2, co3, L, T, P, credit, sessional_ct...); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCA-351)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Misspelling 'Retrival' printed verbatim | Double space in 'Write  Program' (item 3) | Line break within 'aggregating  \nfunctions.' (item 1) | Line break within 'different\nsituations.' (item 6) | Apostrophe in 'Software’s' | Line break between 'power' and 'builder/SQL Server/DB2' in final paragraph | Final paragraph: 'Students are advised to use Developer 2000 Oracle 8+ version for above experiments. However, depending on the availability of Software’s students may use power\nbuilder/SQL Server/DB2 etc. for implementation.' | subject_id 'dbms-lab' is owned by another course's row; id suffixed to 'dbms-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:dbms-lab, BTech:dbms-lab-btech — kept separate; course boundaries are real. | Print quirks (mca_y1_scheme-syllabus_2009-10.pdf): scheme-row extraction empty | Print quirks (mca_y1_syllabus_2024-25.pdf): Subject name printed as 'DATABASE MANAGEMENT SYSTEMS LAB' in detail page vs 'DBMS Lab' in scheme table | CO1 text appears copied from BMC252 OOP lab ('Use the Concept of Data Abstraction and Encapsulation in C++ programs.') | Experiment 3 contains sub-items a) through f) in a single numbered entry | Print quirks (mca_y2_syllabus_2014-15.pdf): Code printed as 'NMCA -351' with spaces around hyphen on detail page | Scheme table lists subject as 'DBMS Lab'; detail page header prints 'DBMS' | name prints disagree: detail header p.? prints 'NMCA - 351 : DBMS', scheme table prints 'NMCA-351 DBMS Lab' — canonical name follows the scheme's fuller print, both prints kept (recorded ECS-353/354 discrepancy class)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

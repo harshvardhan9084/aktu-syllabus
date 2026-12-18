@@ -1,0 +1,165 @@
+{
+  "data": {
+    "rr_id": "S1670",
+    "subject_id": "introduction-to-ai-and-prompt-engineering",
+    "subject": "Introduction to AI and Prompt Engineering",
+    "subject_name_print": "Introduction to AI and Prompt Engineering | detailed-doc print: Introduction to AI & Prompt Engineering (Common to All)/ Fundamentals of Mechanical Engineering (Stream Specific) | detailed-doc print: Introduction to AI and Prompt Engineering | detail",
+    "primary_code": "AAI101",
+    "all_codes": [
+      "AAI101",
+      "AAI201"
+    ],
+    "code_history_all": "AAI101 (2026-27, sem-1) / AAI201 (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 15,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Understand what Artificial Intelligence is, its history, and how it is changing every engineering field\", \"2. Understand key AI concepts — Machine Learning, Deep Learning, and Neural Networks — at a conceptual level\", \"3. Explore how AI is applied across domains — healthcare, agriculture, manufacturing, finance, and education\", \"4. Understand Generative AI — how large language models (LLMs) like ChatGPT and Gemini work\", \"5. Learn and practise Prompt Engineering — the skill of communicating effectively with AI tools to get useful results\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain what AI is, its types, and identify AI applications in everyday life and their own engineering domain"
+      },
+      {
+        "no": 2,
+        "text": "Describe key AI concepts — ML, Deep Learning, NLP, Computer Vision — and relate them to real applications"
+      },
+      {
+        "no": 3,
+        "text": "Apply the working principles, capabilities, limitations, and responsible use of Generative AI and Large Language Models."
+      },
+      {
+        "no": 4,
+        "text": "Apply the concept of Artificial Intelligence across engineering domains and their societal, ethical, and professional implications."
+      },
+      {
+        "no": 5,
+        "text": "Design and refine effective prompts using zero-shot, few-shot, chain-of-thought, and role prompting techniques for domain-specific tasks"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Artificial Intelligence 1. Definition and scope of AI; brief history — from Alan Turing to ChatGPT 1. Types of AI — Narrow AI, General AI, Super AI (concept) 2. AI vs Machine Learning vs Deep Learning — what is the difference 3. How machines learn — data, patterns, and predictions (concept, no maths) 4. AI today — where it already exists in daily life (Google Maps, Spotify, Netflix, Google Photos, voice assistants) 5. Machine Learning Concepts, Learning Strategies- Supervised, Unsupervised, Reinforcement Learning 6. Data, Data Visualization, Data Pre-processing Class Activity: Students list 5 AI tools they use every day and discuss how each one 'learns'. Branch connect: CE — AI in structural health monitoring; ME — AI in predictive maintenance; EE — smart grid; CSE — AI in compilers; BT — drug discovery; AG — crop yield prediction."
+      },
+      {
+        "no": 2,
+        "text": "Core AI Concepts 1. Machine learning: Classification Techniques- K-Nearest Neighbors (KNN), Naïve Bayes, Clustering Technique-K-Means 2. Classification metrics-accuracy, precision, recall, F1 score, MAE. 3. Neural networks — concept of neurons, layers, weights (simple diagram) 4. Deep learning — what makes it 'deep'; why it needs GPUs, CNN 5. Computer vision — how AI sees images (face recognition, medical imaging) 6. Natural Language Processing (NLP) — how AI understands text and speech Class Activity: Show Google Teachable Machine (teachablemachine.withgoogle.com) — train a simple image classifier in 5 minutes, no code. Branch connect: ECE — image sensors + AI; BT — protein structure prediction (AlphaFold); AG — plant disease detection from photos; TX — fabric defect detection."
+      },
+      {
+        "no": 3,
+        "text": "Generative AI and Large Language Models 1. What is Generative AI — AI that creates text, images, code, audio, video 2. Large Language Models (LLMs) — what they are, how they are trained (concept) 3. Popular LLMs — ChatGPT (OpenAI), Gemini (Google), Claude (Anthropic), Llama (Meta) 4. Tokens, context window, temperature — simple explanation 5. Multimodal AI — text + image + voice in one model (GPT-4o, Gemini concept) 6. AI image generation — Stable Diffusion, Midjourney, DALL-E (concept + demo) 7. Limitations of LLMs — hallucination, knowledge cutoff, bias 8. Responsible use — academic integrity, plagiarism, AI-generated content disclosure Class Activity: Students interact with ChatGPT/Gemini/Claude; observe how different inputs give different outputs; identify one hallucination example. Every professional today uses at least one Generative AI tool. Understanding how LLMs work makes students better users and future developers."
+      },
+      {
+        "no": 4,
+        "text": "AI Applications Across Engineering Domains 1. AI in Civil Engineering — structural health monitoring, smart cities, traffic optimisation 2. AI in Mechanical Engineering — predictive maintenance, design optimisation, robotics 3. AI in Electrical and Electronics — smart grids, fault detection, VLSI design automation 4. AI in CSE — code generation (GitHub Copilot), cybersecurity, natural language interfaces 5. AI in Biotechnology and Healthcare — drug discovery, medical imaging, genomics, wearables 6. AI in Agricultural Engineering — precision farming, crop monitoring, drone-based spraying, soil analysis 7. AI in Chemical and Textile Engineering — process optimisation, quality control, material design 8. Ethical concerns — bias in AI, data privacy, job displacement, responsible AI Class Activity: One case study per student group — each group presents a 2-minute real AI application from their own engineering branch. This unit ensures every student, regardless of branch, sees AI as directly relevant to their future career."
+      },
+      {
+        "no": 5,
+        "text": "Prompt Engineering 1. What is a prompt — the instruction you give to an AI model 2. Why prompt quality matters — same AI, very different results with different prompts 3. Principles of good prompting — clarity, context, specificity, role assignment, format instruction 4. Prompting techniques:     • Zero-shot prompting — direct question     • Few-shot prompting — give examples in the prompt     • Chain-of-thought prompting — ask AI to think step by step     • Role prompting — 'Act as a civil engineer and...' 5. Prompt for different tasks — summarisation, explanation, code generation, report writing, brainstorming, translation 6. Domain-specific prompting — students write prompts relevant to their own branch (CE, ME, BT, AG, etc.) 7. AI tools for engineers — GitHub Copilot (code), Grammarly (writing), Consensus (research), Wolfram Alpha, Canva AI, Notion AI Hands-on Practice (every lecture): Students write prompts, compare outputs, refine and improve. Graded prompt assignment: write 5 prompts for an engineering problem from their own branch. Prompt Engineering is already a job role (avg. salary $100K+ globally). Every engineer who can communicate well with AI has a significant career advantage."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "The Quick Guide to Prompt Engineering, I. Khan, John Wiley & Sons Inc."
+      },
+      {
+        "no": 2,
+        "book": "AI: Its Nature and Future – Margaret Boden (Oxford University Press) — accessible, non-technical introduction to AI concepts"
+      },
+      {
+        "no": 3,
+        "book": "Human Compatible: Artificial Intelligence and the Problem of Control – Stuart Russell (Penguin) — accessible reading"
+      },
+      {
+        "no": 4,
+        "book": "The Age of AI – Henry Kissinger, Eric Schmidt, Daniel Huttenlocher — for AI and society context"
+      },
+      {
+        "no": 5,
+        "book": "Prompt Engineering for Generative AI – James Phoenix and Mike Taylor (O’Reilly) — practical guide to LLMs and prompting, supports Units IV & V"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Assignment 1 (Unit I): Research task — no AI tool interaction required. Find 3 real AI applications in your engineering branch. For each: name the product/system, what data it uses, and what it predicts or generates. Submit as a one-page note (250–300 words)."
+      },
+      {
+        "no": 2,
+        "exp": "Assignment 2 (Unit II): Concept-check task. Pick one real ML-based system relevant to your branch (e.g. a recommendation engine, a defect detector, a chatbot). Identify: (a) Is it supervised, unsupervised, or reinforcement learning? (b) What could cause it to overfit or underfit? (c) Sketch a simple diagram showing its inputs, a basic neuron/layer concept, and output. Submit as a half-page note (200–250 words) with diagram."
+      },
+      {
+        "no": 3,
+        "exp": "Assignment 3 (Unit III): Hands-on task — direct AI interaction required. Interact with any free LLM (ChatGPT/Gemini/Claude). Ask it a question related to your branch. Identify one correct and one incorrect (hallucinated) response. Explain why the hallucination occurred (150–200 words), with screenshots of both responses."
+      },
+      {
+        "no": 4,
+        "exp": "Assignment 4 (Unit IV): Group case study: Each group (3–4 students) picks one AI application in their domain, prepares a 2-minute presentation covering: problem → data → AI solution → impact. Submit slides/notes plus a 1-page group summary handout."
+      },
+      {
+        "no": 5,
+        "exp": "Assignment 5 (Unit V): Write 5 prompts for an engineering problem from your branch using: (a) Zero-shot (b) Few-shot (c) Chain-of-thought (d) Role prompting (e) Format-specific prompt. Submit the prompt + AI response + your evaluation of the output quality, as a single document (2–3 pages)."
+      },
+      {
+        "no": 6,
+        "exp": "Assignment 6 (Unit V): Use an AI tool to help complete one academic task (summarise a topic, generate a study plan, explain a concept, translate a text). Document the prompt used, output received, and how you verified/corrected it. In a 200–300 word reflection, address: (a) what you changed or verified and why, and (b) one way AI use in this task could raise a bias, privacy, or academic-integrity concern."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Introduction to AI and Prompt Engineering)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (detailed syllabus ingested 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (unit5, T, P, experiments, objectives); 2026-27: detailed syllabus ingested/verified from btech_ce_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co3, co4, objectives...); 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co3, co4, kls); 2026-27: detailed syllabus ingested/verified from btech_course-structure_2026-27.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (objectives, name_print); : scheme-line corroboration from  (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Unit 1 list prints two items numbered '1.' (Definition.../Types of AI...) — kept verbatim. | Header prints Credits 02 and no L-T-P row; L-T-P 2-0-0 taken from printed Sem-I/II scheme row 6 (pp.2,5). | A 'Course Context' paragraph prints above the Course Code table (p.50) — captured in course_context_print. | Weightage cells (20%) interleave mid-prose in text layer (units 1,3 page-breaks); relocated to weightage_print. | CO–PO Articulation Matrix printed p.55. | Print quirks (btech_bt_course-structure_2026-27.pdf): Course code printed as 'AAI101/AAI201' on detail page — Sem-I and Sem-II variants of the same course. | A 'Course Context' paragraph is printed above the course header (recorded under course_context_print). | Detail page prints 'Suggested Assignments / Practice Tasks but not limited to' — recorded under experiments. | Evaluation Pattern printed as CT 15 (15%) / TA 15 (15%) / End Semester Theory Examination 70 (70%). | Detail page does not print L-T-P; L-T-P 2-0-0 taken from scheme-table row 6. | Scheme row 6 pairs 'AAI201/ AME201C' as 'Introduction to AI & Prompt Engineering/ Fundamentals of Mechanical Engineering' (Sem-II); Sem-I row pairs 'AAI101/ AME101C'. | Print quirks (btech_ce_course-structure_2026-27.pdf): Prompting-techniques bullet printed with run-on sub-bullets separated by wide spaces: '• Zero-shot prompting — direct question     • Few-shot prompting...' (kept verbatim). | Print quirks (btech_che_course-structure_2026-27.pdf): CO–PO Articulation Matrix printed (p.54) — values not transcribed (no field in draft spec). | Unit 1 sub-list numbering restarts (1. Definition... then 1. Types of AI...) — kept verbatim. | Course Context paragraph printed above the course header table on p.49. | Print quirks (btech_course-structure_2026-27.pdf): Scheme row prints two alternative courses; split into two subject rows per the subject-first registry (RULES §3/§11); the full printed row title is kept verbatim in name_print. | Sem-I title prints '(Common to All)' (capital A), Sem-II prints '(Common to all)' — verbatim case difference kept. | Paired teaching department prints 'Respective Deptt./ ME' (Sem-I) and 'AS&H/ Respective Engg. Deptt.' (Sem-II); this subject takes the first element of each pair. | Print quirks (btech_cse_course-structure_2026-27.pdf): Unit 1 list numbering restarts at '1. Types of AI' after the first item — printed as such. | Scheme row 6 teaching department differs between semesters: Sem-I 'Respective Deptt./ ME' vs Sem-II 'AS&H/ Respective Engg. Deptt.'. | Print quirks (btech_ece_course-structure_2026-27.pdf): Paired-code subject: detail page prints Course Code 'AAI101/AAI201'; scheme tables place it in both Semester-I (AAI101) and Semester-II (AAI201) rows. | Scheme rows print title 'Introduction to AI & Prompt Engineering' (with '&'); detail page prints 'Introduction to AI and Prompt Engineering' — both transcribed. | Detail page prints no L-T-P (L-T-P 2-0-0 from scheme rows); Evaluation Pattern prints CT 15 (15%), TA 15 (15%), ESE 70 (70%). | Unit 1 cell prints numbered items starting '1. Definition and scope...' then '1. Types of AI...' (numbering restarts/overlaps) — kept verbatim. | Detail page prints 'Course Context' paragraph before the header table (unusual placement) — transcribed in course_context_print. | Print quirks (btech_ee_course-structure_2026-27.pdf): Unit 1 cell prints item numbering '1. Definition and scope...; 1. Types of AI...' (duplicate '1.' as printed). | Detail page precedes the Course Code block with the Course Context paragraph (p.47). | L-T-P not printed on detail page; 2-0-0 taken from scheme rows (p.2/p.5). Marks split CT 15 / TA 15 printed in Evaluation Pattern (p.52). | Scheme row title prints 'Introduction to AI & Prompt Engineering' (&); detail page prints 'and'. | Print quirks (btech_me_course-structure_2026-27.pdf): Unit 1 list numbering restarts ('1.' twice) — kept verbatim (pp.47-48). | Sem II scheme ro",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

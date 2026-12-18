@@ -1,0 +1,165 @@
+{
+  "data": {
+    "rr_id": "S0765",
+    "subject_id": "database-management-system",
+    "subject": "Database Management System",
+    "subject_name_print": "Database Management System | detailed-doc print: Database Management System (BCS501) | detailed-doc print: BCS501 Database Management System | detailed-doc print: Database Management System | detailed-doc print: Database Management System | detailed-",
+    "primary_code": "BCS501",
+    "all_codes": [
+      "BCS501",
+      "KCS501",
+      "NCS502",
+      "ECS-402",
+      "BCS501H",
+      "RCS-501",
+      "KECZ-503"
+    ],
+    "code_history_all": "KCS501 'Database Management System' (2022-23 CSE-AI, sem-5, 3-1-0, 4 cr) - first print in registry; BCS501 (2024-25 AIML, sem-5 core, 3-1-0, 4 cr) - latest print -> NCS502 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> ECS-402 (2009-10) - codes printed with detailed syllabus in btech_cse_y2_scheme-syllabus_2009-10.pdf -> BCS501H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-501 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KECZ-503 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply knowledge of database for real life applications."
+      },
+      {
+        "no": 2,
+        "text": "Apply query processing techniques to automate the real time problems of databases."
+      },
+      {
+        "no": 3,
+        "text": "Identify and solve the redundancy problem in database tables using normalization."
+      },
+      {
+        "no": 4,
+        "text": "Understand the concepts of transactions, their processing so they will familiar with broad range of database management issues including data integrity, security and recovery."
+      },
+      {
+        "no": 5,
+        "text": "Design, develop and implement a small database project using database tools."
+      }
+    ],
+    "co_kls": "[\"K3\", null, null, null, null]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Overview, Database System vs File System, Database System Concept and Architecture, Data Model Schema and Instances, Data Independence and Database Language and Interfaces, Data Definitions Language, DML, Overall Database Structure. Data Modeling Using the Entity Relationship Model: ER Model Concepts, Notation for ER Diagram, Mapping Constraints, Keys, Concepts of Super Key, Candidate Key, Primary Key, Generalization, Aggregation, Reduction of an ER Diagrams to Tables, Extended ER Model, Relationship of Higher Degree."
+      },
+      {
+        "no": 2,
+        "text": "Relational data Model and Language: Relational Data Model Concepts, Integrity Constraints, Entity Integrity, Referential Integrity, Keys Constraints, Domain Constraints, Relational Algebra, Relational Calculus, Tuple and Domain Calculus. Introduction on SQL: Characteristics of SQL, Advantage of SQL. SQL Data Type and Literals. Types of SQL Commands. SQL Operators and Their Procedure. Tables, Views and Indexes. Queries and Sub Queries. Aggregate Functions. Insert, Update and Delete Operations, Joins, Unions, Intersection, Minus, Cursors, Triggers, Procedures in SQL/PL SQL"
+      },
+      {
+        "no": 3,
+        "text": "Data Base Design & Normalization: Functional dependencies, normal forms, first, second, 8 third normal forms, BCNF, inclusion dependence, loss less join decompositions, normalization using FD, MVD, and JDs, alternative approaches to database design"
+      },
+      {
+        "no": 4,
+        "text": "Transaction Processing Concept: Transaction System, Testing of Serializability, Serializability of Schedules, Conflict & View Serializable Schedule, Recoverability, Recovery from Transaction Failures, Log Based Recovery, Checkpoints, Deadlock Handling. Distributed Database: Distributed Data Storage, Concurrency Control, Directory System."
+      },
+      {
+        "no": 5,
+        "text": "Concurrency Control Techniques: Concurrency Control, Locking Techniques for Concurrency Control, Time Stamping Protocols for Concurrency Control, Validation Based Protocol, Multiple Granularity, Multi Version Schemes, Recovery with Concurrent Transaction, Case Study of Oracle."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Korth, Silbertz, Sudarshan,” Database Concepts”, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Date C J, “An Introduction to Database Systems”, Addison Wesley"
+      },
+      {
+        "no": 3,
+        "book": "Elmasri, Navathe, “Fundamentals of Database Systems”, Addison Wesley"
+      },
+      {
+        "no": 4,
+        "book": "O’Neil, Databases, Elsevier Pub."
+      },
+      {
+        "no": 5,
+        "book": "RAMAKRISHNAN \"Database Management Systems\", McGraw Hill"
+      },
+      {
+        "no": 6,
+        "book": "Leon & Leon,” Database Management Systems”, Vikas Publishing House"
+      },
+      {
+        "no": 7,
+        "book": "Bipin C. Desai, “ An Introduction to Database Systems”, Gagotia Publications"
+      },
+      {
+        "no": 8,
+        "book": "Majumdar & Bhattacharya, “Database Management System”, TMH"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.4; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-1 (3-1-0 / CT 20 + TA 10 / TE 70 / 100 / 4 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.4 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-1 (3-1-0 / CT 30 + TA 20 / TE 100 / 150 / 4 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (detailed syllabus ingested 2009-10); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new subject row built from the scheme line + full detailed syllabus (5 COs, 5 units, 8 textbooks).; v6 merge (2024-25 AIML doc): code KCS501 -> BCS501; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (lpu, textbooks, kls); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit2, textbooks, name_print); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit2, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (co2, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (co2, textbooks, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (co2, textbooks, name_print); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS502); 2009-10: detailed syllabus ingested/verified from btech_cse_y2_scheme-syllabus_2009-10.pdf (codes+ECS-402); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co2, textbooks, name_print, codes+BCS501H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-501); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-503); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (textbooks, name_print); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); 2009-10: scheme-line corroboration from btech_it_y2_scheme-syllabus_2009-10.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Printed unit-III text carries a stray '8' before 'third normal forms' ('first, second, 8 third normal forms') - verified on the page image and kept as printed. 'SQl' and 'Addision' are printed typos kept as-is.; 2024-25 re-print is textually IDENTICAL to 2022-23 incl. the 'SQl' typo and the stray '8' before 'third normal forms' (containment 100%). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Unit-III prints stray '8' inside 'first, second, 8 third normal forms' (as printed, kept verbatim). | Book 5 prints 'RAMAKRISHNAN\"Database Management Systems\",McGraw Hill' with unbalanced straight quote glyphs (kept verbatim). | Printed typos kept verbatim: 'SQl Data Type', 'Addision Wesley', 'Gagotia Publications'. | Detailed-syllabus header prints '3-1-0', matching the curriculum-table row (3 1 0, credit 4). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Printed typo in Unit-II: 'SQl Data Type and Literals' (SQl). | Unit-III prints stray '8' inside text: 'first, second, 8 third normal forms' (visible in print, p.4). | Typos verbatim: 'Addision Wesley' (books 2,3), 'Gagotia Publications' (book 7). | Detailed-syllabus header prints 'KCS 501 DATABASE MANAGEMENT SYSTEM'; scheme row (p.2) prints 'Database Management System'. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.4 Unit-II prints 'SQl Data Type' (typo kept verbatim). | p.4 Unit-III prints 'first, second, 8 third normal forms' in text layer - '8' may be a misrendered '&'; page-image rendering unavailable in sub-agent context, transcribed verbatim. | p.5 text books list: items 2/3 printed inline ('...Addision Wesley 3. Elmasri, Navathe...') - typesetting artifact, split as items 2 and 3. | p.5 prints 'Addision Wesley' (typo for Addison-Wesley), 'Gagotia Publications' - kept verbatim. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Unit-III visible print contains stray lecture-count digit inside the sentence: 'first, second, 8 third normal forms' (verified on page 4 image, RULES §6) - kept verbatim. | Unit-II prints 'SQl Data Type and Literals' (SQL misspelt) - kept verbatim. | Text books print 'Addision Wesley' (Addison), 'Gagotia Publications' (Galgotia) - kept verbatim. | Text book 5 prints 'RAMAKRISHNAN\"Database Management Systems\",McGraw Hill' with no space before opening quote - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Unit-II prints 'SQl Data Type' (typo for SQL) — kept verbatim. | Unit-III prints stray '8' inside 'first, second, 8 third normal forms' — kept verbatim. | Text book 5 prints 'RAMAKRISHNAN\"Database Management Systems\",McGraw Hill' with no space before opening quote — kept verbatim. | Scheme table (p.2) row prints L3 T1 P0, CT20 TA10 Total30 TE70 Total100 Credit4 — consistent with DETAILED SYLLABUS 3-1-0. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Unit-III prints stray digit inside the phrase 'first, second, 8 third normal forms' (kept verbatim) | Textbooks: item 2 ends with a trailing comma after 'Addision Wesley,'; item 5 prints 'RAMAKRISHNAN\"Database...' with no space; 'Addision Wesley' (for Addison-Wesley) and 'Gagotia Publications' kept verbatim | Section headed 'Text books:' (lowercase b); no reference-books section printed for this subject | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Unit III topic text prints a stray '8' inside the sentence: 'first, second, 8 third normal forms' (kept verbatim; text-layer layout artifact between topic and Proposed Lecture column) | Unit II prints 'SQl Data Type and Literals' (kept verbatim); also 'Integrity  Constraints' and 'Locking Techniques for  Concurrency Control' with double spaces in text layer (collapsed to single space) | Text books print 'Addision Wesley' (items 2, 3), 'Gagotia Publications' (item 7), and item 5 'RAMAKRISHNAN\"Database Management Systems\",McGraw Hill' without spaces (kept verbatim) | Detailed page header prints 'DATABASE MANAGEMENT SYSTEM' while Semester-V scheme row (p.2) prints 'Database Managem | W12a (owner directive D2 2026-11-13): noted typo(s) Addision, SQl FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_KLS_FORMAT_NORMALIZE;kls_partially_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

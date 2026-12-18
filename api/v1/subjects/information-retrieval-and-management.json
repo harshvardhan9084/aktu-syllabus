@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1600",
+    "subject_id": "information-retrieval-and-management",
+    "subject": "Information Retrieval and Management",
+    "subject_name_print": "NIT-061 Information Retrieval and Management",
+    "primary_code": "NIT061",
+    "all_codes": [
+      "NIT061"
+    ],
+    "code_history_all": "NIT061 (2015-16, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Concepts of IR, Data Retrieval & Information Retrieval, IR system block diagram. Automatic Text Analysis, Luhn's ideas, Conflation Algorithm, Indexing and Index Term Weighing, Probabilistic Indexing, Automatic Classification. Measures of Association, Different Matching Coefficient, Classification Methods, Cluster Hypothesis. Clustering Algorithms, Single Pass Algorithm, Single Link Algorithm, Rochhio's Algorithm and Dendograms"
+      },
+      {
+        "no": 2,
+        "text": "File Structures, Inverted file, Suffix trees & suffix arrays, Signature files, Ring Structure, IR Models, Basic concepts, Boolean Model, Vector Model, and Fuzzy Set Model. Search Strategies, Boolean search, serial search, and clusterbased retrieval, Matching Function. Performance Evaluation- Precision and recall, alternative measures reference collection (TREC Collection), Libraries & Bibliographical system- Online IR system, OPACs, Digital libraries - Architecture issues, document models, representation & access, Prototypes, projects & interfaces, standards"
+      },
+      {
+        "no": 3,
+        "text": "Taxonomy and Ontology: Creating domain specific ontology, Ontology life cycle Distributed and Parallel IR: Relationships between documents, Identify appropriate networked collections, Multiple distributed collections simultaneously, Parallel IR - MIMD Architectures, Distributed IR – Collection Partitioning, Source Selection, Query Processing"
+      },
+      {
+        "no": 4,
+        "text": "Multimedia IR models & languages- data modeling, Techniques to represent audio and visual document, query languages Indexing & searching- generic multimedia indexing approach, Query databases of multimedia documents, Display the results of multimedia searches, one dimensional time series, two dimensional color images, automatic feature extraction."
+      },
+      {
+        "no": 5,
+        "text": "Searching the Web, Challenges, Characterizing the Web, Search Engines, Browsing, Mata searchers, Web crawlers, robot exclusion, Web data mining, Metacrawler, Collaborative filtering, Web agents (web shopping, bargain finder), Economic, ethical, legal and political issues.."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Yates & Neto, \"Modern Information Retrieval\", Pearson Education, ISBN 81-297-0274-6"
+      },
+      {
+        "no": 2,
+        "book": "I. Witten, A. Moffat, and T. Bell, “Managing Gigabytes” D. Grossman and O. Frieder “Information Retrieval: Algorithms and Heuristics”"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Mark leven, “Introduction to search engines and web navigation”, John Wiley and sons Inc., ISBN 9780-170-52684-2."
+      },
+      {
+        "no": 2,
+        "book": "V. S. Subrahamanian, Satish K. Tripathi “Multimedia information System”, Kulwer Academic Publisher"
+      },
+      {
+        "no": 3,
+        "book": "Chabane Djeraba, ”Multimedia mining A highway to intelligent multimedia documents”, Kulwer Academic Publisher, ISBN 1-4020-7247-3"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (NIT-061 Information Retrieval and Management)",
+    "source_history": "btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_it_syllabus_2015-16.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_it_syllabus_2015-16.pdf): printed under header 'DEPARTMENTAL ELECTIVE-I' (p.14); p.3 elective pool lists 'NIT 061: Information Retrieval and Management' | Text Books item 2 embeds a stray numeral '4.' before 'D. Grossman and O. Frieder' inside the same numbered item (print artifact, kept verbatim) | verbatim typos kept: 'Rochhio's', 'clusterbased', 'Mata searchers', 'Dendograms', 'Mark leven', 'Subrahamanian', 'Kulwer', unit V ends 'issues..' (double period) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

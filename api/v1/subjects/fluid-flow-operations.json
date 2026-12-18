@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1273",
+    "subject_id": "fluid-flow-operations",
+    "subject": "FLUID FLOW OPERATIONS",
+    "subject_name_print": "FLUID FLOW OPERATIONS",
+    "primary_code": "ECH303",
+    "all_codes": [
+      "ECH303"
+    ],
+    "code_history_all": "ECH303 (2009-10, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Properties of fluids and their classification.Fluid statics: Forces on fluids, pressure depth relationship for compressible and incompressible fluids, Forces on submerged bodies,Rigid body motion, pressure measurements, Euler’s equation. [08]"
+      },
+      {
+        "no": 2,
+        "text": "Kinematics of flow, Description of velocity field, Stream functions, Angular velocity, Fluids in circulation, Irrational flow. Dimensional analysis; Buckingham’sΠ.theorem ; Dimensionless numbers and their physical significance; Similitude criteria. Mixing and agitation of fluid, Types of mixers and their selection Power requirement. [08]"
+      },
+      {
+        "no": 3,
+        "text": "Fluid flow: Laminar and turbulent flows; Pressure drop in pipes and tubes, pipe fittings and pipe network and friction factor; Conservation of mass,momentum and energy; Navier-Stokes equation; Mechanical Energy balance and Bernoulli’sTheorem.[08]"
+      },
+      {
+        "no": 4,
+        "text": "Flow measuring devices for chemical plants: Orifice meter, nozzle and venturi meters, rotameter and pitot tube. [06]"
+      },
+      {
+        "no": 5,
+        "text": "Pumping and compressing of chemicals and gases, reciprocating pumps, rotary pumps, centrifugal pumps and blowers. NPSH and calibration. Mixing and agitation of fluids. Compressible fluid flow, Solution of fluid flow problems using softwares. [10]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "McCabe Smith: Unit Operations in Chemical Engineering, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Fox, R.A. & McDonald, A.T. “Introduction to Fluid Mechanics, 5th ed: John Wiley (1998)."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kumar D S \"fluid Mechanics\", S.K, Katria and Sons, Delhi (1998.)"
+      },
+      {
+        "no": 2,
+        "book": "Rajput R.K.”Text book of Fluid Mechanics”, S.Chand and Co., New Delhi, (1998)"
+      },
+      {
+        "no": 3,
+        "book": "Gupta, Vijay and SK Gupta,” Fluid Mechanics and its Applications”Wiley Eastern, NewDelhi, (1984)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (FLUID FLOW OPERATIONS)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Greek Pi character printed joined to text: 'Buckingham’sΠ.theorem' (p.12) | Printed typos kept verbatim: 'Irrational flow' (likely Irrotational), 'Bernoulli’sTheorem', 'classification.,Fluid' | Scheme (p.2) prints subject name 'Fluid Flow Operation' (singular) while syllabus heading prints 'FLUID FLOW OPERATIONS' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "3",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

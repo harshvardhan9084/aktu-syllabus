@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S1626",
+    "subject_id": "integrated-circuits-design",
+    "subject": "Integrated Circuits Design",
+    "subject_name_print": "INTEGRATED CIRCUITS DESIGN (BECZ054)",
+    "primary_code": "BECZ054",
+    "all_codes": [
+      "BECZ054"
+    ],
+    "code_history_all": "BECZ054 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain complete internal analysis of Op-Amp 741-IC."
+      },
+      {
+        "no": 2,
+        "text": "Examine and design Op-Amp based circuits and basic components of ICs such as various types of filters."
+      },
+      {
+        "no": 3,
+        "text": "Implement the concept of Op-Amp to design Op-Amp based non-linear applications and wave-shaping circuits."
+      },
+      {
+        "no": 4,
+        "text": "Analyze and design basic digital IC circuits using CMOS technology."
+      },
+      {
+        "no": 5,
+        "text": "Describe the functioning of application specific ICs such as 555 timer, VCO IC 566 and PLL."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K3/K4\", \"K2/K4\", \"K3/K5\", \"K3/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "The 741 IC Op-Amp: General operational amplifier stages (bias circuit, the input stage, the second stage, the output stage, short circuit protection circuitry), device parameters, DC and AC analysis of input stage, second stage and output stage, gain, frequency response of 741, a simplified model, slew rate, relationship between ft and slew rate."
+      },
+      {
+        "no": 2,
+        "text": "Linear Applications of IC Op-Amps: Op-Amp based V-I and I-V converters, instrumentation amplifier, generalized impedance converter, simulation of inductors. Active Analog filters: Sallen Key second order filter, Designing of second order low pass and high pass Butterworth filter, Introduction to band pass and band stop filter, all pass active filters, KHN Filters. Introduction to design of higher order filters."
+      },
+      {
+        "no": 3,
+        "text": "Frequency Compensation & Nonlinearity: Frequency Compensation, Compensation of two stage Op-Amps, Slewing in two stage Op-Amp. Nonlinearity of Differential Circuits, Effect of Negative feedback on Nonlinearity. Non-Linear Applications of IC Op-Amps: Basic Log–Anti Log amplifiers using diode and BJT, temperature compensated Log-Anti Log amplifiers using diode, peak detectors, sample and hold circuits. Op-amp as a comparator and zero crossing detector, a stable multivibrator & monostable multivibrator. Generation of triangular waveforms, analog multipliers and their applications."
+      },
+      {
+        "no": 4,
+        "text": "Digital Integrated Circuit Design: An overview, CMOS logic gate circuit’s basic structure, CMOS realization of inverters, AND, OR, NAND and NOR gates. Latches and Flip flops: the latch, CMOS implementation of SR flip-flops, a simpler CMOS implementation of the clocked SR flip-flop, CMOS implementation of J-K flip- flops, D flip- flop circuits."
+      },
+      {
+        "no": 5,
+        "text": "Integrated Circuit Timer: Timer IC 555 pin and functional block diagram, Monostable and A stable multivibrator using the 555 IC. Voltage Controlled Oscillator: VCO IC 566 pin and functional block diagram and applications. Phase Locked Loop (PLL): Basic principle of PLL, block diagram, working, Ex-OR gates and multipliers as phase detectors, applications of PLL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Microelectronic Circuits, Sedra and Smith, 7th Edition, Oxford, 2017."
+      },
+      {
+        "no": 2,
+        "book": "Behzad Razavi: Design of Analog CMOS Integrated Circuits, TMH"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Gayakwad: Op-Amps and Linear Integrated Circuits, 4th Edition Prentice Hall of India, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Franco, Analog Circuit Design: Discrete & Integrated, TMH, 1st Edition."
+      },
+      {
+        "no": 3,
+        "book": "Salivahnan, Electronics Devices and Circuits, TMH, 3rd Edition, 2015"
+      },
+      {
+        "no": 4,
+        "book": "Millman and Halkias: Integrated Electronics, TMH, 2nd Edition, 2010"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted",
+    "source_scheme_line": "btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (INTEGRATED CIRCUITS DESIGN (BECZ054))",
+    "source_history": "btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_electronics-computer_y3_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): Subject name prints 'INTEGRATED CIRCUITS DESIGN' in the syllabus header but 'Integrated Circuit Design' in the Departmental Elective-II list — both kept verbatim. | LTP header prints '3L:0T:0P' (format kept verbatim). | Text Book header prints with a leading stray dot ('. Text Book:'). | Reference book 3 prints 'Salivahnan' and 'Electronics Devices and Circuits' (spellings kept verbatim).",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

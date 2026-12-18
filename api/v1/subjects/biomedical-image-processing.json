@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S0352",
+    "subject_id": "biomedical-image-processing",
+    "subject": "BIOMEDICAL IMAGE PROCESSING",
+    "subject_name_print": "EBM 701. BIOMEDICAL IMAGE PROCESSING | detailed-doc print: BIOMEDICAL IMAGE PROCESSING",
+    "primary_code": "EBM-701",
+    "all_codes": [
+      "EBM-701",
+      "RBM701"
+    ],
+    "code_history_all": "EBM-701 (2011-12, sem-7) -> RBM701 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "IMAGE PERCEPTION\nIntroduction, light, luminance, brightness and contrast, MTF of the visual system - visibility, function, monochrome vision models, color representation, color matching and reproduction, color vision model Image sampling and quantization, Image quantization, visual quantization."
+      },
+      {
+        "no": 2,
+        "text": "IMAGE ENHANCEMENT & IMAGE RESTORATION\nPoint operations; contrast stretching, clipping and threshold, digital negative intensity level slicing, bit extraction, Histogram modeling, histogram equalization, modification, Convolution theorem and correlation, spatial operations, smoothing techniques."
+      },
+      {
+        "no": 3,
+        "text": "IMAGE TRANSFORMS\nTwo dimensional orthogonal and unitary transforms, properties of unitary transforms — one dimensional DFT, cosine, sine Harmrd and Haar transforms."
+      },
+      {
+        "no": 4,
+        "text": "IMAGE SEGMENTATION ANLYSIS AND COMPUTER VISION\nSpatial feature extraction, transforms features, Segmentation techniques, Analysis techniques."
+      },
+      {
+        "no": 5,
+        "text": "Application of MATLAB for Digital image processing."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jain Anil K., “Fundamentals of Digital Image Processing.”, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Refael C. Gonzalez. Wintz Paul, “Digital Image Processing.”, Addison Wesley."
+      },
+      {
+        "no": 3,
+        "book": "Pratt W.K., “Digital Image Processing.”, John Wiley and Sons."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 701. BIOMEDICAL IMAGE PROCESSING)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, P, sessional_ct, sessional_ta, ese_te_pe...)",
+    "notes": "flags: unit_ocr_recovered_no_text_layer | Print quirks (btech_bme_syllabus_2011-12.pdf): Page 36 is a scanned-image page with no text layer (only 'SEMESTER - VII' extracted); content transcribed by OCR (tesseract 300dpi) - visible print is authoritative; OCR artifacts possible. | OCR-decode artifacts kept/listed: 'rtionochrome' (likely monochrome), 'Harmrd' (likely Hadamard), 'ANLYSIS' as printed/decoded, 'Refael', 'Addision', 'UNIT-IE' read for UNIT-II, trailing '-' artifacts. | Unit headings print section titles in caps (UNIT-I IMAGE PERCEPTION etc.); Unit V has no printed title. | PATCH-B10: unit text transcribed from scanned-image page(s) 36 whose PyMuPDF text layer is EMPTY (parsed json: text_len 0-14 chars); page-image spot-check confirms the transcription is faithful to the visible print (RULES §6: visible print authoritative) — text-layer containment is structurally impossible — patch_b10_verify_fixes.py. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): p.4 is a scanned image with no text layer; unit/book text recovered by OCR (tesseract). Visible-print verification via Read tool page image was unavailable in subagent context. | OCR-consistent tokens kept verbatim: 'Harmrd' (UNIT-III, possibly print typo for 'Hadamard'), 'ANLYSIS' (UNIT-IV heading, possibly 'ANALYSIS'), 'Refael' and 'Addision' (book 2, possibly 'Rafael'/'Addison'). | UNIT-I heading printed inline with unit text; stray ':' OCR artifact after 'MTF of the' at a line break not transcribed. | Books block printed under heading 'BOOKS:' (single combined list, no separate reference list). | patch-b11: units transcribed from scanned page with empty text layer (page-image spot-check by orchestrator confirmed faithful print; RULES §6 visible print authoritative). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308, btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5) — no printed scheme row recoverable | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

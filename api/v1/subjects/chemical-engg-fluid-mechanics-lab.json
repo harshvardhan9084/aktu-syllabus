@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0469",
+    "subject_id": "chemical-engg-fluid-mechanics-lab",
+    "subject": "Chemical Engg. Fluid Mechanics Lab",
+    "subject_name_print": "CHEMICAL ENGG. FLUID MECHANICS LAB | detailed-doc print: Chemical Engg. Fluid Mechanics Lab",
+    "primary_code": "RCH354",
+    "all_codes": [
+      "RCH354",
+      "KCH351"
+    ],
+    "code_history_all": "RCH354 (2017-18, sem-3) -> KCH351 (2019-20) - codes printed with detailed syllabus in btech_che_y2_syllabus_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"To determine the various parameters related to fluid flow in pipes and in open channels.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To find the flow rate using a V notch"
+      },
+      {
+        "no": 2,
+        "exp": "To find the friction losses in a Straight pipe and in a Bend pipe."
+      },
+      {
+        "no": 3,
+        "exp": "Study of Pipe fittings and Valves"
+      },
+      {
+        "no": 4,
+        "exp": "To study the working principle of a centrifugal pump and determine its efficiency experimentally."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of coefficient of velocity, coefficient of resistance, coefficient ofcontraction."
+      },
+      {
+        "no": 6,
+        "exp": "To determine the pressure drop in a packed bed."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of discharge coefficient with Reynolds Number in case of an orifice meter and a venturi meter."
+      },
+      {
+        "no": 8,
+        "exp": "Study and verification of the flow pattern in a Bernoulli’s apparatus"
+      },
+      {
+        "no": 9,
+        "exp": "To determine the minimum fluidization velocity in a fluidized bed."
+      },
+      {
+        "no": 10,
+        "exp": "Determination of the fluidization index, segregation index in a fluidized bed"
+      },
+      {
+        "no": 11,
+        "exp": "Determine the Reynolds number and study different types of flow."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99 pp.as-drafted; btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted",
+    "source_scheme_line": "btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99 pp.as-drafted (10. RCH354 | Chemical Engg. Fluid Mechanics Lab | 0-0-2 | ESE 50 | CT 30 | TA 20 | Total 100 | Credit 1)",
+    "source_history": "btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99 pp.as-drafted (first ingestion 2017-18); btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_che_y2_scheme-syllabus_2017-18.pdf; 2019-20: detailed syllabus ingested/verified from btech_che_y2_syllabus_2019-20.pdf (L, T, sessional_ct, sessional_ta, sessional_total, experiments, objectives, name_print...); W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "flags: lab_subject,experiments_only_no_units,detailed_experiment_list_printed | Print quirks (btech_che_y2_scheme-syllabus_2017-18.pdf): Experiments 1 and 3 have no trailing full stop — as printed. | Print quirks (btech_che_y2_syllabus_2019-20.pdf): Subject block prints no PRE-REQUISITE line (all other 12 subjects print 'PRE-REQUISITE: NIL') | LAB OUTCOME 1 prints double period 'orificemeter..' (sic); experiment 5 prints 'ofcontraction' (sic) | A 'TOTAL 42' table row is printed within this subject's block on p.10 (attributed to KCH303's lecture-hours table spill-over)",
+    "quality_flags": "corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

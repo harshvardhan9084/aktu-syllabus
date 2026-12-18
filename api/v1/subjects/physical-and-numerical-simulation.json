@@ -1,0 +1,167 @@
+{
+  "data": {
+    "rr_id": "S2280",
+    "subject_id": "physical-and-numerical-simulation",
+    "subject": "Physical And Numerical Simulation",
+    "subject_name_print": "PHYSICAL AND NUMERICAL SIMULATION",
+    "primary_code": "BMN-053",
+    "all_codes": [
+      "BMN-053"
+    ],
+    "code_history_all": "BMN-053 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Students will understand the fundamental concepts and principles underlying both physical and numerical simulation techniques."
+      },
+      {
+        "no": 2,
+        "text": "Students will be able to apply dimensional analysis and understand the methodology and material selection for physical modelling in engineering problems."
+      },
+      {
+        "no": 3,
+        "text": "Students will gain proficiency in the theoretical foundations and application of the Boundary Element Method (BEM), including specific techniques like the displacement-discontinuity method."
+      },
+      {
+        "no": 4,
+        "text": "Students will comprehend the Finite Difference Method (FDM) and its mesh generation, along with the ability to identify and apply both FDM and Finite Element Method (FEM) to solve relevant mining-related problems."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-1 Introduction to Simulation and Physical Modeling Fundamentals: Introduction to Simulation: Definition and purpose of simulation in engineering and science, Role of modelling, Classification of simulation types: Physical vs. Numerical, Deterministic vs. Stochastic, Static vs. Dynamic, Overview of the simulation process: Problem definition, model formulation, Fundamentals of Physical Modeling: Concept of physical models and their applications, Dimensional Analysis: Dimensions and units, homogeneity of equations, Buckingham Pi Theorem and its application, Similitude and Model Laws: Geometric, Kinematic, and Dynamic Similitude, Scaling laws for various physical phenomena (fluid flow, heat transfer, structural mechanics), Distorted models and their implications."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-2 Experimental Design and Data Analysis in Physical Simulation: Experimental Design for Physical Models: Planning and execution of physical experiments, Selection of model scales and materials, Measurement Techniques and Instrumentation: Sensors for measuring physical quantities, Data acquisition systems (DAS) and signal conditioning, Calibration of instruments and measurement accuracy, non-intrusive measurement techniques, Data Analysis and Interpretation: Statistical analysis of experimental data, Error analysis and uncertainty quantification, Regression analysis and curve fitting, Visualization of experimental results, Comparison of model results with prototype behavior."
+      },
+      {
+        "no": 3,
+        "text": "UNIT- 3 Fundamentals of Numerical Simulation: Mathematical Modeling and Discretization: Mathematical Modeling of Physical Systems: Conservation laws: Mass, Momentum, Energy, Derivation of governing partial differential equations (PDEs) for: Heat Conduction (Diffusion Equation), Fluid Flow (Navier-Stokes Equations, Continuity Equation), Solid Mechanics (Stress-Strain relations, Equilibrium Equations), Introduction to Numerical Methods: Concept of discretization: Transforming continuous problems into discrete algebraic equations, Finite Difference Method (FDM): Taylor series expansion for approximating derivatives, Forward, Backward, and Central difference schemes, Finite Element Method (FEM): Concept of elements and nodes, Shape functions and interpolation, Weak formulation and weighted residual methods (Galerkin method), Application to 1D bar and heat transfer problems."
+      },
+      {
+        "no": 4,
+        "text": "UNIT- 4 Advanced Numerical Simulation Techniques and Applications: Computational Fluid Dynamics (CFD): Navier-Stokes equations and their challenges, Discretization of convective and diffusive terms, Pressure-velocity coupling algorithms (e.g. SIMPLE, PISO), Turbulence modeling (RANS, LES, DNS - conceptual overview), Grid generation and meshing strategies, Applications: Aerodynamics, hydrodynamics, heat exchangers, combustion, Finite Element Analysis (FEA): Review of FEM for 2D problems (plane stress/strain, axisymmetric problems), Discrete Element Method (DEM) for granular materials, Molecular Dynamics (MD) for atomic/molecular level simulations, Boundary Element Method (BEM), Meshless methods, Introduction to Commercial Simulation Software: Overview of popular software packages (e.g. ANSYS, ABAQUS, COMSOL, Open FOAM)."
+      },
+      {
+        "no": 5,
+        "text": "UNIT -5 Validation, Verification, and Advanced Topics: Verification and Validation (V&V) of Simulations: Verification: Ensuring the numerical model correctly solves the mathematical model, Validation: Ensuring the mathematical model accurately represents the real physical system (comparison with experimental data, analytical solutions), Uncertainty quantification in simulation. Accuracy, Stability, and Convergence: Consistency, stability, and convergence criteria for numerical schemes, Hybrid Simulation: Concept of combining physical and numerical models, Advantages and challenges of hybrid approaches, Examples of coupled simulations (e.g. fluid-structure interaction, thermo-mechanical coupling), Challenges and Future Trends in Simulation: Computational cost and high-performance computing (HPC), Multiphysics and multiscale simulations, Artificial Intelligence and Machine Learning in simulation, Digital Twin concept, Ethical considerations in simulation."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Roache, P. J. (1998). Verification and Validation in Computational Science and Engineering. Hermosa Publishers."
+      },
+      {
+        "no": 2,
+        "book": "Oden, J. T., & Carey, G. F. (1999). Finite Elements: Mathematical Aspects. Dover Publications."
+      },
+      {
+        "no": 3,
+        "book": "Recent research papers and review articles on simulation and modeling."
+      },
+      {
+        "no": 4,
+        "book": "Muralidhar, K., & Sundararajan, T. (2018). Computational Fluid Flow and Heat Transfer. Narosa Publishing House."
+      },
+      {
+        "no": 5,
+        "book": "Logan, D. L. (2017). A First Course in the Finite Element Method. Cengage Learning."
+      },
+      {
+        "no": 6,
+        "book": "ANSYS/ABAQUS/COMSOL/OpenFOAM User Manuals and Tutorials."
+      },
+      {
+        "no": 7,
+        "book": "Versteeg, H. K., & Malalasekera, W. (2007). An Introduction to Computational Fluid Dynamics: The Finite Volume Method. Pearson Education."
+      },
+      {
+        "no": 8,
+        "book": "Reddy, J. N. (2019). An Introduction to the Finite Element Method. McGraw-Hill Education."
+      },
+      {
+        "no": 9,
+        "book": "Hoffman, J. D., & Frankel, S. (2001). Numerical Methods for Engineers and Scientists. CRC Press."
+      },
+      {
+        "no": 10,
+        "book": "Holman, J. P. (2001). Experimental Methods for Engineers. McGraw-Hill Education."
+      },
+      {
+        "no": 11,
+        "book": "Figliola, R. S., & Beasley, D. E. (2015). Theory and Design for Mechanical Measurements. John Wiley & Sons."
+      },
+      {
+        "no": 12,
+        "book": "Cengel, Y. A., & Cimbala, J. M. (2014). Fluid Mechanics: Fundamentals and Applications. McGraw-Hill Education. (For dimensional analysis and similitude)"
+      },
+      {
+        "no": 13,
+        "book": "White, F. M. (2016). Fluid Mechanics. McGraw-Hill Education. (For dimensional analysis and similitude)."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (PHYSICAL AND NUMERICAL SIMULATION)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Departmental Elective-1 pool subject (p.4 pool table prints 'BMN 053'); L-T-P, credit and marks from the 'Departmental Elective-1' structure row (p.2). | Single book list printed under heading 'Suggested Readings:' (13 bullet items). | Unit-4 body spans pp.15-16 (p.15 ends 'Pressure-velocity coupling algorithms (e.g.,', p.16 begins 'SIMPLE, PISO), Turbulence modeling...'). | Unit-2 prints stray space before comma: 'non-intrusive measurement techniques ,' - kept verbatim. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

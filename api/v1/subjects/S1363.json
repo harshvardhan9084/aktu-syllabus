@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1363",
+    "subject_id": "fundamentals-of-e-m-theory",
+    "subject": "Fundamentals of E.M. Theory",
+    "subject_name_print": "FUNDAMENTALS OF E.M.THEORY",
+    "primary_code": "EEC-508",
+    "all_codes": [
+      "EEC-508"
+    ],
+    "code_history_all": "EEC-508 (2009-10, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Review of Vector analysis, Rectangular, Cylindrical and Spherical coordinates and their transformation, divergence, gradient and cvrl in different coordinate systems, Electric field intensity, Electric Flux density, Energy and potential."
+      },
+      {
+        "no": 2,
+        "text": "Current and conductors, Dielectrics and capacitance, Poisson’s and Laplace’s equations."
+      },
+      {
+        "no": 3,
+        "text": "Steady magnetic field, magnetic forces, materials and inductance, Time varying field and Maxwell’s equation."
+      },
+      {
+        "no": 4,
+        "text": "Uniform Plane waves, Plane wave reflection and dispersion"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mayt, W.H. and Buck, J.A., “Engineering Electromagnetic” Tata Mc.Graw Hill Publishing"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Jordan E.C. and Balmain K.G., “Electromagnetic Wave and radiating Systems” Prentice Hall International, 2nd Edition."
+      },
+      {
+        "no": 2,
+        "book": "Kraus, F. “Electromagnetic” Tata Mc. Graw Hill 5th Edition"
+      },
+      {
+        "no": null,
+        "book": "Ramo S, Whinnery T.R. and Vanduzer T,  “Field and Waves in Communication Electronics” John Wiley and Sons 3rd Edition"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (FUNDAMENTALS OF E.M.THEORY)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (P); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Only four units printed (Unit I to Unit-IV); no Unit-V printed in this document. | Unit-I prints 'cvrl' (for curl) — kept verbatim; Text Books entry prints 'Mayt, W.H.' (for Hayt) — kept verbatim. | Third reference book printed without a number (recorded no: null). | Scheme table prints 'Fundamentals of E.M. Theory'; detailed header prints 'EEC-508 : FUNDAMENTALS OF E.M.THEORY'. | Print quirks (btech_en_syllabus_2009-10.pdf): Only four units printed (no Unit-V). | Print typos kept: ‘cvrl’ (for curl), ‘Mayt, W.H.’ (for Hayt), ‘Wiely’. | Text books list has a single entry; reference books numbered 1-2 with a third entry (Ramo S, Whinnery T.R. and Vanduzer T ...) printed without a serial number (recorded with no: null). | Year-III header line printed above the subject ('YEAR III', p.23) — page furniture, not part of the syllabus. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Wiely FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

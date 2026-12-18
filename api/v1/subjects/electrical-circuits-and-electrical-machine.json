@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S0950",
+    "subject_id": "electrical-circuits-and-electrical-machine",
+    "subject": "Electrical Circuits and Electrical machine",
+    "subject_name_print": "Electrical Circuits and Electrical machine",
+    "primary_code": "EAG-401",
+    "all_codes": [
+      "EAG-401"
+    ],
+    "code_history_all": "EAG-401 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Independent and dependent sources, loop current and loop equations (Mesh current method), node voltage and node equations(Nodal voltage method), Network theorems: Thevenin’s, Norton’s,Superposition, Reciprocity and Maximum power transfer, Star-Delta conversion solution of DC circuit by Network theorems,"
+      },
+      {
+        "no": 2,
+        "text": "Average and effective value of sinusoidal and linear periodic wave forms. Sinusoidal steady state response of circuits, Instantaneous and average power, power factor, reactive and apparent power, Series and parallel resonance, Classification of filters, constant-k, m-derived, terminating half network and composite filters."
+      },
+      {
+        "no": 3,
+        "text": "Electro motive force, reluctance, laws of magnetic circuits, determination of ampere-turns for series and parallel magnetic circuits, hysteresis and eddy current losses, Transformer: principle of working, construction of single phase transformer, EMF equation, phasor diagram on load, leakage reactance, transformer on load, equivalent circuit, voltage regulation, power and energy efficiency, open circuit and short circuit tests,"
+      },
+      {
+        "no": 4,
+        "text": "Principles, operation and performance of DC machine (generator and motor), EMF and torque equations, armature reaction, commutation, excitation of DC generator and their characteristics, DC motor characteristics, starting of shunt and series motor, starters, speed control methods-field and armature control,"
+      },
+      {
+        "no": 5,
+        "text": "Polyphase induction motor: construction, operation, equivalent circuit, phasor diagram, effect of rotor resistance, torque equation, starting and speed control methods, single phase induction motor: double field revolving theory, equivalent circuit,characteristics, phase split, shaded pole motors, disadvantage of low power factor and powerfactor improvement, various methods of single and three phase power measurement."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (Electrical Circuits and Electrical machine)",
+    "source_history": "btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ag_y3-4_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Detailed credit print '4 (3+1)' (p10). | Scheme table (p3) prints 'Electrical Circuits & Machines'; detailed section (p10) prints 'Electrical Circuits and Electrical machine'. | Unit-1 prints glued 'Norton’s,Superposition'; Unit-5 prints 'circuit,characteristics' and 'powerfactor' (p10) - as printed. Line-break hyphenations joined: 'Star-Delta' (U1), 'm-derived' (U2), 'ampere-turns' (U3). | No Text Book block printed for the EAG-401/EAG-451 group (p11 proceeds from lab list to EAG-402).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

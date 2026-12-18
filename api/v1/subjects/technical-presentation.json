@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2818",
+    "subject_id": "technical-presentation",
+    "subject": "Technical Presentation",
+    "subject_name_print": "TECHNICAL PRESENTATION",
+    "primary_code": "BCH653",
+    "all_codes": [
+      "BCH653",
+      "KCH653"
+    ],
+    "code_history_all": "BCH653 (2024-25, sem-6) -> KCH653 (2020-21) - codes printed with detailed syllabus in btech_che_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"To provide them with better learning and understanding through presentations.\", \"To develop better communication skills and confidence.\", \"To provide a platform for sound discussions of technical & challenging areas.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Improve their communication skills."
+      },
+      {
+        "no": 2,
+        "text": "How to write refined reports of any technical topics."
+      },
+      {
+        "no": 3,
+        "text": "To learn new challenging areas of their domain."
+      },
+      {
+        "no": 4,
+        "text": "Knowledge of the application of Artificial Intelligence in Chemical Engineering."
+      },
+      {
+        "no": 5,
+        "text": "Knowledge of automation through ERP module training."
+      },
+      {
+        "no": 6,
+        "text": "Express and write thoughts in own language"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kumar, Sanjay & Pushp Lata, “Communication Skills”, Oxford University Press. 2nd  Edition",
+        "year": "2017"
+      },
+      {
+        "no": 2,
+        "book": "Quirk & Randolph, “A University Grammar of English”, Pearson. 5th  Edition",
+        "year": "2022"
+      },
+      {
+        "no": 3,
+        "book": "Rutherford, Andrea J., “Basic Communication Skills for Technology”, Pearson. 2nd Edition",
+        "year": "2016"
+      },
+      {
+        "no": 4,
+        "book": "Rizvi, M Ashraf, “Effective Technical Communication”, McGraw Hill. 3rd Edition",
+        "year": "2019"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted; btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted",
+    "source_scheme_line": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (8 BCH653 Technical Presentation 0 0 2 (CT/TA/Total blank) 100 100 1)",
+    "source_history": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (first ingestion 2024-25); btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_che_s5-6_syllabus_2024-25.pdf; 2020-21: detailed syllabus ingested/verified from btech_che_y3_syllabus_2020-21.pdf (codes+KCH653); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: co_only_no_units_printed | Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): Course content and reference-topic list printed on p.46 under header 'Course Content :'. | CO list preamble prints 'On successful completion of the lab, the student will be able to:' although this is not a lab. | CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | No unit theory or experiment list printed; PowerPoint-presentation course content is the complete syllabus. | Print quirks (btech_che_y3_syllabus_2020-21.pdf): CO-5 prints 'automation through on ERP module training' (sic); CO-2 begins 'How to write...' (as printed). | Course content printed as 'COURSE DETAILS' bullet list (no units, no reference books printed for this subject). | patch-b16 evidence: printed description/practice statement is the complete syllabus content — no unit theory, experiments or CO table printed in this document (assessment/practice slot by print design; zero-guess forbids inventing units) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

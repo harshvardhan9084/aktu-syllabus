@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S2736",
+    "subject_id": "startup-and-entrepreneurial-activity-assessment",
+    "subject": "Startup and Entrepreneurial Activity Assessment",
+    "subject_name_print": "Startup and Entrepreneurial Activity Assessment",
+    "primary_code": "BBC651",
+    "all_codes": [
+      "BBC651"
+    ],
+    "code_history_all": "BBC651 (2026-27, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 0,
+    "T": 0,
+    "P": 4,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 100,
+      "sessional_total": 100,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Startup and Entrepreneurial Activity Assessment)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (L, T); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: scheme-only-row: no detailed syllabus in PDF,marks-cells-printed-blank: CT and ESE blank in scheme row | Print quirks (bca_y3_syllabus_2026-27.pdf): Scheme-only row (p.2, Semester-VI table, S.No.4): no detailed syllabus/CO pages printed in this PDF. | p.2: scheme row cells: L=0 T=0 P=4; CT cell printed blank; TA=100; Sessional Total=100; ESE cell printed blank; Total=100; Credit=2 (column mapping verified by text-layer coordinates: value x-positions 396/428/502/551). | Marks dict omits sessional_ct and ese_te_pe because those cells are printed blank; printed semester totals (700 marks, 16 credits) corroborate Total=100.",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

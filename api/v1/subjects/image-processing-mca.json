@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1542",
+    "subject_id": "image-processing-mca",
+    "subject": "Image Processing",
+    "subject_name_print": "Image Processing",
+    "primary_code": "NMCAE31",
+    "all_codes": [
+      "NMCAE31"
+    ],
+    "code_history_all": "NMCAE31 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction and Fundamentals\n\nMotivation and Perspective, Applications, Components of Image Processing System, Element of \nVisual Perception, A Simple Image Model, Sampling and Quantization.\n\nImage Enhancement in Frequency Domain\n\nFourier Transform and the Frequency Domain, Basis of Filtering in Frequency Domain, Filters – \nLow-pass, High-pass; Correspondence Between Filtering in Spatial and Frequency Domain; \nSmoothing Frequency Domain Filters – Gaussian Lowpass Filters; Sharpening Frequency Domain \nFilters – Gaussian Highpass Filters; Homomorphic Filtering."
+      },
+      {
+        "no": 2,
+        "text": "Image Enhancement in Spatial Domain\n\nIntroduction; Basic Gray Level Functions – Piecewise-Linear Transformation Functions: Contrast \nStretching; Histogram Specification; Histogram Equalization; Local Enhancement; Enhancement \nusing Arithmetic/Logic Operations – Image Subtraction, Image Averaging; Basics of Spatial \nFiltering; Smoothing - Mean filter, Ordered Statistic Filter; Sharpening – The Laplacian."
+      },
+      {
+        "no": 3,
+        "text": "Image Restoration\n\nA Model of Restoration Process, Noise Models, Restoration in the presence of Noise only-Spatial \nFiltering – Mean Filters: Arithmetic Mean filter, Geometric Mean Filter, Order Statistic Filters – \nMedian Filter, Max and Min filters; Periodic Noise Reduction by Frequency Domain Filtering – \nBandpass Filters; Minimum Mean-square Error Restoration."
+      },
+      {
+        "no": 4,
+        "text": "Morphological Image Processing\n\nIntroduction, Logic Operations involving Binary Images, Dilation and Erosion, Opening and Closing, \nMorphological Algorithms – Boundary Extraction, Region Filling, Extraction of Connected \nComponents, Convex Hull, Thinning, Thickening"
+      },
+      {
+        "no": 5,
+        "text": "Registration\n\nIntroduction, Geometric Transformation – Plane to Plane transformation, Mapping, Stereo Imaging – \nAlgorithms to Establish Correspondence, Algorithms to Recover Depth\n\nSegmentation\n\nIntroduction, Region Extraction, Pixel-Based Approach, Multi-level Thresholding, Local \nThresholding, Region-based Approach, Edge and Line Detection: Edge Detection, Edge Operators, \nPattern Fitting Approach, Edge Linking and Edge Following, Edge Elements Extraction by \nThresholding, Edge Detector Performance, Line Detection, Corner Detection."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Digital Image Processing 2nd Edition, Rafael C. Gonzalvez and Richard E. Woods. \nPublished by: Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Digital Image Processing and Computer Vision, R.J. Schalkoff. Published by: John \nWiley and Sons, NY."
+      },
+      {
+        "no": 3,
+        "book": "Fundamentals of Digital Image Processing, A.K. Jain. Published by Prentice Hall, \nUpper Saddle River, NJ."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (Image Processing)",
+    "source_history": "mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from mca_y3_syllabus_2015-16.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y3_syllabus_2015-16.pdf): Unit V heading printed as 'UNIT-V Registration' but unit content also covers Segmentation | Subject code printed as 'NMCAE 31' with space | References section lists only three books with no separate Text Books section | subject_id 'image-processing' is owned by another course's row; id suffixed to 'image-processing-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:image-processing — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

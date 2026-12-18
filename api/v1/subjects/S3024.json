@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S3024",
+    "subject_id": "watershed-hydrology-soil-water-conservation-engg-lab",
+    "subject": "Watershed Hydrology, Soil & Water Conservation Engg. Lab",
+    "subject_name_print": "[KAG452] WATERSHED HYDROLOGY, SOIL & WATER CONSERVATION ENGG. LAB",
+    "primary_code": "KAG452",
+    "all_codes": [
+      "KAG452"
+    ],
+    "code_history_all": "KAG452 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Performed experiment illustrates to convert the point rainfall values at various stations in to an average value over a catchment."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the various meteorological instruments and their working operation."
+      },
+      {
+        "no": 3,
+        "text": "Perform experiment illustrate intensity-frequency-duration curves of rainfall."
+      },
+      {
+        "no": 4,
+        "text": "Experiment enables to compute the values of Ф-index and W-index."
+      },
+      {
+        "no": 5,
+        "text": "Experiment gives knowledge of different types and various forms of water erosion."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Visit to meteorological observatory and study of different instruments."
+      },
+      {
+        "no": 2,
+        "exp": "Exercise on intensity-frequency-duration curves"
+      },
+      {
+        "no": 3,
+        "exp": "Analysis of rainfall data and estimation of mean rainfall by different methods."
+      },
+      {
+        "no": 4,
+        "exp": "Exercise on frequency analysis of hydrologic data and estimation of missing data, test for consistency of rainfall records."
+      },
+      {
+        "no": 5,
+        "exp": "Exercise on computation of infiltration indices."
+      },
+      {
+        "no": 6,
+        "exp": "Study of different types and forms of water erosion."
+      },
+      {
+        "no": 7,
+        "exp": "Exercises on computation of rainfall erosivity index."
+      },
+      {
+        "no": 8,
+        "exp": "Computation of soil erodibility index in soil loss estimation."
+      },
+      {
+        "no": 9,
+        "exp": "Exercises on soil loss estimation/measuring techniques."
+      },
+      {
+        "no": 10,
+        "exp": "Study of rainfall simulator for erosion assessment."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG452] WATERSHED HYDROLOGY, SOIL & WATER CONSERVATION ENGG. LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: needs_review: KAG451/KAG452 lab code-name swap between scheme table (p.2) and detail headings (p.9/p.12),needs_review: Sem-IV KAG451 lab row evaluation-cell column mapping ambiguous | Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): CODE SWAP: detail heading (p.12) prints '[KAG452] WATERSHED HYDROLOGY, SOIL & WATER CONSERVATION ENGG. LAB', but the Sem-IV scheme table (p.2 Sl.6) prints KAG451 against the name 'Soil, Water conservation Engineering and Watershed Hydrology Lab' (and KAG452 against the Theory of Machine... Lab row) — the two lab codes are swapped between the scheme table and the detail headings; structured code carries the detail-heading print KAG452; flagged needs_review. | Scheme row (p.2 Sem-IV Sl.6) evaluation cells: text layer prints tokens '[blank][blank][blank] 25 [blank] 25 50 1' after '0 0 2' — CT/TA/Total cells print blank with 25/25/50 following; column mapping ambiguous, structured marks omitted rather than guessed; Credit 1 printed; verbatim token sequence recorded here. | Suggested Reading list prints item numbers 1,2,3,4,6,7,8 — number 5 is not printed; numbering kept verbatim (no item invented for 5). | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl; 'Ф-index' prints with Cyrillic capital ef — kept verbatim. | Experiments 2 and 3 print without trailing periods — kept verbatim. | No objectives or prerequisites printed for the lab.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

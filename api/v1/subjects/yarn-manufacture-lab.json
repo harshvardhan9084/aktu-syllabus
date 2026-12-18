@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S3069",
+    "subject_id": "yarn-manufacture-lab",
+    "subject": "Yarn Manufacture Lab",
+    "subject_name_print": "KHT-351: YARN MANUFACTURE LABORATORY",
+    "primary_code": "KHT-351",
+    "all_codes": [
+      "KHT-351",
+      "KHT351"
+    ],
+    "code_history_all": "KHT-351 (2021-22, sem-3) / KHT351 (2021-22, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Practice in handling and operation of blow room."
+      },
+      {
+        "no": 2,
+        "exp": "Study of constructional details of machinery in blow room."
+      },
+      {
+        "no": 3,
+        "exp": "Production calculation of blow room."
+      },
+      {
+        "no": 4,
+        "exp": "Study of carding machine with technical details."
+      },
+      {
+        "no": 5,
+        "exp": "Study of the `NEP -COUNT' in a card."
+      },
+      {
+        "no": 6,
+        "exp": "Study of drafting arrangement and top roller weighting system of draw frame machine."
+      },
+      {
+        "no": 7,
+        "exp": "Calculation of the total draft and its distribution in draw frame machine."
+      },
+      {
+        "no": 8,
+        "exp": "To study the drafting, twisting and winding zone of speed frame."
+      },
+      {
+        "no": 9,
+        "exp": "To study the drafting, twisting and winding zone in ring frame."
+      },
+      {
+        "no": 10,
+        "exp": "To study the building motion in ring frame."
+      },
+      {
+        "no": 11,
+        "exp": "Calculation of draft constants, twist constant, coils per inch and production of ring frame."
+      },
+      {
+        "no": 12,
+        "exp": "To study the timing diagram of a comber."
+      },
+      {
+        "no": 13,
+        "exp": "To study the function of top comb and its depth of penetration with reference to noil extraction and fractionating efficiency (mill based study)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted",
+    "source_scheme_line": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (KHT-351: YARN MANUFACTURE LABORATORY)",
+    "source_history": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_handloom-textile_y2_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_OWNER_LAB: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_handloom-textile_y2_syllabus_2021-22.pdf): A stray printed '.' appears above the title on p.8 (before 'KHT-351: YARN MANUFACTURE LABORATORY'); page furniture-level print artifact. | Exp 5 prints backtick/quote punctuation verbatim: 'Study of the `NEP -COUNT' in a card.' (space inside 'NEP -COUNT'). | Scheme table (p.2) prints name 'Yarn Manufacture Lab'; detail page prints 'YARN MANUFACTURE LABORATORY'.",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_NORM_OWNER_LAB",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

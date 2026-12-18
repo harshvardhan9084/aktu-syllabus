@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S0705",
+    "subject_id": "cryptography-network-security-btech",
+    "subject": "Cryptography & Network Security",
+    "subject_name_print": "Cryptography & Network Security | detailed-doc print: Cryptography & Network Security (BCS072) | detailed-doc print: Cryptography & Network Security | detailed-doc print: Cryptography & Network Security (BCS072) | detailed-doc print: Cryptography & N",
+    "primary_code": "BCS072",
+    "all_codes": [
+      "BCS072",
+      "KCS074",
+      "BCIT701",
+      "BCCS601",
+      "NIT-701",
+      "BCS072H",
+      "ECS-029",
+      "RIT701",
+      "EIT-701",
+      "ECS-084"
+    ],
+    "code_history_all": "BCS072 (2025-26, sem-7) -> KCS074 (2024-25) - codes printed with detailed syllabus in btech_ai-ml_y4_syllabus_2024-25.pdf -> BCIT701 (2025-26) - codes printed with detailed syllabus in btech_csbs_y4_syllabus_2025-26.pdf -> BCCS601 (2024-25) - codes printed with detailed syllabus in btech_cse-cyber-security_y3_syllabus_2024-25.pdf -> NIT-701 (2016-17) - codes printed with detailed syllabus in btech_cse_syllabus_2016-17.pdf -> BCS072H (2025-26) - codes printed with detailed syllabus in btech_cse_y4_syllabus-hindi_2025-26.pdf -> ECS-029 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> RIT701 (2019-20) - codes printed with detailed syllabus in btech_it_y4_syllabus-cbcs_2019-20.pdf -> EIT-701 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> ECS-084 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify the symmetric encryption techniques and Illustrate various Public key cryptographic techniques."
+      },
+      {
+        "no": 2,
+        "text": "Understand security protocols for protecting data on networks and be able to digitally sign emails and files."
+      },
+      {
+        "no": 3,
+        "text": "Understand vulnerability assessments and the weakness of using passwords for authentication"
+      },
+      {
+        "no": 4,
+        "text": "Be able to perform simple vulnerability assessments and password audits"
+      },
+      {
+        "no": 5,
+        "text": "Summarize the intrusion detection and its solutions to overcome the attacks."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to security attacks, services and mechanism, Classical encryption techniques- substitution ciphers and transposition ciphers, cryptanalysis, steganography, Stream and block ciphers. Modern Block Ciphers: Block ciphers principles, Shannon’s theory of confusion and diffusion, fiestal structure, Data encryption standard(DES), Strength of DES, Idea of differential cryptanalysis, block cipher modes of operations, Triple DES"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to group, field, finite field of the form GF(p), modular arithmetic, prime and relative prime numbers, Extended Euclidean Algorithm, Advanced Encryption Standard (AES) encryption and decryptionFermat’s and Euler’s theorem, Primarily testing, Chinese Remainder theorem, Discrete Logarithmic Problem,Principals of public key crypto systems, RSA algorithm, security of RSA"
+      },
+      {
+        "no": 3,
+        "text": "Message Authentication Codes: Authentication requirements, authentication functions, message authentication code, hash functions, birthday attacks, security of hash functions, Secure hash algorithm (SHA) Digital Signatures: Digital Signatures, Elgamal Digital Signature Techniques, Digital signature standards (DSS), proof of digital signature algorithm,"
+      },
+      {
+        "no": 4,
+        "text": "Key Management and distribution: Symmetric key distribution, Diffie-Hellman Key Exchange, Public key distribution, X.509 Certificates, Public key Infrastructure. Authentication Applications: Kerberos, Electronic mail security: pretty good privacy (PGP), S/MIME."
+      },
+      {
+        "no": 5,
+        "text": "IP Security: Architecture, Authentication header, Encapsulating security payloads, combining security associations, key management. Introduction to Secure Socket Layer, Secure electronic, transaction (SET) System Security: Introductory idea of Intrusion, Intrusion detection, Viruses and related threats, firewalls"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "William Stallings, “Cryptography and Network Security: Principals and Practice”, Pearson Education, 2020."
+      },
+      {
+        "no": 2,
+        "book": "Behrouz A. Frouzan, “Cryptography and Network Security”, McGraw Hill, 2015."
+      },
+      {
+        "no": 3,
+        "book": "C K Shyamala, N Harini, Dr. T.R.Padmnabhan, “Cryptography and Security”, Wiley, 2011"
+      },
+      {
+        "no": 4,
+        "book": "Bruce Schiener, “Applied Cryptography”, Wiley, 2015."
+      },
+      {
+        "no": 5,
+        "book": "Bernard Menezes, “Network Security and Cryptography”, Cengage Learning, 2010."
+      },
+      {
+        "no": 6,
+        "book": "Atul Kahate, “Cryptography and Network Security”, McGraw Hill, 2020."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted; btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted; btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted; btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted; btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted; btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (Cryptography & Network Security)",
+    "source_history": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (first ingestion 2025-26); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted (detailed syllabus ingested 2025-26); btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (detailed syllabus ingested 2025-26); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted (detailed syllabus ingested 2025-26); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ai-ds_y4_syllabus_2025-26.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (codes+KCS074); 2025-26: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2025-26.pdf (unit1, unit2, unit5, co1, T, P); 2025-26: detailed syllabus ingested/verified from btech_ce-cse_y4_syllabus_2025-26.pdf (kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_csbs_y4_syllabus_2025-26.pdf (textbooks, kls, name_print, codes+BCIT701); 2024-25: scheme-line corroboration from btech_csd_y4_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2025-26.pdf (textbooks, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-ai_y4_syllabus_2025-26.pdf (kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-aiml_y4_syllabus_2025-26.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (codes+BCCS601); 2025-26: detailed syllabus ingested/verified from btech_cse-ds_y4_syllabus_2025-26.pdf (name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-iot_y4_syllabus_2025-26.pdf (textbooks, kls, name_print); 2016-17: detailed syllabus ingested/verified from btech_cse_syllabus_2016-17.pdf (codes+NIT-701); 2025-26: detailed syllabus ingested/verified from btech_cse_y4_syllabus-hindi_2025-26.pdf (textbooks, kls, name_print, codes+BCS072H); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_csit-ce-it_y4_syllabus_2025-26.pdf (kls, name_print); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+ECS-029); 2025-26: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus_2025-26.pdf (textbooks, kls, name_print); 2016-17: scheme-line corroboration from btech_it_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_it_y4_syllabus-cbcs_2019-20.pdf (codes+RIT701); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-701); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-084); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: elective-credit-marks-from-scheme-slot-row-B**07* | Print quirks (btech_ai-ds_y4_syllabus_2025-26.pdf): p.5 detailed-syllabus L-T-P printed with U+2010 hyphens: '3‐0‐0' — kept verbatim (ltp 3-0-0). | Unit I prints 'fiestal structure' (for Fiestel) — kept verbatim. | Unit II prints 'relative prime numbers', 'primarily testing', 'Principals of public key crypto systems' — kept verbatim. | Unit III ends with trailing comma: 'proof of digital signature algorithm,' — printed so. | Unit V prints 'Secure electronic, transaction (SET)' — comma as printed. | Textbook 2 'Frouzan' (for Forouzan), textbook 3 'T.R.Padmnabhan' and 'Security ,Wiley' spacing, textbook 4 'Schiener', textbook 6 'AtulKahate' — all kept verbatim. | subject_id 'cryptography-network-security' is owned by another course's row; id suffixed to 'cryptography-network-security-btech' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:cryptography-network-security — kept separate; course boundaries are real. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Subject name printed 'Cryptography & Network Security' on syllabus page (p.8) vs 'Cryptography and Network Security' in Dept. Elective-IV pool (p.3) | Print typos kept verbatim: 'fiestal structure', 'decryptionFermat’s' (missing space), 'Primarily testing', 'Principals of public key crypto systems', 'AtulKahate', 'T.R.Padmnabhan', 'Schiener', 'Frouzan' | Unit II ends 'security of RSA' without trailing punctuation and unit III ends with trailing comma, as printed | Text books list printed as a single run-on paragraph for books 1-3, then 4-6 on separate lines, as printed | Print quirks (btech_ai-ml_y4_syllabus_2025-26.pdf): Detailed L-T-P printed '3‐0‐0' with Unicode hyphen (U+2010) in text layer — transcribed as 3-0-0. | Unit-I prints 'fiestal structure' (sic) — kept verbatim. | Unit-II prints 'decryptionFermat's' (missing space), 'Primarily testing' (sic, for Primality), 'Logarithmic Problem,Principals' (missing space) — kept verbatim. | Unit-III ends with trailing comma: 'proof of digital signature algorithm,' — kept verbatim. | CO table lead prints space before comma: 'At the end of course , the student...' — kept verbatim. | Text books: 'Principals and Practice' (book 1), 'Behrouz A. Frouzan' (book 2), 'Dr. T.R.Padmnabhan' + 'Security ,Wiley' (book 3), 'Bruce Schiener' (book 4), 'AtulKahate' (book 6), stray quote in book 5 — kept verbatim. | Print quirks (btech_ce-cse_y4_syllabus_2025-26.pdf): Printed typos kept verbatim: 'fiestal structure', 'decryptionFermat’s', 'Primarily testing', 'Principals of public key crypto systems', 'Principals and Practice' (Stallings title), 'Bruce Schiener', 'AtulKahate', 'Dr. T.R.Padmnabhan', 'Frouzan' | Unit-III ends with trailing comma as printed | Scheme list on p.2 prints 'Cryptography and Network Security' while detailed heading prints 'Cryptography & Network Security' | Detailed-syllabus L-T-P prints 3‐0‐0 | credit/marks taken from the printed Departmental Elective-IV scheme row (p.2, shared by BCS070-BCS073) | Print quirks (btech_csbs_y4_syllabus_2025-26.pdf): Print typos kept verbatim: 'fiestal structure' (U-I), 'decryptionFermat’s' missing space, 'Primarily testing', 'Problem,Principals' missing space (U-II), 'Secure electronic, transaction' comma (U-V) | Textbook typos kept verbatim: 'Principals and Practice', 'Bruce Schiener', 'Dr. T.R.Padmnabhan' (missing dot/space) | Scheme table (p.2) prints subject name as 'Cryptography and Network Security'; detailed heading (p.3) prints 'Cryptography & Network Security' | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Unit I prints 'fiestal structure' (for Feistel) and 'Data encryption standard(DES)' without space — kept verbatim. | Unit II prints 'decryptionFermat’s', 'Primarily testing' (for Primality), 'Problem,Principals' — kept verbatim. | Unit III ends with trailing comma 'proof of digital signature",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

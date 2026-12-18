@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S0002",
+    "subject_id": "5g-technology-for-wireless-communication",
+    "subject": "5G Technology for Wireless Communication",
+    "subject_name_print": "5G Technology for Wireless Communication",
+    "primary_code": "BEC075",
+    "all_codes": [
+      "BEC075",
+      "BEC-075"
+    ],
+    "code_history_all": "BEC075 (2026-27, sem-7) / BEC-075 (2026-27, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the evolution of wireless communication systems and the requirements of 5G technology."
+      },
+      {
+        "no": 2,
+        "text": "Understand the architecture and key components of 5G networks, including core and radio access networks."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the features of 5G New Radio (NR), including protocol stack, frame structure, and resource allocation."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate the performance of key enabling technologies such as Massive MIMO, beamforming, and mmWave communication."
+      },
+      {
+        "no": 5,
+        "text": "Examine the applications, performance metrics, and deployment challenges associated with modern 5G wireless communication systems."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "5G Overview and Requirements Evolution from 4G LTE to 5G, limitations of LTE-A, need for next-generation networks, vision and goals of 5G, performance targets (data rate, latency, reliability), 5G service categories (eMBB, URLLC, mMTC), traffic characteristics, spectrum requirements, sub-6 GHz and mmWave spectrum, spectrum sharing and refarming, regulatory challenges, standardization bodies (3GPP overview)."
+      },
+      {
+        "no": 2,
+        "text": "5G Network Architecture 5G Core (5GC) architecture, service-based architecture (SBA), network functions (AMF, SMF, UPF), control and user plane separation (CUPS), network slicing architecture, virtualization concepts, SDN and NFV frameworks, edge computing and MEC, deployment models (Standalone and Non-Standalone), interworking with LTE, security architecture in 5G."
+      },
+      {
+        "no": 3,
+        "text": "5G Radio Access Network (RAN) 5G NR overview, gNB architecture, functional split (CU-DU), NR protocol stack (PHY, MAC, RLC, PDCP, SDAP), NR numerology and scalable subcarrier spacing, frame structure and slot formats, TDD/FDD operation, resource blocks and scheduling, HARQ processes, reference signals, initial access and synchronization, mobility management in NR"
+      },
+      {
+        "no": 4,
+        "text": "Key Enabling Technologies Massive MIMO architecture, spatial multiplexing and diversity, beamforming (analog, digital, hybrid), beam management, small cells and ultra-dense networks, heterogeneous networks (HetNets), mmWave communication (propagation challenges, blockage), Device-to-Device (D2D) communication, relay-assisted communication, interference management techniques, energy-efficient communication."
+      },
+      {
+        "no": 5,
+        "text": "5G Applications and Performance Key Performance Indicators (KPIs): throughput, latency, reliability, spectral efficiency, QoS and QoE, IoT architectures in 5G, smart cities, smart healthcare, Industry 4.0, connected vehicles, AR/VR applications, network optimization challenges, deployment challenges, energy efficiency, security issues, introduction to beyond 5G and 6G concepts."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T. S. Rappaport – Wireless Communications: Principles and Practice"
+      },
+      {
+        "no": 2,
+        "book": "David Tse & Pramod Viswanath – Fundamentals of Wireless Communication"
+      },
+      {
+        "no": 3,
+        "book": "Andreas F. Molisch – Wireless Communications: From Fundamentals to Beyond 5G."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Erik Dahlman et al., 5G NR: The Next Generation Wireless Access Technology, Academic Press."
+      },
+      {
+        "no": 2,
+        "book": "Theodore S. Rappaport et al., Millimeter Wave Wireless Communications, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "Afif Osseiran et al., 5G Mobile and Wireless Communications Technology, Cambridge University Press."
+      },
+      {
+        "no": 4,
+        "book": "Harri Holma and Antti Toskala, LTE for UMTS, Wiley."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted",
+    "source_scheme_line": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (5G Technology for Wireless Communication)",
+    "source_history": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_act_y4_syllabus_2026-27.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_act_y4_syllabus_2026-27.pdf): Unit headings print without colon separators (title line runs into body text, joined by single space as printed layout). | Unit III text ends 'mobility management in NR' without terminal period (as printed). | p.13 unit-table header prints 'Lecture s' wrapped across lines (text-layer artifact of 'Lectures'). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: no_print_found @ textbooks_structured[1] — no printed books-list entry recovered (text-layer + OCR + corpus index), 14 page(s) probed",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_PUNCT_ARTIFACT;reviewed_BOOK_TRUNC_print_complete",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

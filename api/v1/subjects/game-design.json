@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S1378",
+    "subject_id": "game-design",
+    "subject": "Game Design",
+    "subject_name_print": "BCD601 Game Design",
+    "primary_code": "BCD601",
+    "all_codes": [
+      "BCD601"
+    ],
+    "code_history_all": "BCD601 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Use the Fundamental principles of Game Design and Development in context"
+      },
+      {
+        "no": 2,
+        "text": "Able to apply AI techniques in Game Design and Development"
+      },
+      {
+        "no": 3,
+        "text": "Thoroughly understand the detailed processes of the Game Engine"
+      },
+      {
+        "no": 4,
+        "text": "Design and implement simple 2D games using the design and development process learnt"
+      },
+      {
+        "no": 5,
+        "text": "Design and implement simple 3D games using the design and development process learnt"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2\", \"K2/K3\", \"K2/K3\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "GAME DESIGN FUNDAMENTALS Role of Game Designer, Structure of Games, major genres, game concepts, game worlds, working with formal elements, dramatic elements and system dynamics, storytelling, game play, core mechanics, game balancing, principles of Level Design, Conceptualization, prototyping, playtesting."
+      },
+      {
+        "no": 2,
+        "text": "GAME AI Game AI, AI model, algorithms for Movement, Path finding, Decision making, Tactical and Strategic AI, Procedural Content Generation, Board Games"
+      },
+      {
+        "no": 3,
+        "text": "GAME ENGINE Rendering engine and pipeline, Scene Graph, Level of Detail, sorting, Animation Systems, Collision and Rigid Body dynamics."
+      },
+      {
+        "no": 4,
+        "text": "2D GAME DESIGN AND IMPLEMENTATION GoDot game engine Designing and Prototyping a simple 2D Game, including character design, storytelling, levels. Implementing the Game in pygame or Godot engine or equivalent."
+      },
+      {
+        "no": 5,
+        "text": "3D GAME DESIGN AND IMPLEMENTATION Designing and Prototyping a simple 3D Game, including character design, storytelling, levels. Implementing the Game in pygame or Godot engine or Blender or equivalent."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ernest Adams, “Fundamentals of Game Design”, 3rd Edition, Pearson Education, 2015. (Unit-I)"
+      },
+      {
+        "no": 2,
+        "book": "Ian Millington, “AI for Games”, CRC Press, 3rd edition, 2019. (Unit-II)"
+      },
+      {
+        "no": 3,
+        "book": "Jung Hyun Han, “3D Graphics for Game Programming”, Delmar Cengage Learning, 2011.(Unit-III)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted",
+    "source_scheme_line": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (BCD601 Game Design)",
+    "source_history": "btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_csd_y3_syllabus_2024-25.pdf",
+    "notes": "Print quirks (btech_csd_y3_syllabus_2024-25.pdf): DETAILED SYLLABUS prints '3-0-0' but the Semester-VI scheme table row (p.3) prints L3 T1 P0 with Credit 4 — discrepancy kept; ltp recorded from the subject's own printed '3-0-0'. | A 'Text books:' block on p.22 printed immediately after this subject's units lists eight SOFTWARE ENGINEERING titles (RS Pressman, Pankaj Jalote, Rajib Mall, etc.) — those are attributed to BCS601 Software Engineering as a pagination artifact; this subject's own three books are printed at the top of p.23 under 'Text books:'. | Unit-IV prints 'GoDot game engine' while Unit-IV text elsewhere prints 'Godot engine' — kept verbatim. | Scheme row (p.3) credit 4 despite 3-0-0 print. | W10c probe: cross_page_section -> departmental-elective at btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 p.3 (section continues from p.2) | W10c2 probe: no_header_above at btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 p.None | W10f probe: code_found_no_header at btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 p.3; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 p.22",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

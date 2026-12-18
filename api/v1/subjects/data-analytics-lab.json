@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0728",
+    "subject_id": "data-analytics-lab",
+    "subject": "Data Analytics Lab",
+    "subject_name_print": "DATA ANALYTICS LAB | detailed-doc print: Data Analytics Lab (BIT651)",
+    "primary_code": "BADS651",
+    "all_codes": [
+      "BADS651",
+      "BIT651",
+      "KIT651"
+    ],
+    "code_history_all": "BADS651 (2024-25, sem-6) -> BIT651 (2024-25) - codes printed with detailed syllabus in btech_csit-ce-it_y3_syllabus_2024-25.pdf -> KIT651 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 50,
+      "sessional_ta": 50,
+      "sessional_total": 100,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Implement numerical and statistical analysis on various data sources"
+      },
+      {
+        "no": 2,
+        "text": "Apply data preprocessing and dimensionality reduction methods on raw data"
+      },
+      {
+        "no": 3,
+        "text": "Implement linear regression technique on numeric data for prediction"
+      },
+      {
+        "no": 4,
+        "text": "Execute clustering and association rule mining algorithms on different datasets"
+      },
+      {
+        "no": 5,
+        "text": "Implement and evaluate the performance of KNN algorithm on different datasets"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K3\", \"K3\", \"K3/K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To get the input from user and perform numerical operations (MAX, MIN, AVG, SUM, SQRT, ROUND) using in R."
+      },
+      {
+        "no": 2,
+        "exp": "To perform data import/export (.CSV, .XLS, .TXT) operations using data frames in R."
+      },
+      {
+        "no": 3,
+        "exp": "To get the input matrix from user and perform Matrix addition, subtraction, multiplication, inverse transpose and division operations using vector concept in R."
+      },
+      {
+        "no": 4,
+        "exp": "To perform statistical operations (Mean, Median, Mode and Standard deviation) using R."
+      },
+      {
+        "no": 5,
+        "exp": "To perform data pre-processing operations i) Handling Missing data ii) Min-Max normalization"
+      },
+      {
+        "no": 6,
+        "exp": "To perform dimensionality reduction operation using PCA for Houses Data Set"
+      },
+      {
+        "no": 7,
+        "exp": "To perform Simple Linear Regression with R."
+      },
+      {
+        "no": 8,
+        "exp": "To perform K-Means clustering operation and visualize for iris data set"
+      },
+      {
+        "no": 9,
+        "exp": "Write R script to diagnose any disease using KNN classification and plot the results."
+      },
+      {
+        "no": 10,
+        "exp": "To perform market basket analysis using Association Rules (Apriori)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (DATA ANALYTICS LAB)",
+    "source_history": "btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (first ingestion 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ds_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (L, T); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, name_print, codes+BIT651); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT651)",
+    "notes": "Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.40 printed note (verbatim): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner It is also suggested that open source tools should be preferred to conduct the lab (R , Python etc. )'. | p.40 experiment 1 prints 'using in R' and experiment 3 prints 'inverse transpose and division operations' as printed (kept verbatim). | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Experiment 1 prints 'using in R' kept verbatim | Printed note after experiment list (p.41) recorded in non_subject_rows | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Experiment 1 prints 'using in R.' as printed | Experiment 5 prints sub-items 'i) Handling Missing data ii) Min-Max normalization' inline as printed | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Lab marks from the SEMESTER-VI scheme table (p.3): CT/TA/Total cells printed blank; PS 25, PE 25, End Semester Total 50, Credit 1. | Experiment 1 prints 'using in R.' (stray 'in') — verbatim. | Lab open-source tools note prints '(R , Python etc. )' — recorded in non_subject_rows.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

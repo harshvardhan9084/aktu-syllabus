@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S0154",
+    "subject_id": "analog-integrated-electronics",
+    "subject": "Analog Integrated Electronics",
+    "subject_name_print": "ANALOG  INTEGRATED  ELECTRONICS",
+    "primary_code": "EEC-509",
+    "all_codes": [
+      "EEC-509"
+    ],
+    "code_history_all": "EEC-509 (2009-10, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Frequency response & stability of an Op-Amp: Frequency response, compensating Networks, Frequency response of internally compensated and uncompensated Op-Amps, High frequency Op-Amps. Equivalent circuit, stability in constant GBP Op-Amp. Circuits. 8"
+      },
+      {
+        "no": 2,
+        "text": "Op-Amp Circuits: Applications Current to voltage converters, V to I converters, current amplifier, difference Amplifiers, Instrumentation Amplifiers, integrators and differentiators. 8"
+      },
+      {
+        "no": 3,
+        "text": "Active filters & Converters: First and second order low pass & High pass filters, Band Pass & Band-Reject filters, All-Pass filter, Filter using MATLAB. Voltage to Frequency and Frequency to voltage Converters, Analog to Digital and Digital to Analog Converters. 8"
+      },
+      {
+        "no": 4,
+        "text": "Non Linear Circuits & Regulators: Voltage Comparators, Precision Rectifiers, Schmitt Triggers, Analog Switches, Peak detectors, Sample and Hold circuit, Square and Triangular Wave Generators, Linear Regulators, Switching Regulators. 8"
+      },
+      {
+        "no": 5,
+        "text": "Non Linear Amplifiers & Phase-Locked Loops: Log/Antilog Amplifiers, Analog Multipliers, Operational Trans conductance Amplifiers, Phase-Locked loops, Monolithic PLLs,Noise in integrated circuits. 8"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Franco Sergio, “Design with Operational Amplifiers and Analog Integrated Circuits” Tata McGraw-Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakant A. Gayakwad, “Op-Amps and Linear Integrated Circuits” Prentice Hall of India."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "James M.Fiore,“Op-Amps and Linear Integrated Circuits: Theory and Applications” Thomson Asia Pvt. Ltd. Singapore"
+      },
+      {
+        "no": 2,
+        "book": "Millman J.&Halkias C.C., “Integrated Electronics Analog and Digital Circuits & Systems” McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": " Soclof,S.“Application of Analog Integrated Circuits” Prentice Hall of  India."
+      },
+      {
+        "no": 4,
+        "book": " Bell, David A., “Operational Amplifiers & Linear ICS” Prentice Hall of India."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (ANALOG  INTEGRATED  ELECTRONICS)",
+    "source_history": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_en_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_en_syllabus_2009-10.pdf): Syllabus header prints code as ‘EEC :509’ (colon instead of dash) — kept verbatim; scheme prints ‘EEC- 509’. | Per-unit lecture counts printed as a bare ‘8’ after each unit, kept in unit text. | Reference book numbering restarts at 1, as printed. | Print typos kept: ‘Operational Trans conductance Amplifiers’ (stray space), ‘PLLs,Noise’ (missing space), ‘James M.Fiore,“Op-Amps’. | W9a2 probe: corroborated_elsewhere @ reference_books_structured[0] at btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca p.27 — same book printed in a different form elsewhere; row's own print not recoverable - stored form kept",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_BOOK_TRUNC_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

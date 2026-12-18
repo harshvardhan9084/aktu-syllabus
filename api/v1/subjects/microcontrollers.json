@@ -1,0 +1,82 @@
+{
+  "data": {
+    "rr_id": "S1925",
+    "subject_id": "microcontrollers",
+    "subject": "Microcontrollers",
+    "subject_name_print": "Microcontrollers",
+    "primary_code": "EEC 014",
+    "all_codes": [
+      "EEC 014"
+    ],
+    "code_history_all": "EEC 014 (2011-12)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (Microcontrollers)",
+    "source_history": "btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ece_y4_syllabus_2011-12.pdf",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): scheme-row-only; detailed syllabus not printed in this document | printed only in the 'Elective – I' list (p.3); no evaluation-scheme row for Elective-I is printed in this document (the printed scheme table on p.2 covers SEMESTER-VIII rows only), so semester/ltp/credit/marks are not printed and keys omitted | subject_type from printed list header 'Elective – I'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": null,
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": null,
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "data": {
+    "rr_id": "S2062",
+    "subject_id": "novel-separation-process",
+    "subject": "Novel Separation Process",
+    "subject_name_print": "RCH085: Novel Separation Process (3:0:0) (MOOCs)",
+    "primary_code": "RCH085",
+    "all_codes": [
+      "RCH085"
+    ],
+    "code_history_all": "RCH085 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Handbook of Separation Process Technology by R W Rousseau (John Wiley & Sons)."
+      },
+      {
+        "no": 2,
+        "book": "Supercritical Fluid Extraction by M A Mchugh & V J Krukonis (Butterworth Heinmann)."
+      },
+      {
+        "no": 3,
+        "book": "Large Scale Adsorption & Chromatography by W C Wankat (CRC Press Inc)."
+      },
+      {
+        "no": 4,
+        "book": "Advanced Membrane Technology and Applications by N N Li (Wiley)."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted",
+    "source_scheme_line": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (RCH085: Novel Separation Process (3:0:0) (MOOCs))",
+    "source_history": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_che_y4_syllabus_2019-20.pdf",
+    "notes": "flags: no_detailed_syllabus_printed | Print quirks (btech_che_y4_syllabus_2019-20.pdf): No unit text printed: content is a \"COURSE DETAIL\" table (S.No | Topics | No. of Hours) with 9 topic rows and a printed \"Total 40\" row; transcribed into course_detail_print. | REFERENCES items 1-2 print on p.20 and items 3-4 on p.21 (list continues across the page break). | References print: \"Mchugh\" (item 2), \"Heinmann\" (item 2), \"N N Li\" (item 4) (as printed). | patch-b16 evidence: this doc does not print the elective's unit theory (blank syllabus body / COURSE DETAIL table only — see the recorded blank-body quirks with page cites; sibling-era docs of the same elective family supply the detail)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

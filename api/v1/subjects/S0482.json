@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0482",
+    "subject_id": "chemical-reaction-engg-lab",
+    "subject": "Chemical Reaction Engg Lab",
+    "subject_name_print": "RCH-551: Chemical Reaction Engg Lab (0:0:2) (detail header); scheme row prints 'Chemical Reaction Engg Lab' | detailed-doc print: Chemical Reaction Engg. Lab",
+    "primary_code": "KCH452",
+    "all_codes": [
+      "KCH452"
+    ],
+    "code_history_all": "RCH551 (2018-19, sem-5) -> KCH452 (2019-20) - codes printed with detailed syllabus in btech_che_y2_syllabus_2019-20.pdf; RCH551 re-assigned by AKTU to CHEMICAL REACTION ENGINEERING LAB per the 2018-19 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"To provide the comprehensive knowledge of reaction engineering and chemical reactors.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a batch reactor"
+      },
+      {
+        "no": 2,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a plug flowreactor"
+      },
+      {
+        "no": 3,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a CSTR"
+      },
+      {
+        "no": 4,
+        "exp": "Study and operation of an adiabatic batch reactor"
+      },
+      {
+        "no": 5,
+        "exp": "Study of a reversible reaction in a batch reactor"
+      },
+      {
+        "no": 6,
+        "exp": "To determine energy of activation of reaction of ethyl acetate with sodium hydroxide"
+      },
+      {
+        "no": 7,
+        "exp": "Find out specific rate contant and activation energy of a reaction in a plug flow reactor"
+      },
+      {
+        "no": 8,
+        "exp": "To determine reaction equilibrium constant of reaction of acetic acid with ethanol."
+      },
+      {
+        "no": 9,
+        "exp": "To determine changes in free energy, enthalpy and entropy for the reaction of potassium iodide with iodine."
+      },
+      {
+        "no": 10,
+        "exp": "Study and operation of a cascade CSTR"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted; btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (RCH-551: Chemical Reaction Engg Lab (0:0:2) (detail header); scheme row prints 'Chemical Reaction Engg Lab')",
+    "source_history": "btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (first ingestion 2018-19); btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_che_syllabus_2018-19.pdf; 2019-20: detailed syllabus ingested/verified from btech_che_y2_syllabus_2019-20.pdf (L, T, sessional_ct, sessional_ta, sessional_total, experiments, objectives, prereq...); RCH551 ownership transferred to chemical-reaction-engineering-lab per newest printed scheme/syllabus evidence (recorded B3 remedy)",
+    "notes": "Print quirks (btech_che_syllabus_2018-19.pdf): lab subject: prints 10 experiments and no unit theory — experiments list is complete for this subject | trailing note is truncated in the print itself: '...may be used for experiments 1, 2 and' (no continuation printed) | 'contant' typo printed in experiment 7 (kept verbatim) | scheme row prints code with space 'RCH 551'; detail header 'RCH-551'; normalized codes[0]='RCH551' | Print quirks (btech_che_y2_syllabus_2019-20.pdf): Experiment 2 prints 'plug flowreactor' (sic); experiment 7 prints 'rate contant' (sic); experiments 1-5,7,10 print without trailing periods; scheme table (p.3) prints subject name 'Chemical  Reaction Engineering Lab' vs subject-page 'Chemical Reaction Engg. Lab' | OBJECTIVE is identical to KCH402's printed OBJECTIVE (shared print in source)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

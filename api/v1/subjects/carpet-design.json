@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0445",
+    "subject_id": "carpet-design",
+    "subject": "CARPET DESIGN",
+    "subject_name_print": "CARPET DESIGN",
+    "primary_code": "RCT077",
+    "all_codes": [
+      "RCT077"
+    ],
+    "code_history_all": "RCT077 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 5, '2': 5, '3': 10, '4': 10, '5': 10}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction of Computer Aided Designing, Creation of Design direct on Computer Screen by using CAD tools (Mouse / Digitizer), Arrangement & layout of Motif to form Design, vector and raster images, x and y in designs."
+      },
+      {
+        "no": 2,
+        "text": "Customizable settings, views, new designing creations, Scanned photographs editing, File Utilities, Freehand tools,Geometric tool group, selection group, zoom group, selection utilities, General group."
+      },
+      {
+        "no": 3,
+        "text": "Creating motifs in computer: drawing tools, motif scanning, scanning parameters, editing the image for graph making –scaling, rotating, reversing, convert to full methods of different style and forms of design using computer i.e. resize, group, irregular scale, normal scale, covert to full, drop repeat, exchange horizontally, vertical exchange adjust repeat."
+      },
+      {
+        "no": 4,
+        "text": "Importance of color application in motif, Colour utilities: - colour protection, colour separation, transparent colour, Changecolours, colour reduction, colour reduction based on similarity. Tracing a graph/Design Plate Print out, woolconsumption print out.Colour Library – overview, creating new colour library, DPI calculations."
+      },
+      {
+        "no": 5,
+        "text": "Preparation of computerized graph design from edited motif with suitable weaves, Weavecreation, creation of weaves and saving, Various steps in transferring designs from sketch to Point paper, Pixel resolution and its relation with threads and thread per inch, Creation of Different texture with the help of CAD, Comparison of Manual graph Making and Computer Aided graph Making."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Manual for Autotex software (PLC consultancy)"
+      },
+      {
+        "no": 2,
+        "book": "User Manual for Texcells (Ned graphics)"
+      },
+      {
+        "no": 3,
+        "book": "Computer Aided Textile Design, II of HT, Salem (Manual"
+      },
+      {
+        "no": 4,
+        "book": "Annual World, Computers in the world of textiles, Textile Institute, UK, 1984.Taylor P,"
+      },
+      {
+        "no": 5,
+        "book": "The Textile Institute. Winning through Information Technology, UK."
+      },
+      {
+        "no": 6,
+        "book": "Berkstresser. Buhanan&Graddy, Automation in the Textile Industry: from Fibres to Apparels, The Textileinstitute, UK.1995"
+      },
+      {
+        "no": 7,
+        "book": "Veinsinet D O. Computer Aided Drafting & Design-Concept & Application, 1987"
+      },
+      {
+        "no": 8,
+        "book": "PhirozDastoor, \" Application of CAD in the Industrial Fabrics \",Journal of the Textile Institute Part -111,Manchester, 1993."
+      },
+      {
+        "no": 9,
+        "book": "Aldrich, W. (Ed), \" CAD in clothing and textiles: A collection of experts view \",Blackwell Science, 2ndEdition, U.K., 1994."
+      },
+      {
+        "no": 10,
+        "book": "Jayaraman, S., \" Computer Science and Textile Science \", T.P.Vol.26, No.3, Textile Inst. Manchester, 1995."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (3 RCT075 RCT076 RCT077 DEPTT ELECTIVE IV CARPET ANALYSIS & TESTING HOME TEXTILE MANUFACTURE II CARPET DESIGN Core Deptt.)",
+    "source_history": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH 4th YEAR Carpet & Textile Technology' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '4' from the same cover evidence (repair_b13_branch_scope.py); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf): Detailed page heading prints 'CARPET  DESIGN' (double space) — scheme print 'CARPET DESIGN' | Per-unit lecture prints are [5],[5],[10],[10],[10] (sum 40) while 'Grand total lectures required=42' is printed | Reference item 10 (Jayaraman...) printed on p.9 without a number as continuation of the p.8 list | Unit lecture labels print as 'Unit-1'..'Unit-5' (not UNIT-I style) | Reference typos kept verbatim: 'Buhanan&Graddy', 'Textileinstitute', 'covert to full', 'Changecolours', 'woolconsumption', 'Weavecreation', unmatched paren in ref 3 '(Manual'",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

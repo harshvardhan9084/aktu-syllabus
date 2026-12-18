@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S0658",
+    "subject_id": "concurrent-engineering",
+    "subject": "Concurrent Engineering",
+    "subject_name_print": "EME-046 CONCURRENT ENGINEERING (detail heading p.62) | scheme p.8 Department Elective-IV pool: '6. EME-046 | Concurrent Engineering' | detailed-doc print: NMT-042: CONCURRENT ENGINEERING",
+    "primary_code": "EME-046",
+    "all_codes": [
+      "EME-046",
+      "NMT-042"
+    ],
+    "code_history_all": "EME-046 (2009-10, sem-7) -> NMT-042 (2016-17) - codes printed with detailed syllabus in btech_mfg-tech_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: Background and challenges faced by modern production environment, sequential engineering process, Concurrent engineering definition and requirement, meaning of concurrent objectives of CE, benefits of CE, Life cycle design of products, life cycle costs. Support for CE: Classes of support for CE activity, CE organizational, structure CE, team composition and duties, Computer based Support, CE Implementation Process."
+      },
+      {
+        "no": 2,
+        "text": "DESIGN PRODUCT FOR CUSTOMER: Industrial Design, Quality Function Deployment, house of quality, Translation process of quality function deployment (QFD). MODELING OF CONCURRENT ENGINEERING DESIGN: Compatibility approach, Compatibility index, implementation of the Compatibility model, integrating the compatibility Concerns."
+      },
+      {
+        "no": 3,
+        "text": "DESIGN FOR MANUFACTURE (DFM): Introduction, role of DFM is CE, DFM methods, e.g. value engineering, DFM guidelines, design for assembly, creative design methods, product family themes, design axioms, Taguchi design methods, Computer based approach to DFM. Evaluation of manufacturability and assemblability."
+      },
+      {
+        "no": 4,
+        "text": "QUALITY BY DESIGN: Quality engineering & methodology for robust product design, parameter and Tolerance design, Quality loss function and signal to noise ratio for designing the quality, experimental approach."
+      },
+      {
+        "no": 5,
+        "text": "DESIGN FOR X-ABILITY: Design for reliability, life cycle serviceability design, design for maintainability, design for economics, decomposition in concurrent design, concurrent design case studies."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Concurrent Engineering Kusiak John Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Concurrent Engineering Menon Chapman & hall"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted",
+    "source_scheme_line": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (p.8 scheme row: 'EME-041 to EME-046 | Departmental Elective-IV | L:3 T:1 P:0 | CT:30 TA:20 CT+TA:50 ESE:100 | Subject To)",
+    "source_history": "btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (first ingestion 2009-10); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_me-pe_syllabus_2009-10.pdf; 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, name_print...)",
+    "notes": "Print quirks (btech_me-pe_syllabus_2009-10.pdf): L-T-P block 'L T P 3 1 0' printed at p.62 bottom after Unit-II. | Printed typo kept verbatim: 'role of DFM is CE' (for in). | Print quirks (btech_mfg-tech_y4_syllabus_2016-17.pdf): Books heading prints 'BOOKS' (not 'Books and References'); two unnumbered-author entries kept verbatim. | Sub-topic lecture hours printed: Unit-I INTRODUCTION 4 / Support for CE 4; Unit-II DESIGN PRODUCT FOR CUSTOMER 3 / MODELING OF CONCURRENT ENGINEERING DESIGN 4; Unit-III 9; Unit-IV 9; Unit-V 7. | Printed typo kept verbatim: 'role of DFM is CE' (in CE). | No course outcomes/K-levels, objectives, eligibility or prerequisites printed for this subject.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

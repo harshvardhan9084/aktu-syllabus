@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S0620",
+    "subject_id": "computer-graphics-and-animation-lab",
+    "subject": "Computer Graphics and Animation Lab",
+    "subject_name_print": "Computer Graphics and Animation Lab",
+    "primary_code": "RCA-511",
+    "all_codes": [
+      "RCA-511",
+      "RCA551"
+    ],
+    "code_history_all": "RCA-511 (2018-19, sem-5);RCA551 (2018-19, scheme-row print)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 6,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Digital differential Analyzer"
+      },
+      {
+        "no": 2,
+        "exp": "Line Drawing Algorithms"
+      },
+      {
+        "no": 3,
+        "exp": "Mid-point Circle Generation Algorithm"
+      },
+      {
+        "no": 4,
+        "exp": "Creating two-Dimensional Objects"
+      },
+      {
+        "no": 5,
+        "exp": "Two-dimensional Transformation"
+      },
+      {
+        "no": 6,
+        "exp": "Picture Coloring"
+      },
+      {
+        "no": 7,
+        "exp": "Three-Dimensional transformation"
+      },
+      {
+        "no": 8,
+        "exp": "Simple Animation using Transformation"
+      },
+      {
+        "no": 9,
+        "exp": "Key-Frame Animation"
+      },
+      {
+        "no": 10,
+        "exp": "Design Animation using FLASH"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (Computer Graphics and Animation Lab); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (Computer Graphics & Animation Lab) (scheme print RCA551)",
+    "source_history": "mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from mca_y3_syllabus_2018-19.pdf | B48 post-commit repair (ECS-353/354 discrepancy class): the p.2 scheme table prints this lab as RCA-551 while the p.21 detail header prints RCA-511 — same lab subject, two printed codes in one document; both codes owned on this row (update-first, print kept).",
+    "notes": "Print quirks (mca_y3_syllabus_2018-19.pdf): Header reads 'LIST OF EXPERINETNS' (typo for EXPERIMENTS) | Scheme table lists code as RCA-551 but detail page says RCA-511 | Note: Lab can be conducted in \"C\" language / Virtual Labs /Open GL. | B48 repair: scheme-row append computer-graphics-animation-lab (RCA551, \"&\" name variant) united onto this row; name_print variant \"Computer Graphics & Animation Lab\" kept here as evidence.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

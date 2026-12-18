@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S2108",
+    "subject_id": "operating-system",
+    "subject": "OPERATING SYSTEM",
+    "subject_name_print": "OPERATING SYSTEM | detailed-doc print: OPERATING SYSTEMS | detailed-doc print: OPERATING SYSTEMS",
+    "primary_code": "MCA303",
+    "all_codes": [
+      "MCA303",
+      "RCAI-405",
+      "BMI403"
+    ],
+    "code_history_all": "MCA303 (2004-05) -> RCAI-405 (2018-19) - codes printed with detailed syllabus in mca-integrated_y2_syllabus_2018-19.pdf -> BMI403 (2025-26) - codes printed with detailed syllabus in mca-integrated_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain main components, services, types and structure of operating \nsystems."
+      },
+      {
+        "no": 2,
+        "text": "Apply the various algorithms and techniques to handle the various \nconcurrency control issues."
+      },
+      {
+        "no": 3,
+        "text": "Compare and apply various CPU scheduling algorithms for process execution."
+      },
+      {
+        "no": 4,
+        "text": "Identify occurrence of deadlock and describe ways to handle it."
+      },
+      {
+        "no": 5,
+        "text": "Explain and apply various memory, I/O and disk management techniques."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Operating System Structure- Layered structure, System \nComponents, Operating system functions, Classification of Operating \nsystems- \nBatch, \nInteractive, \nTime-sharing, \nReal-Time \nSystem, \nMultiprocessor Systems, Multiuser Systems, Multi process Systems, \nMultithreaded Systems, Operating System services, Reentrant Kernels, \nMonolithic and Microkernel Systems."
+      },
+      {
+        "no": 2,
+        "text": "Concurrent Processes: Process Concept, Principle of Concurrency, Producer \n/ Consumer Problem, Mutual Exclusion, Critical Section \nProblem, Dekker’s solution, Peterson’s solution, Semaphores, Test and \nSet operation, Classical Problem in Concurrency- Dining Philosopher \nProblem, Sleeping Barber Problem, Inter Process Communication \nmodels and Schemes, Process generation."
+      },
+      {
+        "no": 3,
+        "text": "CPU Scheduling: Scheduling Concepts, Performance Criteria, Process \nStates, Process Transition Diagram, Schedulers, Process Control Block \n(PCB), Process address space, Process identification information, Threads \nand \ntheir \nmanagement, \nScheduling \nAlgorithms, \nMultiprocessor \nScheduling. Deadlock: System model, Deadlock characterization, \nPrevention, Avoidance and detection, Recovery from deadlock."
+      },
+      {
+        "no": 4,
+        "text": "Memory Management: Basic bare machine, Resident monitor, \nMultiprogramming with fixed partitions, Multiprogramming with \nvariable partitions, Protection schemes, Paging, Segmentation, Paged   \nsegmentation, Virtual memory concepts, Demand paging, Performance of \ndemand paging, Page replacement algorithms, Thrashing, Cache memory \norganization, Locality of reference."
+      },
+      {
+        "no": 5,
+        "text": "I/O Management and Disk Scheduling: I/O devices, and I/O subsystems, \nI/O buffering, Disks to rage and disk scheduling, RAID. File System: File \nconcept, File organization and access mechanism, File directories, and File \nsharing, File system implementation issues, File System protection and \nsecurity."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz A., Galvin P.B. and Gagne G., “Operating Systems Concepts”, Wiley Publication"
+      },
+      {
+        "no": 2,
+        "book": "Halder S. and Arvind A. A “Operating Systems”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Dietel H.M, “An Introduction to Operating System”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Stallings W., “Operating Systems: Internals and Design Principles”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Harris J.A., “Operating Systems (Schaum's Outlines)”, McGraw Hill Education."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Operating System Concepts by Silberschatz and Galvin; Addison Wesley"
+      },
+      {
+        "no": 2,
+        "book": "Ditributed Operating Systems by Andrew S. Tanenbaum; Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "UNIX Concepts and Applications by Sumitabha Das; Tata MC-Graw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Ekta Walia, Khanna Publishing House, Operating System Concepts"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted; mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (OPERATING SYSTEM)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted (detailed syllabus ingested 2018-19); mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2018-19: detailed syllabus ingested/verified from mca-integrated_y2_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, P, credit, sessional_ct...); 2025-26: detailed syllabus ingested/verified from mca-integrated_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Printed typo: “Addision-Wesley” for Addison-Wesley | Printed typo: “Thrasing” for thrashing | L T P row printed as: 3  1  0 | Reference numbering has an extra leading space before item 2 | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:operating-systems — kept separate; course boundaries are real. | Print quirks (mca-integrated_y2_syllabus_2018-19.pdf): UNIT II text appears garbled: 'FCFS, SJF, Priority, Round- Critical section problem and solution criteria, Semaphores Robin, Real-time.' - likely a broken/wrapped cell mixing Round Robin with other content | UNIT IV has irregular line breaks within sentences: 'allocation\nmethods:', 'Linked\nallocation,', 'indexed allocation free space management:\nBit\nvector, linked list,\ngrouping, counting' | Reference 3 lacks space after number: '3.UNIX Concepts' | Reference 2 has typo: 'Ditributed' (should be Distributed) | Print quirks (mca-integrated_y2_syllabus_2025-26.pdf): Detailed syllabus header states '3-0-0' but evaluation scheme table lists L-T-P as 3-1-0. | 'Disks to rage' appears to be a printed typo (likely 'Disk storage'). | CO 5 lists KL as K5, though the verb 'Explain and apply' would typically map to lower K-levels. | W9a2 probe: print_garbled @ reference_books_structured[3] at mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 p.13 — source print itself ends abruptly (print-faithful storage) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

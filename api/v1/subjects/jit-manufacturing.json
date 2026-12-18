@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S1736",
+    "subject_id": "jit-manufacturing",
+    "subject": "JIT Manufacturing",
+    "subject_name_print": "JIT Manufacturing",
+    "primary_code": "EMT-061",
+    "all_codes": [
+      "EMT-061"
+    ],
+    "code_history_all": "EMT-061 (2010-11, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "1. JIT  - An Introduction : Spread of JIT movement, the new production system research association of Japan, some definitions of JIT, core Japanese practices of JIT, creating continuous manufacture, enabling JIT to occur, basic element of JIT, benefits of JIT.\n\n\n\n\n02Hrs\n2. Modern Production System : Key feature of Toyota’s production system, basic framework of Toyota production system. \nKanban System : other types of kanban’s, kanban rules, adapting to fluctuations in demand through kanban, whirlging, determining the number of kanban’s in Toyota production system, detailed kanban system example, supplier kanban and the sequence schedule for use by suppliers.\n\n\n\n04Hrs"
+      },
+      {
+        "no": 2,
+        "text": "Production smoothing in Toyota production system - production planning, production smoothing, adaptability to demand fluctuations, sequencing method for the mixed model assembly line to realize smoothed production. Criticism to Toyota production system by the communist party of Japan. EDP system for support of the Toyota production system. Shortening lead time in Toyota production system - reducing the setup time. Automation in Toyota production system, some comparisons with other manufacturers.\n\n\n8 Hrs \n\n3. Global Implementation of JIT : JIT in automotive industry, JIT in electronics, computer, telecommunication and instrumentation, JIT in process type industry, JIT in seasonal demand industry, other manufacturing industries, JIT in service and administrative operations, conclusion  \n\n\n03Hrs"
+      },
+      {
+        "no": 3,
+        "text": "4.  Design, Development and Management of JIT Manufacturing Systems : Plant  configurations and flow analysis for JIT manufacturing, comparison of JIT’s “demand pull” system with conventional “push type” planning and control systems, quality management system for JIT, product design for JIT human resource management in JIT, flexible workforce system at Toyota, creation and maintenance of teams of JIT, union organisation and conduct of industrial relations in JIT, interface of JIT with advanced manufacturing technology, assessing performance in JIT manufacturing systems, product costing information systems in JIT manufacturing, an example of overhead allocation in JIT, potential for developing countries, potential for small manufacturing.\n\n\n\n\n10 Hrs"
+      },
+      {
+        "no": 4,
+        "text": "5. Supply Management for JIT : JIT purchasing-the Japanese way, some studies in JIT purchasing, experience of implementation organisations, surveys on JIT purchasing, buyer-seller relationship in JIT purchasing, quality certification of suppliers in JIT purchasing, monitoring supplier performance for  JIT purchasing, audit in JIT purchasing, implementation of JIT to international sourcing, frequency of shipments, inventory policy, supplier reaction capability, quality, communication sole sourcing, delivery performance and supplier flexibility, conclusion. \n\n\n10 Hrs"
+      },
+      {
+        "no": 5,
+        "text": "6. Framework for Implementation of JIT : Implementation risk, risks due to inappropriate understanding of JIT, risks due to technical, operational and people problems, risks associated with kanban system, some important activities to be performed during implementation, steps in implementation, a project work to approach to implementation, conclusion.  \n\n\n05Hrs"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M.G.Korgaonker, “Just in Time Manufacturing”, Macmillan India Ltd."
+      },
+      {
+        "no": 2,
+        "book": "Richard J. Schonberger, “Japanese Manufacturing Techniques” The Free Press - Macmillan Pub. Co. Inc. New York."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (JIT Manufacturing)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.27 subject page prints 'EMT-061 JIT Manufacturing' (no L-T-P printed); p.5 'Department Elective-VI' scheme row prints 'EMT-061 JIT Manufacturing' 3-1-0 marks 30/20/50/100/150 | p.5 Sem-VIII scheme table prints no Credits column values; credit omitted (printed blank) | p.27-28 Unit-II contains the unheaded 'Production smoothing in Toyota production system...' block (8 Hrs) followed by numbered topic '3. Global Implementation of JIT' (03Hrs) — printed structure kept verbatim | p.28 printed-typos kept verbatim: 'whirlging', 'kanban’s' apostrophe usage, 'a project work to approach to implementation'",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

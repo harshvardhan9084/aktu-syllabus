@@ -1,0 +1,125 @@
+{
+  "data": {
+    "rr_id": "S0681",
+    "subject_id": "control-systems-i-lab",
+    "subject": "Control Systems-I Lab",
+    "subject_name_print": "NIC-551 CONTROL SYSTEM-I LAB | detailed-doc print: Control Systems-I Lab | detailed-doc print: NIC 551: Control System Lab | detailed-doc print: Control System Lab",
+    "primary_code": "NIC-551",
+    "all_codes": [
+      "NIC-551"
+    ],
+    "code_history_all": "NIC-551 (2016-17, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Different Toolboxes in MATLAB, Introduction to Control Systems Toolbox."
+      },
+      {
+        "no": 2,
+        "exp": "Determine transpose, inverse values of given matrix."
+      },
+      {
+        "no": 3,
+        "exp": "Plotthepole-zeroconfigurationins-planeforthegiventransferfunction."
+      },
+      {
+        "no": 4,
+        "exp": "Determinethetransferfunctionforgivenclosedloopsysteminblockdiagramrepresentation."
+      },
+      {
+        "no": 5,
+        "exp": "Plotunitstepresponseofgiventransferfunctionandfindpeakovershoot,peaktime."
+      },
+      {
+        "no": 6,
+        "exp": "Plot unit step response and to find rise time and delay time."
+      },
+      {
+        "no": 7,
+        "exp": "Plot locus of given transfer function, locate closed loop poles for different values of k."
+      },
+      {
+        "no": 8,
+        "exp": "Plot root locus of given transfer function and to find out S, Wd, Want given root & to discuss stability."
+      },
+      {
+        "no": 9,
+        "exp": "Plot Bode plot of given transfer function."
+      },
+      {
+        "no": 10,
+        "exp": "Plot Bode plot of given transfer function and find gain and phase margins"
+      },
+      {
+        "no": 11,
+        "exp": "Plot Nyquist plot for given transfer function and to compare the irrelative stability"
+      },
+      {
+        "no": 12,
+        "exp": "Plot the Nyquist plot for given transfer function and to discuss closed loop stability, gain and phase margin."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NIC-551 CONTROL SYSTEM-I LAB)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (L, T, name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (experiments, name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (name_print); NIC551 ownership recorded per the 2016-17 print (code-reassigned NIC551: owned by control-systems-i-lab; name identity -> control-system-lab | TIER2 override R); NIC551 ownership recorded per the 2016-17 print (code-reassigned NIC551: owned by control-systems-i-lab; name identity -> control-system-lab | TIER2 override R)",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Experiments 1-9 on p.10; experiments 10-12 continue on p.11. | Experiment 8 prints 'find out S, Wd, Want given root' (visible print; likely sigma/omega-d/omega-n glyphs rendered oddly in text layer). | Print quirks (btech_ece_syllabus_2016-17.pdf): Experiments 3-5 are jammed WITHOUT spaces in the visible print itself (glyph-gap verified: no inter-glyph gaps inside the word runs). | Detail header prints 'NIC 551: Control System Lab' (with colon); scheme table prints 'NIC 551 Control System Lab'. | Experiment 11 prints 'the irrelative stability' (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.9 detail heading prints 'NIC 551: Control System Lab' with a colon after the code. | Experiments 3-5 print without inter-word spaces (as printed): 'Plotthepole-zeroconfigurationins-planeforthegiventransferfunction.' etc. | Experiment 12 spans p.9-p.10 ('...closed loop stability, gain' / 'and phase margin.'); joined at the page break. | Printed note at end (p.10): 'Note:-In addition to it, Institutes may include more experiments based on the expertise.' | Print typos kept: 'irrelative stability' (exp 11), exp 10 ends without period.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

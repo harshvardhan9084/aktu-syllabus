@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2385",
+    "subject_id": "practice-school",
+    "subject": "PRACTICE SCHOOL",
+    "subject_name_print": "BP706PS. PRACTICE SCHOOL | detailed-doc print: PRACTICE SCHOOL | detailed-doc print: BP706PS. PRACTICE SCHOOL",
+    "primary_code": "BP706PS",
+    "all_codes": [
+      "BP706PS"
+    ],
+    "code_history_all": "BP706PS (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 12,
+    "credit": 6,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 100,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Understand the advanced instruments used and their applications in drug analysis.\", \"Understand the concepts and applications of alternative medicine.\", \"Learn to execute and utilize softwares of pharmaceutical importance.\", \"Understand the calibration of various analytical instruments.\", \"Know analysis of drugs using various analytical instruments.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 1,
+    "lectures_per_unit": "{'1': 150}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Course content:\nEvery candidate shall undergo practice school for a period of 150 hours evenly distributed throughout the semester. The student shall opt any one of the domains. Every student shall submit a printed report (in triplicate) on the practice school he/she attended (not more than 25 pages).\nDomains (anyone to be opted): Phytomedicine; Formulation development; Quality control and quality assurance; Drug design and process chemistry; Pharmaceutical software; Artificial intelligence; 3D printing; Nutraceuticals; Cosmeceuticals; Alternative medicine."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Trease and Evans Pharmacognosy by W. C. Evans, 16th edition, W.B. Sounders & Co., London."
+      },
+      {
+        "no": 2,
+        "book": "Quality Control of Herbal Drugs: An Approach to Evaluation of Botanicals by Mukherjee, P. W., Business Horizons Publishers, New Delhi, India, 2002."
+      },
+      {
+        "no": 3,
+        "book": "Current Concepts in Drug Design by T. Durai and Ananda Kumar, BSP Books."
+      },
+      {
+        "no": 4,
+        "book": "An Introduction to Medicinal Chemistry by Patrick Graham, L., Oxford University Press."
+      },
+      {
+        "no": 5,
+        "book": "Introduction to the Principles of Drug Design by Smith H.J., Williams H, Wright Boston."
+      },
+      {
+        "no": 6,
+        "book": "Industrial Microbiology by Prescott and Dunn, 4th edition, CBS Publishers & Distributors, Delhi."
+      },
+      {
+        "no": 7,
+        "book": "Molecular Biotechnology: Principles and Applications of Recombinant DNA by B.R. Glick and J.J. Pasternak: ASM Press Washington, D.C."
+      },
+      {
+        "no": 8,
+        "book": "Harry’s Cosmetology by Wilkinson, Moore, Seventh Edition."
+      },
+      {
+        "no": 9,
+        "book": "Poucher’s Perfumes, Cosmetic and Soaps by Poucher W.A., Butler, H., Springer India Pvt. Ltd, New Delhi."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted",
+    "source_scheme_line": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (BP706PS. PRACTICE SCHOOL)",
+    "source_history": "bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (first ingestion 2019-20); bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted (detailed syllabus ingested 2020-21); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from bpharm_y1-4_syllabus_2019-20.pdf | B04-repair (2026-10-29): printed lecture-count cells ('N Hours', 2019-20 layout prints the count at unit-row start) moved from unitN_text into lectures_per_unit (CSV-established dict format; B02 BPharm precedent) — text content otherwise unchanged, verbatim print.; 2020-21: detailed syllabus ingested/verified from bpharm_y4_syllabus-rev_2020-21.pdf (L, T, P, credit, textbooks, objectives, name_print); 2019-20: detailed syllabus ingested/verified from bpharm_y1-4_syllabus_2019-20.pdf (textbooks, name_print); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: experiments_only_no_units (practice/training subject: printed course content is PROSE with no Unit-I..V headings; prose keyed verbatim as unit 1 per B03 BVA251 precedent) | Print quirks (bpharm_y1-4_syllabus_2019-20.pdf): no unit headings printed for BP706PS; course-content prose transcribed verbatim from the 2019-20 doc (zero-guess: no unit structure invented) | Print quirks (bpharm_y4_syllabus-rev_2020-21.pdf): No unit-wise breakdown printed; prints '150 Hours', a course-content note, and a 'Domains (anyone to be opted):' list instead. | End Semester Exam columns print '---' (dashes) in the scheme row; internal assessment 150 is the total. | Book list spans pp.15-16 (last title 'Poucher's Perfumes, Cosmetic & Soaps...' prints on p.16 above the BP707P heading). | Domain bullets print with '❖' glyphs (flake bullets).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

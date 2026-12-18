@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0802",
+    "subject_id": "design-and-analysis-of-algorithms",
+    "subject": "Design and Analysis of Algorithms",
+    "subject_name_print": "Design and Analysis of Algorithms",
+    "primary_code": null,
+    "all_codes": [
+      "NMCA312"
+    ],
+    "code_history_all": "NMCA312 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: Algorithms, Analyzing algorithms, Complexity of algorithms, Growth\nof functions, Performance measurements, Sorting and order Statistics - Shell sort, Quick sort, Merge\nsort, Heap sort, Comparison of sorting algorithms, Sorting in linear time."
+      },
+      {
+        "no": 2,
+        "text": "ADVANCED DATA STRUCTURES: - Red-Black trees, B-trees, Binomial Heaps,\nFibonacci Heaps."
+      },
+      {
+        "no": 3,
+        "text": "DIVIDE AND CONQUER, GREEDY METHOD: Sorting, Matrix Multiplication,\nConvex hull and Searching. Greedy methods with examples such as Optimal Reliability Allocation,\nKnapsack, and Minimum Spanning trees-Prim’s and Kruskal’s algorithms, Single source shortest\npaths – Dijkstra’s and Bellman Ford algorithms."
+      },
+      {
+        "no": 4,
+        "text": "DYNAMIC PROGRAMMING, BACKTRACKING AND BRANCH AND BOUND:\n- Dynamic programming with examples such as Knapsack, All pair shortest paths – Warshall’s and\nFloyd’s algorithms, Resource allocation problem. Backtracking, Branch and Bound with examples\nsuch as Travelling Salesman Problem, Graph Colouring, n-Queen Problem, Hamiltonian Cycles and\nSum of subsets."
+      },
+      {
+        "no": 5,
+        "text": "Selected Topics: Algebraic Computation, Fast Fourier Transform, String Matching, Theory\nof NP-completeness, Approximation algorithms and Randomized algorithms."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Thomas H. Cormen, Charles E. Leiserson and Ronald L. Rivest, “Introduction to Algorithms”,\nPrentice Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "RCT Lee, SS Tseng, RC Chang and YT Tsai, “Introduction to the Design and Analysis of\nAlgorithms”, McGraw Hill, 2005."
+      },
+      {
+        "no": 3,
+        "book": "E. Horowitz & S Sahni, \"Fundamentals of Computer Algorithms\","
+      },
+      {
+        "no": 4,
+        "book": "Berman, Paul,” Algorithms”, Cengage Learning."
+      },
+      {
+        "no": 5,
+        "book": "Aho, Hopcroft, Ullman, “The Design and Analysis of Computer Algorithms”,Pearson\nEducation, 2008."
+      },
+      {
+        "no": 6,
+        "book": "Jon Kleinberg, Eva Tardos, “Algorithm Design”,Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (Design and Analysis of Algorithms)",
+    "source_history": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (first ingestion 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca_y2_scheme-syllabus_2017-18.pdf; 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCA312); W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_coreman): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_printice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_hopcraft): primary-field correction per RULES §6b — before-form preserved in corrections_json; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8a §6b correction (W1/AUTH_TYPO_warshal: printed typo fixed, before preserved in corrections_json)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Code printed as 'RCA- 303' with space after hyphen on detail page; scheme table shows 'RCA303' without hyphen | Unit V label printed as 'Unit -V' while other units use 'UNIT-I', 'UNIT-II', etc. | Unit IV label uses en-dash: 'UNIT–IV' | Scheme table subject name uses ampersand: 'Design & Analysis of Algorithms'; detail page uses 'Design and Analysis of Algorithms' | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Code RCA303 prints on this subject in the 2017-18 scheme, but the code is owned by accounting-and-financial-management from its 2018-19 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.33 < 0.84 = different subject, not a print variant) | Print quirks (mca_y2_syllabus_2014-15.pdf): Printed title on detail page is all caps: 'DESIGN AND ANALYSIS OF ALGORITHMS' while scheme table uses 'Design & Analysis of Algorithms'. | Code printed as 'NMCA 312' with space; spaces removed in codes array. | References section is titled 'References' and not explicitly labeled as textbooks or reference books; placed under reference_books. | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9a2 probe: no_print_found @ reference_books_structured[2] — no printed books-list entry recovered (text-layer + OCR + corpus index), 39 page(s) probed",
+    "quality_flags": "corrected_AUTH_TYPO_warshal;corrected_AUTH_TYPO_coreman;corrected_AUTH_TYPO_printice;corrected_AUTH_TYPO_hopcraft;corrected_BOOK_SPACECOMMA;reviewed_BOOK_TRUNC_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

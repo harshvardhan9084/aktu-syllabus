@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S0947",
+    "subject_id": "electric-drives-lab",
+    "subject": "Electric Drives Lab",
+    "subject_name_print": "ELECTRIC DRIVES LAB",
+    "primary_code": "EEE-752",
+    "all_codes": [
+      "EEE-752",
+      "NEE-751"
+    ],
+    "code_history_all": "EEE-752 (2009-10, sem-7) -> NEE-751 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study speed control of separately excited dc motor by varying armature voltage using single-phase fully controlled bridge converter."
+      },
+      {
+        "no": 2,
+        "exp": "To study speed control of separately excited dc motor by varying armature voltage using single phase half controlled bridge converter."
+      },
+      {
+        "no": 3,
+        "exp": "To study speed control of separately excited dc motor using single phase            dual converter (Static Ward-Leonard Control)"
+      },
+      {
+        "no": 4,
+        "exp": "To study speed control of separately excited dc motor using               MOSFET/IGBT chopper"
+      },
+      {
+        "no": 5,
+        "exp": "To study closed loop control of separately excited dc motor"
+      },
+      {
+        "no": 6,
+        "exp": "To study speed control of single phase induction motor using single phase               ac voltage controller."
+      },
+      {
+        "no": 7,
+        "exp": "To study speed control of three phase induction motor using three phase ac voltage controller"
+      },
+      {
+        "no": 8,
+        "exp": "To study speed control of three phase induction motor using three phase            current source inverter"
+      },
+      {
+        "no": 9,
+        "exp": "To study speed control of three phase induction motor using three phase               voltage source inverter"
+      },
+      {
+        "no": 10,
+        "exp": "To study speed control of three phase slip ring induction motor using static               rotor resistance control using rectifier and chopper"
+      },
+      {
+        "no": 11,
+        "exp": "To study speed control of three phase slip ring induction motor using static scherbius slip power recovery control scheme"
+      },
+      {
+        "no": 12,
+        "exp": "To study starting transient response of separately excited dc motor"
+      },
+      {
+        "no": 13,
+        "exp": "To study speed control of separately excited dc motor using single phase               fully / half controlled bridge converter in discontinuous and continuous               current modes."
+      },
+      {
+        "no": 14,
+        "exp": "To study speed control of separately excited dc motor using chopper               control in motoring and braking modes."
+      },
+      {
+        "no": 15,
+        "exp": "To study starting transient response of three phase induction motor"
+      },
+      {
+        "no": 16,
+        "exp": "To study speed control of three phase induction motor using (a)               constant/V/F control (b) Constant Voltage and frequency control."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (ELECTRIC DRIVES LAB)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-751)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed note: 'Note: - Minimum 10 experiments are to be performed from the following out of which at least three should be simulation based.' | Printed sections: '(A) Hardware Based Experiments:' (experiments 1-11); 'Simulation Based Experiments (using MATLAB or any other software)' (experiments 12-16); experiment 16 prints '(a) constant/V/F control' — kept verbatim. | Print quirks (btech_ee_y4_syllabus.pdf): Note line contains a stray dash: 'Note: - Minimum 10 experiments...' | L T P line has excessive spaces before the numbers '0 0 3' | Experiment descriptions contain hyphenated line breaks (e.g., 'single-\nphase', 'Static \nWard-Leonard') | compound/en-dashed code print(s) 'NEE–751' split to atomic codes ['NEE-751'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class; en-dash U+2013 print)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

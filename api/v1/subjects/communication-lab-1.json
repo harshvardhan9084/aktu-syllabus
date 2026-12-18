@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0536",
+    "subject_id": "communication-lab-1",
+    "subject": "Communication Lab - 1",
+    "subject_name_print": "NEC 552: Communication Lab - 1 | detailed-doc print: Communication Lab - 1",
+    "primary_code": "NEC 552A",
+    "all_codes": [
+      "NEC 552A",
+      "NEC 552"
+    ],
+    "code_history_all": "NEC 552A (2016-17, sem-5) / NEC 552 (2016-17, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study DSB/ SSB amplitude modulation & determine its modulation factor & power in side bands."
+      },
+      {
+        "no": 2,
+        "exp": "To study amplitude demodulation by linear diode detector"
+      },
+      {
+        "no": 3,
+        "exp": "To study frequency modulation and determine its modulation factor"
+      },
+      {
+        "no": 4,
+        "exp": "To study PLL 565 as frequency demodulator."
+      },
+      {
+        "no": 5,
+        "exp": "To study sampling and reconstruction of Pulse Amplitude modulation system."
+      },
+      {
+        "no": 6,
+        "exp": "To study the Sensitivity, Selectivity, and Fidelity characteristics of super heterodyne receiver."
+      },
+      {
+        "no": 7,
+        "exp": "To study Pulse Amplitude Modulation a. using switching method b. by sample and hold circuit"
+      },
+      {
+        "no": 8,
+        "exp": "To demodulate the obtained PAM signal by 2nd order LPF."
+      },
+      {
+        "no": 9,
+        "exp": "To study Pulse Width Modulation and Pulse Position Modulation."
+      },
+      {
+        "no": 10,
+        "exp": "To plot the radiation pattern of a Dipole, Yagi-Uda and calculate its beam width."
+      },
+      {
+        "no": 11,
+        "exp": "To plot the radiation pattern of Horn, Parabolic & helical antenna. Also calculate beam width & element current."
+      },
+      {
+        "no": 12,
+        "exp": "Design and implement an FM radio receiver in 88-108 MHz."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (NEC 552: Communication Lab - 1)",
+    "source_history": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (first ingestion 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ece_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (L, T, name_print)",
+    "notes": "Print quirks (btech_ece_syllabus_2016-17.pdf): Scheme table (p.2) prints code 'NEC 552A Communication Lab - 1'; the lab detail section header (p.10) prints 'NEC 552: Communication Lab - 1' — both printed variants recorded in codes. | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.10 detail heading prints 'NEC 552: Communication Lab - 1' with a colon after the code; scheme table prints 'NEC 552 Communication Lab - 1'. | Experiment 7 has printed sub-items a/b inlined. | Experiments 2 and 3 end without periods in print.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

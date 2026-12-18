@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1963",
+    "subject_id": "mine-surveying-ii-lab",
+    "subject": "Mine Surveying – II Lab",
+    "subject_name_print": "BMN- 451 MINE SURVEYING – II PRACTICAL",
+    "primary_code": "BMN451",
+    "all_codes": [
+      "BMN451"
+    ],
+    "code_history_all": "BMN451 (2024-25, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Precise Levelling and distribution of closing error."
+      },
+      {
+        "no": 2,
+        "exp": "Study and sketch of Digital Level."
+      },
+      {
+        "no": 3,
+        "exp": "Detailed surveying and contouring with Total Station."
+      },
+      {
+        "no": 4,
+        "exp": "Working with SURPAC and preparation of Mine Plan."
+      },
+      {
+        "no": 5,
+        "exp": "Earthwork calculation using SURPAC and plotting."
+      },
+      {
+        "no": 6,
+        "exp": "Plotting of sections using LISCAD."
+      },
+      {
+        "no": 7,
+        "exp": "Study and practice of Gyro-theodolite/Gyromat."
+      },
+      {
+        "no": 8,
+        "exp": "Study of GPS and data collection; GPS data downloading and post- processing."
+      },
+      {
+        "no": 9,
+        "exp": "Study of Nadir Plummet and LASER for Correlation survey."
+      },
+      {
+        "no": 10,
+        "exp": "Subsidence monitoring using 1\" Micro-optic Theodolite & Precise Level."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN6 | BMN451 | Mine Surveying – II Lab | P | PC | 0 0 2 | CT:- TA:50 CT+TA:50 TE/PE:50 | Total:100 | Cr:1)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (L, T); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_subject,experiments_only_no_units,detailed_experiment_list_printed,name_mismatch_heading_vs_scheme | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Heading prints 'BMN- 451 MINE SURVEYING – II PRACTICAL' (space after dash in code; 'PRACTICAL') while scheme row prints 'Mine Surveying – II Lab'. | 'post- processing' spacing kept verbatim; experiment numbers printed one-per-line. No units/COs/objectives/books printed for this lab.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

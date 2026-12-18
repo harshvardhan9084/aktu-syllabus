@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S2556",
+    "subject_id": "radar-engineering",
+    "subject": "RADAR ENGINEERING",
+    "subject_name_print": "REC065RADAR ENGINEERING",
+    "primary_code": "REC065",
+    "all_codes": [
+      "REC065"
+    ],
+    "code_history_all": "REC065 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Radar: Basic radar, The simple form of radar equation, Radar block diagram, Radar frequencies, Applications to radar."
+      },
+      {
+        "no": 2,
+        "text": "Radar Equation: Introduction, Detection of signal in noise, Receiver noise and the signal to noise ratio, Probability density functions, Probabilities of detection and false alarm, Integration of Radar pluses, Radar cross section of targets, Radar cross section fluctuations, Transmitter power, Pulse repetition frequency, antenna parameters, system losses, Other Radar equation considerations."
+      },
+      {
+        "no": 3,
+        "text": "MTI and Pulse Doppler Radar: Introduction to Doppler and MTI Radar, Delay-Line cancelers, Staggered pulse repetition frequencies, Doppler filter banks, Digital MTI processing, Moving target detector, Limitation of MTI performance, MTI from a moving platform, Pulse Doppler Radar, CW Radar."
+      },
+      {
+        "no": 4,
+        "text": "Tracking Radar: Tracking with Radar, Mono-pulse tracking, Conical scan and sequential lobbing, Limitation to tracking accuracy, Low-angle tracking, Tracking in range, Comparison of trackers, Automatic tracking with Surveillance Radar (ADT)"
+      },
+      {
+        "no": 5,
+        "text": "Information from Radar signals: Basic Radar measurements, Ambiguity diagram, Pulse compression, Target recognition. Radar Clutter: Land clutter, Sea clutter, Weather clutter and detection of targets in clutter."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Merrill I. Skolnik“ Introduction to Radar Systems” Third Edition."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J.C. Toomay, Paul J. Hannen “ Principles of Radar” Third Edition."
+      },
+      {
+        "no": 2,
+        "book": "GottapuSasibhusanaRao, “Microwave and Radar Engineering, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "Bernard Davis,George Kennedy, Electronic Communication Systems, Tata McGraw-Hill Education Pvt. Ltd."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (5. REC065-  RADAR Engineering)",
+    "source_history": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ece_y3_syllabus_2018-19.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Detail header prints code and title run together as 'REC065RADAR ENGINEERING'. | Scheme table elective list prints name 'RADAR Engineering' (p.3); reference list numbers print as bare '1 2 3' without dots. | Elective pool: DEPTT ELECTIVE COURSE–2 (scheme row 'REC061-065 Deptt. Elective Course 2', 3--1--0). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

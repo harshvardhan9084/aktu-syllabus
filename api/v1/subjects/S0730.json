@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S0730",
+    "subject_id": "data-and-file-structure-using-c",
+    "subject": "DATA AND FILE STRUCTURE USING 'C'",
+    "subject_name_print": "DATA AND FILE STRUCTURE USING ‘C’",
+    "primary_code": "MCA202",
+    "all_codes": [
+      "MCA202"
+    ],
+    "code_history_all": "MCA202 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Data Structure operations, Algorithm \nComplexity and Time-Space trade-off \nArrays: Array Definition, Representation and Analysis, Single and Multidimensional Arrays, address \ncalculation, application of arrays, Character String in C, Character string operation, Array as Parameters, \nOrdered List, Sparse Matrices, and Vectors. \nStacks: Array Representation and Implementation of stack, Operations on Stacks: Push & Pop, Array \nRepresentation of Stack, Linked Representation of Stack, Operations Associated with Stacks, Application \nof stack: Conversion of Infix to Prefix and Postfix Expressions, Evaluation of postfix expression using \nstack. \nRecursion: Recursive definition and processes, recursion in C, example of recursion, Tower of Hanoi \nProblem, simulating recursion. Backtracking, recursive algorithms, principles of recursion, tail recursion, \nremoval of recursion."
+      },
+      {
+        "no": 2,
+        "text": "Queues: Array and linked representation and implementation of queues, Operations on Queue: Create, \nAdd, Delete, Full and Empty. Circular queue, Deque, and Priority Queue. \nLinked list: Representation and Implementation of Singly Linked Lists, Two-way Header List, Traversing \nand Searching of Linked List, Overflow and Underflow, Insertion and deletion to/from Linked Lists, \nInsertion and deletion Algorithms, Doubly linked list, Linked List in Array, Polynomial representation and \naddition, Generalized linked list, Garbage Collection and Compaction."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Basic terminology, Binary Trees, Binary tree representation, algebraic Expressions, Complete \nBinary Tree. Extended Binary Trees, Array and Linked Representation of Binary trees, Traversing Binary \ntrees, Threaded Binary trees. Traversing Threaded Binary trees, Huffman algorithm. \nSearching and Hashing: Sequential search, binary search, comparison and analysis, Hash Table, Hash \nFunctions, Collision Resolution Strategies, Hash Table Implementation."
+      },
+      {
+        "no": 4,
+        "text": "Sorting: Insertion Sort, Bubble Sorting, Quick Sort, Two Way Merge Sort, Heap Sort, Sorting on \nDifferent Keys, Practical consideration for Internal Sorting. \nBinary Search Trees: Binary Search Tree (BST), Insertion and Deletion in BST, Complexity of Search \nAlgorithm, Path Length, AVL Trees, B-trees."
+      },
+      {
+        "no": 5,
+        "text": "Graphs: Terminology & Representations, Graphs & Multi-graphs, Directed Graphs, Sequential   \nRepresentations of Graphs, Adjacency Matrices, Traversal, Connected Component and Spanning \nTrees, Minimum Cost Spanning Trees. \nFile Structures: Physical Storage Media File Organization, Organization of records into Blocks, \nSequential Files, Indexing and Hashing, Primary indices, Secondary indices, B+ Tree index Files, B Tree \nindex Files, Indexing and Hashing Comparisons"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Horowitz and Sahani, “Fundamentals of data Structures”, Galgotia"
+      },
+      {
+        "no": 2,
+        "book": "R. Kruse etal, “Data Structures and Program Design in C” Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "A M Tenenbaum etal, “Data Structures using C & C++”, PHI"
+      },
+      {
+        "no": 4,
+        "book": "Lipschutz, “Data Structure”, TMH"
+      },
+      {
+        "no": 5,
+        "book": "K Loudon, “Mastering Algorithms With C”, Shroff Publisher & Distributors"
+      },
+      {
+        "no": 6,
+        "book": "Bruno R Preiss, “Data Structures and Algorithms with Object Oriented Design Pattern in C++”, \nJhon  Wiley & Sons, Inc."
+      },
+      {
+        "no": 7,
+        "book": "Adam Drozdek, “Data Structures and Algorithms in C++”, Thomson Asia"
+      },
+      {
+        "no": 8,
+        "book": "Pal G. Sorenson, “An Introduction to Data Structures with Application”, TMH."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (DATA AND FILE STRUCTURE USING ‘C’)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Subject name printed with curly quotes: DATA AND FILE STRUCTURE USING ‘C’ | LTP row (3 1 0) appears after Unit II in the text flow | Page break occurs between Unit II and Unit III | Reference 6 contains typo 'Jhon' for 'John'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

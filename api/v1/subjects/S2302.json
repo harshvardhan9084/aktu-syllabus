@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S2302",
+    "subject_id": "physiology-control-system-and-simulation-modelling-pcsm-lab",
+    "subject": "PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB",
+    "subject_name_print": "PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB | detailed-doc print: PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB (EBM-651)",
+    "primary_code": "EBM-651",
+    "all_codes": [
+      "EBM-651"
+    ],
+    "code_history_all": "EBM-651 (2010-11, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To Study the Cardiovascular system."
+      },
+      {
+        "no": 2,
+        "exp": "Simulation of Cardiovascular system by using MATLAB/SIMULINK."
+      },
+      {
+        "no": 3,
+        "exp": "To Study the Heart Model and simulate it using MATLAB/SIMULINK."
+      },
+      {
+        "no": 4,
+        "exp": "To Study the Eye Movement System, its mathematical mode."
+      },
+      {
+        "no": 5,
+        "exp": "To study linear muscle model."
+      },
+      {
+        "no": 6,
+        "exp": "To study model of respiratory mechanics."
+      },
+      {
+        "no": 7,
+        "exp": "Implement the simulink model for Lung Mechanics."
+      },
+      {
+        "no": 8,
+        "exp": "Implement the glucose insulin regulation model by MATLAB tools."
+      },
+      {
+        "no": 9,
+        "exp": "To study the circulatory model by MATLAB."
+      },
+      {
+        "no": 10,
+        "exp": "Implement the simulink model for neuromuscular transient response"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (L, T, name_print); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Subject page prints 'PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB'; scheme prints 'PCSM Lab'. | Printed note kept verbatim: 'Important: Four Experiments should be added in above as per the requirement of the relevant   subject.' | Printed p.19. | Print quirks (btech_bme_syllabus_2011-12.pdf): Page header prints title 'PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING (PCSM) LAB' above code 'EBM-651'; scheme row (p.5) prints name 'PCSM Lab'. | Printed note after the experiment list: 'Important: Four Experiments should be added in above as per the requirement of the relevant subject.' | Experiment 4 prints 'its mathematical mode' as printed (model).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S0979",
+    "subject_id": "electro-mechanical-energy-conversion-ii",
+    "subject": "Electro-Mechanical Energy Conversion–II",
+    "subject_name_print": "ELECTRO-MECHANICAL ENERGY CONVERSION - II",
+    "primary_code": "NEE-401",
+    "all_codes": [
+      "NEE-401",
+      "EEE-501"
+    ],
+    "code_history_all": "NEE-401 (2014-15, sem-4) -> EEE-501 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Synchronous Machine I - Constructional features, Armature winding, EMF Equation, Winding coefficients, Equivalent circuit and phasor diagram, Armature reaction, O. C. & S. C. tests, Voltage regulation using Synchronous Impedance method, MMF method, Potier’s Triangle method, Parallel operation of synchronous generators, Operation on infinite bus, Synchronizing power and torque co-efficient. (9)"
+      },
+      {
+        "no": 2,
+        "text": "Synchronous Machine II - Two reaction theory, Power flow equations of cylindrical and salient pole machines, Operating characteristics. Synchronous Motor - Starting methods, Effect of varying field current at different loads, V-curves, Hunting & damping, Synchronous condenser. (8)"
+      },
+      {
+        "no": 3,
+        "text": "Three phase Induction Machine – I Constructional features, Rotating magnetic field, Principle of operation, Phasor diagram, Equivalent circuit, Torque and power equations, Torque- slip characteristics, No load & blocked rotor tests, Efficiency, Induction generator & its applications. (9)"
+      },
+      {
+        "no": 4,
+        "text": "Three phase Induction Machine- II Starting, Deep bar and double cage rotors, Cogging & Crawling, Speed control (with and without emf injection in rotor circuit). (8)"
+      },
+      {
+        "no": 5,
+        "text": "Single phase Induction Motor - Double revolving field theory, Equivalent circuit, No load and blocked rotor tests, Starting methods, Repulsion motor. AC Commutator Motors - Universal  motor,  Single  phase  a.c.  series  compensated motor, Stepper motors. (8)"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D.P.Kothari & I.J.Nagrath, “Electric Machines”, Tata Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ashfaq Hussain “Electric Machines”, Dhanpat Rai & Company"
+      },
+      {
+        "no": 3,
+        "book": "Fitzerald,A.E.Kingsley and S.D.Umans “Electric Machinery”, MC Graw Hill."
+      },
+      {
+        "no": 4,
+        "book": "P.S.Bimbhra, “Electrical Machinery”, Khanna Publisher"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 5,
+        "book": "P.S. Bimbhra, “Generalized Theory of Electrical Machines”, Khanna Publishers"
+      },
+      {
+        "no": 6,
+        "book": "M.G.Say, “Alternating Current Machines”, Pitman & Sons"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (ELECTRO-MECHANICAL ENERGY CONVERSION - II)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-501); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): 'Fitzerald' printed as-is (typo) — kept verbatim | Reference Books items 5 and 6 run on one printed line ('...Khanna Publishers 6. M.G.Say...') — split at the printed item numbers | parenthesised lecture-hour counts printed at unit ends (9)(8)(9)(8)(8) — kept verbatim inside unit texts | Print quirks (btech_ee_syllabus_2009-10.pdf): Scheme table prints 'Electromechanical Energy Conversion-II'; detailed header prints 'ELECTRO-MECHANICAL ENERGY CONVERSION - II'. | Text book 2 prints 'Ashfaq Hussain“Electric Machines”' (missing comma); book 3 prints 'Fitzerald' (typo) — kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Sub-headings within units (e.g. ‘Synchronous Machine I’, ‘AC Commutator Motors:’) kept inline as printed. | Scheme name cell prints ‘Electromechanical Energy Conversion-II’ vs syllabus header ‘ELECTRO-MECHANICAL ENERGY CONVERSION - II’. | Print typos kept: ‘Fitzerald’, ‘MC Graw  Hill’, ‘Ashfaq Hussain“Electric Machines”’ (missing space). | Reference books numbered 4-6 continuing from text books 1-3, as printed.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

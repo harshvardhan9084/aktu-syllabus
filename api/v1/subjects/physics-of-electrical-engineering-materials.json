@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S2296",
+    "subject_id": "physics-of-electrical-engineering-materials",
+    "subject": "Physics of Electrical Engineering Materials",
+    "subject_name_print": "Physics of Electrical Engineering Materials",
+    "primary_code": "AAS101D",
+    "all_codes": [
+      "AAS101D",
+      "AAS201D"
+    ],
+    "code_history_all": "AAS101D (2026-27, sem-1) / AAS201D (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the foundational concepts and principles of quantum mechanics.\", \"To understand the quantum mechanical principles governing the electronic properties of solids.\", \"To develop a comprehensive understanding of the fundamental laws governing electric and magnetic fields and their roles in electronic equipment.\", \"To understand the dielectric and magnetic materials and their roles in various technological devices and systems.\", \"To explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the foundational concepts and principles of quantum mechanics."
+      },
+      {
+        "no": 2,
+        "text": "Understand the quantum mechanical principles governing the electronic properties of solids."
+      },
+      {
+        "no": 3,
+        "text": "Understand the fundamental laws governing electric and magnetic fields and their roles in electronic equipment."
+      },
+      {
+        "no": 4,
+        "text": "Understand the dielectric and magnetic materials and their roles in various technological devices and systems."
+      },
+      {
+        "no": 5,
+        "text": "Explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Quantum Mechanics Inadequacy of classical mechanics, de-Broglie concept of matter waves, Davisson and Germer experiment, wave packet, phase velocity, group velocity, Heisenberg’s uncertainty principle and its applications, time-dependent and time-independent Schrodinger wave equations, particle confined in one dimensional box, wave function and its physical interpretation."
+      },
+      {
+        "no": 2,
+        "text": "Quantum Theory of Solids Free electron theory, Fermi-Dirac distribution, energy bands in solids, band gap, conductors, semiconductors and insulators, effective mass, density of states, intrinsic and extrinsic semiconductors, conductivity of semiconductors, Fermi level."
+      },
+      {
+        "no": 3,
+        "text": "Electromagnetic Field Theory Basic laws of electricity and magnetism, continuity equation for current density, displacement current, Maxwell equations in integral and differential form, Maxwell equations in vacuum and in conducting medium, Poynting vector and Poynting theorem, plane electromagnetic waves in vacuum and in conducting medium, skin depth."
+      },
+      {
+        "no": 4,
+        "text": "Dielectric and Magnetic Materials Dielectric materials: Dielectrics, dielectric constant, electric displacement and polarization vectors, electric susceptibility, polarization mechanism, application of dielectric materials. Magnetic Materials: Magnetic susceptibility, dia-, para-, ferro-, materials, hysteresis loss, coercivity, remanence, importance of hysteresis curve, applications of magnetic materials."
+      },
+      {
+        "no": 5,
+        "text": "Superconductivity and Nano-materials Superconductors: Temperature dependence of resistivity and critical field in superconducting materials, Meissner effect, Type I and Type II superconductors, Josephson effect, persistent current, high temperature superconductors, applications in power cables and MRI, energy storage, smart materials for smart grid. Nano-materials: Introduction and properties of nano-materials, basic concept of quantum dots, quantum wires and quantum well, application of nano-materials."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Materials Science and Engineering: An Introduction – William D. Callister (Wiley)"
+      },
+      {
+        "no": 2,
+        "book": "Electrical Engineering Materials – R.K. Rajput (S. Chand)"
+      },
+      {
+        "no": 3,
+        "book": "Engineering Physics: Theory and Practical- Katiyar and Pandey (Wiley India)"
+      },
+      {
+        "no": 4,
+        "book": "Engineering Physics Theory and Experiments-Srivastava and Yadav (New Age International)"
+      },
+      {
+        "no": 5,
+        "book": "Concepts of Modern Physics - Aurthur Beiser (Mc-Graw Hill)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted",
+    "source_scheme_line": "btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (Physics of Electrical Engineering Materials)",
+    "source_history": "btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ee_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ee_course-structure_2026-27.pdf): Books printed under single combined header 'Suggested Textbooks/Reference Books' (no separate reference list). | Detail page (p.7) prints L-T-P '3-0-0' and Total Credits '03'. | Course Code printed as 'AAS101D/AAS201D' — subject printed as alternative-pair member in BOTH Sem-I and Sem-II scheme rows (Sem-II code AAS201D).",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010134",
+        "branch": "Electrical & Computer Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

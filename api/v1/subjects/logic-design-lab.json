@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1758",
+    "subject_id": "logic-design-lab",
+    "subject": "Logic Design Lab",
+    "subject_name_print": "ECS -351 : Logic Design Lab | detailed-doc print: LOGIC DESIGN LAB | detailed-doc print: ECS -351 : Logic Design Lab",
+    "primary_code": "ECS-351",
+    "all_codes": [
+      "ECS-351",
+      "NEC-353"
+    ],
+    "code_history_all": "ECS-351 (2009-10, sem-3) -> NEC-353 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the digital logic and create various systems by using these logics.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to digital electronics lab- nomenclature of digital ICs, specifications, study of the data sheet, concept of Vcc and ground, verification of the truth tables of logic gates using TTL ICs."
+      },
+      {
+        "no": 2,
+        "exp": "Implementation of the given Boolean function using logic gates in both SOP and POS forms."
+      },
+      {
+        "no": 3,
+        "exp": "Verification of state tables of RS, JK, T and D flip-flops using NAND & NOR gates."
+      },
+      {
+        "no": 4,
+        "exp": "Implementation and verification of Decoder/De-multiplexer and Encoder using logic gates."
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of 4x1 multiplexer using logic gates."
+      },
+      {
+        "no": 6,
+        "exp": "Implementation of 4-bit parallel adder using 7483 IC."
+      },
+      {
+        "no": 7,
+        "exp": "Design, and verify the 4-bit synchronous counter."
+      },
+      {
+        "no": 8,
+        "exp": "Design, and verify the 4-bit asynchronous counter."
+      },
+      {
+        "no": 9,
+        "exp": "Mini Project."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (ECS -351 : Logic Design Lab)",
+    "source_history": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (first ingestion 2009-10); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_cse_y2_scheme-syllabus_2009-10.pdf; 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (L, T, experiments, name_print, codes+NEC-353); 2009-10: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2009-10.pdf (experiments, objectives, name_print)",
+    "notes": "Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Code printed with a space on the syllabus page: 'ECS -351'. | No L-T-P block printed on the syllabus page; L-T-P (0-0-2) taken from the scheme table of the same document. | Scheme row (p.2, Sem-III row 8): ECS-351 | Logic Design Lab | 0 0 2 | 10 10 20 30 50 | Credits 1; syllabus p.9. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Scheme table (p.2) prints name 'Logic Design Lab.' (trailing period). | Lab page header prints code with stray space: 'NEC- 353'. | Print quirks (btech_it_y2_scheme-syllabus_2009-10.pdf): Detail header prints spaced code 'ECS -351'; scheme row prints 'ECS-351' — both as printed. | No unit theory printed (lab by design); printed 'Objective:' line recorded in objectives_print.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

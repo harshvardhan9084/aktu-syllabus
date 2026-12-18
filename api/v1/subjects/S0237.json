@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S0237",
+    "subject_id": "artificial-intelligence-in-human-resource-management",
+    "subject": "ARTIFICIAL INTELLIGENCE IN HUMAN RESOURCE MANAGEMENT",
+    "subject_name_print": "ARTIFICIAL INTELLIGENCE IN HUMAN RESOURCE MANAGEMENT",
+    "primary_code": "BMBAHR05",
+    "all_codes": [
+      "BMBAHR05"
+    ],
+    "code_history_all": "BMBAHR05 (2025-26)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 2,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals and evolution of Artificial Intelligence in Human\nResource Management"
+      },
+      {
+        "no": 2,
+        "text": "Analyze the applications of AI in core HR functions such as recruitment,\nonboarding, performance, and training"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit 1: The Dawn of AI in HR (6 Hours) \nIntroduction to AI and Machine Learning: Concepts & Terminologies, Historical evolution of HR \ntechnology, Drivers of AI adoption in HR, Benefits and limitations of AI in HR, Case Studies: Early \nadopters and their outcomes. Activities: Class debate on “AI as a disruptor vs. enabler in HR”"
+      },
+      {
+        "no": 2,
+        "text": "Unit 2: Unraveling the AI and HR Interface (6 Hours) \nTalent Acquisition: AI-enabled recruitment tools, chatbots, resume screening, Onboarding and training: \nVirtual assistants, L&D personalization, Performance Management and Feedback Systems, Employee \nLifecycle Automation, Legal and Ethical implications in AI-driven HR processes \nActivities: Tool Demonstration – students analyze existing AI HR software (e.g. HireVue, Pymetrics, \nEightfold AI)"
+      },
+      {
+        "no": 3,
+        "text": "Unit 3: AI Impact: Driving Efficiency in HR (8 Hours) \nAutomation of repetitive HR tasks, Time and cost savings through AI, Workforce planning and \noptimization, Predictive analytics in employee attrition and engagement, AI-driven payroll and benefits \nadministration. \nCase Study: Comparison of manual vs. AI-based HR processes in a mid-size firm"
+      },
+      {
+        "no": 4,
+        "text": "Unit 4: From Insight to Foresight: AI in Data Analysis (8 Hours) \nHR metrics and KPIs supported by AI, Predictive modelling in hiring, retention, performance, Natural \nLanguage Processing (NLP) in employee sentiment analysis, AI for diversity, equity & inclusion (DEI) \nanalytics, Ethical considerations in people analytics,  \nActivity: Group project on creating an HR analytics dashboard using mock data"
+      },
+      {
+        "no": 5,
+        "text": "Unit 5: Changing the Way HR Communicates: AI and Personalization (8 Hours) \nAI in internal communication tools, Chatbots for employee services, Personalized learning and \ndevelopment journeys, Sentiment-aware employee engagement platforms, Building trust and \ntransparency with AI communication tools."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 pp.as-drafted",
+    "source_scheme_line": "mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 pp.as-drafted (ARTIFICIAL INTELLIGENCE IN HUMAN RESOURCE MANAGEMENT)",
+    "source_history": "mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mba_business-analytics_y2_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_found_no_header at mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 p.5; mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 p.42",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

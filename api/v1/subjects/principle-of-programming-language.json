@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S2396",
+    "subject_id": "principle-of-programming-language",
+    "subject": "Principle of Programming Language",
+    "subject_name_print": "NCS- 503 Principle of Programming Language",
+    "primary_code": "NCS503",
+    "all_codes": [
+      "NCS503"
+    ],
+    "code_history_all": "NCS503 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction The Role of Programming Languages: Why Study Programming Languages, Towards Higher-Level languages, Programming paradigms, Programming environments Language Description: Syntactic structure, language Translation Issues: Programming language Syntax, Stages in translation, Formal translation Models"
+      },
+      {
+        "no": 2,
+        "text": "Language Properties Modeling Language Properties, Elementary Data Types, Encapsulation, Inheritance, Sequence Control, Subprogram Control"
+      },
+      {
+        "no": 3,
+        "text": "Programming Paradigms Imperative Programming: Statements, Types, Procedure Activations Object-Oriented Programming: Grouping Of Data and Operations, object oriented programming Functional Programming: Elements, Programming in a Typed language, Programming with lists"
+      },
+      {
+        "no": 4,
+        "text": "Other Programming Paradigms Logic Programming, Concurrent Programming, Network Programming, Language Description: Semantic Methods"
+      },
+      {
+        "no": 5,
+        "text": "Lambda Calculus Introduction to Lambda Calculus, Simple types, Subtyping"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "“Programming Languages: Design and Implementations”, Terrance W.Pratt, Marvin V. Zelkowitz, T.V.Gopal,Fourth ed.,Prentice Hall"
+      },
+      {
+        "no": 2,
+        "book": "“Programming Language Design Concept”, David A. Watt, Wiley India"
+      },
+      {
+        "no": 3,
+        "book": "“Programming languages: Concepts and Constucts”, Ravi Sethi, Second Ed.,Pearson."
+      },
+      {
+        "no": 4,
+        "book": "“Types and programming Languages”, Benjamin C. Pierce. The MIT Press Cambridge, Massachusetts London, England"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Concepts of Programming Languages, Robert W. Sebesta, 10th Ed.,Pearson"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (3 | NCS 503 | Principle of Programming Language | 3 | 1 | 0 | 30 | 20 | 50 | 100 | 150 | 4)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; 2015-16: detailed syllabus ingested/verified from btech_it_syllabus_2015-16.pdf (P); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Printed typos kept verbatim: 'Constucts', 'Willey India', 'Types and programming Languages', 'Terrance W.Pratt', 'T.V.Gopal,Fourth ed.,Prentice Hall'. | Unit topic cells print the unit heading line (e.g. 'Introduction') followed by topic text in the same cell; transcribed as one continuous string. | Print quirks (btech_it_syllabus_2015-16.pdf): verbatim typos kept: 'Constucts', 'Willey India', 'Terrance W.Pratt' | unit headings printed as short titles followed by topic lines without punctuation between them (e.g. 'Introduction / The Role of...'); joined with single space | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) willey FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

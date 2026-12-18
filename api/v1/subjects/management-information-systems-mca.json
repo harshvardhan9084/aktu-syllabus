@@ -1,0 +1,125 @@
+{
+  "data": {
+    "rr_id": "S1794",
+    "subject_id": "management-information-systems-mca",
+    "subject": "Management Information Systems",
+    "subject_name_print": "Management Information Systems | detailed-doc print: MANAGEMENT INFORMATION SYSTEMS",
+    "primary_code": "MCA411",
+    "all_codes": [
+      "MCA411",
+      "NMCA411"
+    ],
+    "code_history_all": "MCA411 (2009-10) -> NMCA411 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit 1: Foundation of Information Systems: Introduction to information system in business, fundamentals of information systems, \nSolving business problems with information systems, Types of information systems, Effectiveness and efficiency criteria in \ninformation system."
+      },
+      {
+        "no": 2,
+        "text": "Unit 2: An overview of Management Information Systems: Definition of a management information system, MIS versus Data \nprocessing, MIS & Decision Support Systems, MIS & Information Resources Management, End user computing, Concept of an MIS, \nStructure of a Management information system."
+      },
+      {
+        "no": 3,
+        "text": "Unit 3: Concepts of planning & control: Concept of organizational planning, The Planning Process, Computational support for \nplanning, Characteristics of control process, The nature of control in an organization."
+      },
+      {
+        "no": 4,
+        "text": "Unit 4: Business applications of information technology: Internet & electronic commerce, Intranet, Extranet & Enterprise Solutions, \nInformation System for Business Operations, Information System for Managerial Decision Support, Information System for Strategic \nAdvantage."
+      },
+      {
+        "no": 5,
+        "text": "Unit 5: Managing Information Technology: Enterprise & global management, Security & Ethical challenges, Planning & \nImplementing changes. \n\nAdvanced Concepts in Information Systems: Enterprise Resource Planning, Supply Chain Management, Customer Relationship \nManagement, and Procurement Management."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Brian, “Management Information System”, Tata Mcgraw-hill Education Pvt. Ltd."
+      },
+      {
+        "no": 2,
+        "book": "Gordon B. Davis & Margrethe H. Olson, “Management Information System”, Tata Mcgraw-hill Education Pvt. Ltd."
+      },
+      {
+        "no": 3,
+        "book": "Brian, “Introduction to Information System”, Tata Mcgraw-hill Education Pvt. Ltd."
+      },
+      {
+        "no": 4,
+        "book": "Murdick, “Information System for Modern Management”, PHI Learning Private Limited, Delhi India."
+      },
+      {
+        "no": 5,
+        "book": "Jawadekar, “ Management Information System”, Tata Mcgraw-hill Education Pvt. Ltd."
+      },
+      {
+        "no": 6,
+        "book": "Jain Sarika, “Information System”, PPM Publication."
+      },
+      {
+        "no": 7,
+        "book": "Davis, “Information System”, Palgrave Macmillan."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted",
+    "source_scheme_line": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (Management Information Systems)",
+    "source_history": "mca_y1_scheme-syllabus_2009-10.pdf#d17aecccf44a27b6 pp.as-drafted (first ingestion 2009-10); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from mca_y1_scheme-syllabus_2009-10.pdf; 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mca_y1_scheme-syllabus_2009-10.pdf): scheme-row-only print restored from the doc's own p.2 scheme table after empty scheme-batch extraction (print-anchored scheme row class) | subject_id 'management-information-systems' is owned by another course's row; id suffixed to 'management-information-systems-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:management-information-systems, MBA:management-information-systems-mba — kept separate; course boundaries are real.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

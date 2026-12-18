@@ -1,0 +1,137 @@
+{
+  "data": {
+    "rr_id": "S1248",
+    "subject_id": "filter-design",
+    "subject": "FILTER DESIGN",
+    "subject_name_print": "FILTER DESIGN",
+    "primary_code": "KOE071",
+    "all_codes": [
+      "KOE071",
+      "REC076",
+      "EEC 024",
+      "NEC 034",
+      "NEC034/NIC-034",
+      "BOE071"
+    ],
+    "code_history_all": "KOE071 (2021-22, sem-7) -> REC076 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 024 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 034 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> NEC034/NIC-034 () - codes printed with detailed syllabus in  -> BOE071 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Course Objective: The objective of the course Filter Design is to equip \\nstudents with the theoretical knowledge and practical skills required to \\nanalyze, design, and implement various types of analog and digital filters. The \\ncourse emphasizes filter approximation techniques, frequency response \\nshaping, pole-zero analysis, and the application of filters in signal processing, \\nwith a focus on Butterworth, Chebyshev, Inverse Chebyshev, and Cauer \\ndesigns, as well as switched capacitor filters used in modern electronic \\nsystems.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Choose an appropriate transform for the given signal."
+      },
+      {
+        "no": 2,
+        "text": "Choose appropriate decimation and interpolation factors for\nhigh performance filters."
+      },
+      {
+        "no": 3,
+        "text": "Model and design an AR system."
+      },
+      {
+        "no": 4,
+        "text": "Implement filter algorithms on a given DSP processor\nplatform."
+      },
+      {
+        "no": 5,
+        "text": "Design and analyze Chebyshev, Inverse Chebyshev, and\nCauer filters based on frequency specifications using\nrational functions and pole-zero locations."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Fundamentals, Types of filters and descriptive\nterminology, why we use Analog Filters, Circuit elements and\nscaling, Circuit simulation and modelling.\nOperational Amplifiers: Op-amp models, Op-amp slew rate,\nOperational amplifiers with resistive feedback: Noninverting\nand Inverting, Analysing Op-amp circuits, Block diagrams and\nfeedback, The Voltage follower, Addition and subtraction,\nApplication of Op-amp resistor circuits."
+      },
+      {
+        "no": 2,
+        "text": "First order filter: Bilinear transfer functions and frequency\nresponse –\nBilinear transfer function and its parts, realization of passive\nelements, Bode plots, Active realization, The effect of A(s),\ncascade design."
+      },
+      {
+        "no": 3,
+        "text": "Second order low pass and band pass filters: Design\nparameters, second order circuit, frequency response of low\npass and band pass circuits, Integrators and others biquads."
+      },
+      {
+        "no": 4,
+        "text": "Second order filters with arbitrary transmission zeros: By\nusing summing, By voltage feed forward, cascade design\nrevisited.\nLow pass filters with maximally flat magnitude: the ideal low\npass filter, Butterworth response, Butterworth pole locations,\nlow pass filter specifications, arbitrary transmission zeros."
+      },
+      {
+        "no": 5,
+        "text": "Low pass filter with equal ripple (Chebyshev) magnitude\nresponse:\nThe\nchebyshev\npolynomial\n,The\nchebyshev\nmagnitude response, Location of chebyshev poles, Comparison\nof maximally flat & equal–ripple responses, Chebyshev filter\ndesign\nInverse chebyshev and cauer filters: Inverse chebyshev\nresponse, from specifications to pole and zero locations, Cauer\nmagnitude response, Chebyshev rational functions, Cauer\nfilter design."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rolf. Schaumann, Haiqiao Xiao, Mac. E. Van Valkenburg, “Analog Filter Design”, 2nd Indian Edition, Oxford University Press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J. Michael Jacob, “Applications and Design with Analog Integrated Circuits”, Second edition, Pearson."
+      },
+      {
+        "no": 2,
+        "book": "T. Deliyannis, Yichuang Sun, J.K. Fidler, “Continuous-Time Active Filter Design”,CRC Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; #3df4372918162433 pp.as-drafted; #db9295d089de9858 pp.as-drafted; #7e25b41673d2a508 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted; btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted; btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted",
+    "source_scheme_line": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (FILTER DESIGN)",
+    "source_history": "btech_common_y4_hsmc-courses_2021-22.pdf#9f353dd680d7c524 pp.as-drafted (first ingestion 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (detailed syllabus ingested 2011-12); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); #3df4372918162433 pp.as-drafted (detailed syllabus ingested ); #db9295d089de9858 pp.as-drafted (detailed syllabus ingested ); #7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4_syllabus_2016-17_2.pdf#3df4372918162433 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y4s7_open-elective-2_2021-22.pdf#db9295d089de9858 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s7_open-electives_2025-26.pdf#7e25b41673d2a508 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_common_y4_hsmc-courses_2021-22.pdf; 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC076); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 024); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 034); 2019-20: scheme-line corroboration from btech_ei_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2011-12: scheme-line corroboration from btech_ic_y4_syllabus_2011-12.pdf (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+NEC034/NIC-034); : scheme-line corroboration from  (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+BOE071); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_y4s7_open-elective-2_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, T, P, objectives); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co2, co4, co5...); 2021-22: detailed syllabus ingested/verified from btech_y4s7_open-elective-2_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co2, co4, textbooks...); 2025-26: detailed syllabus ingested/verified from btech_y4s7_open-electives_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co2, co4, textbooks...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_common_y4_hsmc-courses_2021-22.pdf): Unit table column header extracted as 'Lecture s' (split across lines) — print reads 'Lectures'. | Unit V typos kept verbatim: 'polynomial ,The chebyshev', lowercase 'chebyshev'/'cauer', 'equal–ripple'. | Textbook typo kept verbatim: '2ndIndian Edition'; reference book 2 missing space kept verbatim: ',CRC Press'. | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): textbook 1 prints 'Rolf. Schaumann' and '2ndIndian Edition' (sic); reference books print ',Second edition,' and ',CRC Press.' (sic spacing) | unit V prints 'polynomial ,The' (sic spacing) | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester/credit/marks not printed on the syllabus page (printed scheme table on p.2 covers SEMESTER-VIII rows only) | subject_type from printed list header 'Elective – II' (p.3) | per-unit LECTURES column printed non-uniform: Unit I 8, II 8, III 10, IV 8, V 6; lectures_per_unit key omitted | both books printed under the single heading 'Text Book:' with bracket numbers [1] [2] — kept verbatim | printed 'design”,John Wiley' (no space after comma) kept after whitespace collapse | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): PRINT-ORDER ANOMALY: the subject's 'Text Book:'/'Reference Books:' block (Schaumann, Analog Filter Design) is printed at the TOP of p.10 BEFORE the 'NEC 034  FILTER DESIGN' heading; NEC 033 (VoIP) already has its own Text Books block at the end of p.9. Books assigned to NEC 034 on content evidence (Analog Filter Design). | Departmental Elective-III option 4 (elective list p.3: 'Filter Design'). | Marks/credit from pool scheme row 'NEC 03* Departmental Elective-III' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | L-T-P printed wrapped across two lines: '3   1' / '0'. | Printed artifacts kept verbatim: 'chebyshev' lowercase, 'polynomial ,The', mismatched opening quote '”Applications' in J. Michael Jacob entry. | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Only 4 COs printed (CO1-CO4; no CO5). | Only 3 objectives printed. | Unit-V prints 'The chebyshev polynomial ,The chebyshev magnitude response' (space-comma, verbatim). | Reference book 1 prints opening quote as closing mark: 'Jacob ,”Applications...' (verbatim). | Departmental Elective-IV pool subject (p.2 list). | Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Member of Elective-II pool (p.3); semester 7 and marks inherited from the Departmental Elective-II scheme row EIC-02* (p.1). | Table has no Text No./Chapter column (only UNIT / TOPICS / LECTURES); Text Books printed above the heading (p.10 top). | Book 1 printed without a space after the comma: 'design”,John Wiley & Sons.'; unit 2 prints 'Basic of sensitivity' (sic). | Printed lecture counts sum to 40 (8+8+10+8+6). | Print quirks (): Only Units I and II are printed; no other units or details (COs, textbooks, etc.) appear in the provided text. | Code printed as 'NEC 034/NIC-034' with a space after 'NEC'. | LTP printed as '3 0 1'. | Unit numbering uses Roman numerals (I, II). | En dash '–' appears in Unit II text. | Print quirks (): Units III–V of FILTER DESIGN appear in the PDF text layer after the NEC 035/NIC-035 (APPLIED FUZZY ELECTRONIC SYSTEMS) content begins, separated from Units I–II by the Text Book/Reference Books section | Text Book/Reference Books section appears between Unit II and Unit III in the text flow | Unit V contains stray double spaces: 'chebyshev polynomial ,The  chebyshev' and 'chebyshev poles,  Comparison' | Print quirks (): Table header 'Lecture' and 's' are split across lines. | Unit V contains 'polynomial ,The' with a space before comma. | Reference book 2 has 'Design”,CRC' missing space after comma. | Textbook has '2ndIndian' without space. | CO4 line has a trailing space before the text. | unit 3 containment below threshold after one correcti",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

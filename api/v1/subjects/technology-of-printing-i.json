@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S2837",
+    "subject_id": "technology-of-printing-i",
+    "subject": "Technology of Printing-I",
+    "subject_name_print": "Technology of Printing-I( EC603) | detailed-doc print: Technology of Printing-I",
+    "primary_code": "EC603",
+    "all_codes": [
+      "EC603",
+      "RTC503"
+    ],
+    "code_history_all": "EC603 () -> RTC503 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to printing, methods and styles of printing, classification of printing\nthickeners and methods of thickeners paste preparation, emulsion thickeners, synthetic thickeners, and\nmechanism of viscosity build up in emulsion and synthetic thickness,  Rheological behavior of\nthickeners  Total Lectures Required = 9"
+      },
+      {
+        "no": 2,
+        "text": "Preparation of cloth for printing, preparation of paste for printing, General description,\npreparation of paste, wetting agents, hygroscopic chemicals dispersing agents, oxidation and\nreducing agents etc., precaution Total Lectures Required = 9"
+      },
+      {
+        "no": 3,
+        "text": "Methods of printing - block printing, block preparation, spray printing, transfer printing-\nfundamental principle of transfer printing, various machines and application techniques, its\nadvantages and disadvantages (2), roller engraving and chroming rollers. Total Lectures\nRequired = 8"
+      },
+      {
+        "no": 4,
+        "text": "Unit (4): Manual and automatic flat bed screen printing (2), preparation of screen (& \nscreen printing) (3), rotary screen printing (3). \nTotal Lectures Required = 8"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Tech. of printing\n- V.A. Sherai"
+      },
+      {
+        "no": 2,
+        "book": "Printing\n\n- D.G. Kale"
+      },
+      {
+        "no": 3,
+        "book": "Tech. of textile printing – R.S. Prayag"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted; #0fad0dfc23287c88 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Technology of Printing-I( EC603))",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #0fad0dfc23287c88 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, L, T, P, credit, name_print...); W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (): Subject heading preceded by '5.' on its own line | Unit headings use parentheses and numbers, e.g., 'Unit (1):' | Line 'Grand Total of lectures required = 31' appears after Unit 4 | Reference book 2 has an extra blank line between title and author | Code printed as '( EC603)' with spaces | Possible typo 'emulsion thickness' (likely 'emulsion thickener') | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Unit numbering uses parentheses: 'Unit (1)', 'Unit (2)', 'Unit (3)' | 'thickners' consistently misspelled (should be 'thickeners') | 'synthetic thickness' in unit 1 likely should be 'synthetic thickeners' | Stray '(2)' in unit 3 after 'disadvantages' | Double spaces present in unit 1 text | Subject numbered '5.' in the syllabus list | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'department') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.36; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.54 | W12a (owner directive D2 2026-11-13): noted typo(s) thickners FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

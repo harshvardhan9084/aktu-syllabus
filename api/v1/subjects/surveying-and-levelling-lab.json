@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S2787",
+    "subject_id": "surveying-and-levelling-lab",
+    "subject": "SURVEYING AND LEVELLING LAB",
+    "subject_name_print": "Surveying and Levelling Lab.",
+    "primary_code": "RAG351",
+    "all_codes": [
+      "RAG351"
+    ],
+    "code_history_all": "RAG351 (2016-17, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Surveying and Levelling Part-1 by T.P. Kanetkar & S.V.Kulkarni, Pune Vidyarthi Griha Prakashan"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Surveying and Levelling By B C Punamia Vol-I & Vol-II,Laxmi Publications,2005"
+      },
+      {
+        "no": 2,
+        "book": "Surveying-III Higher Surveying, B.C Punamia, Laxmi Publications 2004"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "(1) Chain survey of an area and preparation of map."
+      },
+      {
+        "no": 2,
+        "exp": "(2) Compass survey of an area and plotting of compass survey."
+      },
+      {
+        "no": 3,
+        "exp": "(3) Plane table surveying."
+      },
+      {
+        "no": 4,
+        "exp": "(4) Levelling. L section and X sections and its plotting."
+      },
+      {
+        "no": 5,
+        "exp": "(5) Contour survey of an area and preparation of contour map."
+      },
+      {
+        "no": 6,
+        "exp": "(6) Introduction of software in drawing contour."
+      },
+      {
+        "no": 7,
+        "exp": "(7) Theodolite surveying."
+      },
+      {
+        "no": 8,
+        "exp": "(8) Ranging by Theodolite, Height of object by using Theodolite; Setting out curves by Theodolite."
+      },
+      {
+        "no": 9,
+        "exp": "(9) Minor instruments. Use of total station."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (Surveying and Levelling Lab.)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "flags: code-print-conflict: RAG-351 (subject page p.20) vs RAG 251 (scheme table p.3); both codes recorded for ownership review at apply time | Print quirks (btech_ag_syllabus_2016-17.pdf): CODE PRINT CONFLICT: subject page p.20 prints 'RAG-351 Surveying and Levelling Lab.' while scheme table p.3 prints 'RAG 251 Surveying and Levelling Lab' for the same lab row (scheme_table_row field records the RAG 251 print verbatim). | 'Text books:'/'Reference Material:' lists printed p.20 after the lab list; attached here (serve the RAG-205 + RAG-351 course pair). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

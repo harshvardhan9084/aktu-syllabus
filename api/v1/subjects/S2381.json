@@ -1,0 +1,183 @@
+{
+  "data": {
+    "rr_id": "S2381",
+    "subject_id": "power-systems-faults-analysis-protection-lab",
+    "subject": "Power Systems Faults Analysis & Protection Lab",
+    "subject_name_print": "POWER SYSTEMS FAULTS ANALYSIS & PROTECTION LAB",
+    "primary_code": "BEEZ751",
+    "all_codes": [
+      "BEEZ751"
+    ],
+    "code_history_all": "BEEZ751 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I Lab",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Test relays for various characteristics and compare results with the performance characteristics provided by manufacturers."
+      },
+      {
+        "no": 2,
+        "text": "Apply Newton-Raphson and Gauss-Seidel methods to solve power flow problems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze types of short-circuit faults in power systems."
+      },
+      {
+        "no": 4,
+        "text": "Demonstrate different numerical integration methods and factors influencing transient stability"
+      },
+      {
+        "no": 5,
+        "text": "Analyze power system components, focusing on insulation properties and alternator sync requirements."
+      }
+    ],
+    "co_kls": "[\"K4\", \"K4\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Haadi Sadat, “Power System Analysis” Tata McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "T.K. Nagsarskar & M.S. Sukhija, Power System Analysis’ Oxford University Press."
+      },
+      {
+        "no": 3,
+        "book": "K. Umarao, “Computer Techniques and Models in Power System”, Wiley"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To determine fault current for L-G, L-L, L-L-G and L-L-L faults at the terminals of an alternator at very low excitation."
+      },
+      {
+        "no": 2,
+        "exp": "To study the over-current relay and the effect of PSM and TSM."
+      },
+      {
+        "no": 3,
+        "exp": "To study the percentage differential relay."
+      },
+      {
+        "no": 4,
+        "exp": "To study Impedance, MHO and Reactance type distance relays and zones of protection."
+      },
+      {
+        "no": 5,
+        "exp": "To study the Ferranti effect of a transmission line/cable."
+      },
+      {
+        "no": 6,
+        "exp": "To measure the dielectric Strength of transformer oil."
+      },
+      {
+        "no": 7,
+        "exp": "To study the Synchronization of the alternator with an infinite bus bar."
+      },
+      {
+        "no": 8,
+        "exp": "To determine the positive sequence, negative sequence and zero sequence reactance of an alternator."
+      },
+      {
+        "no": 9,
+        "exp": "To study the effect of different shapes of electrodes on dielectric (air) breakdown."
+      },
+      {
+        "no": 10,
+        "exp": "To study the gas-actuated Buchholz relay for oil-filled transformer."
+      },
+      {
+        "no": 11,
+        "exp": "To determine the sub-transient (xd″), transient (xd′) and steady state reactance (xd) of a synchronous machine."
+      },
+      {
+        "no": 12,
+        "exp": "To obtain formation of Y-bus."
+      },
+      {
+        "no": 13,
+        "exp": "Perform load flow analysis on a 3- Bus System using G-S Method."
+      },
+      {
+        "no": 14,
+        "exp": "Perform load flow analysis on a 3- Bus System using N-R Method."
+      },
+      {
+        "no": 15,
+        "exp": "To perform symmetrical fault analysis in a power system."
+      },
+      {
+        "no": 16,
+        "exp": "To perform unsymmetrical fault analysis in a power system."
+      },
+      {
+        "no": 17,
+        "exp": "Swing Curve by Step-by-Step Method."
+      },
+      {
+        "no": 18,
+        "exp": "Determination of the stability of a SMIB system in occurrence of a fault by solving the Swing equation by Euler’s Method."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted",
+    "source_scheme_line": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted (POWER SYSTEMS FAULTS ANALYSIS & PROTECTION LAB)",
+    "source_history": "btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_elce_y4_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_elce_y4_syllabus_2025-26.pdf): Experiments printed in two subsections: '(A) Hardware-Based Experiments' (printed items 1-11, draft nos. 1-11) and '(B) Simulation-Based Experiments (using Scilab/MATLAB or any other equivalent open-source software platform)' (printed items 1-7, draft nos. 12-18); experiments[] renumbered sequentially in printed order. | Printed note verbatim: 'Note: - Minimum 10 experiments are to be performed from the following list:' | Printed note verbatim: '* The available Experiments from above list may be performed on virtual lab on following virtual lab link: http://vlab.co.in/' | Scheme row (p.2 S.No.4): CT '-', TA '-', Total '-', PS 50, TE '-', PE 50, Total 100, Credit 1 (recorded as marks ps/pe/total). | Text book 2 prints unbalanced quote verbatim: 'T.K. Nagsarskar & M.S. Sukhija, Power System Analysis’ Oxford University Press.' | Text book 1 prints 'Haadi Sadat' while BEEZ701 theory page (p.5) prints 'Hadi Sadat' — both verbatim. | '3- Bus System' spacing as printed (simulation items 2-3). | 'Text Books: -' heading prints a trailing dash (p.7).",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010134",
+        "branch": "Electrical & Computer Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

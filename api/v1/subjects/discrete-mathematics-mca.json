@@ -1,0 +1,181 @@
+{
+  "data": {
+    "rr_id": "S0892",
+    "subject_id": "discrete-mathematics-mca",
+    "subject": "DISCRETE MATHEMATICS",
+    "subject_name_print": "DISCRETE MATHEMATICS",
+    "primary_code": "BMI202",
+    "all_codes": [
+      "BMI202",
+      "MCA-114",
+      "NMCA-114",
+      "RCA103",
+      "KCA104",
+      "BMC104"
+    ],
+    "code_history_all": "BMI202 (2024-25, sem-2) -> MCA-114 (2008-09) - codes printed with detailed syllabus in mca_syllabus_2008-09.pdf -> NMCA-114 (2013-14) - codes printed with detailed syllabus in mca_syllabus_2013-14.pdf -> RCA103 (2016-17) - codes printed with detailed syllabus in mca_y1_scheme_2016-17.pdf -> KCA104 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> BMC104 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Use mathematical and logical notation to define and formally reason\nabout basic discrete structures such as Sets, Relations and Functions"
+      },
+      {
+        "no": 2,
+        "text": "Apply mathematical arguments using logical connectives and quantifiers\nto check the validity of an argument through truth tables and propositional\nand predicate logic"
+      },
+      {
+        "no": 3,
+        "text": "Identify and prove properties of Algebraic Structures like Groups, Rings\nand Fields"
+      },
+      {
+        "no": 4,
+        "text": "Formulate and solve recurrences and recursive functions"
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of combinatorics to solve basic problems in discrete\nmathematics"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K3/K4\", \"K3/K4\", \"K1/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Set Theory: Introduction, Size of sets and Cardinals, Venn diagrams,\nCombination of sets, Multisets, Ordered pairs and Set Identities. \nRelation: Definition, Operations on relations, Composite relations,\nProperties of relations, Equality of relations, Partial order relation. \nFunctions: Definition, Classification of functions, Operations on\nfunctions, Recursively defined functions."
+      },
+      {
+        "no": 2,
+        "text": "Posets, Hasse Diagram and Lattices: Introduction, Partial ordered \nsets, Combination of Partial ordered sets, Hasse diagram, Introduction \nof lattices, Properties of lattices – Bounded, Complemented, Modular \nand Complete lattice. \nBoolean Algebra: Introduction, Axioms and Theorems of Boolean\nalgebra, Boolean \nfunctions. Simplification of Boolean functions, Karnaugh maps, Logic\ngates."
+      },
+      {
+        "no": 3,
+        "text": "Propositional: Propositions, Truth tables, Tautology, Contradiction,\nAlgebra of Propositions, Theory of Inference and Natural Detection. \nPredicate Logic: Theory of Predicates, First order predicate,\nPredicate formulas, Quantifiers, Inference theory of predicate logic."
+      },
+      {
+        "no": 4,
+        "text": "Algebraic Structures: Introduction to algebraic Structures and \nproperties. Types of algebraic structures: Semi group, Monoid, Group, \nAbelian group and Properties of group. Subgroup, Cyclic group, \nCosets, Permutation groups, Homomorphism and Isomorphism of \ngroups. \nRings and Fields: Definition and elementary properties of Rings and\nFields."
+      },
+      {
+        "no": 5,
+        "text": "Natural Numbers: Introduction, Piano's axioms, Mathematical \nInduction, Strong Induction and Induction with Nonzero Base cases. \nRecurrence Relation & Generating functions: Introduction and \nproperties of Generating Functions. Simple Recurrence relation with \nconstant coefficients and Linear recurrence relation without constant \ncoefficients. Methods of solving recurrences. \nCombinatorics: Introduction, Counting techniques and Pigeonhole\nprinciple, Polya's Counting theorem."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tremblay J.P. and Manohar R., “Discrete Mathematical Structures with Application \nto Computer Science”, Tata McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Lipschutz S.  and Lipson M., “Discrete Mathematics”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Rosen K.H., “Discrete Mathematics and its Applications”, Tata McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Sarkar S.K., “A Textbook of Discrete Mathematics”, S. Chand Publishing."
+      },
+      {
+        "no": 5,
+        "book": "Sharma J.K., “Discrete Mathematics’, Trinity Press."
+      },
+      {
+        "no": 6,
+        "book": "Gupta S.B., “Discrete Mathematics and Structures”, University Science Press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rosen K. H., \"Discrete Mathematics and Its Applications\", McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Kolman B., Busby R.C and Ross S.C., \"Discrete Mathematics Structures\", Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Girimaldi R.P, \"Discrete and Combinatorial Mathematics\", Addison Wesley."
+      },
+      {
+        "no": 4,
+        "book": "Singh Y.N., \"Discrete Mathematical Structures\", Wiley- India."
+      },
+      {
+        "no": 5,
+        "book": "Sarkar S., \"A Textbook of Discrete Mathematics”, S. Chand & Company PVT. LTD."
+      },
+      {
+        "no": 6,
+        "book": "Krishnamurthy V., \"Combinatorics Theory & Application\", East-West Press Pvt. Ltd."
+      },
+      {
+        "no": 7,
+        "book": "Lipschutz S. and Lipson M.C., \"Discrete Mathematics\", McGraw Hill."
+      },
+      {
+        "no": 8,
+        "book": "Trembely J.P. and Manohar R., \"Discrete Mathematical Structure with application to Computer Science\",\nMcGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted; mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted; mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted; mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted; mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (DISCRETE MATHEMATICS)",
+    "source_history": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (first ingestion 2024-25); mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (detailed syllabus ingested 2008-09); mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (detailed syllabus ingested 2013-14); mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted (detailed syllabus ingested 2008-09); mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (detailed syllabus ingested 2016-17); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mca-integrated_y1_syllabus_2024-25.pdf; 2008-09: detailed syllabus ingested/verified from mca_syllabus_2008-09.pdf (codes+MCA-114); 2013-14: detailed syllabus ingested/verified from mca_syllabus_2013-14.pdf (codes+NMCA-114); 2008-09: scheme-line corroboration from mca_y1_scheme-syllabus_2008-09.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from mca_y1_scheme_2016-17.pdf (codes+RCA103); 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (codes+KCA104); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W1(AUTH_TYPO_liptschutz): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (mca-integrated_y1_syllabus_2024-25.pdf): Unit II prints “Piano’s axioms” (likely typo for Peano’s axioms), kept verbatim | Suggested Readings list spans pages 12–13; item 6 appears on page 13 | Unit topics include trailing double spaces after final sentence, kept verbatim | subject_id 'discrete-mathematics' is owned by another course's row; id suffixed to 'discrete-mathematics-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:discrete-mathematics, BTech:discrete-mathematics-btech — kept separate; course boundaries are real. | Print quirks (mca_syllabus_2008-09.pdf): Heading reads 'Text books and Supplementary reading:' but all four items are listed together; treated as textbooks. | Unit headers contain extra spaces and blank lines. | L T P row has extra spaces: '3    1    0'. | Print quirks (mca_syllabus_2013-14.pdf): Text book numbering starts at (iv) instead of (1) | No COs, reference books, or experiments printed for this subject | Print quirks (mca_y1_scheme-syllabus_2008-09.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (mca_y1_scheme_2016-17.pdf): Unit hours vary per unit (10, 8, 8, 8, 6 Hrs) | Special character 'ó' in 'Pólya’s Counting Theory' | Print quirks (mca_y1_syllabus_2020-21.pdf): Piano’s appears instead of Peano's (typo) | Natural Detection likely intended Natural Deduction (typo) | Girimaldi instead of Grimaldi | Liptschutz instead of Lipschutz | Trembely&R.Manohar missing space | PVT. LTD.V. extra V | K2,K3 missing space | Algebraic Structures:Introduction missing space after colon | Semi group with space | Polya’s with accent | Nonzero vs Non-zero | Recurrence Relation & Generating functions with ampersand | Print quirks (mca_y1_syllabus_2024-25.pdf): Subject name printed in all caps as 'DISCRETE MATHEMATICS' | Unit V contains 'Piano's axioms' — likely a printed typo for 'Peano's axioms' (recorded verbatim) | Unit III contains 'Natural Detection' — likely a printed typo for 'Natural Deduction' (recorded verbatim) | Suggested Readings section header is 'Suggested Readings:' with no separate 'Textbooks' or 'Reference Books' distinction; all 8 books listed under it | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_AUTH_TYPO_liptschutz;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

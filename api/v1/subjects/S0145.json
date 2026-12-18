@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S0145",
+    "subject_id": "analog-circuits",
+    "subject": "Analog Circuits",
+    "subject_name_print": "Analog Circuits | detailed-doc print: ANALOG CIRCUITS",
+    "primary_code": "KEC402",
+    "all_codes": [
+      "KEC402",
+      "BEC402"
+    ],
+    "code_history_all": "KEC402 (2020-21, E&C sem-4) - no other authorized doc prints this code -> BEC402 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2020-21 E&C scheme (K-era pattern): sessional CT 30 + TA 20 (=50), end semester TE 100, total 150.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and design of the various amplifiers."
+      },
+      {
+        "no": 2,
+        "text": "Understand the concept of feedback topologies."
+      },
+      {
+        "no": 3,
+        "text": "Design the different types of oscillators."
+      },
+      {
+        "no": 4,
+        "text": "Understand the functioning of OP-AMP and design OP-AMP based circuits."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Operational amplifier to design linear and non-linear applications."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Amplifier models: Voltage amplifier, current amplifier, trans-conductance amplifier and trans-resistance amplifier. Small signal analysis, low frequency transistor models, estimation of voltage gain, input resistance, output resistance etc., design procedure for particular specifications, low frequency analysis of multistage amplifiers."
+      },
+      {
+        "no": 2,
+        "text": "Frequency response of Amplifiers: High frequency transistor models, frequency response of single stage and multistage amplifiers, cascade amplifier, Feedback topologies: Voltage series, current series, voltage shunt, current shunt, effect of feedback on gain, bandwidth etc., calculation, concept of stability, gain margin and phase margin."
+      },
+      {
+        "no": 3,
+        "text": "Oscillators: Review of the basic concept, Barkhausen criterion, RC oscillators (phase shift, Wien bridge etc.), LC oscillators (Hartley, Colpitt, Clapp etc.), Crystal Oscillator."
+      },
+      {
+        "no": 4,
+        "text": "Current mirror: Basic topology and its variants, V-I characteristics, output resistance and minimum sustainable voltage (VON), maximum usable load, differential amplifier: Basic structure and principle of operation, calculation of differential gain, common mode gain, CMRR and ICMR, Op-Amp design: Design of differential amplifier for a given specification, design of gain stages and output stages, compensation."
+      },
+      {
+        "no": 5,
+        "text": "Op-Amp applications: Review of inverting and non-inverting amplifiers, integrator and differentiator, summing amplifier, precision rectifier, Schmitt trigger and its applications. Various classes of operation (Class A, B, AB, C etc.), their power efficiency and linearity issues."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "J.V. Wait, L.P. Huelsman and GA Korn, “Introduction to Operational Amplifier theory and applications,” Mc Graw Hill, 1992."
+      },
+      {
+        "no": 2,
+        "book": "J. Millman and A. Grabel, “Microelectronics,” 2nd edition, McGraw Hill, 1988."
+      },
+      {
+        "no": 3,
+        "book": "P. Horowitz and W. Hill, “The Art of Electronics,” 2nd edition, Cambridge University Press, 1989."
+      },
+      {
+        "no": 4,
+        "book": "A.S. Sedra and K.C. Smith, “Microelectronic Circuits,” Saunder's College11 Publishing, 4th edition."
+      },
+      {
+        "no": 5,
+        "book": "Paul R. Gray and Robert G. Meyer, “Analysis and Design of Analog Integrated Circuits”, John Wiley, 3rd edition."
+      },
+      {
+        "no": 6,
+        "book": "Muhammad H. Rashid, “Electronic Devices and Circuits,” Cengage publication, 2014."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.11; B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted; btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted",
+    "source_scheme_line": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.2 (sem-IV table) SN-4 (3-1-0 / 4 cr / 150)",
+    "source_history": "First appearance: B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 (only authorized doc printing this subject); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "2020-21: detailed syllabus ingested/verified from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (unit1, unit2, unit3, unit4, unit5, lpu, textbooks); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2020-21: scheme-line corroboration from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_bme_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: scheme-line corroboration from btech_ece-ei_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended)",
+    "notes": "Book 4 prints 'Saunder's College11 Publishing' as-is. Combined 'Text/Reference Books:' list under textbooks_structured (6 entries). | Print quirks (B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf): Book 4 prints “Saunder's College11 Publishing” (stray '11') — kept verbatim. | Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Print typos kept verbatim: Unit-I 'trans-resistance amplifier. biasing schemes' (lowercase sentence start after period); book 1 'Mc Graw Hill'; book 4 'Saunder's College11 Publishing' (stray '11' inside publisher name). | Single combined 'Text/Reference Books:' list (6 items); not split, so all items recorded under textbooks and reference_books omitted. | Course outcomes printed without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Subject page header prints code as 'BEC-402' (hyphenated); scheme table prints 'BEC402' (p.11 vs p.3). | Book 4 prints 'Saunder's College11 Publishing' — stray '11' kept verbatim (coordinates confirm single token 'College11' at p.11). | CO-1 prints 'Understand and design of the various amplifiers.' — kept verbatim. | Single combined 'Text/Reference Books:' list (p.11). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): Books printed as one combined 'Text/Reference Books:' list; recorded under textbooks. | Book 1 prints 'GA Korn' (no periods) and 'Mc Graw Hill' (space in McGraw). | Book 4 prints 'Saunder's College11 Publishing' — the '11' after 'College' is printed in the document (same font/size, verified against page render coordinates). | Unit I prints 'amplifier. biasing schemes' (lowercase 'biasing' after period). | No K-levels printed against COs in this document. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

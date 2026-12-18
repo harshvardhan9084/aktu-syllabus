@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S1943",
+    "subject_id": "microprocessors-microcontrollers-lab",
+    "subject": "Microprocessors & Microcontrollers Lab",
+    "subject_name_print": "MICROPROCESSORS AND MICROCONTROLLERS LAB",
+    "primary_code": "REC451",
+    "all_codes": [
+      "REC451"
+    ],
+    "code_history_all": "REC451 (2017-18, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study 8085 microprocessor system."
+      },
+      {
+        "no": 2,
+        "exp": "i) Write a program using 8085 Microprocessor for Decimal, Hexadecimal addition and subtraction of two Numbers.\nii) Write a program using 8085 Microprocessor for addition and subtraction of two BCD numbers.\niii) To perform multiplication and division of two 8 bit numbers using 8085."
+      },
+      {
+        "no": 3,
+        "exp": "Learn and understand how to configure MSP-EXP430G2 Launchpad digital I/O pins. Write a C program for configuration of GPIO ports for MSP430 (blinking LEDs, push buttons interface).\nExercises:\na) Modify the delay with which the LED blinks.\nb) Modify the code to make the green LED blink.\nc) Modify the code to make the green and red LEDs blink:\ni. Together\nii. Alternately\nd) Alter the code to turn the LED ON when the button is pressed and OFF when it is released.\ne). Alter the code to make the green LED stay ON for around 1 second every time the button is pressed.\nf). Alter the code to turn the red LED ON when the button is pressed and the green LED ON when the button is released."
+      },
+      {
+        "no": 4,
+        "exp": "Usage of Low Power Modes:\nConfigure the MSP-EXP430G2 Launchpad for Low Power Mode (LPM3) and measure current consumption both in active and low power modes. Use MSPEXP430FR5969 as hardware platform and measure active mode and standby mode current.\nExercises:\na) How many Low power modes are supported by the MSP430G2553 platform?\nb) Measure the Active and Standby Current consumption in LPM3 mode for the same application using MSP430F5529 LaunchPad"
+      },
+      {
+        "no": 5,
+        "exp": "Learn and understand GPIO based Interrupt programming. Write a C program and associated GPIO ISR using interrupt programming technique.\nExercises:\na) Write the code to enable a Timer interrupt for the pin P1.1.\nb) Write the code to turn on interrupts globally"
+      },
+      {
+        "no": 6,
+        "exp": "Implement Pulse Width Modulation to control the brightness of the on-board, green LED. This experiment will help you to learn and understand the configuration of PWM and Timer peripherals of the MSP430G2553.\nExercises:\na) Observe the PWM waveform on a particular pin using CRO.\nb) What is the maximum resolution of PWM circuitry in MSP430G2 Launchpad?\nc) Change the above code to create a PWM signal of 75% duty cycle on particular PWM pin."
+      },
+      {
+        "no": 7,
+        "exp": "The main objective of this experiment is to control the on-board, red LED by the analog input from a potentiometer. This experiment will help you to learn and understand how to configure an ADC to interface with a potentiometer.\nExercises:\na) Alter the threshold to 75% of Vcc for the LED to turn on.\nb) Modify the code to change the Reference Voltage from Vcc to 2.5V."
+      },
+      {
+        "no": 8,
+        "exp": "Learn and understand how to configure the PWM and ADC modules of the MSP-EXP430G2 Launchpad to control the DC motor using external analog input.\nExercises:\na) What is the maximum resolution of PWM circuitry in MSP430G2 LaunchPad and how it can be achieved using program?\nb) Create a PWM signal of 75% duty cycle on particular PWM pin.\nc) Create Switch case code from the example code to run the DC Motor in 3 set of speeds."
+      },
+      {
+        "no": 9,
+        "exp": "Understand the ULP Advisor capabilities and usage of ULP Advisor to create optimized, power-efficient applications on the MSP-EXP430G2 Launchpad.\nExercises:\na) How does the ULP Advisor software help in designing power-optimized code?\nb) Which ULP rule violation helps us to detect a loop counting violation?\nc) Connect the MSP430 to terminal on PC and echo back the data"
+      },
+      {
+        "no": 10,
+        "exp": "Configure of Universal Serial Communication Interface (USCI) module of MSP430G2553 for UART based serial communication. The main objective of this experiment is to use UART of the MSP430G2553 to communicate with the computer.\nExercise:\nModify the above code to transmit the set of strings to the serial terminal via UART as shown below:\nchar str1[]=\"MSP430G2 launchpad\"\nchar str2[]= \"Ultra low power mixed signal processing applications\""
+      },
+      {
+        "no": 11,
+        "exp": "Understand and Configure 2 MSP430F5529 Launchpads in master-slave communication mode for SPI protocol.\nExercises:\na) Which port pins of MSP430 can be configured for SPI communication?\nb) What is the data transfer rate supported by MSP430 for SPI communication?"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (7. REC451 | Microprocessors & Microcontrollers Lab | 0-0-2 | 50 | 30 | 20 | 100 | 1 (PDF p.3))",
+    "source_history": "btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ece_y2_syllabus_2017-18.pdf; W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Detail heading prints 'MICROPROCESSORS AND MICROCONTROLLERS LAB' while the scheme table prints 'Microprocessors & Microcontrollers Lab' (AND vs &) — both transcribed. | Experiment 10 prints 'Configure of Universal Serial Communication Interface' (sic) — transcribed verbatim. | Exercise lettering mixes 'a)' with 'e).'/'f).' styles and 'i.'/'ii.' numbering as printed; experiment 10's exercise prints code lines 'char str1[]=\"MSP430G2 launchpad\"' / 'char str2[]= \"Ultra low power mixed signal processing applications\"' without trailing semicolons — all transcribed verbatim. | Experiments span PDF pp.17-18 (experiment 7's Exercises continue on p.18).",
+    "quality_flags": "corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

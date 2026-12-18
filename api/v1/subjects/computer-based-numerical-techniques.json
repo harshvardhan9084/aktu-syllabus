@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S0608",
+    "subject_id": "computer-based-numerical-techniques",
+    "subject": "COMPUTER BASED NUMERICAL TECHNIQUES",
+    "subject_name_print": "COMPUTER BASED NUMERICAL TECHNIQUES",
+    "primary_code": "KOE065",
+    "all_codes": [
+      "KOE065",
+      "BOE065"
+    ],
+    "code_history_all": "KOE065 (, sem-6) -> BOE065 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"The objective of this course is to familiarize the graduate engineers with techniques in errors, approximations, approximates roots, Interpolation, finite differences, numerical differentiation and integration programming, numerical solution of differential equations and boundary value problems. It aims to equip the students with standard concepts and tools from previously gained knowledge to an advanced level that will enable them to tackle more advanced level of Optimization techniques and applications that they would find useful in their disciplines.\", \"The students will learn:\", \"To apply the knowledge of errors, roots and application in the field of engineering.\", \"To deal deals with finite differences and interpolation to solve engineering problems involving complicated real life situations etc.\", \"To deal with numerical integration and differentiation that is required in different branches of Engineering to graduate engineers for applying more difficult problems in case of complex structures.\", \"To deals with numerical solution of differential Equations for engineering problems involving real life situations etc.\", \"To deal with boundary value problems of real life systems and Engineers.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concept of errors to evaluate approximate roots of several types of equations"
+      },
+      {
+        "no": 2,
+        "text": "Analyze the problem and evaluate data by different interpolation methods and creating interpolating graphs"
+      },
+      {
+        "no": 3,
+        "text": "Understand the concept of interpolation to analyze and evaluate the numerical differentiation and integration"
+      },
+      {
+        "no": 4,
+        "text": "Remember the concept of formula based the solution of ordinary differential equations to evaluate differential equations withy initial conditions"
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of partial differential equation to evaluate the partial differential equations"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K2\", \"K1\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Error and roots of Algrabraic and Transcendental Equations: Introduction of Numbers and their accuracy, Computer Arithmetic, Mathematical preliminaries, Errors and their Computation, General error formula, Error in a series approximation.\nSolution of Algebraic and Transcendental Equation: Bisection Method, Iteration method, Method of false position, Newton-Raphson method, Methods of finding real and complex roots, Muller’s method, Rate of convergence of Iterative methods, Polynomial Equations."
+      },
+      {
+        "no": 2,
+        "text": "Interpolation: Introduction Finite Differences, Difference tables Polynomial Interpolation: Newton’s forward and backward formula Central Difference Formulae: Gauss forward and backward formula, Stirling’s, Bessel’s, Everett’s formula.\nInterpolation with unequal intervals: Lagrange’s Interpolation, Newton Divided difference formula, Hermite’s Interpolation."
+      },
+      {
+        "no": 3,
+        "text": "Numerical Integration and Differentiation: Introduction: Numerical differentiation of Newton’s forward and backward formula, Stirling’s, Bessel’s, Everett’s formula, Lagrange’s Interpolation and Newton Divided difference formula.\nNumerical Integration: Newton cotes formula, Trapezoidal rule, Simpson’s 1/3 and 3/8 rules, Boole’s rule, Waddle’s rule."
+      },
+      {
+        "no": 4,
+        "text": "Solution of differential Equations: Introduction, Picard’s Method, Euler’s Method, Taylor’s Method, Runge-Kutta Methods, Predictor Corrector Methods, Automatic Error Monitoring and Stability of solution."
+      },
+      {
+        "no": 5,
+        "text": "Boundary Value problems: Introduction, Finite difference method, solving Eigen value problems, polynomial method and power methods. Numerical solution of Partial Differential equations. Elliptic, Parabolic and hyperbolic PDEs.\nDistillation in a Plate Column, Unsteady-state Operation, Starting a Stirred-tank Reactor, Rate at which a Plate Absorber Approaches Steady State."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jain, Iyengar and Jain, “Numerical Methods for Scientific and Engineering Computations”, New Age International."
+      },
+      {
+        "no": 2,
+        "book": "Grewal B S, “Numerical methods in Engineering and Science”, Khanna Publishers, Delhi."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rajaraman V, Computer Oriented Numerical Methods, Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "T Veerarajan, T Ramachandran, “Theory and Problems in Numerical Methods, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Pradip Niyogi, Numerical Analysis and Algorithms, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Francis Scheld, Numerical Analysis, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Sastry S. S, Introductory Methods of Numerical Analysis, Pearson Education."
+      },
+      {
+        "no": 6,
+        "book": "Kiusalaas, J.: Numerical methods in engineering with MATLAB, Cambridge University Press"
+      },
+      {
+        "no": 7,
+        "book": "Woodford, C and Phillips, C: Numerical methods with worked examples: MATLAB Edition, Springer"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#ff5f0fe097f3f4bd pp.as-drafted; #a7b5fe659acf462d pp.as-drafted; #f987c26d1e14903f pp.as-drafted; btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted; btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted; btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted",
+    "source_scheme_line": "#ff5f0fe097f3f4bd pp.as-drafted (COMPUTER BASED NUMERICAL TECHNIQUES)",
+    "source_history": "#ff5f0fe097f3f4bd pp.as-drafted (first ingestion ); #a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested ); #f987c26d1e14903f pp.as-drafted (detailed syllabus ingested ); btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit5, objectives, codes+BOE065); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (unit1, unit2, unit3, unit5, objectives); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (unit1, unit2, unit3, unit5, objectives, session=2024-25); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (): Note: PS: Practice session: Students should practice the Flow Charts and algorithm of some important programs appears after unit 5. | Objectives contain private-use character U+F0A0 () before each bullet. | Typo 'Algrabraic' instead of 'Algebraic' in unit 1. | Typo 'Muller’s' (should be Müller's) in unit 1. | Typo 'Waddle’s' (likely Waddle's rule) in unit 3. | Unit table includes lecture counts (8 each) but not part of unit text. | CO table has line breaks within CO text. | Print quirks (): Printed typo 'Algrabraic' for 'Algebraic' in Unit 1 | Printed 'Waddle’s rule' (likely Weddle's rule) in Unit 3 | CO 4 prints 'withy initial conditions' (likely 'with initial conditions') | Objective line prints 'To deal deals with' (grammatical oddity) | Objective line prints 'To deals with' (grammatical oddity) | Objective prints 'approximates roots' (likely 'approximate roots') | CO table KL values have inconsistent spacing: 'K2& K5', 'K4, K5&K6', 'K2 & K5', 'K1&K5', 'K3& K5' | Note after Unit 5: 'Note: PS: Practice session: Students should practice the Flow Charts and algorithm of some important programs' | Unit table header row prints 'Unit', 'Topic', 'Lectures' with no LTP or credit info printed | Print quirks (): Typo 'Algrabraic' for 'Algebraic' in Unit 1 | Typo 'approximates roots' in objectives | Grammatical issue 'To deal deals with' in objectives | Grammatical issue 'To deals with' in objectives | Typo 'withy initial conditions' in CO 4 | Note about practice session: 'Students should practice the Flow Charts and algorithm of some important programs' | Print quirks (btech_y3s6_open-elective-1-aicte_2020-21.pdf): Note: PS: Practice session: Students should practice the Flow Charts and algorithm of some important programs appears after unit 5. | Objectives contain private-use character U+F0A0 () before each bullet. | Typo 'Algrabraic' instead of 'Algebraic' in unit 1. | Typo 'Muller’s' (should be Müller's) in unit 1. | Typo 'Waddle’s' (likely Waddle's rule) in unit 3. | Unit table includes lecture counts (8 each) but not part of unit text. | CO table has line breaks within CO text. | Print quirks (btech_y3s6_open-elective-1_2020-21.pdf): Printed typo 'Algrabraic' for 'Algebraic' in Unit 1 | Printed 'Waddle’s rule' (likely Weddle's rule) in Unit 3 | CO 4 prints 'withy initial conditions' (likely 'with initial conditions') | Objective line prints 'To deal deals with' (grammatical oddity) | Objective line prints 'To deals with' (grammatical oddity) | Objective prints 'approximates roots' (likely 'approximate roots') | CO table KL values have inconsistent spacing: 'K2& K5', 'K4, K5&K6', 'K2 & K5', 'K1&K5', 'K3& K5' | Note after Unit 5: 'Note: PS: Practice session: Students should practice the Flow Charts and algorithm of some important programs' | Unit table header row prints 'Unit', 'Topic', 'Lectures' with no LTP or credit info printed | Print quirks (btech_y3s6_open-elective-1_2024-25.pdf): Typo 'Algrabraic' for 'Algebraic' in Unit 1 | Typo 'approximates roots' in objectives | Grammatical issue 'To deal deals with' in objectives | Grammatical issue 'To deals with' in objectives | Typo 'withy initial conditions' in CO 4 | Note about practice session: 'Students should practice the Flow Charts and algorithm of some important programs'",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

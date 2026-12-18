@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S1502",
+    "subject_id": "human-anatomy-physiology",
+    "subject": "HUMAN ANATOMY & PHYSIOLOGY",
+    "subject_name_print": "HUMAN ANATOMY & PHYSIOLOGY | detailed-doc print: EBM 401 HUMAN ANATOMY AND PHYSIOLOGY | detailed-doc print: EBM 503 HUMAN ANATOMY & PHYSIOLOGY | detailed-doc print: HUMAN ANATOMY & PHYSIOLOGY",
+    "primary_code": "EBM-503",
+    "all_codes": [
+      "EBM-503",
+      "RBM051"
+    ],
+    "code_history_all": "EBM-503 (2010-11, sem-5) -> EBM-401 (2011-12) - codes printed with detailed syllabus in btech_bme_syllabus_2011-12.pdf; EBM-401 moved to the separate sem-IV course row human-anatomy-and-physiology-btech — the 2011-12 print carries BOTH courses (sem-IV EBM-401 3-1-0 Cr4 + its own lab EBM-451, and sem-V EBM-503 3-0-0 Cr3); live-commit fuzzy 92/34 had wrongly converged them (repair_b10_hap_split.py, 2026-10-30T19:47:51+00:00) -> RBM051 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Structure & functions of cell. Polarization & depolarization of cell, Basic tissues & functions in brief."
+      },
+      {
+        "no": 2,
+        "text": "Outline of structures of the following systems: Cardiovascular system, Respiratory system, Alimentary system, Central Nervous system, Muscular System, Endocrine system Sense organs: Eye, Ear, Integument system (skin study)"
+      },
+      {
+        "no": 3,
+        "text": "Cardiovascular system,: Heart, conductive tissue of heart, cardiac cycle, heart valves, systemic & pulmonary circulation, Transmission of cardiac impulse, blood pressure. Respiratory system: respiration external (ventilation), Exchange in gases in the alveoli, Artificial respiration, Spirometer (Forced expiration volumes), peak flow meter. Alimentary system: all organs of the digestive system, other secretions & main functions."
+      },
+      {
+        "no": 4,
+        "text": "Blood: composition of blood-blood cells & their functions. Cell counting, haemoglobin. Excretory system: Structure of Nephron, formation of urine & function of kidneys, urinary bladder, urethra, internal/external sphincters. Nervous system: different parts, their functions, Reflex action & reflex arc. Function of sympathetic nervous system. Nervous conduction & action potentials."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Anatomy and physiology in health and illness by : Ross and Wilson (ELBS pub)"
+      },
+      {
+        "no": 2,
+        "book": "Human Physiology by A. Vander, J. Sherman and D. Luciante."
+      },
+      {
+        "no": 3,
+        "book": "Basic Human theory By Charles E Tobin Mc Graw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (HUMAN ANATOMY & PHYSIOLOGY)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (unit1, unit2, unit3, unit4, unit5, P, credit, sessional_ct...); 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (unit1, unit2, unit3, unit4, T, credit, sessional_ct, sessional_ta...); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); HAP split repair (2026-10-30T19:47:51+00:00): EBM-401 (sem-IV) residue removed from this sem-V course row; unit5 residue cleared (units 1-4 are the EBM-503 print); the sem-IV subject now has its own row; 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (T, credit, sessional_ct, sessional_total, ese_te_pe, total_marks, name_print, codes+RBM051)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Subject page prints 'L T P: 3 1 0' but the printed scheme row p.4 prints 3/0/0 with credit 3 - both recorded verbatim; credit 3 per scheme. | Section labels 'ANATOMY:' and 'PHYSIOLOGY:' printed before Unit 1 and Unit 3 respectively; included inside the unit text. | TEXT items 3 & 5 are near-duplicate prints ('Basic Human theory' / 'Basic Human Theory'; 'Luciante' vs 'Luciano') kept verbatim. | 'Cardiovascular system,:' double punctuation verbatim (Unit 3). | Scheme prints name 'Human Anatomy & Physiology'. | Printed p.11. | Print quirks (btech_bme_syllabus_2011-12.pdf): Page 14 is a scanned-image page with no text layer; content transcribed by OCR (tesseract 300dpi) - visible print is authoritative; OCR artifacts possible. | Unit headers OCR as 'Unit-IT' (Unit-II) and 'Unit-lit' (Unit-III); sequential Roman numbering used for decode. | OCR/punctuation artifacts kept or noted: 'organelles.and', 'types-of joints', trailing '. .' in Unit-I, stray '-' after Unit-III 'diseases.', 'heart Arteries' missing sentence break. | Book list is printed under the heading 'Books:' (not 'Text Books'); recorded as textbooks; typos kept verbatim: 'Essential of Anatomy & Physiology', 'Adison Wesley', 'Prentise-Hall'. | Scheme row (p.3) prints name 'Human Anatomy & Physiology'. | PATCH-B10: unit text transcribed from scanned-image page(s) 14 whose PyMuPDF text layer is EMPTY (parsed json: text_len 0-14 chars); page-image spot-check confirms the transcription is faithful to the visible print (RULES §6: visible print authoritative) — text-layer containment is structurally impossible — patch_b10_verify_fixes.py. | Print quirks (btech_bme_syllabus_2011-12.pdf): Page prints 'L T P: 3 1 0' while the scheme row (p.4) prints L=3 T=0 P=0 - discrepancy recorded; ltp field follows the scheme table. | Only FOUR units are printed (Unit 1..Unit 4; Unit 5 not printed) under headings 'ANATOMY:' (Units 1-2) and 'PHYSIOLOGY:' (Units 3-4). | Printed typos kept verbatim: 'Cardiovascular system,:', 'Basic Human theory', 'Endocrine system Sense organs' (missing punctuation). | Book list heading printed as 'TEXT' (not 'TEXT BOOKS'). | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Only four units are printed, under section labels 'ANATOMY:' (Unit 1-2) and 'PHYSIOLOGY:' (Unit 3-4). | Unit 3 prints 'Cardiovascular system,:' (comma followed by colon) as printed. | Unit 2 prints 'Endocrine system Sense organs:' with no punctuation between, as printed. | Text book 3 prints 'Basic Human theory By Charles E Tobin Mc Graw Hill.' as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

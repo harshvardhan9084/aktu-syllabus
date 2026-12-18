@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0365",
+    "subject_id": "bioprocess-engineering-i-lab",
+    "subject": "Bioprocess Engineering I Lab",
+    "subject_name_print": "Bioprocess Engineering I Lab",
+    "primary_code": "KBT451",
+    "all_codes": [
+      "KBT451"
+    ],
+    "code_history_all": "KBT451 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To find the thermal conductivity of liquid / gases"
+      },
+      {
+        "no": 2,
+        "exp": "To determine the local velocity pressure with the help of pilot tube"
+      },
+      {
+        "no": 3,
+        "exp": "To find out the thermal conductivities of Metal rod"
+      },
+      {
+        "no": 4,
+        "exp": "To study the characteristics of a centrifugal pump."
+      },
+      {
+        "no": 5,
+        "exp": "To determine the viscosity of a given viscous liquid by capillary tube flow method."
+      },
+      {
+        "no": 6,
+        "exp": "To differentiate between laminar and turbulent flow using Reynolds experiment."
+      },
+      {
+        "no": 7,
+        "exp": "To determine velocity through orifice meter, venture meter"
+      },
+      {
+        "no": 8,
+        "exp": "To determine the overall heat transfer coefficient in Parallel flow heat exchanger/counter flow heat exchanger"
+      },
+      {
+        "no": 9,
+        "exp": "To determine the drying characteristics of given sample"
+      },
+      {
+        "no": 10,
+        "exp": "To determine the minimum fluidization velocity in a fluidized bed and verifyexperimentally"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (Bioprocess Engineering I Lab)",
+    "source_history": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bt_y2_model-curriculum_2019-20.pdf; W10b(§6b): subject_type filled from own name-print/recorded evidence (lab; before preserved in corrections_json)",
+    "notes": "Print quirks (btech_bt_y2_model-curriculum_2019-20.pdf): NAME VARIANT: scheme table (p.3 row 6) prints 'Bioprocess Engineering I Lab'; syllabus page p.13 header prints 'Bioprocess Engineering Lab-I'. | Printed typos kept verbatim (p.13): 'pilot tube' (exp 2), 'venture meter' (exp 7), 'verifyexperimentally' run-on (exp 10). | No books/reference list printed on the lab page (p.13).",
+    "quality_flags": "corrected_W10B_TYPE_EVIDENCE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

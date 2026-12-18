@@ -1,0 +1,207 @@
+{
+  "data": {
+    "rr_id": "S2380",
+    "subject_id": "power-system-protection-laboratory",
+    "subject": "Power System Protection Laboratory",
+    "subject_name_print": "Power System Protection Laboratory",
+    "primary_code": "BEE751",
+    "all_codes": [
+      "BEE751"
+    ],
+    "code_history_all": "BEE751 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I Lab, Power System-II Lab and basic understanding of Scilab/MATLAB /Simulink/ PSCAD/MiPower",
+    "objectives_print": null,
+    "co_count": 3,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze the performance of various relays by testing their distinct characteristics."
+      },
+      {
+        "no": 2,
+        "text": "Test and evaluate the performance of various circuit breakers used for power system protection, comparing their operational characteristics and effectiveness."
+      },
+      {
+        "no": 3,
+        "text": "Formulate a program/simulation model for the analysis of various power system protection schemes using programming tools /software such as Scilab/MATLAB /Simulink/ PSCAD/ MiPower or any other open source software platform."
+      }
+    ],
+    "co_kls": "[\"K4\", \"K4\", \"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "L.P. Singh, “Digital Protection: Protective Relaying from Electromechanical to Microprocessor”, John Wiley & Sons, Inc."
+      },
+      {
+        "no": 2,
+        "book": "Badri Ram & D.N. Vishwakarma, “Power System Protection and Switchgear”, Tata McGraw Hill Education Private Limited"
+      },
+      {
+        "no": 3,
+        "book": "T.S. Madhav Rao, “Microprocessor-Based Protection Systems” ."
+      },
+      {
+        "no": 4,
+        "book": "M.S. Naidu and V. Kamaraju, “High Voltage Engineering”, McGraw Hill Education (India) Private Limited"
+      },
+      {
+        "no": 5,
+        "book": "Sunil S. Rao, “Switchgear and Protection”, Khanna Publishers."
+      },
+      {
+        "no": 6,
+        "book": "Y.G. Paithankar & S.R. Bhide, “Fundamentals of Power System Protection”, PHI; Second Edition."
+      },
+      {
+        "no": 7,
+        "book": "K. Umarao, “Computer Techniques and Models in Power System”, Wiley"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To observe and plot characteristics of:\nOvercurrent relay (IDMT)\nDirectional relay"
+      },
+      {
+        "no": 2,
+        "exp": "To observe and plot characteristics of:\nDifferential relay\nDistance relay"
+      },
+      {
+        "no": 3,
+        "exp": "To study the operation and characteristics of the electro-mechanical type over-voltage relay."
+      },
+      {
+        "no": 4,
+        "exp": "To study the gas-actuated Buchholz relay for an oil-filled transformer."
+      },
+      {
+        "no": 5,
+        "exp": "To simulate the various shunt faults in the transmission line using a three-phase fault simulator."
+      },
+      {
+        "no": 6,
+        "exp": "To study the effect of different shapes of electrodes on dielectric (air) breakdown."
+      },
+      {
+        "no": 7,
+        "exp": "Exponential impulse current test for determination of residual voltage like, as surge arresters."
+      },
+      {
+        "no": 8,
+        "exp": "To determine the critical flash-over voltage of a sphere gap assembly under varying atmospheric conditions."
+      },
+      {
+        "no": 9,
+        "exp": "To analyze capacitive current and short-line fault interruptions."
+      },
+      {
+        "no": 10,
+        "exp": "To implement protection schemes for alternators: stator, rotor, and reverse power protection."
+      },
+      {
+        "no": 11,
+        "exp": "To test and compare the performance of SF6, vacuum, and air circuit breakers."
+      },
+      {
+        "no": 12,
+        "exp": "Testing of MCB, MCCB and ELCB by load test."
+      },
+      {
+        "no": 13,
+        "exp": "To study the differential protection of a three-phase delta-delta connected transformer."
+      },
+      {
+        "no": 14,
+        "exp": "To study the protection of a three-phase induction motor using a numerical relay."
+      },
+      {
+        "no": 15,
+        "exp": "To simulate an overcurrent protection scheme with CT/PT."
+      },
+      {
+        "no": 16,
+        "exp": "To study of transmission line fault detection, classification and location estimation using distance relays by simulating different faults on the IEEE 9-bus test power system through PSCAD software or MATLAB/Simulink."
+      },
+      {
+        "no": 17,
+        "exp": "Study of Power Swing and its impact on distance relaying-based transmission line protection scheme through PSCAD software or MATLAB/Simulink."
+      },
+      {
+        "no": 18,
+        "exp": "Microprocessor/microcontroller-based overcurrent protection scheme using MATLAB or Arduino IDE."
+      },
+      {
+        "no": 19,
+        "exp": "To develop simple relay coordination logic using embedded systems or protection software."
+      },
+      {
+        "no": 20,
+        "exp": "To simulate digital relay operation for overcurrent, differential, or distance protection."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted",
+    "source_scheme_line": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (Power System Protection Laboratory)",
+    "source_history": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ee-en_y4_syllabus_2025-26.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee-en_y4_syllabus_2025-26.pdf): scheme-row-only partial: scheme row 4 (p.2) prints 'BEE751 Power Systems Protection Lab' (plural 'Systems'); lab page header (p.5) prints 'BEE751: Power System Protection Laboratory' (singular 'System'); both forms kept. | Printed note (p.5): 'Note: A Minimum of 10 experiments are to be performed from the following list by using hardware or on a software platform, preferably on Scilab/MATLAB /Simulink/ PSCAD/ MiPower or any any other equivalent open-source software platform.' — printed typo 'any any' kept verbatim. | Printed note under experiment list (p.6): '* Some of the Experiments from the above list can be performed on the virtual lab via the following virtual lab link: http://vlab.co.in/' | Experiments 1 and 2 print two sub-bullets each (bullet glyphs dropped by text layer); sub-bullets kept as newlines. | Experiment 7 print 'residual voltage like, as surge arresters' kept verbatim (p.5). | Experiment 16 print 'To study of transmission line fault detection...' kept verbatim (p.6). | Marks columns print '-' for CT/TA/Total/TE; PS=50, PE=50, Total=100 printed (p.2). | No unit-theory table printed for this lab (units omitted). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

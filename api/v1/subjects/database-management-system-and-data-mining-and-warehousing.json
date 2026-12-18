@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0766",
+    "subject_id": "database-management-system-and-data-mining-and-warehousing",
+    "subject": "Database Management System and Data Mining and Warehousing",
+    "subject_name_print": "DATABASE MANAGEMENT SYSTEM AND DATA MINING AND WAREHOUSING",
+    "primary_code": "ECS-019",
+    "all_codes": [
+      "ECS-019",
+      "NOE-085"
+    ],
+    "code_history_all": "ECS-019 (2009-10, sem-6) -> NOE-085 () - codes printed with detailed syllabus in btech_en_y4_syllabus.pdf; NOE083 printed on this  scheme for this subject — code stays owned by product-development per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: An overview of database management system, database system v/s file system, Database system concepts and architecture, data models schema and instances, data independence and data base language and interfaces, data definitions language, DML, overall database structure. Data Modeling using the Entity Relationship Model: ER model concepts, notation for ER diagram, mapping constraints, keys, concepts of super key, candidate key, primary key, generalization, aggregation, reduction of an ER diagrams to tables extended ER model, relationships of higher degree."
+      },
+      {
+        "no": 2,
+        "text": "Relational data Model and Language: Relational data model concepts, integrity constraints: entity integrity, referential integrity, keys constraints, domain constraints, relational algebra, relational calculus, tuple and domain calculus."
+      },
+      {
+        "no": 3,
+        "text": "Data Base Design & Normalization: Functional dependencies, normal forms, first, second and third normal forms,BCNF,inclusion dependences, loss less join decompositions, normalization using FD,MVD,and JDs, alternative approaches to database design."
+      },
+      {
+        "no": 4,
+        "text": "Foundation. Introduction to DATA Warehousing. Client / Server Computing model & Data Warehousing. Parallel processors & System. Distributed  DBMS implementations. Client /Server RDBMS Solutions."
+      },
+      {
+        "no": 5,
+        "text": "DATA Warehousing. Data Warehousing Components. Building a Data Warehouse. Mapping the Data Warehouse to a Multiprocessor Architecture. DBMS Schemas for Decision Support. Data Extraction, cleanup & Transformation Tools. Metadata. Data Mining: Introduction to data mining"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Korth,Silbertz,Sudarshan, “Database Concepts”,Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Date C.J., “An Introduction To Database System”, Addition Wesley"
+      },
+      {
+        "no": 3,
+        "book": "Alex Berson & Stephen J. Smith, “ Data Warehousing, Data Mining & OLAP”, Tata MCGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Mallach, Data Warehousing Syatem”, (MCGraw Hill)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Elmasri,Navathe, “Fundamentals of Database Systems”,Addition Wesley"
+      },
+      {
+        "no": 2,
+        "book": "Bipin C.Desai, “An Introduction to Database Systems, “Galgotia Publication"
+      },
+      {
+        "no": 3,
+        "book": "Majumdar & Bhattacharya, “Database Management System”, Tata Mc Graw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Ramakrishnan, Gehrke, “Database Management System”, Mc Graw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (DATABASE MANAGEMENT SYSTEM AND DATA MINING AND WAREHOUSING)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit1, unit2, P, textbooks); : scheme-line corroboration from btech_ee_y4_syllabus.pdf (no field changes; provenance/history extended); : detailed syllabus ingested/verified from btech_en_y4_syllabus.pdf (codes+NOE-085); NOE083  scheme print recorded as narrative; ownership stays with product-development; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Elective-I pool (p8) prints subject name 'Database Management System, Data Mining And Warehousing'; detailed header (p38) prints 'DATABASE MANAGEMENT SYSTEM AND DATA MINING AND WAREHOUSING' — both recorded. | Semester VI scheme slot 'Departmental Elective-I' (EEE-011- EEE-014) carries the pool; ECS-019 is listed in the Elective-I pool (p8). | Reference Books numbering restarts at 1 (printed 1-4). | Print quirks (btech_en_syllabus_2009-10.pdf): Elective-I pool row prints ‘Data Base Management System, Data Mining and Warehousing’ vs syllabus header ‘DATABASE MANAGEMENT SYSTEM AND DATA MINING AND WAREHOUSING’. | Print typos kept: ‘Syatem’ (for System), ‘Addition Wesley’ (for Addison), ‘forms,BCNF,inclusion’, ‘FD,MVD,and JDs’, ‘Systems”,Addition’. | Reference book numbering restarts at 1, as printed. | Print quirks (btech_ee_y4_syllabus.pdf): Unit-IV header begins with standalone fragment 'Foundation.' followed by 'Introduction to DATA Warehousing.' — possibly a broken or missing section title | Subject name is split across two lines in the header: 'DATABASE MANAGEMENT SYSTEM AND DATA MINING AND \nWAREHOUSING' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

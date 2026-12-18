@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S1472",
+    "subject_id": "high-speed-networks",
+    "subject": "High Speed Networks",
+    "subject_name_print": "HIGH SPEED NETWORKS",
+    "primary_code": "NCS-074",
+    "all_codes": [
+      "NCS-074"
+    ],
+    "code_history_all": "NCS-074 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 12, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "8 Frame Relay Networks – Asynchronous transfer  mode–ATM Protocol Architecture,ATM logical Connection – ATM Cell – ATM Service Categories – AAL. High Speed LAN’s: Fast Ethernet – Gigabit Ethernet– Fiber Channel – Wireless LAN’s, WiFiand WiMax Networks applications, requirements – Architecture of 802.11."
+      },
+      {
+        "no": 2,
+        "text": "8 Queuing Analysis – Queuing Models – Single Server Queues – Effects of Congestion –Congestion Control – Traffic Management – Congestion Control in Packet SwitchingNetworks  – Frame Relay Congestion Control."
+      },
+      {
+        "no": 3,
+        "text": "12 TCP Flow control – TCP Congestion Control – Retransmission – Timer Management –Exponential RTO backoff – KARN’s Algorithm – Window management – Performance ofTCP over ATM. Traffic and Congestion control in ATM – Requirements – Attributes –Traffic Management Frame work, Traffic Control – ABR traffic Management – ABR ratecontrol, RM cell formats – ABR Capacity allocations – GFR traffic management."
+      },
+      {
+        "no": 4,
+        "text": "8 Integrated Services Architecture – Approach, Components, Services- Queuing Discipline– FQ – PS – BRFQ – GPS – WFQ – Random Early Detection – Differentiated Services."
+      },
+      {
+        "no": 5,
+        "text": "8 RSVP – Goals & Characteristics, Data Flow, RSVP operations – Protocol Mechanisms– Multiprotocol Label Switching – Operations, Label Stacking – Protocol details – RTP– Protocol Architecture – Data Transfer Protocol– RTCP."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "William Stallings, “High speed networks and internet”, Second Edition, Pearson Education, 2002"
+      },
+      {
+        "no": 2,
+        "book": "Warland, Pravin Varaiya, “High performance communication networks”, Second Edition, Jean Harcourt Asia Pvt. Ltd. 2001"
+      },
+      {
+        "no": 3,
+        "book": "Irvan Pepelnjk, Jim Guichard, Jeff Apcar, “MPLS and VPN architecture”, Cisco Press, Volume 1 and 2, 2003."
+      },
+      {
+        "no": 4,
+        "book": "Abhijit S. Pandya, Ercan Sea, “ATM Technology for Broad Band Telecommunication Networks”, CRC Press, New York, 2004."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "William Stallings, “High speed networks and internet”, Second Edition, PearsonEducation, 2002"
+      },
+      {
+        "no": 2,
+        "book": "Warland, PravinVaraiya, “High performance communication networks”, SecondEdition, Jean Harcourt Asia Pvt. Ltd. 2001"
+      },
+      {
+        "no": 3,
+        "book": "IrvanPepelnjk, Jim Guichard, Jeff Apcar, “MPLS and VPN architecture”, CiscoPress, Volume 1 and 2, 2003."
+      },
+      {
+        "no": 4,
+        "book": "Abhijit S. Pandya, Ercan Sea, “ATM Technology for Broad Band TelecommunicationNetworks”, CRC Press, New York, 2004"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (HIGH SPEED NETWORKS)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective IV' (scheme row p.1, pool list p.3); pool list (p.3) prints name variant 'High Speed Network' vs syllabus page title 'HIGH SPEED NETWORKS'; pool code printed 'NCS-07 4' (space inside code). | footer_print: 'TOTAL: 44 PERIODS'. | Unit-III hour glued to heading in print ('UNIT III12'); recorded in lectures_per_unit. | Printed run-together words kept verbatim: 'Architecture,ATM', 'WiFiandWiMax', 'High SpeedLAN’s', 'Ethernet–', 'ofTCP', 'ABR ratecontrol', 'PearsonEducation', 'SecondEdition', 'IrvanPepelnjk', 'CiscoPress', 'TelecommunicationNetworks', 'PravinVaraiya'; book 2 has doubled comma ', , 2001'. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   44 PERIODS' followed by a stray '.' line. | Hour counts: I=8, II=8, III=12, IV=8, V=8. | Typos verbatim: 'WiFiand', 'Packet SwitchingNetworks', 'ofTCP', 'ABR ratecontrol', 'Warland', 'Irvan Pepelnjk', double comma in book 2. | Elective pool p.3 prints 'High Speed Network'. | Marks/credit from Sem-VII scheme slot row 'Departmental Elective IV' (p.1). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

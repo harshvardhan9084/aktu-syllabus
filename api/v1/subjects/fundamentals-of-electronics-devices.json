@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S1365",
+    "subject_id": "fundamentals-of-electronics-devices",
+    "subject": "FUNDAMENTALS OF ELECTRONICS DEVICES",
+    "subject_name_print": "EEC 301 FUNDAMENTALS OF ELECTRONICS DEVICES | detailed-doc print: FUNDAMENTAL OF ELECTRONIC DEVICES",
+    "primary_code": "EEC-301",
+    "all_codes": [
+      "EEC-301",
+      "NEC-302"
+    ],
+    "code_history_all": "EEC-301 (2011-12, sem-3) -> NEC-302 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Crystal Properties and charge Carriers in Semiconductors: Elemental and compound semiconductor materials, crystal lattice structure, Bonding forces and energy bands in solids, charge carriers in semiconductors, carrier concentrations, drift of carriers in electric and magnetic fields."
+      },
+      {
+        "no": 2,
+        "text": "Excess Carriers in Semiconductors: Optical absorption, luminescence, carrier life time and photo conductivity, diffusion of carriers."
+      },
+      {
+        "no": 3,
+        "text": "Junction Properties: Equilibrium conditions, biased junctions, steady state conditions, reverse bias break down, transient and AC conditions. Metal semiconductor junctions."
+      },
+      {
+        "no": 4,
+        "text": "Transistors: Metal-semiconductor-field-effect-transistors (MESFET), Metal-insulator-semiconductor-field-effect-transistors (MISFET), Metal oxide semiconductor field effect transistor (MOSFET): Construction, Operation and characteristics of above devices. Bipolar junction transistors: Fundamentals of BJT operation, amplification with BJTs"
+      },
+      {
+        "no": 5,
+        "text": "Some special devices: Photodiodes, photo detectors, solar cell, light emitting diodes, semi-conductor lasers, light emitting materials. Tunnel Diode: degenerate semiconductors, IMPATT diode; The transferred electron mechanism: The GUNN diode. P-N-P-N diode, semiconductor controlled rectifier (SCR), bilateral devices: DIAC, TRIAC, IGBT."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B. G. Streetman and S. Banerjee “Solid state electronics devices”, 5th Edition, PHI."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Alok Dutta, “Semiconductor Devices and circuits”, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "Donald A Neaman, “Semiconductor Physics and Devices Basic Principles” 3rd Ed TMH India."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 301 FUNDAMENTALS OF ELECTRONICS DEVICES)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, P, lpu, textbooks...); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Page prints 'Metal-insulator-semiconductor-field-effect-transistors (MISFET)' - kept verbatim. | Unit IV ends with a trailing comma after 'amplification with BJTs,' as printed. | Scheme row (p.2) prints name 'Fundamentals of Electronics Devices'. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Name prints 'Fundamental of Electronic Devices' (sic, 'Fundamental of') in both scheme (p.2) and detail page (p.5). | Unit-IV prints '(MISFET)' for Metal-insulator-semiconductor-field-effect-transistors (sic). | Text Book line is unnumbered in print ('Text Book: B. G. Streetman ...'); numbered positionally here. | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.2) prints name as 'Fundamentals of Electronics Devices' across two lines; detail header (p.6) prints 'EEC 301 FUNDAMENTALS OF ELECTRONICS DEVICES'. | No course outcomes/K-levels printed (2009-10 format); unit table format: Unit | Topic | Chapter/Section | Proposed number of Lectures. | Print quirks (): Chapter/section references printed per unit: I: 1.1-1.2, 3.1-3.4; II: 4.1-4.3, 4.4.1-4.4.4; III: 5.2-5.5, 5.7; IV: 6.3.1-6.3.2, 6.4.1-6.4.2, 6.5.1-6.5.2, 7.1-7.2; V: 8.1, 8.2.1, 8.2.3, 8.3, 8.4, 10.1, 10.2, 10.3.1, 10.3.2, 11.1-11.3 | Proposed lecture counts per unit: I:8, II:8, III:10, IV:6, V:8 | No course outcomes (COs) printed | No marks scheme printed | Credit not explicitly printed | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

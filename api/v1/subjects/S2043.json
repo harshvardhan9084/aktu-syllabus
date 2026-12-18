@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S2043",
+    "subject_id": "network-analysis-synthesis-lab",
+    "subject": "Network Analysis & Synthesis Lab",
+    "subject_name_print": "NETWORK ANALYSIS & SYNTHESIS LAB",
+    "primary_code": "NEC-351",
+    "all_codes": [
+      "NEC-351"
+    ],
+    "code_history_all": "NEC-351 (2014-15, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study and verification of network theorems with input signal of 1 kHz, 10kHz and 100kHz."
+      },
+      {
+        "no": 2,
+        "exp": "Verification of two port network parameters"
+      },
+      {
+        "no": 3,
+        "exp": "Step and Ramp response of series and parallel RC circuits"
+      },
+      {
+        "no": 4,
+        "exp": "Verification of properties of RC circuits"
+      },
+      {
+        "no": 5,
+        "exp": "Verification of properties of RL circuits"
+      },
+      {
+        "no": 6,
+        "exp": "Verification of properties of LC circuits"
+      },
+      {
+        "no": 7,
+        "exp": "Verification of inverting, non-inverting and voltage follower VCVS circuits using 741 op-amp"
+      },
+      {
+        "no": 8,
+        "exp": "Verification of inverting integrator using 741 op-amp"
+      },
+      {
+        "no": 9,
+        "exp": "Design a finite gain differential amplifier with infinite input impedance and verify the output response."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted",
+    "source_scheme_line": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (NETWORK ANALYSIS & SYNTHESIS LAB)",
+    "source_history": "btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (first ingestion 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ece-group_y2_syllabus_2014-15.pdf",
+    "notes": "Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Lab page header prints code with stray space: 'NEC- 351 NETWORK ANALYSIS & SYNTHESIS LAB'. | Scheme table (p.2) prints name 'Network Analysis & Synthesis Lab.' (trailing period).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010150",
+        "branch": "Instrumentation and Control Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 5
+  }
+}

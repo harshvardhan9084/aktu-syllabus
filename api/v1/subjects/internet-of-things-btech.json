@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S1658",
+    "subject_id": "internet-of-things-btech",
+    "subject": "Internet of Things",
+    "subject_name_print": "Internet of Things | detailed-doc print: Internet of Things (BCS070) | detailed-doc print: Internet of Things | detailed-doc print: Internet of Things (BCS070) | detailed-doc print: Internet of Things | detailed-doc print: Internet of Things | detail",
+    "primary_code": "BCS070",
+    "all_codes": [
+      "BCS070",
+      "KCS712",
+      "RCS-061",
+      "BCS070H",
+      "REE054",
+      "KECZ-076",
+      "RCS-E21"
+    ],
+    "code_history_all": "BCS070 (2025-26, sem-7) -> KCS712 (2024-25) - codes printed with detailed syllabus in btech_ai-ml_y4_syllabus_2024-25.pdf -> RCS-061 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> BCS070H (2025-26) - codes printed with detailed syllabus in btech_cse_y4_syllabus-hindi_2025-26.pdf -> REE054 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf -> KECZ-076 (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf -> RCS-E21 (2018-19) - codes printed with detailed syllabus in btech_it_structure-syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate basic concepts, principles and challenges in IoT."
+      },
+      {
+        "no": 2,
+        "text": "Illustrate functioning of hardware devices and sensors used for IoT."
+      },
+      {
+        "no": 3,
+        "text": "Analyze network communication aspects and protocols used in IoT."
+      },
+      {
+        "no": 4,
+        "text": "Apply IoT for developing real life applications using Arduino programming."
+      },
+      {
+        "no": 5,
+        "text": "To develop IoT infrastructure for popular applications"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Internet of Things (IoT): Vision, Definition, Conceptual Framework, Architectural view, technology behind IoT, Sources of the IoT, M2M Communication, IoT Examples. Design Principles for Connected Devices: IoT/M2M systems layers and design standardization, communication technologies, data enrichment and consolidation, ease of designing and affordability"
+      },
+      {
+        "no": 2,
+        "text": "Hardware for IoT: Sensors, Digital sensors, actuators, radio frequency identification (RFID) technology, wireless sensor networks, participatory sensing technology. Embedded Platforms for IoT: Embedded computing basics, Overview of IOT supported Hardware platforms such as Arduino, NetArduino, Raspberry pi, Beagle Bone, Intel Galileo boards and ARM cortex."
+      },
+      {
+        "no": 3,
+        "text": "Network & Communication aspects in IoT: Wireless Medium access issues, MAC protocol survey, Survey routing protocols, Sensor deployment & Node discovery, Data aggregation & dissemination"
+      },
+      {
+        "no": 4,
+        "text": "Programming the Arduino: Arduino Platform Boards Anatomy, Arduino IDE, coding, using emulator, using libraries, additions in Arduino, programming the Arduino for IoT."
+      },
+      {
+        "no": 5,
+        "text": "Challenges in IoT Design challenges: Development Challenges, Security Challenges, Other challenges IoT Applications: Smart Metering, E-health, City Automation, Automotive Applications, home automation, smart cards, communicating data with H/W units, mobiles, tablets, Designing of smart street lights in smart city."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Olivier Hersent, David Boswarthick, Omar Elloumi “The Internet of Things key applications and protocols”, Wiley, 2012."
+      },
+      {
+        "no": 2,
+        "book": "Jeeva Jose, “Internet of Things”, Khanna Publishing House, 2018."
+      },
+      {
+        "no": 3,
+        "book": "Michael Miller “The Internet of Things” by Pearson, 2015."
+      },
+      {
+        "no": 4,
+        "book": "Raj Kamal, “Internet of Things: Architecture and Design Principles”, McGraw-Hill, 2nd Edition, 2017."
+      },
+      {
+        "no": 5,
+        "book": "ArshdeepBahga, Vijay Madisetti, “Internet of Things: A Hands-On Approach”, 1ST edition, VPI publications, 2014"
+      },
+      {
+        "no": 6,
+        "book": "Adrian McEwen, Hakin Cassimally, “Designing the Internet of Things” Wiley, 2015."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted; btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted; btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted; btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted; btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted; btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted; btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted; btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted; btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted; btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (Internet of Things)",
+    "source_history": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (first ingestion 2025-26); btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (detailed syllabus ingested 2024-25); btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af pp.as-drafted (detailed syllabus ingested 2025-26); btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (detailed syllabus ingested 2025-26); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y4_syllabus_2025-26.pdf#89af67ea8623ebef pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y4_syllabus-hindi_2025-26.pdf#9a167706cb450082 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_csit-ce-it_y4_syllabus_2025-26.pdf#7c8d6a7615030114 pp.as-drafted (detailed syllabus ingested 2025-26); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23); btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted (detailed syllabus ingested 2025-26); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ai-ds_y4_syllabus_2025-26.pdf; 2024-25: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2024-25.pdf (codes+KCS712); 2025-26: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2025-26.pdf (P); 2025-26: detailed syllabus ingested/verified from btech_ce-cse_y4_syllabus_2025-26.pdf (co1, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_csbs_y4_syllabus_2025-26.pdf (unit2, unit4, co1, co3, co4, co5, textbooks, kls...); 2024-25: scheme-line corroboration from btech_csd_y4_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2025-26.pdf (unit2, unit4, co1, co3, co4, co5, textbooks, kls...); 2025-26: detailed syllabus ingested/verified from btech_cse-ai_y4_syllabus_2025-26.pdf (name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-aiml_y4_syllabus_2025-26.pdf (name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-cyber-security_y4_syllabus_2025-26.pdf (unit2, co1, co2, co3, co5, textbooks, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_cse-ds_y4_syllabus_2025-26.pdf (unit1, unit2, co1, co2, co3, co5, textbooks, kls...); 2025-26: detailed syllabus ingested/verified from btech_cse-iot_y4_syllabus_2025-26.pdf (unit1, textbooks, name_print); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-061); 2025-26: detailed syllabus ingested/verified from btech_cse_y4_syllabus-hindi_2025-26.pdf (co1, co2, co3, co4, co5, textbooks, kls, name_print...); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_csit-ce-it_y4_syllabus_2025-26.pdf (co1, co2, co3, co4, co5, kls, name_print); 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (codes+REE054); 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (codes+KECZ-076); 2025-26: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus_2025-26.pdf (textbooks, name_print); 2018-19: detailed syllabus ingested/verified from btech_it_structure-syllabus_2018-19.pdf (codes+RCS-E21); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: elective-credit-marks-from-scheme-slot-row-B**07*,detail-ltp-3-1-0-vs-slot-T-P-dashes | Print quirks (btech_ai-ds_y4_syllabus_2025-26.pdf): p.4 CO row 5 printed as 'CP 5' (for CO 5) — kept verbatim in co_label_print. | 'Ardunio' printed repeatedly (for Arduino), incl. lowercase 'ardunio' twice in Unit IV and in CO4 — kept verbatim. | Unit II prints 'IOT supported Hardware platforms' (case) — kept verbatim. | Detailed syllabus prints L-T-P '3-1-0' while scheme slot row B**07* prints T='-' P='-' with credit 3; credit/marks recorded from the slot row as printed. | subject_id 'internet-of-things' is owned by another course's row; id suffixed to 'internet-of-things-btech' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:internet-of-things — kept separate; course boundaries are real. | Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): CO 5 printed with label 'CP 5' (typo for CO 5) | Print typos kept: 'Ardunio'/'ardunio' (repeated), 'willey', 'DavidBoswarthick', 'ArshdeepBahga', 'Hakin Cassimally' | Detailed syllabus prints L-T-P '3-1-0' but Sem-VII scheme table (p.2) prints Dept. Elective-V as 3-0-0 | Unit 3 ends 'Data aggregation & dissemination' and unit 1 ends 'affordability' without trailing punctuation, as printed | Print quirks (btech_ai-ml_y4_syllabus_2025-26.pdf): CO 5 printed as 'CP 5' in the CO table (text layer and page parse agree) — kept verbatim with no_print 'CP 5'. | 'Ardunio' misspelling printed repeatedly (CO4, Unit-IV, Unit-IV body) — kept verbatim. | L-T-P on the detailed syllabus page prints '3-1-0' while the generic Sem-VII Deptt-Elective-IV scheme row prints L=3, T='-', P='-' — both recorded verbatim. | Text book 1 prints 'wiley' lowercase; book 5 prints 'ArshdeepBahga' and 'publications,2014' without spaces; book 6 prints 'Adrian McEwen,Hakin Cassimally' — kept verbatim. | Print quirks (btech_ce-cse_y4_syllabus_2025-26.pdf): CO 5 row label printed 'CP 5' (not 'CO 5') | 'Ardunio' misspelling printed throughout (Unit-IV heading, CO 4) | Detailed-syllabus L-T-P prints 3-1-0 while the shared Departmental Elective-IV scheme row prints L=3, T='-', P='-', credit 3 — printed discrepancy kept verbatim | credit/marks taken from the printed Departmental Elective-IV scheme row (p.2, shared by BCS070-BCS073) | Elective pool list on p.2 prints 'BCS070 Internet of Things' | Print quirks (btech_csbs_y4_syllabus_2025-26.pdf): Detailed L-T-P prints '3-1-0' while the scheme pool row for Department Elective-IV prints L=3, T='-', P='-', credit 3 — both recorded as printed | Print typos kept verbatim: 'Net Arduino' (U-II), 'IOT supported' (U-II), 'ArshdeepBahga' missing space and '1ST edition' (textbook 5); CO5 printed without full stop | Credit taken from printed scheme pool row 'B**07*' Department Elective-IV = 3 (p.2) | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): CO table prints the fifth outcome row label as 'CP 5' instead of 'CO 5' (verified on page image OCR) — recorded as CO no.5, label quirk kept verbatim. | 'Ardunio' misspelling printed throughout CO 4 and Unit IV ('Ardunio programming', 'Programming the Ardunio', 'Ardunio Platform Boards Anatomy', 'Ardunio IDE', 'additions in ardunio'); Unit II correctly prints 'Arduino' — all kept verbatim. | DETAILED SYLLABUS line prints L-T-P as '3-1-0' while the p.2 Sem-VII scheme table Departmental Elective rows print '3 0 0' (credit 3) — printed discrepancy recorded; L-T-P taken from the subject's own detailed-syllabus print. | Textbook 1 prints 'Olivier Hersent,David Boswarthick' and lowercase 'wiley'; textbook 5 prints 'ArshdeepBahga' and 'publications,2014'; textbook 6 prints 'Adrian McEwen,Hakin Cassimally' — kept verbatim. | Print quirks (btech_csd_y4_syllabus_2025-26.pdf): Fifth CO is printed with label 'CP 5' instead of 'CO 5' — kept verbatim, recorded as CO no 5. | 'Ardunio' printed throughout (typo for Arduino) — kept verbatim. | Listed in  | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (Internet of Things) (btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd p.19) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f, btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448, btech_ce-cse_y4_syllabus_2025-26.pdf#fb01885f539db1af) — no printed scheme row recoverable | W12a (owner directive D2 2026-11-13): noted typo(s) Ardunio FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

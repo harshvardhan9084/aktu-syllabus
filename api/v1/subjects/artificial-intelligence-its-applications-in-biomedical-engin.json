@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S0239",
+    "subject_id": "artificial-intelligence-its-applications-in-biomedical-engin",
+    "subject": "Artificial Intelligence & its Applications in Biomedical Engineering",
+    "subject_name_print": "EBM 803 Artificial Intelligence & its Applications in Biomedical Engineering | detailed-doc print: Artificial Intelligence & its Applications in Biomedical Engineering",
+    "primary_code": "EBM-803",
+    "all_codes": [
+      "EBM-803",
+      "RBM086"
+    ],
+    "code_history_all": "EBM-803 (2011-12, sem-8) -> RBM086 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Artificial neuron and neural networks, Feature selection. Types of learning, supervised and unsupervised learning, Supervised learning decision surfaces, Two, category separation, linearly separable sets, Multiple category classification problems, Relationship to neural network models, Comparison of methods, Applications."
+      },
+      {
+        "no": 2,
+        "text": "Unsupervised learning, Clustering, Kohonen network and competitive learning, Adaptive resonance theory (ART), Applications."
+      },
+      {
+        "no": 3,
+        "text": "Introduction, Foundation of Fuzzy system, Fuzzy systems at work; Fuzzy system design, Crisp V/s Fuzzy sets, Fuzzy sets to fuzzy event, Fuzzy logic, Practical fuzzy measures, Fuzzy set operations, properties of fuzzy sets, Fuzzification techniques, Relational inference, Compositional inference. Linguistic variables and logic operators, Inference using fuzzy variables, Fuzzy implication."
+      },
+      {
+        "no": 4,
+        "text": "Fuzzy systems and algorithms, Defuzzification, Adaptive fuzzy system algorithms, Expert systems v/s fuzzy inference engines, Basic fuzzy inference algorithm, Overall algorithm, Input data processing, Evaluating antecedent fuzzy variables, Left hand side computations; Right hand side computations, Output processing."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Genetic Algorithm, Application of AI in biomedical engineering."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Donna L. Hudson and Maurice E. Cohen. “Neural Networks and Artificial Intelligence for Biomedical Engineering”, Prentice Hall of India. Pvt. Ltd. New Delhi"
+      },
+      {
+        "no": 2,
+        "book": "Riza C. Berkan and Sheldon L. Trubatch. “Fuzzy systems Design Principles”, Standard Publishers and Distributors, Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Abraham Kandel and Gideon Langholz, “Fuzzy Control Systems”, CRC Press, Boca Raton."
+      },
+      {
+        "no": 4,
+        "book": "J.S.R. Jang, C.T. Sun and E. Mizutani, “Neuro, Fuzzy and soft computing”, Prentice Hall of India. Pvt. Ltd. New Delhi."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 803 Artificial Intelligence & its Applications in Biomedical Engineering)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (unit2, unit5, T, P, credit, sessional_ct, sessional_ta, ese_te_pe...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: unit_ocr_recovered_no_text_layer | Print quirks (btech_bme_syllabus_2011-12.pdf): Page 47 is a scanned-image page with no text layer; content transcribed by OCR (tesseract 300dpi) - visible print is authoritative. | Unit-III header OCR-decoded from 'UNIT-I1'; Unit 5 prints 'Application of Al in biomedical engineering.' ('Al' as decoded, likely AI). | Title printed over two lines ('...Applications in / Biomedical Engineering') with a stray '.' artifact at the line break in OCR. | 'Crisp V/s Fuzzy sets', 'Two, category separation' punctuation kept verbatim. | PATCH-B10: unit text transcribed from scanned-image page(s) 47 whose PyMuPDF text layer is EMPTY (parsed json: text_len 0-14 chars); page-image spot-check confirms the transcription is faithful to the visible print (RULES §6: visible print authoritative) — text-layer containment is structurally impossible — patch_b10_verify_fixes.py. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): p.19 is a scanned image with no text layer; unit/book text recovered by OCR (tesseract, 3x-upscaled embedded image; multiple psm runs). | UNIT-II: OCR shows a stray artifact between 'competitive' and 'learning' ('competitive ee learning' in two runs); transcribed as 'competitive learning' — token unresolved against visible print. | UNIT-III/UNIT-IV: OCR single-letter misreads corrected as artifacts ('Puzzy'->'Fuzzy', 'furry'->'fuzzy', 'uzzy'->'Fuzzy'); UNIT headings OCR'd as 'UNIT-IE'/'UNIT-III .' — transcribed as UNIT-II/UNIT-III. | UNIT-V print is short ('Introduction to Genetic Algorithm, Application of AI in biomedical engineering.'); OCR 'Al' transcribed as 'AI' (artifact). | TB-1 full title recovered as 'Neural Networks and Artificial Intelligence for Biomedical Engineering' (shorter OCR read dropped part of the title in one run). | Printed oddities kept verbatim: 'Two, category separation' (UNIT-I), 'V/s' (UNIT-III), 'Fuzzy systems at work;' punctuation, 'Maurice E. Cohen.' spacing. | patch-b11: units transcribed from scanned page with empty text layer (page-image spot-check by orchestrator confirmed faithful print; RULES §6 visible print authoritative). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

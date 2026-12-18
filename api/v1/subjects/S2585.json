@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S2585",
+    "subject_id": "renewable-source-of-energy-operation-research",
+    "subject": "Renewable Source of Energy/ Operation Research",
+    "subject_name_print": "Renewable Source of Energy/ Operation Research",
+    "primary_code": "KOE060B",
+    "all_codes": [
+      "KOE060B"
+    ],
+    "code_history_all": "KOE060B ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Definition and scope of operations research"
+      },
+      {
+        "no": 2,
+        "text": "Linear Programming: Two variable Linear Programming model and Graphical method of solution, Simplex method,"
+      },
+      {
+        "no": 3,
+        "text": "Types of transportation problems, mathematical models, transportation algorithms,"
+      },
+      {
+        "no": 4,
+        "text": "Network Techniques: Shortest path model, minimum spanning"
+      },
+      {
+        "no": 5,
+        "text": "Models of inventory, operation of inventory system."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Definition and scope of operations research (OR), OR model, solving the OR model, art of modelling, phases of OR study. Linear Programming: Two variable Linear Programming model and Graphical method of solution, Simplex method, Dual Simplex method, special cases of Linear Programming, duality, sensitivity analysis. Total Lectures required =8"
+      },
+      {
+        "no": 2,
+        "text": "Transportation Problems: Types of transportation problems, mathematical models, transportation algorithms, Assignment: Allocation and assignment problems and models, processing of job through machines. Total Lectures required =7"
+      },
+      {
+        "no": 3,
+        "text": "Network Techniques: Shortest path model, minimum spanning Tree Problem, Max-Flow problem and Min-cost problem. Project Management: Phases of project management, guidelines for network construction, CPM and PERT. Total Lectures required =7"
+      },
+      {
+        "no": 4,
+        "text": "Theory of Games : Rectangular games, Minimax theorem, graphical solution of 2 x n or m x 2 games, game with mixed strategies, reduction to linear programming model. Quality Systems: Elements of Queuing model, generalized poisson queing model, single server models."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Raja etal, “Introduction to Non-Conventional Energy Resources” Scitech Publications."
+      },
+      {
+        "no": 2,
+        "book": "John Twideu and Tony Weir, “Renewal Energy Resources” BSP Publications, 2006."
+      },
+      {
+        "no": 3,
+        "book": "M.V.R. Koteswara Rao, “Energy Resources: Conventional & Non-Conventional” BSP Publications,2006."
+      },
+      {
+        "no": 4,
+        "book": "D.S. Chauhan,”Non-conventional Energy Resources” New Age International."
+      },
+      {
+        "no": 5,
+        "book": "C.S. Solanki, “Renewal Energy Technologies: A Practical Guide for Beginners” PHI Learning."
+      },
+      {
+        "no": 6,
+        "book": "Peter Auer, \"Advances in Energy System and Technology\". Vol. 1 & II Edited by Academic Press."
+      },
+      {
+        "no": 7,
+        "book": "Godfrey Boyle,“ Renewable Energy Power For A Sustainable Future”, Oxford University Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#6ad16d983268fda9 pp.as-drafted",
+    "source_scheme_line": "#6ad16d983268fda9 pp.as-drafted (Renewable Source of Energy/ Operation Research)",
+    "source_history": "#6ad16d983268fda9 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): Subject consists of two parts: Renewable Source of Energy (textbooks listed) and Operations Research (units and COs). | LTP printed only for Operations Research: (L T P 3 0 0). | Unit-IV has no 'Total Lectures required' line. | Page number '20' appears at top of extracted text. | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

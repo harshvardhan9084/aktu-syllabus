@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S1426",
+    "subject_id": "graph-theory-mca",
+    "subject": "GRAPH THEORY",
+    "subject_name_print": "GRAPH THEORY",
+    "primary_code": "NBC-803",
+    "all_codes": [
+      "NBC-803",
+      "RCAI-602"
+    ],
+    "code_history_all": "NBC-803 (2016-17, sem-8) -> RCAI-602 (2019-20) - codes printed with detailed syllabus in mca-integrated_y3_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I \nGraphs, sub-graphs, some basic properties, Walks, Path & circuits, Connected graphs, Disconnected graphs and \ncomponent, Euler and Hamiltonian graphs, The traveling sales man problem, Various operation on graphs."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II \nTrees and fundamental circuits, distance diameters, radius and pendent vertices, rooted and binary trees, on counting \ntrees, spanning trees, fundamental circuits, finding all spanning trees of a graph and a weighted graph, algorithms of \nprimes, Kruskal’s and Dijkstra Algorithms. \nCut-sets and cut vertices, some properties, All cut sets in a graph, Fundamental circuit and cut sets, Connectivity and \nseperatability, Network flows, mincut theorem, Planar graphs, Combinatorial and geometric dual, Kuratowski to graph \ndetection of planarity, Geometric dual, Some more criterion of planarity, Thickness and Crossings."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III \nVector space of a graph and vectors, basis vector, cut set vector, circuit vector, circuit and cut set verses subspaces, \northogonal vectors and subspaces, incidence matrix of graph, sub matrices of A(G), circuit matrix, cut set matrix, path \nmatrix and relationships among Af, Bf, and Cf, fundamental circuit matrix and rank of B, adjacency matrices, rank- \nnullity theorem."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV \nColoring and covering partitioning of graph, Chromatic number, Chromatic partitioning, Chromatic polynomials, \nMatching, covering, Four color problem."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V \nDirected graph, Types of directed graphs, Directed paths and connectedness, Euler digraph, Trees with directed edges, \nFundamental circuit in digraph, Matrices A, B, C of digraph adjacency matrix of digraph, Enumeration and its types, \nCounting of labeled and unlabeled trees, Polya’s theorem, Graph enumeration with polyas theorem, Graph theoretic \nalgorithm."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Deo N., “Graph Theory”, PHI."
+      },
+      {
+        "no": 2,
+        "book": "Harary F., “Graph Theory-With Applications to Engineering and Computer Science”, Narosa Publishing House."
+      },
+      {
+        "no": 3,
+        "book": "Singh S. B., “Combinatorics and Graph Theory”, Khanna Book Publishing."
+      },
+      {
+        "no": 4,
+        "book": "Joshi K. D., “Foundations of discrete mathematics”, New Age International."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (GRAPH THEORY)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17); mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; 2019-20: detailed syllabus ingested/verified from mca-integrated_y3_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, P, credit, sessional_ct...)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): References numbered 3, 4, 5 instead of 1, 2, 3 | Unit 1 uses digit while others use Roman numerals | Typo 'seperatability' | Typo 'dijkstra' | Typo 'polyas' vs 'Polya' | Last reference incomplete | subject_id 'graph-theory' is owned by another course's row; id suffixed to 'graph-theory-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:graph-theory — kept separate; course boundaries are real. | Print quirks (mca-integrated_y3_syllabus-cbcs_2019-20.pdf): Title printed as 'RCAI-602 :GRAPH THEORY' with a space before GRAPH. | Misspelling 'seperatability' in Unit II. | 'primes' appears instead of 'Prim's' in Unit II. | Phrase 'Kuratowski to graph detection of planarity' is grammatically odd. | 'on counting trees' in Unit II is unusual phrasing. | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (GRAPH THEORY) (mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5 p.2) | W10g probe: no_print_found @ cited scheme docs scanned (mca-integrated_y3_syllabus-cbcs_2019-20.pdf#25cf90c3dc6e39c5, mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

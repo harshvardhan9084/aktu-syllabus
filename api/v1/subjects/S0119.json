@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S0119",
+    "subject_id": "air-pollution-and-control-equipment",
+    "subject": "Air pollution and control equipment",
+    "subject_name_print": "Air pollution and  control equipment",
+    "primary_code": "ECH031",
+    "all_codes": [
+      "ECH031"
+    ],
+    "code_history_all": "ECH031 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Air Pollutant Sources, Effects and Clean Air Acts: Pollution of air: Sources and effects of air pollutants on physical environment and living systems, Monitoring of air pollution, Air pollution Laws and national standard [5]"
+      },
+      {
+        "no": 2,
+        "text": "Air Pollutant Formation, Dipersion, Analysis: Formation of pollutants through large-scale combustion of fossil fuels, mineral processing, automobiles in urban areas and at source minimisation of release - Meteorological aspects of air pollutant dispersion. Chemical reactions in a contaminated atmosphere, urban air pollution, acid rain, Air sampling and measurement, Analysis of air pollutants. [8]"
+      },
+      {
+        "no": 3,
+        "text": "Air Pollution Control Methods for Particulates Removal: Control Methods – Source Correction methods - Particulate emission control: Dry techniques: Design of industrial dust collectors, gravity settling chambers, cyclone and multiclone separators, fabric & Fibrous filters, electrostatic precipitators, relative merits and demerits, overall selection of gas cleaning equipment, economics. Wet techniques: Design of wet dust collection, wet cyclone, empty scrubber, column (packed) scrubber, ventury scrubber, suitability, merits and demerits, economics. [10]"
+      },
+      {
+        "no": 4,
+        "text": "Control of Specific Gaseous Pollutants: Cleaning of Gaseous effluents - Control of sulphur dioxide emission by various methods - Control of nitrogen oxides in combustion products - Control of release of carbon monoxide and hydrocarbons to the atmosphere; Case studies: Role of APC techniques in coal fired thermal power plants,cement plant and petroleum refinery [10]"
+      },
+      {
+        "no": 5,
+        "text": "Noise Pollution and Control: Sound pressure, Power and Intensity - Measures of Noise-Outdoor noise propagation- Indoor Noise propagation- Noise Control [7]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.G. Verma, H. Brauer,\" Air Pollution Control Equipments\", Springer, Verlag Berlin, 1981"
+      },
+      {
+        "no": 2,
+        "book": "M.N. Rao and H.V.N. Rao, \"Air Pollution\", Tata McGraw Hill, New Delhi, 1993"
+      },
+      {
+        "no": 3,
+        "book": "Rao C .S. \"Environmental Pollution Control Engineering,” 2nd Edition, New Age International Publishers, 2006"
+      },
+      {
+        "no": 4,
+        "book": "A. P. Sincero and G.A. Sincero Environmental Engineering: A Design Approach, Prentice Hall of India Pvt Ltd, N.Delhi, 1996"
+      },
+      {
+        "no": 5,
+        "book": "Air Pollution Control Equipment: Selection, Design, Operation and Maintenance, Louis Theodore (Editor), Anthony J. Buonicore (Editor), Springer-Verlag Telos, 1994"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (Air pollution and  control equipment)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): CODE PRINT ERROR in scheme (p.6): Departmental Elective -III row prints code range 'EOE031- EOE034' but the printed elective list below the table gives 'ECH 031: Air Pollution and Control Equipments' — ECH 031-034 are the actual elective codes; the row's EOE range is transcribed as printed | Heading printed in title case with double space 'Air pollution and  control equipment'; elective list prints plural 'Equipments' | Printed typos kept verbatim: 'Dipersion', 'ventury', 'plants,cement' | Books list header printed 'Suggested Books:'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S0749",
+    "subject_id": "data-structure-using-c-lab",
+    "subject": "Data Structure using C Lab",
+    "subject_name_print": "Data Structure using C Lab | detailed-doc print: KCS 351 DATA STRUCTURE USING C LAB",
+    "primary_code": "KCS351",
+    "all_codes": [
+      "KCS351"
+    ],
+    "code_history_all": "KCS351 (2021-22, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Sorting Algorithms-Non-Recursive."
+      },
+      {
+        "no": 2,
+        "exp": "Sorting Algorithms-Recursive."
+      },
+      {
+        "no": 3,
+        "exp": "Searching Algorithm."
+      },
+      {
+        "no": 4,
+        "exp": "Implementation of Stack using Array."
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of Queue using Array."
+      },
+      {
+        "no": 6,
+        "exp": "Implementation of Circular Queue using Array."
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of Stack using Linked List."
+      },
+      {
+        "no": 8,
+        "exp": "Implementation of Queue using Linked List."
+      },
+      {
+        "no": 9,
+        "exp": "Implementation of Circular Queue using Linked List."
+      },
+      {
+        "no": 10,
+        "exp": "Implementation of Tree Structures, Binary Tree, Tree Traversal, Binary Search Tree, Insertion and Deletion in BST."
+      },
+      {
+        "no": 11,
+        "exp": "Graph Implementation, BFS, DFS, Minimum cost spanning tree, shortest path algorithm."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted",
+    "source_scheme_line": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (6 KCS351 Data Structures Using C Lab 0 0 2 25 25 50 1)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (first ingestion 2021-22); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf; 2022-23: detailed syllabus ingested/verified from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (L, T, type, name_print); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); KCS351 ownership recorded per the 2019-20 print (code-reassigned KCS351: owned by data-structure-using-c-lab; name identity -> data-structures-using-c-lab | TI); 2019-20: scheme-line corroboration from btech_it_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); KCS351 ownership recorded per the 2019-20 print (code-reassigned KCS351: owned by data-structure-using-c-lab; name identity -> data-structures-using-c-lab | TI)",
+    "notes": "Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Detailed-syllabus heading prints 'Data Structure using C Lab (KCS351)' while the scheme row prints 'Data Structures Using C Lab' — both transcribed. | No course-outcome table, unit table or book list is printed for this lab; marks print as PS 25 (Evaluation Scheme group) + PE 25 (End Semester group), Total 50, Credit 1. | code-reuse: printed code(s) KCS351 also owner-row(s) data-structure-lab (Data Structures Lab) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse) | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): Prints intro line 'Write C Programs to illustrate the concept of the following:' before the experiment list. | No COs, units, lectures, objectives or books printed for this lab; L-T-P 0-0-2, PS 25 / PE 25 / Total 50, Credit 1 from the Sem-III scheme row (p.2 row 6). | Scheme table (p.2 row 6) prints subject name 'Data Structures Using C Lab' (plural 'Structures') while the detail header prints 'DATA STRUCTURE USING C LAB'. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Scheme table prints 'Data Structures Using C Lab'; detail header prints 'Data Structure using C Lab (KCS351)' — both kept; no detailed COs or unit syllabus printed for labs in this document. | Scheme marks columns for lab rows: sessional CT/TA/Total printed blank; end-semester PS=25, PE=25, Total=50, Credit=1. | Print quirks (btech_it_y2_model-curriculum_2019-20.pdf): Lab: no unit theory by print design; experiment list only | Detailed heading prints 'Data Structure using C Lab'; scheme row (p.2) prints 'Data Structures Using C Lab' — both transcribed | Marks: CT/TA/sessional-Total/TE printed blank; PS 25, PE 25, Total 50, Credit 1",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 4
+  }
+}

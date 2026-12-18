@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0288",
+    "subject_id": "basic-electrical-lab",
+    "subject": "BASIC ELECTRICAL LAB",
+    "subject_name_print": "BASIC ELECTRICAL LAB",
+    "primary_code": "RAG152",
+    "all_codes": [
+      "RAG152"
+    ],
+    "code_history_all": "RAG152 (2016-17, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Thareja B L & Theraja AK. 2005. A text book of Electrical Technology. Vol.  I  S. Chand & Company LTD., New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Theraja B L & Theraja AK 2005. A text book of Electrical Technology. Vol.  II S.Chand & Company LTD., New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Vincent Del Toro. 2000. Electrical Engineering Fundamentals. Prentice-Hall of India Private LTD., New Delhi."
+      },
+      {
+        "no": 4,
+        "book": "Anwani  M L. 1997. Basic Electrical Engineering. Dhanpat Rai & Co.(P) LTD. New Delhi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "(a)To obtain load characteristics of D.C. shunt/series /compound generator;"
+      },
+      {
+        "no": 2,
+        "exp": "(b)To study characteristics of DC shunt/ series motors;"
+      },
+      {
+        "no": 3,
+        "exp": "(c)To study D.C. motor starters;"
+      },
+      {
+        "no": 4,
+        "exp": "(d)To perform load-test on 3 ph. induction motor & to plot torque V/S speed characteristics;"
+      },
+      {
+        "no": 5,
+        "exp": "(e)To perform no-load & blocked –rotor tests on 3 ph. Induction motor to obtain equivalent ckt. Parameters & to draw circle diagram;"
+      },
+      {
+        "no": 6,
+        "exp": "(f)To study the speed control of 3 ph. induction motor by cascading of two induction motors, i.e. by feeding the slip power of one motor into the other motor;"
+      },
+      {
+        "no": 7,
+        "exp": "(g)To study star- delta starters physically and (a) to draw electrical connection diagram (b) to start the 3 ph. induction motor using it. (c) to reverse the direction of 3 ph. I.M.;"
+      },
+      {
+        "no": 8,
+        "exp": "(h) To start a 3-phase slip –ring induction motor by inserting different levels of resistance in the rotor ckt. And to plot torque –speed characteristics;"
+      },
+      {
+        "no": 9,
+        "exp": "(i)To perform no load & blocked –rotor test on 1 ph. induction motor & to determine the parameters of equivalent ckt. Drawn on the basis of double revolving field theory;"
+      },
+      {
+        "no": 10,
+        "exp": "(j) To perform load –test on 1 ph. induction motor & plot torque –speed characteristics;"
+      },
+      {
+        "no": 11,
+        "exp": "(k)To study power consumed in a three-phase circuit; Two lights in series controlled by one switch; Two lights in parallel controlled by one switch."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (BASIC ELECTRICAL LAB)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf",
+    "notes": "Print quirks (btech_ag_syllabus_2016-17.pdf): 'Suggested Reading' list printed p.10 directly after the lab experiments; attached here (serves the Basic Electrical course pair, RAG-103 + RAG-152).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

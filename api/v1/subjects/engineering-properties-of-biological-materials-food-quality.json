@@ -1,0 +1,103 @@
+{
+  "data": {
+    "rr_id": "S1088",
+    "subject_id": "engineering-properties-of-biological-materials-food-quality",
+    "subject": "Engineering Properties of Biological Materials & Food Quality",
+    "subject_name_print": "ENGINEERING PROPERTIES OF BIOLOGICAL MATERIALS & FOOD QUALITY   (EAG-602)     3 (2+1) | detailed-doc print: ENGINEERING PROPERTIES OF BIOLOGICAL MATERIAL",
+    "primary_code": "EAG-602",
+    "all_codes": [
+      "EAG-602",
+      "NAG-505"
+    ],
+    "code_history_all": "EAG-602 (2011-12, sem-6) -> NAG-505 (2015-16) - codes printed with detailed syllabus in btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Importance of engineering properties of biological materials, Physical properties like shape, size, volume, density, roundness, sphericity, surface area."
+      },
+      {
+        "no": 2,
+        "text": "Thermal properties like thermal conductivity, specific heat & thermal diffusivity.mesurement of colour, flavour, consistency, viscosity, txture and their relationship with food quality and composition."
+      },
+      {
+        "no": 3,
+        "text": "Rheological characteristics like stress, strain time effects, rheological models and their equations."
+      },
+      {
+        "no": 4,
+        "text": "Aerodynamic characteristics and fractional properties. Application of engineering properties in handling processing machines and storage structure."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Physical properties of plant and animal materials by N.N. Mohenensin"
+      },
+      {
+        "no": 2,
+        "book": "Engineering properties of foods by Rao, M.A and Rizvi.S.S.H"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted; btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (ENGINEERING PROPERTIES OF BIOLOGICAL MATERIALS & FOOD QUALITY   (EAG-602)     3 (2+1))",
+    "source_history": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (first ingestion 2011-12); btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ag_syllabus_2011-12.pdf; 2015-16: detailed syllabus ingested/verified from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, P, name_print, codes+NAG-505); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_syllabus_2011-12.pdf): only Unit-I..Unit-IV printed; no Unit-V printed | Unit-IV prints 'Codex Alimantarious Commission' (kept verbatim) | book 1 prints 'Mohenensin' (kept verbatim) | Unit-III ends with a trailing comma in print (kept verbatim) | scheme table p.2 prints subject name 'EPBM & Food Quality' | Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Heading prints code as 'NAG -505' (space before hyphen) — code recorded as NAG-505. | Only four units printed (Unit-1..Unit-4); no Unit-V printed for this subject. | Typos kept verbatim: 'diffusivity.mesurement' and 'txture' (Unit-2); 'Mohenensin' (textbook 1); 'Rizvi.,S.S.H' (textbook 2). | Scheme table (p.2) prints subject name 'EPBM'; page prints credit notation '3(2+1)'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

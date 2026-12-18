@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0781",
+    "subject_id": "deep-learning-lab",
+    "subject": "Deep Learning Lab",
+    "subject_name_print": "DEEP LEARNING LAB | detailed-doc print: BAI751\n        DEEP LEARNING LAB",
+    "primary_code": "BAI751",
+    "all_codes": [
+      "BAI751"
+    ],
+    "code_history_all": "BAI751 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of neural networks and activation functions"
+      },
+      {
+        "no": 2,
+        "text": "Implement and visualize basic feedforward and convolutional neural networks"
+      },
+      {
+        "no": 3,
+        "text": "Train, validate, and evaluate deep learning models on standard datasets"
+      },
+      {
+        "no": 4,
+        "text": "Use popular deep learning libraries such as TensorFlow/Keras or PyTorch"
+      },
+      {
+        "no": 5,
+        "text": "Apply deep learning concepts to real-world use cases like image classification and digit recognition"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a python program to Implement Perceptron for understanding single-layer neural network?"
+      },
+      {
+        "no": 2,
+        "exp": "Write a program to Visualize Activation Functions (Sigmoid, ReLU, Tanh)?"
+      },
+      {
+        "no": 3,
+        "exp": "Write a program to Build a Simple Feedforward Neural Network?"
+      },
+      {
+        "no": 4,
+        "exp": "Write a program to MNIST Digit Classification using Keras?"
+      },
+      {
+        "no": 5,
+        "exp": "Write a program to Create and Visualize CNN Layers ."
+      },
+      {
+        "no": 6,
+        "exp": "Write a program to CIFAR-10 Image Classification for understanding Multiclass image classification using CNN."
+      },
+      {
+        "no": 7,
+        "exp": "Write a  program to implement Image Augmentation Techniques for application of preprocessing & transformation?"
+      },
+      {
+        "no": 8,
+        "exp": "Write a program by Use of Dropout for Regularization to Improve model generalization?"
+      },
+      {
+        "no": 9,
+        "exp": "Write a program  to Build Model Using PyTorch?"
+      },
+      {
+        "no": 10,
+        "exp": "Write a program to Compare Training with and without Batch Normalization for Analyzing performance and convergence?"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted; btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted; btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted; btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted; btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (DEEP LEARNING LAB)",
+    "source_history": "btech_ai-ds_y4_syllabus_2025-26.pdf#8eb638f354efde6f pp.as-drafted (first ingestion 2025-26); btech_ai-ml_y4_syllabus_2025-26.pdf#8e50ee28f4f1f448 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ai_y4_syllabus_2025-26.pdf#36841cb2de67c135 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-aiml_y4_syllabus_2025-26.pdf#d04681abf259f067 pp.as-drafted (detailed syllabus ingested 2025-26); btech_cse-ds_y4_syllabus_2025-26.pdf#5c2cd8a2b9725f13 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ai-ds_y4_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from btech_ai-ml_y4_syllabus_2025-26.pdf (L, T, experiments); 2025-26: detailed syllabus ingested/verified from btech_cse-ai_y4_syllabus_2025-26.pdf (experiments); 2025-26: scheme-line corroboration from btech_cse-aiml_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); 2025-26: detailed syllabus ingested/verified from btech_cse-ds_y4_syllabus_2025-26.pdf (name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ai-ds_y4_syllabus_2025-26.pdf): p.8 detailed heading prints all-caps 'DEEP LEARNING LAB' while scheme table (p.2) prints 'Deep Learning Lab'; name kept from scheme row, name_print from detailed heading. | Marks columns print CT/TA/Total and TE blank; PS=50, PE=50, Total=100 (column positions verified against header x-coordinates). | Print quirks (btech_ai-ml_y4_syllabus_2025-26.pdf): Detailed page prints experiments list only — no units, no books. | Scheme row: L-T-P 0-0-2, PS=50, PE=50, Total=100, Credit=1. | Heading printed 'BAI751         DEEP LEARNING LAB' (all caps). | Experiment 9 printed with extra space 'program  to' (collapsed to single space in transcription). | Print quirks (btech_cse-ai_y4_syllabus_2025-26.pdf): Detailed-syllabus page prints no L-T-P; L-T-P (0-0-2), credit (1) and marks (PS=50, PE=50, Total=100) are printed only in the Sem-VII scheme row. | Scheme-row name print 'Deep Learning Lab' vs own-page print 'DEEP LEARNING LAB'. | Experiment 5 prints 'Write a program to Create and Visualize CNN Layers .' (space before the full stop); experiment 7 prints a double space in 'Write a  program'; experiment 9 prints a double space in 'program  to'. | Print quirks (btech_cse-aiml_y4_syllabus_2025-26.pdf): Detailed heading p.8 prints '        DEEP LEARNING LAB' (all caps, indented) vs scheme row p.2 'Deep Learning Lab' | Experiment 5 ends with '.' while other experiments end with '?' (as printed) | Double spaces as printed in experiment 7 ('Write a  program') and experiment 9 ('program  to') | Scheme row marks: PS=50, PE=50, Total=100, Credit=1 (CT/TA/Total sessional cells printed blank) | Printed note: 'Note: The Instructor may add/delete/modify/tune experiments' (recorded in non_subject_rows) | Print quirks (btech_cse-ds_y4_syllabus_2025-26.pdf): p.8 heading printed on two lines: 'BAI751' / '        DEEP LEARNING LAB' (all caps, leading spaces) — verbatim | p.8 detailed syllabus is a printed experiments list (no Units, no textbooks) | p.8 experiment 5 prints 'Write a program to Create and Visualize CNN Layers .' (space before period); experiment 7 prints 'Write a  program' (double space); experiment 8 prints 'Write a program by Use of Dropout...'; experiment 9 prints 'Write a program  to Build Model Using PyTorch?' (double space) — verbatim | Scheme row prints CT/TA/Total blank and marks in printed columns PS 50 / PE 50, Total 100, Credit 1 (End Semester column blank); text layer collapses blank cells — column mapping verified against page-2 print | p.8 CO preamble prints 'At the end of course, the student will be able to' — verbatim",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

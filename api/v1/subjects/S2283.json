@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2283",
+    "subject_id": "physical-design-for-vlsi-circuits",
+    "subject": "PHYSICAL DESIGN FOR VLSI CIRCUITS",
+    "subject_name_print": "PHYSICAL DESIGN FOR VLSI CIRCUITS",
+    "primary_code": "BVL602",
+    "all_codes": [
+      "BVL602"
+    ],
+    "code_history_all": "BVL602 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understood the physical design flow and different VLSI design styles."
+      },
+      {
+        "no": 2,
+        "text": "Apply partitioning in a given circuit."
+      },
+      {
+        "no": 3,
+        "text": "Design and optimized floorplans of a circuit."
+      },
+      {
+        "no": 4,
+        "text": "Optimize placements on the silicon chip and perform complex routing using algorithms."
+      },
+      {
+        "no": 5,
+        "text": "Design clock trees to distribute the clock signals on the chip while satisfying various constraints like clock skew and wire length."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: VLSI Design flow, Physical Design Cycle, VLSI Design Styles,\nCommon EDA Terminology.\nPartitioning – Problem formulation, Classification of Partitioning algorithms,\nKernighan-Lin Algorithm, Simulated Annealing, Fiduccia-Mattheyses (FM)\nAlgorithm."
+      },
+      {
+        "no": 2,
+        "text": "Floor Planning – Problem formulation, Classification of floor planning\nalgorithms, constraint-based floor planning, Rectangular Dualization,\nPin Assignment – Problem formulation, Classification of pin assignment\nalgorithms, General and channel Pin assignments."
+      },
+      {
+        "no": 3,
+        "text": "Placement – Problem formulation, Placement algorithms: standard cell\nplacement, timing-driven placement, Classification of placement algorithms,\nPartitioning based placement algorithms. Power planning and IR drop\nconsiderations"
+      },
+      {
+        "no": 4,
+        "text": "Clock Tree Synthesis (CTS) and Routing\nClock distribution challenges: skew, latency, and insertion delay, CTS\nmethodologies: H-tree, X-tree, and balanced clock trees, Clock gating.\nGlobal routing and detailed routing techniques, Routing constraints: DRC, wire\nload models, parasitic extraction"
+      },
+      {
+        "no": 5,
+        "text": "Timing and Power Analysis\nStatic Timing Analysis (STA): setup and hold analysis, Timing closure challenges\nand optimization techniques\nPower analysis: dynamic, leakage, IR drop, and power grid design"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "N.A.Sherwani, “Algorithms for VLSI Physical Design Automation”, (3/e), Kluwer,1999."
+      },
+      {
+        "no": 2,
+        "book": "Andrew B. Kahng, Jens Lienig, Igor L. Markov, JinHu,VLSI Physical Design: From Graph Partitioning to Timing Closure, Springer, 2011."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "H. Yosuff and S.M. Sait, VLSI Physical Design Automation – Theory and Practice, Cambridge India, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Khosrow Golshan, “Physical Design Essentials-An ASIC Design Implementation Perspective” Springer New York, NY, 2007. DOI: https://doi.org/10.1007/978-0-387-46115-1."
+      },
+      {
+        "no": 3,
+        "book": "S.H. Gerez, “Algorithms for VLSI Design Automation”, John Wiley,1998."
+      },
+      {
+        "no": 4,
+        "book": "Sung Kyu Lim, Practical Problems in VLSI Physical Design Automation, Springer India, 2011."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (PHYSICAL DESIGN FOR VLSI CIRCUITS)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (): Code printed as 'BVL 602' with space between BVL and 602 | Textbook 2: 'JinHu,VLSI' missing space after comma | Unit headings are roman numerals (I–V) with topic text following on same line | Semester not explicitly printed for this subject; page covers V & VI semester scheme | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

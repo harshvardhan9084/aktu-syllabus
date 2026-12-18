@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S1006",
+    "subject_id": "elementary-agriculture-surveying-and-levelling-lab",
+    "subject": "Elementary Agriculture & Surveying and Levelling Lab",
+    "subject_name_print": "[KAG352] ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING LAB",
+    "primary_code": "KAG352",
+    "all_codes": [
+      "KAG352"
+    ],
+    "code_history_all": "KAG352 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct experiments delivers knowledge about rocks, minerals and soil profile."
+      },
+      {
+        "no": 2,
+        "text": "Perform experiment enables to make plan on sheet by chain surveying."
+      },
+      {
+        "no": 3,
+        "text": "Experiment enables to make plan on sheet by compass surveying."
+      },
+      {
+        "no": 4,
+        "text": "Application of software enables to draw contours."
+      },
+      {
+        "no": 5,
+        "text": "Experiment enables to calculate height of an object with the help of Theodolite."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Identification of rocks and minerals."
+      },
+      {
+        "no": 2,
+        "exp": "Examination of soil profile in the field."
+      },
+      {
+        "no": 3,
+        "exp": "Study of different garden tools."
+      },
+      {
+        "no": 4,
+        "exp": "Chain survey of an area and preparation of plan."
+      },
+      {
+        "no": 5,
+        "exp": "Compass survey of an area and plotting of compass survey."
+      },
+      {
+        "no": 6,
+        "exp": "Plane table surveying."
+      },
+      {
+        "no": 7,
+        "exp": "Contour survey of an area and preparation of contour map."
+      },
+      {
+        "no": 8,
+        "exp": "Introduction of software in drawing contour."
+      },
+      {
+        "no": 9,
+        "exp": "Theodolite surveying."
+      },
+      {
+        "no": 10,
+        "exp": "Ranging by Theodolite, height of object by using Theodolite."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG352] ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed as part of the KAG302 syllabus (p.6) under the heading '[KAG352] ELEMENTARY AGRICULTURE & SURVEYING AND LEVELLING LAB'. | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl. | Books printed under the heading 'Suggested Reading:' (not 'Textbooks'/'Reference Books'); printed punctuation kept verbatim (curly quotes, '–TMH', '‘Basic Horticulture’.Kalyani', 'S.V.Kulkarni ,', 'Publications,2005'). | Scheme row (p.2 Sem-III Sl.7) prints L-T-P 0-0-2, CT 25, TA 25, Total 50, Credit 1; no End-Semester marks printed (blank cells). | No objectives or prerequisites printed for the lab.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

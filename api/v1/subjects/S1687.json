@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1687",
+    "subject_id": "introduction-to-machine-learning-in-pharmaceutical-sciences-",
+    "subject": "Introduction to Machine Learning in Pharmaceutical Sciences (Theory)",
+    "subject_name_print": "Introduction to Machine Learning in Pharmaceutical Sciences (Theory)",
+    "primary_code": "BP301T",
+    "all_codes": [
+      "BP301T"
+    ],
+    "code_history_all": "BP301T (2026-27, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Introduce the fundamental concepts of Artificial Intelligence, Machine Learning, and Data Science and their relevance to pharmaceutical sciences.\", \"2. Develop conceptual understanding of machine learning workflows, including model building, training testing strategies, and evaluation.\", \"3. Explain the principles and applications of regression models for predicting\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the basic concepts of artificial intelligence and machine learning, including types of learning and model development."
+      },
+      {
+        "no": 2,
+        "text": "Apply regression models to analyze pharmaceutical data and interpret model outputs and performance metrics."
+      },
+      {
+        "no": 3,
+        "text": "Analyze classification models for predicting categorical clinical outcomes using evaluation measures such as accuracy, sensitivity, and ROC AUC."
+      },
+      {
+        "no": 4,
+        "text": "Interpret tree-based and ensemble learning models for decision-making in pharmaceutical and healthcare applications."
+      },
+      {
+        "no": 5,
+        "text": "Utilize unsupervised learning techniques such as clustering to identify patterns in healthcare and pharmaceutical datasets."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 6, '2': 6, '3': 6, '4': 6, '5': 6}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Foundations of Machine Learning Definition and scope of Artificial Intelligence, Machine Learning, and Data Science Types of machine learning: supervised, unsupervised, and reinforcement learning Features and labels, training data and testing data Concept of model building and prediction Train-test split, overfitting and underfitting Conceptual explanation of bias-variance trade-off Overview of the basic ML workflow"
+      },
+      {
+        "no": 2,
+        "text": "Regression Models in Healthcare Overview of the concepts in predictive modeling for continuous outcomes, with emphasis on interpretation of outputs, and applications in pharmaceutical sciences. Linear regression and multiple linear regression Model coefficients and their interpretation Residuals and goodness-of-fit Performance metrics such as Mean Squared Error (MSE), Root Mean Squared Error (RMSE), R² score Implementation of regression models on pharmaceutical data (e.g. dose response relationships, predicting drug dissolution rates, estimating PK parameters), and demonstration of predictive modeling using python libraries such as sklearn"
+      },
+      {
+        "no": 3,
+        "text": "Classification Models in Clinical Applications Overview of the following ML models used for categorical prediction, with emphasis on conceptual understanding, interpretation of outputs and applications in pharmaceutical sciences. Logistic regression Probability output and threshold selection Confusion matrix Accuracy, sensitivity, specificity, precision, recall Intuitive understanding of ROC curve and AUC, and k-Nearest Neighbors Demonstration of predictive modeling using pharmaceutical and clinical examples such as predicting adverse drug reactions, disease risk prediction, binary therapeutic outcome modeling."
+      },
+      {
+        "no": 4,
+        "text": "Tree-Based Models & Ensemble Learning Overview of the following ML models with emphasis on intuitive and conceptual understanding. Decision Trees (structure and splitting criteria), interpretation of decision paths and feature importance Random Forest, overview of ensemble concept Advantages and limitations of tree-based models Demonstration of these models for pharmaceutical and clinical applications such as ADR risk stratification, Patient classification, Predicting treatment outcomes etc."
+      },
+      {
+        "no": 5,
+        "text": "Unsupervised Learning & Practical Case Studies Overview of the unsupervised learning with emphasis on intuitive and conceptual understanding of pattern recognition and clustering, and their applications in pharmaceutical sciences. Concept of unsupervised learning Clustering overview, K-means clustering, choosing number of clusters, Interpreting cluster outputs Mini-case study integrating regression, classification, or clustering on healthcare datasets to demonstrate Patient segmentation, and drug grouping based on properties."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "James, G., Witten, D., Hastie, T. and Tibshirani, R. An Introduction to Statistical Learning with Applications in Python. Springer. Available at: statlearning.com."
+      },
+      {
+        "no": 2,
+        "book": "Simon, G. J. and Aliferis, C. Artificial Intelligence and Machine Learning in Health Care and Medical Sciences: Best Practices and Pitfalls. Springer."
+      },
+      {
+        "no": 3,
+        "book": "Brown, N. Artificial Intelligence in Drug Discovery. Royal Society of Chemistry."
+      },
+      {
+        "no": 4,
+        "book": "Walters, S. J., Campbell, M. J. and Machin, D. Medical Statistics: A Textbook for the Health Sciences. Wiley-Blackwell."
+      },
+      {
+        "no": 5,
+        "book": "Géron, A. Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted; bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted; bpharm_y2_syllabus_2019-20.pdf#32230ce00c826837 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP301T | Introduction to Machine Learning in Pharmaceutical Sciences (Theory) | 2 | 10 | 10 | 1 Hr | 20 | 30 | 1.5 Hr | )",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted (detailed syllabus ingested 2017-18); bpharm_y2_syllabus_2019-20.pdf#32230ce00c826837 pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2019-20: scheme-line corroboration from bpharm_y1-4_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from bpharm_y2_scheme-syllabus_2017-18.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from bpharm_y2_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (bpharm_y2_scheme-syllabus_2017-18.pdf): Unit II print keeps text-layer spacing artifact verbatim: 'effect of substituents on aci di t y and import ant r ea cti ons o f benzoic ac i d.' (p.4). | Print quirks (bpharm_y2_syllabus_2019-20.pdf): Heading prints '–II' without a space before 'II'; scheme table (p.1) prints 'Pharmaceutical Organic Chemistry II – Theory'. | p.4 Unit II text layer prints 'effect of substituents on aci di t y and import ant r ea cti ons o f benzoic ac i d.' (spacing artifact; reads as 'acidity and important reactions of benzoic acid.'); kept verbatim per RULES §6. | Unit III heading and its '10 Hours' are separated by blank lines in print (p.4); kept with blank run collapsed. | No Recommended Books printed for this theory subject. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

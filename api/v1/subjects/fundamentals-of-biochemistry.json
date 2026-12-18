@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S1349",
+    "subject_id": "fundamentals-of-biochemistry",
+    "subject": "Fundamentals of Biochemistry",
+    "subject_name_print": "FUNDAMENTALS OF BIOCHEMISTRY",
+    "primary_code": "BBI301",
+    "all_codes": [
+      "BBI301"
+    ],
+    "code_history_all": "BBI301 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Recall and describe the basic concepts of chemical bonds, pH, buffers, and biomolecules such as carbohydrates, lipids, and proteins"
+      },
+      {
+        "no": 2,
+        "text": "Explain the key metabolic pathways of carbohydrates and their regulation including diabetes-related biochemical aspects."
+      },
+      {
+        "no": 3,
+        "text": "Understand and summarize the metabolism of amino acids, ammonia, and the urea cycle, along with related disorders."
+      },
+      {
+        "no": 4,
+        "text": "Describe fatty acid and nucleic acid metabolism and identify associated disorders."
+      },
+      {
+        "no": 5,
+        "text": "Explain and analyze the mechanisms of oxidative phosphorylation, shuttle pathways, and the chemiosmotic theory."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO BIOCHEMISTRY: Introduction to Chemical Bonds, pH, Buffers, Carbohydrates, Lipids, Proteins."
+      },
+      {
+        "no": 2,
+        "text": "METABOLISM OF CARBOHYDRATES: Introduction to Metabolism-Glycolysis-Citric acid cycle Gluconeogenesis- Glycogen metabolism- Glycogenesis Glycogenolysis-Biochemical aspects of Diabetes Mellitus."
+      },
+      {
+        "no": 3,
+        "text": "PROTEIN METABOLISM: Introduction-Metabolism of amino acids-Transamination Deamination-Metabolism of ammonia-Urea cycle-Biosynthesis of amino acids-Disorders of tyrosine (phenylalanine) metabolism."
+      },
+      {
+        "no": 4,
+        "text": "FATTY ACID METABOLISM AND NUCLEIC ACID METABOLISM: Introduction- Fatty acid oxidation-Ketone bodies & Ketogenesis- Biosynthesis of Fatty acids-Eicosanoids- Cholesterol Biosynthesis- Lipoproteins-Disorders of Lipid metabolism-Nucleic acids: Biosynthesis of Purine and Pyrimidines-Degradation of purine nucleotides and pyrimidine nucleotides-Disorders of Purine and pyrimidine metabolism."
+      },
+      {
+        "no": 5,
+        "text": "OXIDATIVE PHOSPHORYLATION: Introduction-Bioenergetics, High energy compounds, Biological oxidation-Electron transport chain, Oxidative phosphorylation, Chemiosmotic theory - Shuttle pathways – Glycerol phosphate Shuttle, Malate aspartate Shuttle –Shunt pathways."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jain, J L, Jain, Nitin, Sunjay Jain, S. Chand Group “Fundamentals of Biochemistry” (M. E. ), ISBN: 8121924537."
+      },
+      {
+        "no": 2,
+        "book": "Satyanarayana& U. Chakrapani, “Biochemistry” Books And Allied (p)Ltd. UISBN: 8187134801."
+      },
+      {
+        "no": 3,
+        "book": "David L. Nelson, Albert Lester Lehninger, Michael M. Cox “Lehninger Principles of Biochemistry”, Edition 5, illustrated, W. H. Freeman, 2008."
+      },
+      {
+        "no": 4,
+        "book": "Jeremy M. Berg, John L. Tymoczko, LubertStryer, “Biochemistry” Edition 7, W. H. Freeman, 2012"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (FUNDAMENTALS OF BIOCHEMISTRY)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.4) prints the code with a space: 'BBI 301'; scheme table (p.2) prints 'BBI301'. | Textbook 2 prints 'UISBN: 8187134801' (likely 'ISBN') and 'Satyanarayana& U. Chakrapani' with no space before '&' — kept verbatim. | Textbook 4 prints 'LubertStryer' run together — kept verbatim. | Each unit prints 'Proposed Lecture 08'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

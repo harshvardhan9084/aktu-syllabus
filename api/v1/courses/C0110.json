@@ -6,110 +6,72 @@
     "slug": "bachelor-of-vocation",
     "branch_rows": 14,
     "institute_count": 6,
-    "institutes": [
+    "branch_pair_count": 8,
+    "subject_count": 0,
+    "branches": [
       {
-        "institute_code": "215",
-        "institute_rr_id": "I01423",
-        "institute_name": "SANSKAR COLLEGE OF ENGINEERING & TECHNOLOGY,GHAZIABAD",
-        "branch": "BFSI",
-        "branch_rr_id": "B011003"
-      },
-      {
-        "institute_code": "485",
-        "institute_rr_id": "I01529",
-        "institute_name": "S.R.INSTITUTE OF MANAGEMENT & TECHNOLOGY,LUCKNOW",
+        "branch_rr_id": "B011001",
         "branch": "Automobile Engineering",
-        "branch_rr_id": "B011001"
+        "offering_institute_count": 2,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011001.json"
       },
       {
-        "institute_code": "485",
-        "institute_rr_id": "I01529",
-        "institute_name": "S.R.INSTITUTE OF MANAGEMENT & TECHNOLOGY,LUCKNOW",
-        "branch": "Software Development",
-        "branch_rr_id": "B011008"
-      },
-      {
-        "institute_code": "518",
-        "institute_rr_id": "I01546",
-        "institute_name": "SSLD VARSHNEY ENGINEERING COLLEGE,ALIGARH",
+        "branch_rr_id": "B011002",
         "branch": "Automobile Servicing",
-        "branch_rr_id": "B011002"
+        "offering_institute_count": 2,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011002.json"
       },
       {
-        "institute_code": "518",
-        "institute_rr_id": "I01546",
-        "institute_name": "SSLD VARSHNEY ENGINEERING COLLEGE,ALIGARH",
-        "branch": "Production Technology",
-        "branch_rr_id": "B011005"
-      },
-      {
-        "institute_code": "518",
-        "institute_rr_id": "I01546",
-        "institute_name": "SSLD VARSHNEY ENGINEERING COLLEGE,ALIGARH",
-        "branch": "Software Development",
-        "branch_rr_id": "B011008"
-      },
-      {
-        "institute_code": "527",
-        "institute_rr_id": "I01552",
-        "institute_name": "SUNRISE INSTITUTE OF ENGINEERING TECHNICAL & MANAGEMENT,UNNAO",
-        "branch": "Automobile Engineering",
-        "branch_rr_id": "B011001"
-      },
-      {
-        "institute_code": "527",
-        "institute_rr_id": "I01552",
-        "institute_name": "SUNRISE INSTITUTE OF ENGINEERING TECHNICAL & MANAGEMENT,UNNAO",
-        "branch": "Refrigeration and Air Conditioning",
-        "branch_rr_id": "B011006"
-      },
-      {
-        "institute_code": "527",
-        "institute_rr_id": "I01552",
-        "institute_name": "SUNRISE INSTITUTE OF ENGINEERING TECHNICAL & MANAGEMENT,UNNAO",
-        "branch": "Robotics and Automation",
-        "branch_rr_id": "B011007"
-      },
-      {
-        "institute_code": "527",
-        "institute_rr_id": "I01552",
-        "institute_name": "SUNRISE INSTITUTE OF ENGINEERING TECHNICAL & MANAGEMENT,UNNAO",
-        "branch": "Software Development",
-        "branch_rr_id": "B011008"
-      },
-      {
-        "institute_code": "666",
-        "institute_rr_id": "I01594",
-        "institute_name": "SRM BUSINESS SCHOOL,LUCKNOW",
+        "branch_rr_id": "B011003",
         "branch": "BFSI",
-        "branch_rr_id": "B011003"
+        "offering_institute_count": 2,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011003.json"
       },
       {
-        "institute_code": "695",
-        "institute_rr_id": "I01605",
-        "institute_name": "SRI RAM GROUP OF COLLEGES,MUZAFFARNAGAR",
-        "branch": "Automobile Servicing",
-        "branch_rr_id": "B011002"
-      },
-      {
-        "institute_code": "695",
-        "institute_rr_id": "I01605",
-        "institute_name": "SRI RAM GROUP OF COLLEGES,MUZAFFARNAGAR",
+        "branch_rr_id": "B011004",
         "branch": "Electronic Manufacturing Servicing",
-        "branch_rr_id": "B011004"
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011004.json"
       },
       {
-        "institute_code": "695",
-        "institute_rr_id": "I01605",
-        "institute_name": "SRI RAM GROUP OF COLLEGES,MUZAFFARNAGAR",
+        "branch_rr_id": "B011005",
+        "branch": "Production Technology",
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011005.json"
+      },
+      {
+        "branch_rr_id": "B011006",
         "branch": "Refrigeration and Air Conditioning",
-        "branch_rr_id": "B011006"
+        "offering_institute_count": 2,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011006.json"
+      },
+      {
+        "branch_rr_id": "B011007",
+        "branch": "Robotics and Automation",
+        "offering_institute_count": 1,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011007.json"
+      },
+      {
+        "branch_rr_id": "B011008",
+        "branch": "Software Development",
+        "offering_institute_count": 3,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011008.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
-    "count": 14
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 8
   }
 }

@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1186",
+    "subject_id": "fabric-analysis-lab",
+    "subject": "Fabric Analysis Lab",
+    "subject_name_print": "KHT-453: FABRIC ANALYSIS LABORATORY",
+    "primary_code": "KHT-453",
+    "all_codes": [
+      "KHT-453",
+      "KHT453"
+    ],
+    "code_history_all": "KHT-453 (2021-22, sem-4) / KHT453 (2021-22, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "General principles of cloth analysis."
+      },
+      {
+        "no": 2,
+        "exp": "Extracting warp and weft pattern."
+      },
+      {
+        "no": 3,
+        "exp": "Analysis of derivatives of plain, twill and satin fabrics."
+      },
+      {
+        "no": 4,
+        "exp": "Extracting fundamental details like count of warp and weft, ends and picks per unit space; warp and weft crimp and weave repeat."
+      },
+      {
+        "no": 5,
+        "exp": "Deriving drafting, denting, peg-plan/ tie-up for the weave."
+      },
+      {
+        "no": 6,
+        "exp": "Preparation of Design, draft, denting plan and tei-up plan of all the weaves dealt in Fabric Structure – I."
+      },
+      {
+        "no": 7,
+        "exp": "Practicing to do drafting in the loom as per drafting order derived for the weaves  dealt in Fabric Structure – I."
+      },
+      {
+        "no": 8,
+        "exp": "Developing sample without any defects as peg plan/ treadling order derived for the weaves dealt in Fabric Structure – I."
+      },
+      {
+        "no": 9,
+        "exp": "Preparing the album of the samples developed and writing their quality particulars."
+      },
+      {
+        "no": 10,
+        "exp": "To ascertain the G.S.M. of the fabrics."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted",
+    "source_scheme_line": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (KHT-453: FABRIC ANALYSIS LABORATORY)",
+    "source_history": "btech_handloom-textile_y2_syllabus_2021-22.pdf#ae09f754a72d1829 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_handloom-textile_y2_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_OWNER_LAB: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_handloom-textile_y2_syllabus_2021-22.pdf): Exp 6 prints 'tei-up' (typo for tie-up, kept verbatim). | Scheme table (p.2) prints name 'Fabric Analysis  Lab' (double space as printed); detail page prints 'FABRIC ANALYSIS LABORATORY'.",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_NORM_OWNER_LAB",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

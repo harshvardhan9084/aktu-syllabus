@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S0291",
+    "subject_id": "basic-electronics-and-instrumentation-lab",
+    "subject": "Basic Electronics and Instrumentation Lab",
+    "subject_name_print": "Basic Electronics and Instrumentation Lab",
+    "primary_code": "NAG-351",
+    "all_codes": [
+      "NAG-351",
+      "EAG-353"
+    ],
+    "code_history_all": "NAG-351 (2014-15, sem-3) -> EAG-353 (2009-10) - codes printed with detailed syllabus in btech_ag_y3-4_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study V-I characteristics of p-n junction diode;"
+      },
+      {
+        "no": 2,
+        "exp": "To study half wave, full wave and bridge rectifier;"
+      },
+      {
+        "no": 3,
+        "exp": "To study transistor characteristics in CE configurations;"
+      },
+      {
+        "no": 4,
+        "exp": "To design and study fixed and self bias transistor;"
+      },
+      {
+        "no": 5,
+        "exp": "To design and study potential divider bias transistor;"
+      },
+      {
+        "no": 6,
+        "exp": "To study a diode as clipper and clamper;"
+      },
+      {
+        "no": 7,
+        "exp": "To study a OP-AMP IC 741 as inverting and noninverting amplifier;"
+      },
+      {
+        "no": 8,
+        "exp": "To study a OP-AMP IC 741 as differentiator amplifier;"
+      },
+      {
+        "no": 9,
+        "exp": "To study a differential amplifier using two transistor;"
+      },
+      {
+        "no": 10,
+        "exp": "To study a OP-AMP IC 741 as differential amplifier;"
+      },
+      {
+        "no": 11,
+        "exp": "To study a zener regulator circuit;"
+      },
+      {
+        "no": 12,
+        "exp": "To study a OP-AMP IC 741 as a active rectifier;"
+      },
+      {
+        "no": 13,
+        "exp": "To study a OP-AMP IC 741 as a comparator;"
+      },
+      {
+        "no": 14,
+        "exp": "To familiarize with various types ofTransducers"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted; btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (Basic Electronics and Instrumentation Lab)",
+    "source_history": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (first ingestion 2014-15); btech_ag_y3-4_syllabus_2009-10.pdf#afe36bc54d1565e0 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ag_y2_syllabus_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ag_y3-4_syllabus_2009-10.pdf (codes+EAG-353)",
+    "notes": "Print quirks (btech_ag_y2_syllabus_2014-15.pdf): Experiments list spans pp.4-5 (items 1-10 on p.4, items 11-14 on p.5). | Print typos kept verbatim: 'a active rectifier' (item 12), 'ofTransducers' (item 14). | Print quirks (btech_ag_y3-4_syllabus_2009-10.pdf): Exp 12 prints 'a active rectifier'; exp 14 prints glued 'ofTransducers' (p8) - as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

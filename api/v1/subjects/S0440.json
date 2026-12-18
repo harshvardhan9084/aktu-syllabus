@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0440",
+    "subject_id": "cancer-biology",
+    "subject": "Cancer Biology",
+    "subject_name_print": "Cancer Biology",
+    "primary_code": "BBI058",
+    "all_codes": [
+      "BBI058"
+    ],
+    "code_history_all": "BBI058 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand fundamentals of cancer biology including cell cycle regulation, mutations, tumour suppressor genes, and cancer types."
+      },
+      {
+        "no": 2,
+        "text": "Apply principles of carcinogenesis (chemical, physical, radiation mechanisms)."
+      },
+      {
+        "no": 3,
+        "text": "Explain molecular cell biology of cancer focusing on oncogenes, growth factors, and transformations."
+      },
+      {
+        "no": 4,
+        "text": "Explain principles of cancer metastasis including invasion, heterogeneity, and the metastatic cascade."
+      },
+      {
+        "no": 5,
+        "text": "Describe new molecules and therapies for cancer, including chemotherapy, radiation, bioinformatics, and advances in detection and AI integration."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "FUNDAMENTALS OF CANCER BIOLOGY: Regulation of Cell cycle- Mutations that cause changes in signal molecules- effects on receptor- signal switches tumour suppressor genes- Modulation of cell cycle-in cancer- Different forms of cancers- Diet and cancer."
+      },
+      {
+        "no": 2,
+        "text": "PRINCIPLES OF CARCINOGENESIS: Chemical Carcinogenesis- Metabolism of Carcinogenesis- Natural History of Carcinogenesis- Targets of Chemical Carcinogenesis- Principles of Physical Carcinogenesis- X-Ray radiation - Mechanism of radiation Carcinogenesis."
+      },
+      {
+        "no": 3,
+        "text": "PRINCIPLES OF MOLECULAR CELL BIOLOGY OF CANCER: Oncogenes- Identification of Oncogenes- Retroviruses and Oncogenes- detection of Oncogenes- Growth factor and Growth factor receptors that are Oncogenes- Oncogenes/ Proto Oncogenes activity- Growth factors related to transformations."
+      },
+      {
+        "no": 4,
+        "text": "PRINCIPLES OF CANCER METASTASIS: Clinical significances of invasion- heterogeneity of metastatic phenotype- Metastatic cascade- Basement membrane disruption- Three step theory of invasion- Proteinases and tumour cell invasion."
+      },
+      {
+        "no": 5,
+        "text": "NEW MOLECULES FOR CANCER THERAPY: Different forms of therapy- Chemotherapy- Radiation Therapy- Detection of Cancers- Prediction of aggressiveness of Cancer- Advances in Cancer detection- Bioinformatics and Cancer. Role of machine learning and deep learning in cancer research. Cancer screening and detection via AI integration."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "King R. J. B., “Cancer Biology”, Addison Wesley Longmann Ltd, U.K., 1996."
+      },
+      {
+        "no": 2,
+        "book": "Ruddon R.W., “Cancer Biology”, Oxford University Press, Oxford, 1995."
+      },
+      {
+        "no": 3,
+        "book": "Maly B.W.J., “Virology a practical approach”, IRL press, Oxford, 1987."
+      },
+      {
+        "no": 4,
+        "book": "Dunmock N.J. and Primrose S.B., “Introduction to modern Virology”, Well Scientific Publications, Oxford, 1988."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI055-BBI058 Departmental Elective-II' (p.2); L-T-P 3-0-0 from detailed syllabus. | Detailed-syllabus locator: pp.24-25. | Unit-V topic spans pp.24-25; its '08' Proposed-Lecture number is printed after 'Role of machine' at the bottom of p.24; text joined across the page break (lecture count kept in lectures_per_unit).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

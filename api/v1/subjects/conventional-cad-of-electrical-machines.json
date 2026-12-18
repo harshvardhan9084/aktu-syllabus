@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S0682",
+    "subject_id": "conventional-cad-of-electrical-machines",
+    "subject": "Conventional & CAD of Electrical Machines",
+    "subject_name_print": "CONVENTIONAL & CAD OF ELECTRICAL MACHINES",
+    "primary_code": "EEE-023",
+    "all_codes": [
+      "EEE-023"
+    ],
+    "code_history_all": "EEE-023 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Considerations: Basic concept of design, limitation in design, standardization, modern trends in design and manufacturing techniques,  Classification of insulating materials. Calculation of total mmf and magnetizing current. Transformer Design: Output equation design of core, yoke and windings, overall dimensions,  Computation of no load current to voltage regulation, efficiency and cooling system designs"
+      },
+      {
+        "no": 2,
+        "text": "Design of rotating machines – I: Output equations of rotating machines, specific electric and magnetic loadings, factors affecting size of rotating machines, separation of main dimensions, selection of frame size. Core and armature design of dc and 3-phase ac machines"
+      },
+      {
+        "no": 3,
+        "text": "Design of rotating machines – II: Rotor design of three phase induction motors. Design of field system of DC machine and synchronous machines. Estimation of performance from design data"
+      },
+      {
+        "no": 4,
+        "text": "Computer Aided Design Philosophy of computer aided design, advantages and limitations. Computer aided design approaches analysis, synthesis and hybrid methods. Concept of optimization and its general procedure. Flow charts and ‘c’ based computer programs for the design of transformer, dc machine, three phase induction and synchronous machines."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. Sawhney, “A Course in Electrical Machine Design” Dhanpat Rai & Sons."
+      },
+      {
+        "no": 2,
+        "book": "K.G. Upadhyay,” Conventional and Computer Aided Design of Electrical Machines” Galgotia Publications."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "M.G. Say, “The Performance and Design of AC Machines” Pitman &  Sons."
+      },
+      {
+        "no": 4,
+        "book": "A.E. Clayton and N.N. Hancock, “The Performance and Design of D.C.Machines” Pitman & Sons."
+      },
+      {
+        "no": 5,
+        "book": "S.K. Sen, “Principle of Electrical Machine Design with Computer Programming” Oxford and IBM Publications."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (CONVENTIONAL & CAD OF ELECTRICAL MACHINES)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Only four units printed (UNIT-I to UNIT-IV); no Unit-V printed in this document. | Elective-II pool (p8) prints 'Conventional And CAD of Electrical Machines'; detailed header prints 'CONVENTIONAL & CAD OF ELECTRICAL MACHINES'. | Semester VI scheme slot 'Departmental Elective-II' (EEE-021- EEE-024).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

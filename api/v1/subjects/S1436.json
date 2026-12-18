@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S1436",
+    "subject_id": "groundwater-wells-and-pumps-engg",
+    "subject": "Groundwater, Wells and Pumps Engg",
+    "subject_name_print": "GROUNDWATER, WELLS AND PUMPS ENGG (EAG-603)     4 (3+1) | detailed-doc print: (2) GROUNDWATER, WELLS AND PUMPS ENGG (NAG-032)",
+    "primary_code": "EAG-603",
+    "all_codes": [
+      "EAG-603",
+      "NAG-032"
+    ],
+    "code_history_all": "EAG-603 (2011-12, sem-6) -> NAG-032 (2016-17) - codes printed with detailed syllabus in btech_ag_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Occurrence and movement of ground water, aquifer and its types, classification of wells, familiarization of various types of bore wells, design of open well, groundwater exploration techniques, methods of drilling of wells."
+      },
+      {
+        "no": 2,
+        "text": "Design of assembly and gravel pack, installation of well screen, completion and development of well, groundwater hydraulics-determination of aquifer parameters by different method such as Theis, Jacob and Chow's etc. Well interference, multiple well systems, surface and subsurface exploitation and estimation of ground water potential, quality of ground water, artificial groundwater recharge planning, modeling, ground water project formulation."
+      },
+      {
+        "no": 3,
+        "text": "Pumping Systems: Water lifting devices; different types of pumping machinery, classification of pumps, parts of centrifugal pumps; pump selection, installation and troubleshooting; design of centrifugal pumps,"
+      },
+      {
+        "no": 4,
+        "text": "Performance curves, effect of speed on head capacity, power capacity and efficiency curves, effect of change of impeller dimensions on performance characteristics; hydraulic ram, propeller pumps, mixed flow pumps and their performance characteristics."
+      },
+      {
+        "no": 5,
+        "text": "Priming, self priming devices, roto-dynamic pumps for special purposes such as deep well turbine pump and submersible pump."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "RaghuNath H.M. Ground Water. Wiley Eastern Limited, New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Todd, D.K. Ground Water Hydrology. John Wiley and Sons., New York."
+      },
+      {
+        "no": 3,
+        "book": "Michael, A.M. Irrigation Theory and Practice. Vikas Publishing House, New Delhi"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted; btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (GROUNDWATER, WELLS AND PUMPS ENGG (EAG-603)     4 (3+1))",
+    "source_history": "btech_ag_syllabus_2011-12.pdf#9a8392667e90e4a3 pp.as-drafted (first ingestion 2011-12); btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ag_syllabus_2011-12.pdf; 2016-17: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, name_print, codes+NAG-032)",
+    "notes": "Print quirks (btech_ag_syllabus_2011-12.pdf): books list: third entry 'Michael, A.M. Irrigation Theory and Practice...' printed without a serial number | books print 'Willey Eastern' / 'John Willey' (kept verbatim) | scheme table p.2 prints subject name 'Ground Water, well & Pump Engg' | Print quirks (btech_ag_y4_syllabus_2016-17.pdf): Detail page prints code NAG-032 which is ALSO the p.1 Open-Elective-1 list code of 'Precision Agriculture and System Management'; this subject's own pool/list prints NAG051-053 and NAG-052 — all printed forms recorded. | Unit-3 ends with a trailing comma as printed; 'Unit V' heading prints at the bottom of p.8 with its text at the top of p.9. | No Suggested Reading/Text Books list printed for this subject. | Printed sessional sub-columns are 'CA' and 'TA'; draft marks map CA->sessional_ct, TA->sessional_ta. | PATCH-B08-COLLISION: pool-list prints NAG-052 stripped from codes. DE-III detail p.8 prints NAG-032 for Groundwater, Wells and Pumps Engg; the DE-III pool list prints NAG-052 for it, but NAG-052 is reprinted by the DE-V pool list for Crop Process Engg (detail NAG-082). Printed evidence kept verbatim here per RULES §6. | W12a (owner directive D2 2026-11-13): noted typo(s) willey FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

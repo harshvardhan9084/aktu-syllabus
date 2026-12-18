@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2666",
+    "subject_id": "simulation-and-modeling",
+    "subject": "Simulation and Modeling",
+    "subject_name_print": "SIMULATION AND MODELING",
+    "primary_code": "EMT-011",
+    "all_codes": [
+      "EMT-011",
+      "EMT - 011"
+    ],
+    "code_history_all": "EMT-011 (2010-11, sem-6) / EMT - 011 (2010-11, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "PHYSICAL MODELING                                                                               8 \n \nConcept of system and environment, continuous and discrete system, linear and \nnonlinear system, stochastic activities, static and dynamic models, principles used in \nmodeling, Basic simulation modeling, Role of simulation in model evaluation and studies, \nAdvantages and Disadvantages of simulation. Modeling of systems, Iconic, analog & \nMathematical Modeling."
+      },
+      {
+        "no": 2,
+        "text": "COMPUTER BASED SYSTM SIMULATION \n\nTechnique of simulation, Monte Carlo method, experimental nature of simulation, \nnumerical computation techniques, calumnious system models, analog and hybrid \nsimulation, feedback systems, Buildings simulation models of waiting line system, Job \nshop material handling and flexible manufacturing system."
+      },
+      {
+        "no": 3,
+        "text": "PROBABILITY CONCEPTS IN SIMULATION \n\nStochastic variables, discrete and continuous probability functions, random \nnumbers, generation of random numbers, variance reduction techniques, Determination \nof the length of simulation runs, Output analysis."
+      },
+      {
+        "no": 4,
+        "text": "SYSTEM DYNAMICS MODELING \n\nIdentification of problem situation, preparation of causal loop diagrams and flow \ndiagrams, equation writing, level and rate relationship, Simulation of system dynamics \nmodel."
+      },
+      {
+        "no": 5,
+        "text": "VERIFICATION AND VALIDATION \n\nDesign of simulation experiments, validation of experimental models, testing and \nanalysis. Simulation languages comparison and selection, study of SIMULA, DYNAMO, \nSTELLA, POWERSIM. simulation software."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Gorden G., System simulation, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Payer T., Introduction to system simulation, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "spuet, Computer Aided Modeling and Simulation, W.I.A."
+      },
+      {
+        "no": 4,
+        "book": "Sushil, System Dynamics, Wiley Eastern Ltd."
+      },
+      {
+        "no": 5,
+        "book": "Shannon R.E., System simulation, Prentice Hall."
+      },
+      {
+        "no": 6,
+        "book": "Allan Carrie, \"Simulation and Modeling\" McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (SIMULATION AND MODELING)",
+    "source_history": "btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_mfg-tech_syllabus_2010-11.pdf; W1(AUTH_TYPO_printice): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): Title block 'EMT - 011 / SIMULATION AND MODELING' printed at foot of p.13; all five units + Suggested Reading printed on p.14 between the EMT-012 title block ('Advanced Casting Processes L T P 3 1 0', head of p.14) and the 'EMT-012' code (foot of p.14) — interleaved two-column print | No separately printed L-T-P for EMT-011: the 'L T P 3 1 0' on p.14 belongs to the EMT-012 title block; L-T-P 3-1-0 and credit 4 recorded from p.3 'Departmental Elective-I' scheme row | p.3 elective list prints name 'Simulation & Modeling'; p.13 prints 'SIMULATION AND MODELING' | p.14 printed-typos kept verbatim: 'SYSTM SIMULATION', 'calumnious system models', 'Buildings simulation models', 'Gorden G.', 'Printice Hall', 'Payer T.', 'spuet' | patch-b30: the per-unit lecture-hour digits (U2: 8, U3: 8, U4: 8, U5: 8) print as separate column values between unit headings and bodies in this E-era print (doc-wide layout; p.6/p.20 page-image attested, visible print authoritative RULES §6) — moved to this quirk, unit texts kept verbatim-only (B28 doc-04 marker-hygiene class). | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_AUTH_TYPO_printice",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

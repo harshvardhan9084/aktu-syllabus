@@ -1,0 +1,164 @@
+{
+  "data": {
+    "rr_id": "S2662",
+    "subject_id": "signal-system",
+    "subject": "Signal System",
+    "subject_name_print": "Signal & System | detailed-doc print: Signal System | detailed-doc print: Signal System | detailed-doc print: SIGNAL SYSTEM",
+    "primary_code": "KEC403",
+    "all_codes": [
+      "KEC403",
+      "BEC403"
+    ],
+    "code_history_all": "KEC403 (2020-21, E&C sem-4) - no other authorized doc prints this code -> BEC403 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2020-21 E&C scheme (K-era pattern): sessional CT 30 + TA 20 (=50), end semester TE 100, total 150.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze different types of signals."
+      },
+      {
+        "no": 2,
+        "text": "Analyze linear shift-invariant (LSI) systems."
+      },
+      {
+        "no": 3,
+        "text": "Represent continuous and discrete systems in time and frequency domain using Fourier series and transform."
+      },
+      {
+        "no": 4,
+        "text": "Analyze discrete time signals in z-domain."
+      },
+      {
+        "no": 5,
+        "text": "Study sampling and reconstruction of a signal."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Signals and systems as seen in everyday life, and in various branches of engineering and science, energy and power signals, continuous and discrete time signals, continuous and discrete amplitude signals, system properties: linearity, additivity and homogeneity, shift-invariance, causality, stability, realizability."
+      },
+      {
+        "no": 2,
+        "text": "Linear shift-invariant (LSI) systems, impulse response and step response, convolution, input-output behaviour with aperiodic convergent inputs, characterization of causality and stability of linear shift invariant systems, system representation through differential equations and difference equations, Periodic and semi-periodic inputs to an LSI system, the notion of a frequency response and its relation to the impulse response"
+      },
+      {
+        "no": 3,
+        "text": "Fourier series representation, Fourier transform, convolution/multiplication and their effect in the frequency domain, magnitude and phase response, Fourier domain duality, Discrete-Time Fourier Transform (DTFT) and the Discrete Fourier transform (DFT), Parseval's Theorem, the idea of signal space and orthogonal bases, the Laplace transform, notion of Eigen functions of LSI systems, a basis of Eigen functions, region of convergence, poles and zeros of system, Laplace domain analysis, solution to differential equations and system behaviour."
+      },
+      {
+        "no": 4,
+        "text": "The z-Transform for discrete time signals and systems-Eigen functions, region of convergence, z-domain analysis."
+      },
+      {
+        "no": 5,
+        "text": "The sampling theorem and its implications- spectra of sampled signals, reconstruction: ideal interpolator, zero-order hold, first-order hold, and so on, aliasing and its effects, relation between continuous and discrete time systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A.V. Oppenheim, A.S. Willsky and I.T. Young, \"Signals and Systems,\" Pearson, 2015."
+      },
+      {
+        "no": 2,
+        "book": "R.F. Ziemer, W.H. Tranter and D.R. Fannin, \"Signals and Systems - Continuous and Discrete,\" 4th edition, Prentice Hall, 1998."
+      },
+      {
+        "no": 3,
+        "book": "B.P. Lathi, \"Signal Processing and Linear Systems,\" Oxford University Press, 1998."
+      },
+      {
+        "no": 4,
+        "book": "Douglas K. Lindner, \"Introduction to Signals and Systems,\" McGraw Hill International Edition: 1999."
+      },
+      {
+        "no": 5,
+        "book": "Simon Haykin, Barry van Veen, \"Signals and Systems,\" John Wiley and Sons (Asia)Private Limited, 1998."
+      },
+      {
+        "no": 6,
+        "book": "V. Krishnaveni, A. Rajeswari, “\"Signals and Systems,\" Wiley India Private Limited,2012."
+      },
+      {
+        "no": 7,
+        "book": "Robert A. Gabel, Richard A. Roberts, \"Signals and Linear Systems,\" John Wiley and Sons, 1995."
+      },
+      {
+        "no": 8,
+        "book": "M. J. Roberts, \"Signals and Systems - Analysis using Transform methods and MATLAB,\" TMH, 2003."
+      },
+      {
+        "no": 9,
+        "book": "J. Nagrath, S. N. Sharan, R. Ranjan, S. Kumar, \"Signals and Systems,\" TMH New Delhi,2001."
+      },
+      {
+        "no": 10,
+        "book": "A. Anand Kumar, “Signals and Systems,” PHI 3rd edition, 2018."
+      },
+      {
+        "no": 11,
+        "book": "D. Ganesh Rao, K.N. Hari Bhat, K. Anitha Sheela, “Signal, Systems, and Stochastic Processes,” Cengage publication, 2018."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.10 (units + 11 books; no Course Outcomes printed for this subject); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted; btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted",
+    "source_scheme_line": "B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 p.2 (sem-IV table) SN-5 (3-1-0 / 4 cr / 150)",
+    "source_history": "First appearance: B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#2615fceb4d68 (only authorized doc printing this subject); B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf#7a0eeeeb1000456f pp.as-drafted (detailed syllabus ingested 2020-21); btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "2020-21: detailed syllabus ingested/verified from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (unit1, unit2, unit3, unit4, unit5, lpu, textbooks, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2020-21: detailed syllabus ingested/verified from B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf (name_print); 2019-20: scheme-line corroboration from btech_bme_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: scheme-line corroboration from btech_ece-ei_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended)",
+    "notes": "Scheme table prints 'Signal & System'; the detailed-syllabus heading (p.10) prints 'Signal System'. Book 6 carries a doubled-quote print artifact before the title. This is the only one of the five E&C theory subjects with no Course Outcomes block printed. | Print quirks (B.Tech. 2nd Year E&C AICTE Model Curriculum 2019-20 23 March 2021.pdf): Page prints section header 'Semester-IV' above this subject (p.10). | Detail page (p.10) prints title 'Signal System'; p.2 scheme row prints 'Signal & System'. | No Course Outcomes are printed for this subject on its page (p.10) — cos left empty per zero-guessing. | Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Heading prints 'Signal System'; text layer renders it with a double space ('Signal  System') but page geometry shows a normal single-space gap (word x-gap ~5.9pt on p.11); single space used. | Unit-II ends '...its relation to the impulse response' with no trailing period, as printed. Unit-III prints 'duality ,' (space before comma), as printed. | Book 6 prints a doubled opening quote (“\"Signals and Systems,\") - decode/quote artifact kept verbatim. | Course Outcomes are printed on p.12 (after the page break following the book list on p.11); heading there prints 'Course outcomes:'. | Single combined 'Text/Reference books:' list (11 items); not split, so all items recorded under textbooks and reference_books omitted. | Course outcomes printed without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Subject name printed 'Signal System' (sic) in both scheme table and subject page — kept verbatim (not 'Signals and Systems'). | LTP/credit mismatch: scheme row prints '2 1 0 ... Cr 3' vs subject page '3L:1T:0P / 4 Credits' (p.3 vs p.12); page print recorded in ltp/credit. | Book 6 prints '“\"Signals and Systems,\"' (double-quote artifact) and 'Limited,2012' (no space) — kept verbatim. | Unit-II prints without trailing full stop — kept verbatim. | Single combined 'Text/Reference Books:' list (p.12). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): Books printed as one combined 'Text/Reference books:' list (lowercase 'books'); recorded under textbooks. | Book 6 prints a doubled opening quote: “\"Signals and Systems,\" (curly + straight). | Unit III prints 'Fourier domain duality ,' (space before comma); Unit II prints no trailing period. | CO list is printed on page 12 while units/books are on page 11 (page break). | Page-11 subject header is rendered 'Signal  System' (double space) by the text layer; word coordinates show normal single-space spacing — name recorded as 'Signal System'. | No K-levels printed against COs in this document. | Books 10 and 11 print with curly quotes (“ ”) while books 1-5 and 7-9 print with straight quotes — mixed quote styles as printed. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

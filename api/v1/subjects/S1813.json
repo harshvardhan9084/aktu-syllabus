@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1813",
+    "subject_id": "manufacturing-science-i",
+    "subject": "Manufacturing Science-I",
+    "subject_name_print": "EME- 402 : MANUFACTURING SCIENCE-I | detailed-doc print: EME- 402 :  MANUFACTURING SCIENCE-I (detail heading p.21) | scheme p.3 row 5: 'EME-402 | Manufacturing Science-I'",
+    "primary_code": "EME402",
+    "all_codes": [
+      "EME402"
+    ],
+    "code_history_all": "EME402 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Introduction : Importance of manufacturing. Economic & technological considerations in manufacturing. Classification of manufacturing processes. Materials & manufacturing processes for common items. 2 Metal Forming Processes : Elastic & plastic deformation, yield criteria. Hot working vs cold working. 2 Analysis (equilibrium equation method) of Forging process for load estimation with sliding friction sticking friction and mixed condition for slab and disc. Work required for forging, Hand, Power, Drop Forging 5"
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Metal Forming Processes (continued): Analysis of Wire/strip drawing and maximum-reduction, Tube drawing, Extrusion and its application. 3 Condition for Rolling force and power in rolling. Rolling mills & rolled-sections. 2 Design, lubrication and defects in metal forming processes. 2"
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Sheet Metal working : Presses and their classification, Die & punch assembly and press work methods and processes. Cutting/Punching mechanism, Blanking vs Piercing. Compound vs Progressive die. Flat-face vs Inclined-face punch and Load(capacity) needed. 4 Analysis of forming process like cup/deep drawing. Bending & spring-back. 3"
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Unconventional Metal forming processes : Unconventional metal forming processes such as explosive forming, electro-magnetic, electro-hydraulic forming. 2 Powder Metallurgy : Powder metallurgy manufacturing process. The need, process, advantage and applications. 2 Jigs & Fixtures : Locating & Clamping  devices & principles. Jigs and Fixtures and its applications. 2 Manufacturing of Plastic components : Review of plastics, and its past, present & future uses. Injection moulding. Extrusion of plastic section. Welding of plastics. Future of plastic & its applications. Resins & Adhesives. 2"
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Casting (Foundry) Basic principle & survey of casting processes. Types of patterns and allowances. Types and properties of moulding sand. Elements of mould and design considerations, Gating, Riser, Runnes, Core. Solidification of casting,. Sand casting, defects & remedies and inspection. Cupola furnace. 7 Die Casting, Centrifugal casting. Investment  casting, CO2 casting and Stir casting   etc. 3"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Manufacturing Science by Ghosh and Mallik"
+      },
+      {
+        "no": 2,
+        "book": "Production Engg. Science by P.C. Pandey"
+      },
+      {
+        "no": 3,
+        "book": "Production Technology by R.K. Jain"
+      },
+      {
+        "no": 4,
+        "book": "Manufacturing Technology by P.N. Rao. TMH"
+      },
+      {
+        "no": 5,
+        "book": "Materials and Manufacturing by Paul Degarmo."
+      },
+      {
+        "no": 6,
+        "book": "Manufacturing Science by  KM Moeed."
+      },
+      {
+        "no": 7,
+        "book": "Manufacturing Engineering & Technology by Kalpakjian, Pearson Pub."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EME- 402 : MANUFACTURING SCIENCE-I)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Margin lecture-hour digits linearized inline (2,2,5 | 3,2,2 | 4,3 | 2,2,2,2 | 7,3). | Printed typos kept: 'Runnes', 'Solidification of casting,.' (comma+period). | Print quirks (btech_me-pe_syllabus_2009-10.pdf): L-T-P block 'L T P 3 1 0' printed at p.21 bottom, mid-section after Unit-I. | Printed typos kept verbatim: 'Runnes', 'Solidification of casting,.' (comma before period), 'KM Moeed'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

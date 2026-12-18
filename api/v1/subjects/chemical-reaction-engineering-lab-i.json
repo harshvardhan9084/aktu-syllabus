@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0487",
+    "subject_id": "chemical-reaction-engineering-lab-i",
+    "subject": "Chemical Reaction Engineering Lab - I",
+    "subject_name_print": "Chemical Reaction Engineering Lab - I",
+    "primary_code": "NCH552",
+    "all_codes": [
+      "NCH552"
+    ],
+    "code_history_all": "NCH552 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a batch reactor"
+      },
+      {
+        "no": 2,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a plug flow reactor"
+      },
+      {
+        "no": 3,
+        "exp": "Find out kinetic constant and study conversion of a given reaction in a CSTR"
+      },
+      {
+        "no": 4,
+        "exp": "Study and operation of an adiabatic batch reactor"
+      },
+      {
+        "no": 5,
+        "exp": "Study of a reversible reaction in a batch reactor"
+      },
+      {
+        "no": 6,
+        "exp": "To determine energy of activation of reaction of ethyl acetate with sodium hydroxide"
+      },
+      {
+        "no": 7,
+        "exp": "Find out specific rate contant and activation energy of a reaction in a plug flow reactor"
+      },
+      {
+        "no": 8,
+        "exp": "To determine reaction equilibrium constant of reaction of acetic acid with ethanol."
+      },
+      {
+        "no": 9,
+        "exp": "To determine changes in free energy, enthalpy and entropy for the reaction of potassium iodide with iodine."
+      },
+      {
+        "no": 10,
+        "exp": "Study and operation of a cascade CSTR"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (8 NCH552 Chemical Reaction Engineering Lab - I L0 T0 P3 CT10 TA10 Total20 ESE30 Subject50 Credits1)",
+    "source_history": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_che_syllabus_2015-16.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_che_syllabus_2015-16.pdf): Lab subject: printed experiment list only, no unit theory printed (complete as printed) | Experiment 7 prints “contant” (sic, constant)",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

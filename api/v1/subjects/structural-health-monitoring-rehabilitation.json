@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S2767",
+    "subject_id": "structural-health-monitoring-rehabilitation",
+    "subject": "Structural Health Monitoring & Rehabilitation",
+    "subject_name_print": "Structural Health Monitoring & Rehabilitation",
+    "primary_code": "RCE073",
+    "all_codes": [
+      "RCE073"
+    ],
+    "code_history_all": "RCE073 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Maintenance: Repair and rehabilitation, facts of maintenance, importance of maintenance various aspects of inspection, assessment procedure for evaluating damaged structure, causes of deterioration. Repair Strategies: Causes of distress in concrete structures, construction and design failures, condition assessment and distress-diagnostic techniques, assessment procedure for inspection and evaluating a damaged structure. [8]"
+      },
+      {
+        "no": 2,
+        "text": "Serviceability and Durability of Concrete: Quality assurance for concrete construction, concrete properties – strength, permeability, thermal properties and cracking. effects due to climate, temperature, chemicals, corrosion. [8]"
+      },
+      {
+        "no": 3,
+        "text": "Materials and Techniques for Repair: Special concretes and mortar, concrete chemicals, special elements for accelerated strength gain, expansive cement, polymer concrete, sulphur infiltrated concrete, ferro cement, fibre reinforced concrete, bacterial concrete, rust eliminators and polymers coating for rebars during repair, foamed concrete, mortar and dry pack, vacuum concrete, gunite and shotcrete, epoxy injection, mortar repair for cracks, shoring and underpinning. [8]"
+      },
+      {
+        "no": 4,
+        "text": "Repair, Rehabilitation and Retrofitting Techniques: Repairs to overcome low member strength, deflection, cracking, chemical disruption, weathering corrosion, wear, fire, leakage and marine exposure. Repair of structure: Common types of repairs, repair in concrete structures, repairs in under water structures. Strengthening of Structures: Strengthening Methods, retrofitting, jacketing. [8]"
+      },
+      {
+        "no": 5,
+        "text": "Health Monitoring and Demolition Techniques: Long term health monitoring techniques, engineered demolition techniques for dilapidated structures, use of sensors for building instrumentation. [8]"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Concrete Technology by A.R. Santakumar, Oxford University press"
+      },
+      {
+        "no": 2,
+        "book": "Defects and Deterioration in Buildingts, E F & N Spon, London"
+      },
+      {
+        "no": 3,
+        "book": "Non-Destructive Evaluation of Concrete Structures by Bungey - Surrey University"
+      },
+      {
+        "no": 4,
+        "book": "Maintenance and Repair of Civil Structures, B.L. Gupta and Amit Gupta, Standard Publications."
+      },
+      {
+        "no": 5,
+        "book": "Concrete Repair and Maintenance Illustrated, RS Means Company Inc W. H. Ranso, (1981)"
+      },
+      {
+        "no": 6,
+        "book": "Building Failures : Diagnosis and Avoidance, EF & N Spon, London, B ."
+      },
+      {
+        "no": 7,
+        "book": "Mehta, P.K and Montevic. P.J., Concrete- Microstructure, Properties and Materials, ICI, 1997."
+      },
+      {
+        "no": 8,
+        "book": "Jackson, N., Civil Engineering Materials, ELBS, 1983."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (Structural Health Monitoring & Rehabilitation)",
+    "source_history": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ce_y4_syllabus-cbcs_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.2 row: Elective -3 pool member | RCE073 | Structural Health Monitoring & Rehabilitation | Core Deptt. | 3---0---0 | 70 | 20 | 10 | 100 | 3 | only a single book list printed under heading 'Suggested Reading:' (items 1-4 on p.8, items 5-8 on p.9); recorded under reference_books; no Text Books section | print typos kept verbatim: 'Buildingts', 'W. H. Ranso', 'Montevic. P.J.' (Monteiro), printed item number '7 .Mehta' normalized spacing only",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

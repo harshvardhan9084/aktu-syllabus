@@ -1,0 +1,174 @@
+{
+  "data": {
+    "rr_id": "S0618",
+    "subject_id": "computer-graphics",
+    "subject": "Computer Graphics",
+    "subject_name_print": "Computer Graphics (BCS053) | detailed-doc print: BCS053 Computer Graphics | detailed-doc print: Computer Graphics(BCS053) | detailed-doc print: Computer Graphics (BCS053) | detailed-doc print: Computer Graphics (BCS053H) | detailed-doc print: Compute",
+    "primary_code": "BCS053",
+    "all_codes": [
+      "BCS053",
+      "BCS053H",
+      "BCS-053H",
+      "RCS-603",
+      "KCS-053",
+      "KECZ-057",
+      "RIT070",
+      "ECS-504"
+    ],
+    "code_history_all": "BCS053 (2024-25, sem-5) -> BCS053H + BCS-053H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-603 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KCS-053 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf -> KECZ-057 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> RIT070 (2019-20) - codes printed with detailed syllabus in btech_it_y4_syllabus-cbcs_2019-20.pdf -> ECS-504 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the graphics hardware used in field of computer graphics."
+      },
+      {
+        "no": 2,
+        "text": "Understand the concept of graphics primitives such as lines and circle based on different algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Apply the 2D graphics transformations, composite transformation and Clipping concepts."
+      },
+      {
+        "no": 4,
+        "text": "Apply the concepts of and techniques used in 3D computer graphics, including viewing transformations."
+      },
+      {
+        "no": 5,
+        "text": "Perform the concept of projections, curve and hidden surfaces in real life."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2/K4\", \"K4\", \"K2/K3\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction and Line Generation: Types of computer graphics, Graphic Displays- Random scan displays, Raster scan displays, Frame buffer and video controller, Points and lines, Line drawing algorithms, Circle generating algorithms, Mid-point circle generating algorithm, and parallel version of these algorithms."
+      },
+      {
+        "no": 2,
+        "text": "Transformations: Basic transformation, Matrix representations and homogenous coordinates, Composite transformations, Reflections and shearing. Windowing and Clipping: Viewing pipeline, Viewing transformations, 2-D Clipping algorithms- Line clipping algorithms such as Cohen Sutherland line clipping algorithm, Liang Barsky algorithm, Line clipping against non rectangular clip windows; Polygon clipping – Sutherland Hodgeman polygon clipping, Weiler and Atherton polygon clipping, Curve clipping, Text clipping"
+      },
+      {
+        "no": 3,
+        "text": "Three Dimensional: 3-D Geometric Primitives, 3-D Object representation, 3-D Transformation, 3- D viewing, projections, 3-D Clipping."
+      },
+      {
+        "no": 4,
+        "text": "Curves and Surfaces: Quadric surfaces, Spheres, Ellipsoid, Blobby objects, Introductory concepts of Spline, Bspline and Bezier curves and surfaces."
+      },
+      {
+        "no": 5,
+        "text": "Hidden Lines and Surfaces: Back Face Detection algorithm, Depth buffer method, A- buffer method, Scan line method, basic illumination models– Ambient light, Diffuse reflection, Specular reflection and Phong model, Combined approach, Warn model, Intensity Attenuation, Color consideration, Transparency and Shadows."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Donald Hearn and M Pauline Baker, “Computer Graphics C Version”, Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Foley, Vandam, Feiner, Hughes – “Computer Graphics principle”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Rogers, “ Procedural Elements of Computer Graphics”, McGraw Hill"
+      },
+      {
+        "no": 4,
+        "book": "W. M. Newman, R. F. Sproull – “Principles of Interactive computer Graphics” – McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Amrendra N Sinha and Arun D Udai,” Computer Graphics”, McGraw Hill."
+      },
+      {
+        "no": 6,
+        "book": "R.K. Maurya, “Computer Graphics ” Wiley Dreamtech Publication."
+      },
+      {
+        "no": 7,
+        "book": "Mukherjee, Fundamentals of Computer graphics & Multimedia, PHI Learning Private Limited."
+      },
+      {
+        "no": 8,
+        "book": "Donald Hearn and M Pauline Baker, “Computer Graphics with Open GL”, Pearson education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (Computer Graphics (BCS053))",
+    "source_history": "btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (first ingestion 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ce-cst-cse_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (co2, T, P, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (unit3, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (unit3, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co2, textbooks, name_print, codes+BCS053H,BCS-053H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-603); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KCS-053); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (unit3, name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit2, unit3, co2, textbooks, name_print); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-057); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit2, name_print); 2019-20: detailed syllabus ingested/verified from btech_it_y4_syllabus-cbcs_2019-20.pdf (codes+RIT070); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-504)",
+    "notes": "Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Unit-II prints 'homogenous coordinates' (homogeneous) - kept verbatim; Unit-III print breaks '3- D viewing' across lines - joined as printed. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Unit-III prints '3- D viewing' with space inside hyphenation (line-wrap artifact) — kept verbatim. | Semester-V scheme table (p.2) pools this code under 'Departmental Elective-I'. | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Detail heading prints 'Computer Graphics(BCS053)' with no space before the parenthesis (as printed). | Unit-2 prints 'homogenous coordinates' (for homogeneous) — kept verbatim. | Text book 2 prints 'Foley, Vandam, Feiner, Hughes' ('Vandam' for Van Dam) — kept verbatim. | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Unit-III prints '3- D viewing' (hyphen-space line-break join of '3-D viewing') | Unit-IV prints 'Bspline' (one word) | Unit-II prints 'Sutherland Hodgeman' and 'homogenous coordinates' verbatim | Text book 2 prints 'Computer Graphics principle' (singular) and 'Foley, Vandam' | Text book 6 prints a space before the closing quote: '“Computer Graphics ”' | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Elective code printed dashed in elective list (BCS-053H, p.4) vs undashed in heading (BCS053H); both recorded. | Print quirks (btech_cse_y3_syllabus_2018-19.pdf): References heading prints 'REFRENCES:' (typo) — verbatim | Reference 8 is printed as '8 Rishabh Anand, Computer Graphics- A practical Approach, Khanna Publishing House' (list number without period) — verbatim | Unit II prints 'homogenous coordinates' (for homogeneous) — verbatim; Unit V prints 'A- buffer method' — verbatim | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Typos kept verbatim: 'Foley, Vandam' (book 2, likely Van Dam), 'Computer Graphics principle' (book 2), 'homogenous' (Unit-II), 'Bspline' (Unit-IV) | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Marks/credit from the 'Departmental Elective' slot row of the SEMESTER-V scheme table (p.2): 3-0-0, CT 30, TA 20, Total 50, End Sem 100, Total 150, Credit 3 (elective pages do not print their own marks). | Units IV and V begin with a leading space as printed. | Printed typo kept verbatim: 'homogenous coordinates' (Unit-II), 'Vandam' (book 2). | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Department Elective-II slot (p.2 S.No.5): scheme prints L-T-P 3 0 0, 3 credits; syllabus page (p.22) prints 'DETAILED SYLLABUS 3-0-0'. | Units printed in a table ('Unit | Topics | Proposed Lecture'), each unit Proposed Lecture 08; lectures_per_unit=8 from print. | Unit 2 print: 'homogenous coordinates' (for homogeneous) — kept verbatim; '3- D viewing' with space, kept verbatim. | Unit 5 print: 'basic illumination models– Ambient light' — missing space before en-dash, kept verbatim. | Only 'Text books:' section printed (8 items); no separate reference books section. | Scheme elective list (p.2) prints '2. BCS053  Computer Graphics'. | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Unit III prints '3- D viewing' (hyphen-space from the printed line wrap) — verbatim per join rule. | No Reference Books section is printed for this subject — only 'Text books:' 1-8. | Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): CO header prints 'Course Outcome ( CO)' (space inside paren, kept verbatim). | Unit-II 'homogenous coordinates' (spelling kept verbatim); Unit-III '3- D viewing' spacing kept verbatim. | Single book list under 'Text books:' (8 entries); no separate Reference Books list printed. | Print quirks (btech_it_y4_syllabus-cbcs_2019-20.pdf): Elective code RIT070 from Departmental Electives list IT-ELECTIVE-3 (p.2); detailed syllabus page (p.6) prints no code. | Credit 3 and marks 70/20/10/100 from IT Elective-3 slot row (p.2, VII semester). | Text books list: first item printed WITHOUT an item number (reads 'Text books: Donald Hearn and M Pau",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010117",
+        "branch": "Computer Science & Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

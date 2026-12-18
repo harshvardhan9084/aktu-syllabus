@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S3055",
+    "subject_id": "workshop-technology",
+    "subject": "Workshop Technology",
+    "subject_name_print": "Workshop Technology",
+    "primary_code": "EAG205",
+    "all_codes": [
+      "EAG205"
+    ],
+    "code_history_all": "EAG205 (2008-09, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2008-09",
+    "first_introduced_session": "2008-09",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to welding, types of welding, oxyacetylene gas welding, types of flames, welding techniques and equipment. Principle of arc welding, equipment and tools."
+      },
+      {
+        "no": 2,
+        "text": "Casting processes. Classification, constructional details of center lathe, Main accessories and attachments. Main operations and tools used on center lathes. Types of shapers, Constructional details of standard shaper. Work holding devices, shaper tools and main operations."
+      },
+      {
+        "no": 3,
+        "text": "Types of drilling machines. Constructional details of pillar types and radial drilling machines. Work holding and tool holding devices."
+      },
+      {
+        "no": 4,
+        "text": "Main operations. Twist drills, drill angles and sizes. Types and classification. Constructional details and principles of operation of column and knee type universal milling machines. Plain milling cutter. Main operations on milling machine. Introduction NC & CNC Machine."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Workshop Practice by R K Rajput S Chand,2005"
+      },
+      {
+        "no": 2,
+        "book": "Elements of Workshop Technology, Vol-I, S.K. Hajra Chudhary, Media Promoters & Publications,2002"
+      },
+      {
+        "no": 3,
+        "book": "Workshop Technology Vol-I, B.S. Raghuvanshi, Dhanpat Rai & Co,2001"
+      },
+      {
+        "no": 4,
+        "book": "Workshop Technology, O.P. Khanna, Dhanpat Rai & Co, 2000"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted; btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted",
+    "source_scheme_line": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (Workshop Technology)",
+    "source_history": "btech_ag_evaluation-scheme_2008-09.pdf#b1c7a1e455c74556 pp.as-drafted (first ingestion 2008-09); btech_ag_y4_syllabus_2008-09.pdf#f35372cb11c83b31 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2008-09): verbatim from btech_ag_evaluation-scheme_2008-09.pdf; 2008-09: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2008-09.pdf (unit1, unit2, unit3, unit4, T, P, textbooks, units_count=4...)",
+    "notes": "flags: scheme-only | Print quirks (btech_ag_y4_syllabus_2008-09.pdf): Detail page (p.15) prints 'EAG-205 WORKSHOP TECHNOLOGY'; scheme (p.3) prints 'EAG205 Workshop Technology'. | Only four units printed (Unit-1..Unit-IV); no Unit-V.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

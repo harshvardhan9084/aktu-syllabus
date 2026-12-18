@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S2462",
+    "subject_id": "product-design-and-assembly-automation",
+    "subject": "Product Design and Assembly Automation",
+    "subject_name_print": "EAU 023 PRODUCT DESIGN AND ASSEMBLY AUTOMATION",
+    "primary_code": "EAU023",
+    "all_codes": [
+      "EAU023"
+    ],
+    "code_history_all": "EAU023 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "AUTOMATIC FEEDING AND ORIENTING DEVICES: Vibrator feeders: Mechanics of vibratory conveying. estimating the mean conveying velocity, load sensitivity, solutions to load sensitivity, spiral elevators, balanced feeders. Orientation of typical oriental system, effect of active orienting devices on feed rate, analysis of orienting systems, performance of an orienting device, natural resting aspects, of parts for automatic handing, analysts of a typical orienting system, out-of-bowl tooling. Mechanical feeders. Reciprocating -tube hopper feeder; magazines:   :"
+      },
+      {
+        "no": 2,
+        "text": "Assembly Automation: Development of the assembly process, choice of assembly method, automation advantages, social effects of automation. automatic assembly transfer systems: Continuous transfer. Intermittent transfer, indexing mechanisms, and operator - paced free - transfer machine."
+      },
+      {
+        "no": 3,
+        "text": "product design for high speed automatic assembly and robot assembly: Introduction, design of parts for: high speed, feeding and orienting, example, additional feeding difficulties, high speed automatic insertion, example, aifalysis of an assembly, general rules for product design for automation, design of parts for feeding and orienting, summary of design rules for high speed automatic assembly, product for robot assembly."
+      },
+      {
+        "no": 4,
+        "text": "design of manual assembly: Design for assembly fits in the design process, general design guidelines for manual assembly, development of the systematic DFA methodology, assembly efficiency, classification system for manual handling, classification system for manual insertion and fastening, effect of part symmetry on handling time, effect of part thickness and size on handling time, effect of weight on handling lime, parts requiring two hands for manipulation, effects of combinations of factors, effect of symmetry effect of chamfer design on insertion operations, estimation of Insertion time."
+      },
+      {
+        "no": 5,
+        "text": "Avoiding jams during assembly, reducing risk assembly problems, effects of holding down, manual assembly data base and design data sheets, application of the DFA methodology and general design guidelines. performance and economics of assembly systems: indexing machines, free transfer machines, basis for economic comparisons of automation equipment, comparison of indexing and free transfer machines' economics of robot assembly. feasibility study for assembly automation: machine design factors to reduce machine downtime due to defective parts, feasibility study."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Geoffrey Boothroyd. \"Assembly Automation and Product Design\", Marcel Dekker Inc.. NY  1992"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Geoffrey Boothroyd, \"Hand Book of Product Design1 Marcel and Dekken, N.Y. 1990"
+      },
+      {
+        "no": 2,
+        "book": "A Delbainbre \"Computer Aided Assembly London. 1992."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted",
+    "source_scheme_line": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (EAU 023 PRODUCT DESIGN AND ASSEMBLY AUTOMATION)",
+    "source_history": "btech_au_syllabus_2009-10.pdf#4584e7dda5e56523 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_au_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_au_syllabus_2009-10.pdf): Unit-I ends with stray print 'magazines:   :' (dangling colon); UNIT-I on p.39, TEXTBOOK/REFERENCES on p.40. | Printed typos kept: 'Vibrator feeders', 'oriental system', 'handing', 'analysts', 'aifalysis', 'handling lime', 'Product Design1', 'Dekken', 'A Delbainbre'. | Scheme (p.5) DE-II list item 3: EAU-023 Product design and assembly automation.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

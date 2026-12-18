@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0588",
+    "subject_id": "computer-aided-mine-planning-lab",
+    "subject": "Computer Aided Mine Planning Lab",
+    "subject_name_print": "COMPUTER AIDED MINE PLANNING LAB",
+    "primary_code": "BMN-653",
+    "all_codes": [
+      "BMN-653"
+    ],
+    "code_history_all": "BMN-653 (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply Modern Mining Software: Effectively utilize industry-standard computer-aided mine planning software (e.g. Surpac, Datamine, Micromine, Whittle, Ventsim) for various mine planning and design tasks."
+      },
+      {
+        "no": 2,
+        "text": "Perform Geological Data Management and Modeling: Process, validate, and manage geological data (drillholes, surveys) to create accurate 3D geological wireframe and block models of mineral deposits."
+      },
+      {
+        "no": 3,
+        "text": "Conduct Geostatistical Analysis and Grade Estimation: Apply geostatistical techniques, particularly variography, to characterize spatial variability of ore grades and perform reliable grade estimation using methods like Kriging for resource modeling."
+      },
+      {
+        "no": 4,
+        "text": "Design and Optimize Open Pit Mines: Design and optimize open-pit mine layouts, including pit limits, pushbacks, benches, and haul roads, considering economic and geotechnical parameters."
+      },
+      {
+        "no": 5,
+        "text": "Design Underground Mine Workings: Develop basic underground mine designs, including main access drives, ventilation networks, and stope layouts for various mining methods."
+      },
+      {
+        "no": 6,
+        "text": "Develop Mine Production Schedules: Create realistic short-term and long-term mine production schedules, considering operational constraints, equipment availability, and blending requirements."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To learn how to import raw drillhole data into mining software, validate its integrity (e.g. check for missing data, out-of-range values, incorrect coordinates), and perform compositing to create regularly spaced samples for geological modelling, Software Focus: Surpac, Datamine, Micromine."
+      },
+      {
+        "no": 2,
+        "exp": "To understand geostatistical principles by calculating and plotting experimental variograms from drillhole assay data, fitting theoretical models (e.g. spherical, exponential), and determining variogram parameters (nugget, sill, range) for use in grade estimation, Software Focus: Surpac, Datamine, Micromine."
+      },
+      {
+        "no": 3,
+        "exp": "To create 3D wireframe models of ore bodies and geological domains from drillhole data and then construct a 3D block model of the deposit, assigning geological codes to blocks based on the wireframes, Software Focus: Surpac, Datamine, Micromine, Vulcan."
+      },
+      {
+        "no": 4,
+        "exp": "To estimate grades for each block in the block model using an appropriate method (e.g. Ordinary Kriging, Inverse Distance Weighting) and then calculate the total tonnage and average grade of the ore body at various cut-off grades, Software Focus: Surpac, Datamine, Micromine."
+      },
+      {
+        "no": 5,
+        "exp": "To apply the Lerchs-Grossmann algorithm to a block model to determine the optimal economic ultimate pit limit, considering economic parameters like metal price, mining cost, and processing cost, Software Focus: Whittle (often integrated with mine planning software like Surpac, Datamine), specific modules within main mine planning software."
+      },
+      {
+        "no": 6,
+        "exp": "To design detailed open pit benches, haul roads, and ramps within the optimized pit shell, ensuring adherence to design parameters such as bench height, berm width, and road gradient, Software Focus: Surpac, Datamine, Micromine, AutoCAD Civil 3D."
+      },
+      {
+        "no": 7,
+        "exp": "To design basic underground mine development layouts, including declines/ramps and main access drives, and to model typical stopes for a chosen underground mining method, Software Focus: Surpac, Datamine, Micromine."
+      },
+      {
+        "no": 8,
+        "exp": "To create a simplified mine ventilation network model, simulate airflow, calculate fan requirements, identify potential bottlenecks, and optimize the ventilation system for air quantity and quality, Software Focus: Ventsim, VentSIM, SINET."
+      },
+      {
+        "no": 9,
+        "exp": "To develop a short-range production schedule for an open-pit mine, allocating ore and waste movement, and to calculate the required number of shovels and dumpers for a given production target, Software Focus: Specific scheduling modules within main mine planning software (e.g. Surpac Scheduler, Datamine MineSched), Excel for fleet sizing calculations."
+      },
+      {
+        "no": 10,
+        "exp": "To perform a basic 2D or 3D slope stability analysis of an open pit or underground excavation using a numerical modeling tool, identifying potential failure surfaces and calculating factors of safety, Software Focus: GALENA, Slide (Rocscience), Phase2 (Rocscience), FLAC (Itasca)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (COMPUTER AIDED MINE PLANNING LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. Experiments 1-7 on p.41, 8-10 on p.42; each experiment prints a 'Software Focus:' tail - kept verbatim. | CO preamble prints 'Course outcomes: Upon successful completion of this course, students will be able to:'. | L-T-P, credit and marks from the VIth-semester course-structure row (p.3): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

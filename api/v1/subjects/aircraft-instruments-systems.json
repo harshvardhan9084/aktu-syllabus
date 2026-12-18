@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0126",
+    "subject_id": "aircraft-instruments-systems",
+    "subject": "Aircraft Instruments & Systems",
+    "subject_name_print": "AIRCRAFT INSTRUMENTS& SYSTEMS",
+    "primary_code": "RAE501",
+    "all_codes": [
+      "RAE501"
+    ],
+    "code_history_all": "RAE501 (2018-19, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Electronic Instrument System: Typical system arrangement and cockpit layout of Electronics instrument systems. Numbering System: binary, octal and hexadecimal: Demonstration of conversion between the decimal And binary, octal and hexadecimal systems and vice versa. Logic Circuits: Identification of common logic gate symbols and equivalent circuits. Application used for aircraft systems."
+      },
+      {
+        "no": 2,
+        "text": "Data Conversion: Analogue Data, Digital Data: Operation and application of analogue to digital, and digital to analogue converters, inputs and outputs, limitations of various types Data Buses: Operation of data buses in aircraft systems, including knowledge of ARINC and other specifications. schematic diagrams. Interpretation of logic diagrams."
+      },
+      {
+        "no": 3,
+        "text": "Microprocessors: Functions performed and overall operation of a microprocessor. Basic operation of each of the following microprocessor elements: control and processing unit, clock, register, arithmetic logic unit. Integrated Circuits, Operation and use of encoders and decoders; Function of encoder types; Uses of medium, large and very large scale integration. Multiplexing. Operation, application and identification in logic diagrams of multiplexers and DE multiplexers."
+      },
+      {
+        "no": 4,
+        "text": "Fiber Optics: Advantages and disadvantages of fiber optic data transmission over electrical wire propagation: Fiber optic data bus, Fiber optic related terms, Termination, Couplers, control terminals, remote terminals. Application of fiber optics in aircraft systems. Electronic Displays: Principles of operation of common types of displays used in modern aircraft, including Cathode Ray Tubes, Light Emitting Diodes and Liquid Crystal Display. Electrostatic Sensitive Devices. Special handling of components sensitive to electrostatic discharges. Awareness of risks and possible damage, component and personnel anti-state protection devices. Software Management Control."
+      },
+      {
+        "no": 5,
+        "text": "Electromagnetic Environment: Influence of the following phenomena on maintenance practices for electronic system: EMC-Electromagnetic Compatibility EMI Electromagnetic Interference HIRF-High Intensity, Radiated Field. Lightning, lightning protection. Typical Electronic/Digital Aircraft Systems. General arrangement of typical electronics. Digital aircraft system and associated BTTE(Built in Test Equipment): Testing such as: ACARS-ARINC Communication and Addressing and Reporting System, ECAM- Electronics. Centralized Aircraft Monitoring. EFIS- Electronics Flight Instrument System, EICAS- Engine Indication and Crew Alerting System, FBW-Fly by Wire, FMS- Flight Management System, GPS- Global Positioning System & IRS-Inertial Reference System."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Pallet, E.H.J, \"Aircraft Instruments & Principles\", Pitman & Co 1993."
+      },
+      {
+        "no": 2,
+        "book": "Casamassa, J.V., and Bent R., Jet Aircraft Power Systems, McGraw Hill Book Co. New York,1975"
+      },
+      {
+        "no": 3,
+        "book": "Bent, R.D. Mickinely. Aircraft Maintenance and Repair, 2nd Edition – McGraw Hill Inc . NowYork, 1978."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted",
+    "source_scheme_line": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (AIRCRAFT INSTRUMENTS& SYSTEMS)",
+    "source_history": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ae_y3_syllabus_2018-19.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ae_y3_syllabus_2018-19.pdf): header prints \"RAE 501: AIRCRAFT INSTRUMENTS& SYSTEMS\" (no space before \"&\") | printed unit lecture-hour markers: U1=8, U2=8, U3=9, U4=9, U5=10 | book 3 prints \"NowYork, 1978\" verbatim | single combined book list printed under 'Books and References:'; no separate reference-books list printed in this document",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

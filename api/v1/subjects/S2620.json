@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2620",
+    "subject_id": "rubber-technology",
+    "subject": "Rubber Technology",
+    "subject_name_print": "Rubber Technology",
+    "primary_code": "KPE 076",
+    "all_codes": [
+      "KPE 076"
+    ],
+    "code_history_all": "KPE 076 (2020-21, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Acquire knowledge about various aspects of Natural Rubbers"
+      },
+      {
+        "no": 2,
+        "text": "Apply the knowledge of compound design and vulcanisation"
+      },
+      {
+        "no": 3,
+        "text": "Understand various aspects of synthetic elastomers"
+      },
+      {
+        "no": 4,
+        "text": "Understand various thermoplastic elastomers"
+      },
+      {
+        "no": 5,
+        "text": "Understand various applications of Rubbers"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K1\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Natural Rubber\nTapping latex, Processing of Latex - Dry rubber production (Smoked sheet, air dried sheet, Crepe etc.) - Grading of rubbers - Modified natural rubber, Reclaimed rubber - process of reclamation – applications."
+      },
+      {
+        "no": 2,
+        "text": "Compounding Design and Vulcanization\nSulphur vulcanization and non-sulphur vulcanization, vulcanization systems - accelerators, activators, promoters, antioxidants, antiozonants, processing aids, fillers and effect of fillers, Blowing agents etc."
+      },
+      {
+        "no": 3,
+        "text": "Synthetic Elastomers\nManufacturing, structure, properties, compounding, curing and applications - Polyisoprene, Polybutadiene, SBR, EPDM, Butyl rubber, Neoprene, Nitrile rubber, Silicone rubber, Fluoroelastomer, Polysulphide rubber, polyurethane rubber, Acrylic rubber."
+      },
+      {
+        "no": 4,
+        "text": "Thermoplastic Elastomers\nBasic structure, Manufacture, Morphology, Commercial grades and Applications – Thermoplastic styrene block copolymers, Polyester thermoplastic elastomers, polyamide thermoplastic elastomer, Polyurethane thermoplastic elastomers."
+      },
+      {
+        "no": 5,
+        "text": "Rubber Product Manufacturing\nManufacturing of Belting, Hoses, Footwear, Rubber metal bonded items, sports goods, cellular rubber, tyres etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "C.M.Blow and Hepburn, - Rubber Technology and Manufacture, 2nd edition, 1982."
+      },
+      {
+        "no": 2,
+        "book": "Hoffman, Rubber Technology Handbook - Hanser Pub. Munich – 1996"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Anil .K. Bhowmic, Howard L. Stephens (Edt), Handbook of Elastomers – New Developments & Technology, Marcel Decker Inc. New York 1988."
+      },
+      {
+        "no": 2,
+        "book": "Maurice Morton, Rubber Technology,1998."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_syllabus_2020-21.pdf#96ae7889163bcb53 pp.as-drafted; btech_plastic_y4_syllabus_2021-22.pdf#b973ca1fcea7820e pp.as-drafted",
+    "source_scheme_line": "btech_plastic_syllabus_2020-21.pdf#96ae7889163bcb53 pp.as-drafted (Rubber Technology)",
+    "source_history": "btech_plastic_syllabus_2020-21.pdf#96ae7889163bcb53 pp.as-drafted (first ingestion 2020-21); btech_plastic_y4_syllabus_2021-22.pdf#b973ca1fcea7820e pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_plastic_syllabus_2020-21.pdf; 2021-22: detailed syllabus ingested/verified from btech_plastic_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, T, P, textbooks); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_plastic_syllabus_2020-21.pdf): Textbook 1 prints 'C.M.Blow and Hepburn, ‐ Rubber Technology...' (punctuation as printed). | Reference 1 prints 'Anil .K. Bhowmic' and 'Marcel Decker Inc.' (as printed). | Marks (CT 30/TA 20/Total 50/TE 100/Total 150) taken from printed Semester-VII scheme row 3 'Departmental Elective‐V', p.45 (scheme effective in Session 2021‐22, Yet to finalized). | Print quirks (btech_plastic_y4_syllabus_2021-22.pdf): Whole subject (COs + Units I-V + books) printed on a single page (p.14). | Reference 1 prints 'Anil .K. Bhowmic' (stray space before .K.) and 'Marcel Decker' — kept verbatim. | Reference 2 prints 'Rubber Technology,1998.' (no space after comma) — kept verbatim. | Textbook 1 prints 'C.M.Blow and Hepburn, - Rubber Technology...' stray dash after comma — kept verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

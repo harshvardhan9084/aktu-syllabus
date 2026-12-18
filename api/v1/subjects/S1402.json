@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S1402",
+    "subject_id": "genomics-proteomics-lab",
+    "subject": "Genomics & Proteomics Lab",
+    "subject_name_print": "Genomics & Proteomics Lab",
+    "primary_code": "KBT751A",
+    "all_codes": [
+      "KBT751A"
+    ],
+    "code_history_all": "KBT751A (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Molecular Biology & Biochemistry",
+    "objectives_print": "[\"To isolate genetic materials from bacterial cells\", \"To determine and characterization of enzyme kinetics\"]",
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Express and purify recombinant protein in bacterial system"
+      },
+      {
+        "no": 2,
+        "text": "Characterized purified protein through enzymatic activity and kinetics"
+      },
+      {
+        "no": 3,
+        "text": "Work with publically available genome sequencing data"
+      },
+      {
+        "no": 4,
+        "text": "Perform genomic DNA and RNA isolation from bacteria and independently setup qRT-PCR"
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Application of DNA microarrays in Biology",
+        "year": "2005"
+      },
+      {
+        "no": 2,
+        "book": "Functional Proteomics",
+        "year": "2005"
+      },
+      {
+        "no": 3,
+        "book": "Proteomic to study genes and genomes",
+        "year": "2000"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Expression of heterologous protein in bacterial system."
+      },
+      {
+        "no": 2,
+        "exp": "Detection of expressed protein."
+      },
+      {
+        "no": 3,
+        "exp": "Purification of recombinant protein."
+      },
+      {
+        "no": 4,
+        "exp": "Characterization of purified protein using enzymatic activity."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of kinetic parameters."
+      },
+      {
+        "no": 6,
+        "exp": "Browsing through various publically available genome databases, retrieving and working with genome data. KEGG genomes, retrieval of genes, proteins and intergenic regions."
+      },
+      {
+        "no": 7,
+        "exp": "Genomic DNA isolation from bacterial strains and estimation of DNA concentration using Nanodrop, agarose gel electrophoresis."
+      },
+      {
+        "no": 8,
+        "exp": "RNA isolation from Synechocystis and quality check (RIN number) using Bioanalyser chip, cDNA synthesis and qRT-PCR analysis."
+      },
+      {
+        "no": 9,
+        "exp": "Demonstration of Agilent’s microarray scanner and DNA microarray protocol."
+      },
+      {
+        "no": 10,
+        "exp": "Raw data processing, scatter plots, global normalization of data, fold changes and finding differentially expressed genes."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted",
+    "source_scheme_line": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted (Genomics & Proteomics Lab)",
+    "source_history": "btech_bt_y4_syllabus_2021-22.pdf#25a6635f987a015e pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_bt_y4_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_bt_y4_syllabus_2021-22.pdf): p.3 lab list prints 'KBT751A: Genomics and Proteomic Lab' ('Proteomic' singular, and vs &); p.20 detail prints 'Genomics & Proteomics Lab'. | Reference books printed as bare titles without authors (p.20). | Scheme row (p.2) prints pool-style code 'KBT751X LAB-1' covering the four DE labs; End-Semester block prints PS=25, PE=25, Total=50, Credit=1, Evaluation CT/TA/Total blank (column positions verified from PDF word coordinates). | CO bullets printed without K-levels (document-wide). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

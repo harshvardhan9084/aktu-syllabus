@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S1499",
+    "subject_id": "human-anatomy-and-physiology-btech",
+    "subject": "HUMAN ANATOMY AND PHYSIOLOGY",
+    "subject_name_print": "EBM 401 HUMAN ANATOMY AND PHYSIOLOGY",
+    "primary_code": "EBM-401",
+    "all_codes": [
+      "EBM-401"
+    ],
+    "code_history_all": "EBM-401 (2011-12, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic cell Structure, various cell organelles.and their function. Tissue, their types, structure and functions. Structure and function of Skin. Different types of muscles and their function. General description of types of bones, Structure and function of bones. General description of types-of joints, structure and function. ."
+      },
+      {
+        "no": 2,
+        "text": "Blood, Lymph and Circulation: Blood composition, properties and function. Structure and functions of red blood cells, white blood cells and platelets. Blood types. Hemostasis. Immune mechanisms. Lymph. Heart position, structure and functions. Origin of heart beat and electrical activity of the heart Arteries, capillaries and veins- structure and functions. Cardiac and peripheral circulation. Blood pressure and its regulation. Blood flow and its regulation. Dynamics of lymph flow."
+      },
+      {
+        "no": 3,
+        "text": "Respiratory system: Part of the system, position and function. Mechanics of respiration. Lung volumes and capacities. Gas transport between the Lungs and tissues. Regulation of respiration. Respiratory adjustments in health and diseases. Digestive system: Different parts of the digestive system. Structure and functions of these organs. Digestion of protein, carbohydrates, fats, vitamins and minerals."
+      },
+      {
+        "no": 4,
+        "text": "Renal system: Parts of the renal system-kidney, ureter, urinary bladder and urethra. Structure and function of the system. Formation and composition of urine. Endocrine system and Reproductive system: Elementary knowledge of structure and function of endocrine glands. Functions of male reproductive organs, female reproductive organs and contraception."
+      },
+      {
+        "no": 5,
+        "text": "Nervous system and special senses: Basic structure and function of central nervous systems. Receptor, neuron, synapse and reflexes. Ventricles and Cerebrospinal fluid. Autonomic nervous system. Organs of vision, hearing, taste & smell. Mechanism of vision, color vision, mechanism of hearing, tests & hearing, Physiology of olfaction & smell."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.13-14",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.13-14 (EBM 401 HUMAN ANATOMY AND PHYSIOLOGY, 3-1-0, 30/20/50|100|150 — sem-IV scheme row)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.13-14 (detailed syllabus ingested 2011-12)",
+    "change_note_vs_previous": "Row appended by repair_b10_hap_split.py (2026-10-30T19:47:51+00:00): the 2011-12 BME print's sem-IV course, split from the wrongful live-commit convergence into the sem-V EBM-503 row (fuzzy 92/34 rejected with recorded evidence — different codes, semester slots, LTP/credit/marks and unit content; RULES §11)",
+    "notes": "PATCH-B10: unit text transcribed from scanned-image page 14 whose PyMuPDF text layer is EMPTY (parsed json: text_len 0); page-image spot-check confirms the transcription is faithful to the visible print (RULES §6: visible print authoritative) — unit_ocr_recovered_no_text_layer evidence (patch_b10_verify_fixes.py / repair_b10_hap_split.py) | Course-boundary crossref (RULES §1b): same subject name exists as the BPharm row human-anatomy-and-physiology (BP107P, sem-1 practical print) — kept separate; course boundaries are real.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

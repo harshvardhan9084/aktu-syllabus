@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0652",
+    "subject_id": "computers-based-numerical-and-statistical-echniques",
+    "subject": "COMPUTERS BASED NUMERICAL AND STATISTICAL ECHNIQUES",
+    "subject_name_print": "COMPUTERS BASED NUMERICAL AND STATISTICAL ECHNIQUES",
+    "primary_code": "RCAI-401",
+    "all_codes": [
+      "RCAI-401"
+    ],
+    "code_history_all": "RCAI-401 (2018-19, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Floating point Arithmetic: Representation of floating point numbers, Operations, Normalization, \nPitfalls of floating point representation. Errors in numerical computation. Iterative Methods: Zeros \nof a single transcendental equation and zeros of polynomial using Bisection Method, Iteration \nMethod, Regula-Falsi method, Newton Raphson method, Secant method, Rate of convergence of \niterative methods."
+      },
+      {
+        "no": 2,
+        "text": "Finite differences and Interpolation: Finite Differences, Difference tables. Polynomial \nInterpolation: Newton’s forward and backward formula Central Difference Formulae: Gauss forward \nand backward formula, Sterling’s, Bessel’s, Everett’s formula. Lagrange’s Interpolation, Newton \nDivided difference formula, Hermit’s Interpolation for unequal intervals."
+      },
+      {
+        "no": 3,
+        "text": "Numerical Differentiation and Integration: Introduction, Numerical Differentiation, Numerical \nIntegration, Trapezoidal rule, Simpson’s rules, Boole’s Rule, Weddle’s Rule Euler-Maclaurin \nFormula."
+      },
+      {
+        "no": 4,
+        "text": "Simultaneous Linear Equations: Solutions of system of Linear equations, Gauss Elimination direct \nmethod and pivoting, Ill Conditioned system of equations, Refinement of solution. Gauss Jacobi and \nGauss Seidel iterative methods, Rate of Convergence. \nSolution of differential equations: Picard’s Method, Euler’s Method, Taylor’s Method, Runge-Kutta \nmethods, Predictor-corrector methods."
+      },
+      {
+        "no": 5,
+        "text": "Curve fitting, Approximations and Regression Analysis: Method of least squares, fitting of straight \nlines, polynomials, exponential curves etc. Approximation of functions by Chebyshev polynomials. \nLinear, Non-linear and Multiple regressions. \nStatistical methods: Sample distributions, Test of Significance: Chi-Square Test, t and F test."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Rajaraman V., “Computer Oriented Numerical Methods”, PHI"
+      },
+      {
+        "no": 2,
+        "book": "erald & Wheatley, “Applied Numerical Analyses”, AW"
+      },
+      {
+        "no": 3,
+        "book": "Jain, Iyengar and Jain, “Numerical Methods for Scientific and Engineering Computations”, New \nAge Int."
+      },
+      {
+        "no": 4,
+        "book": "Gupta S.P. and Kapoor, V.K., Fundamentals of Applied statistics, Sultan Chand & Sons."
+      },
+      {
+        "no": 5,
+        "book": "R. S. Salaria, Computer Oriented Numerical Methods, Khanna Publishing House"
+      },
+      {
+        "no": 6,
+        "book": "Gupta S.P. and Kapoor, V.K., Fundamentals of Mathematical Statistics, Sultan Chand and Sons."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted (COMPUTERS BASED NUMERICAL AND STATISTICAL ECHNIQUES)",
+    "source_history": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from mca-integrated_y2_syllabus_2018-19.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W8a §6b correction (W2/BOOK_NUMART entry-start numbering strip)",
+    "notes": "Print quirks (mca-integrated_y2_syllabus_2018-19.pdf): Subject name in scheme table is 'Computer Based Statistical Techniques' but detailed syllabus uses 'COMPUTERS BASED NUMERICAL AND STATISTICAL ECHNIQUES' | Typo 'ECHNIQUES' for 'TECHNIQUES' | Typo 'Floating' for 'Floating' | Unit III: 'Weddle’s Rule Euler-Maclaurin Formula' missing comma | Unit II: 'Newton’s forward and backward formula Central Difference Formulae' missing period | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_book_block;corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

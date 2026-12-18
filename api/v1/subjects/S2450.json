@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S2450",
+    "subject_id": "process-instrumentation",
+    "subject": "Process Instrumentation",
+    "subject_name_print": "Process Instrumentation | detailed-doc print: PROCESS INSTRUMENTATION",
+    "primary_code": "NCH604",
+    "all_codes": [
+      "NCH604",
+      "ECH504",
+      "REC408"
+    ],
+    "code_history_all": "NCH604 (2015-16, sem-6) -> ECH504 (2009-10) - codes printed with detailed syllabus in btech_che_y2-4_syllabus_2009-10.pdf -> REC408 (2017-18) - codes printed with detailed syllabus in btech_che_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Importance of measuring of Instruments in Process Control, Classification of Instruments, Elements of an Instruments, Static & Dynamic Characterization of Instruments, Errors in measurements & Error Analysis, Selection of instrument for a particular Measurement, transducers."
+      },
+      {
+        "no": 2,
+        "text": "Measurement of Temperature: Thermocouples, Resistance Thermometer, Expansion Thermometers, Pyrometers."
+      },
+      {
+        "no": 3,
+        "text": "Measurement of Pressure & Vacuum, Hydrostatic type, Elastic Element type, Electrical Type and other type of instruments like McLeod Gauge, Thermocouple gauge, Knudson Gauge, Ionization Gauge."
+      },
+      {
+        "no": 4,
+        "text": "Instruments for Measurement of Flow rate & level: Variable Area & variable head flow meters, Volumetric and Mass flow rate meters, Linear velocity measurement systems, Anemometers, Pressure type, Resistance & Capacitance type, Sonic & Ultrasonic, Thermal type Level meters."
+      },
+      {
+        "no": 5,
+        "text": "Instruments for Measurement of Viscosity: Redwood, Saybolt, Engler, Cup & Cone type, Rheo & other types of viscometers."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Eckman, D.P., Industrial Instrumentation, Wiley Eastern Ltd., New York 1990."
+      },
+      {
+        "no": 2,
+        "book": "Jain, R.K., Mechanical and Industrial Measurements, Khanna Publishers."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Beckwith, T. G., Marangoni, R. D. and Lienhard, J. H., “Mechanical Measurements”, Addison Wesley."
+      },
+      {
+        "no": 2,
+        "book": "Jain, R. K., “Mechanical and Industrial Measurements”, Khanna Publishers, New Delhi"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted; btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99 pp.as-drafted",
+    "source_scheme_line": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (5 NCH604 Process Instrumentation L2 T1 P0 CT15 TA10 Total25 ESE50 Subject75 Credits3)",
+    "source_history": "btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (first ingestion 2015-16); btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (detailed syllabus ingested 2009-10); btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_che_syllabus_2015-16.pdf; 2009-10: detailed syllabus ingested/verified from btech_che_y2-4_syllabus_2009-10.pdf (codes+ECH504); 2017-18: detailed syllabus ingested/verified from btech_che_y2_scheme-syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): L-T-P CONFLICT: syllabus heading (p.20) prints '3 1 0' while scheme row (p.4) prints 2 0 0 / credit 3 — both transcribed; scheme values used in ltp/credit fields | Only four units (I-IV) printed for this subject; no Unit V in print | Books header printed as bare 'Books' (not 'Text Books') | Print quirks (btech_che_y2_scheme-syllabus_2017-18.pdf): Unit I prints 'Importance of measuring of Instruments' and 'Elements of an Instruments' — grammar as printed. | Unit III prints 'Hydrostatic type ,' (space before comma) and 'Knudson Gauge' (for Knudsen) — as printed. | Books print under a single 'Books:' header with no Text Books/Reference Books split; both entries recorded under textbooks. | Book 2 prints no year — as printed. | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (5   Process Instrumentation L2 T1 P0 CT15 TA10 Total25 ESE50 Subj (provenance-quote) | W10g probe: no_print_found @ cited scheme docs scanned (btech_che_y2_scheme-syllabus_2017-18.pdf#6f38756d90d55d99, btech_che_syllabus_2015-16.pdf#43311ba67427581a, btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

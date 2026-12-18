@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S1034",
+    "subject_id": "energy-conservation-and-management",
+    "subject": "Energy Conservation and Management",
+    "subject_name_print": "ENERGY CONSERVATION ANDMANAGEMENT",
+    "primary_code": "RME083",
+    "all_codes": [
+      "RME083"
+    ],
+    "code_history_all": "RME083 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to energy & power scenario of world, National Energy consumption data,environmental aspects associated with energy utilization; Energy Auditing- need, types,methodology and barriers, role of energy managers, instruments of energy auditing."
+      },
+      {
+        "no": 2,
+        "text": "Components of EB billing, HT and LT supply, transformers, cable sizing; Concept ofcapacitors, power factor improvement, harmonics; Electric motors- motor efficiencycomputation, energy efficient motors; Illumination- Lux, Lumens, types of lighting, efficacy,LED lighting and scope of energy conservation in lighting."
+      },
+      {
+        "no": 3,
+        "text": "Thermal systems, Boilers, Furnaces and Thermic Fluid heaters- efficiency computation andenergy conservation measures; Steam distribution and usage, steam traps, condensaterecovery, flash steam utilization; Insulation & Refractories."
+      },
+      {
+        "no": 4,
+        "text": "Energy conservation in major utilities; pumps, fans, blowers, compressed air systems,Refrigeration& Air Conditioning systems, Cooling Towers, DG sets."
+      },
+      {
+        "no": 5,
+        "text": "Energy Economics- discount period, payback period, internal rate of return, net present value;Life Cycle costing- ESCO concept."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Witte L.C., Schmidt P.S. and Brown D.R., Industrial Energy Management and Utilization,Hemisphere Publ. Washington, 1988."
+      },
+      {
+        "no": 2,
+        "book": "Callaghn P.W., Design and Management for Energy Conservation, Pergamon Press,Oxford, 1981."
+      },
+      {
+        "no": 3,
+        "book": "Murphy W.R. and McKay G., Energy Management, Butterworths, London, 1987."
+      },
+      {
+        "no": 4,
+        "book": "Energy Management and Conservation by K V Sharma and P Venkataseshaiah"
+      },
+      {
+        "no": 5,
+        "book": "Energy Management and Conservation Handbook (Mechanical and Aerospace Engineering Series)by Frank Kreith and D Yogi Goswami"
+      },
+      {
+        "no": 6,
+        "book": "Energy Conversion and Management by Giovanni Petrecca"
+      },
+      {
+        "no": 7,
+        "book": "World Energy Resources: International Geohydroscience and Energy Research Institute by Charles Brown"
+      },
+      {
+        "no": 8,
+        "book": "Energy Manager Training Manual, Bureau of Energy Efficiency (BEE) under Ministry ofPower, GOI, 2004 (available at www.energymanager training.com)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted; btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (ENERGY CONSERVATION ANDMANAGEMENT)",
+    "source_history": "btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f pp.as-drafted (first ingestion 2019-20); btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_me-ind_y4_syllabus-cbcs_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_me_y4_syllabus-cbcs_2019-20.pdf (T, P); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: ltp_conflict_scheme_vs_detail_page | Print quirks (btech_me-ind_y4_syllabus-cbcs_2019-20.pdf): Detailed syllabus heading (p.24) prints no code; code RME083 from the DEPARTMENTAL ELECTIVE-5 list (p.2). | L-T-P CONFLICT: subject's own detail page (p.24) prints 'L-T-P 3-0-0' while the VIII-semester scheme table (p.2, DEPARTMENTAL ELECTIVE-5 slot) prints '3-1-0' with Credit 4; detail-page print recorded in ltp field; scheme print kept here as evidence. | Credit printed only in the scheme table (p.2, DEPTT ELECTIVE COURSE-5 slot): 4. | Detail heading (p.24) prints 'ENERGY CONSERVATION ANDMANAGEMENT' ('ANDMANAGEMENT' concatenated, missing space); elective pool (p.2) prints 'Energy Conservation & Management'. | Print line-join artifacts kept verbatim: 'data,environmental', 'types,methodology', 'ofcapacitors', 'efficiencycomputation', 'efficacy,LED', 'andenergy', 'condensaterecovery', 'systems,Refrigeration& Air' (Unit-IV), 'Utilization,Hemisphere' (book 1), 'Press,Oxford' (book 2), 'Series)by' (book 5), 'ofPower,' (book 8). | Books 4-7 print without terminal periods; kept verbatim. | Print quirks (btech_me_y4_syllabus-cbcs_2019-20.pdf): No COs/K-levels, objectives or prerequisites printed in this document (printed blank). | L-T-P discrepancy: syllabus detail page prints '3-0-0' while the DE-5 scheme slot prints '3-1-0' (credit 4); both verbatim; ltp recorded from the subject's own detail page. | Detail-page title prints 'ENERGY CONSERVATION ANDMANAGEMENT' (glued 'ANDMANAGEMENT'); pool prints 'Energy Conservation &Management'. | Unit headings print with irregular spacing: 'UNIT -I:' .. 'UNIT-V:' — kept as printed. | Book 8 prints URL split as 'www.energymanager training.com' — verbatim. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_me-ind_y4_syllabus-cbcs_2019-20.pdf#818c56493dfa2d0f, btech_me_y4_syllabus-cbcs_2019-20.pdf#56ed2e4469bcb780) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

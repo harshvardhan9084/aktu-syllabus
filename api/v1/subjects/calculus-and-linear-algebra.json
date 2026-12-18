@@ -1,0 +1,191 @@
+{
+  "data": {
+    "rr_id": "S0436",
+    "subject_id": "calculus-and-linear-algebra",
+    "subject": "Calculus and Linear Algebra",
+    "subject_name_print": "Calculus and Linear Algebra",
+    "primary_code": "AAS203H",
+    "all_codes": [
+      "AAS203H",
+      "AAS103F",
+      "AAS103D",
+      "AAS103E"
+    ],
+    "code_history_all": "AAS203H (2026-27, sem-2) -> AAS103F (2026-27) - codes printed with detailed syllabus in btech_bt_course-structure_2026-27.pdf -> AAS103D (2026-27) - codes printed with detailed syllabus in btech_cse_course-structure_2026-27.pdf -> AAS103E () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Apply multivariable calculus and optimization techniques to solve engineering problems in AI, machine learning, and cloud computing.\", \"Apply multiple integrals to analyze multidimensional data, probability distributions, and image processing applications.\", \"Use vector calculus concepts to solve problems in robotics, computer graphics, AI, and engineering simulations.\", \"Apply matrix algebra and numerical methods to solve computational problems in machine learning, graphics, and data analysis.\", \"Understand vector spaces and apply them to data representation, signal processing, dimensionality reduction, and data compression.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply multivariable calculus for optimization in AI, ML, and cloud computing."
+      },
+      {
+        "no": 2,
+        "text": "Use multiple integrals for data analysis, image processing, and probability."
+      },
+      {
+        "no": 3,
+        "text": "Apply vector calculus in robotics, computer graphics, and AI systems."
+      },
+      {
+        "no": 4,
+        "text": "Use matrices and eigenvalue techniques for data analytics and machine learning."
+      },
+      {
+        "no": 5,
+        "text": "Apply vector space concepts in data modeling, compression, and signal processing."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Calculus: Introduction of Limits, continuity and differentiability for function of two variables, Partial derivatives, Composite functions, Total derivative, Euler’s Theorem for homogeneous functions, Change of variables Expansion for function of two variables, Jacobians, properties of Jacobian (without proof), Maxima & Minima for a function of several variables, Lagrange’s method of multipliers. Approximation of Errors. Applications: AI model optimization, Cloud computing performance, Data processing systems, Machine learning optimization, Neural network tuning, Resource allocation problem."
+      },
+      {
+        "no": 2,
+        "text": "Multiple Integrals: Evaluation of double and triple integrals, change of order of integration, Change of variable (double integral), Beta and Gamma functions, Properties of Beta and Gamma function, Dirichlet,s Integral. Application of double integrals and Triple Integral to find area and volume. Applications: Image processing, Data density estimation, AI probability distribution."
+      },
+      {
+        "no": 3,
+        "text": "Vector Calculus: Scalar point function, Vector point function, Gradient of a scalar field, Directional derivatives, Divergence and curl of a vector function and their application to solenoidal and irrotational vectors respectively. Integration of Vectors, Stokes Theorem and Gauss Divergence Theorem (Without Proof). Applications: AI heat mapping, Robotics path planning, Computer graphics vector fields."
+      },
+      {
+        "no": 4,
+        "text": "Matrices: Introduction to Matrices, Complex Matrices: Hermitian, Skew Hermitian and Unitary Matrix. Elementary Transformation, Inverse by E-transformation, Rank of a Matrix by Echelon Form, Solution of system of linear Equations by direct method (Gauss Elimination Method), and Iterative method (Gauss Seidel Method). Eigen Values & Eigen Vectors, Similarity Transformation, Diagonalization, Stability Interpretation. Applications: Error detection and correction codes, Computer Graphics Rendering, Loop Current Analysis, Principal Component Analysis (PCA), Face recognition systems."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Vector Space: Definition of Field, Introduction to Vector Spaces, Basic Properties of Vector Spaces, Sub spaces, Linear dependence and independence of vectors, Basis and Dimension. Application: Engineering Data Modeling and Compression, Signal representation and processing, Noise reduction using vector space concepts ."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. Kreyszig, Advance Engineering Mathematics, John Wiley & Sons, 2005."
+      },
+      {
+        "no": 2,
+        "book": "B.V. Ramana, Higher Engineering Mathematics, Tata McGraw-Hill Publishing Company Ltd., 2008."
+      },
+      {
+        "no": 3,
+        "book": "B.S. Grewal, Higher Engineering Mathematics, Khanna Publisher, 2005."
+      },
+      {
+        "no": 4,
+        "book": "R.K. Jain & S.R.K. Iyenger, Advance Engineering Mathematics, Narosa Publishing-House, 2002"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peter V.O’ Neil, Advance Engineering Mathematics, Thomson (Cengage) Learning,2007."
+      },
+      {
+        "no": 2,
+        "book": "Maurice D. Weir, Joel Hass, Frank R. Giordano, Thomas, Calculus, Eleventh Edition, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "G.B Thomas, RL Finney, Calculus and Analytical Geometry, Ninth Edition Pearson, 2002."
+      },
+      {
+        "no": 4,
+        "book": "James Ward Brown and Ruel V Churchill, Fourier Series and Boundary Value Problems,8th Edition-McGraw-Hill"
+      },
+      {
+        "no": 5,
+        "book": "D. Poole, Linear Algebra: A Modern Introduction, 2nd Edition, Brooks/ Cole, 2005."
+      },
+      {
+        "no": 6,
+        "book": "Veerarajan T., Engineering Mathematics for first year, McGraw-Hill, New Delhi, 2008."
+      },
+      {
+        "no": 7,
+        "book": "Charles E Roberts Jr, Ordinary Diffrential Equations, Application, Model and Computing, CRC Press T&F Group."
+      },
+      {
+        "no": 8,
+        "book": "Ray Wylie C and Louis C Barret, Advanced Engineering Mathematics, 6th Edition, McGraw-Hill."
+      },
+      {
+        "no": 9,
+        "book": "James Ward Brown and Ruel V Churchill, Complex Variable and Applications, 8th Edition, McGraw-Hill."
+      },
+      {
+        "no": 10,
+        "book": "P. Sivaramakrishna Das and C. Vijaya kumari, Engineering Mathematics, 1st Edition, Pearson India Education Services Pvt. Ltd."
+      },
+      {
+        "no": 11,
+        "book": "Advanced Engineering Mathematics By Chandrika Prasad, Reena Garg Khanna Publishing House, Delhi."
+      },
+      {
+        "no": 12,
+        "book": "Laplace Transforms by Schaum’s series, 2005 Edition, Spiegel Publication."
+      },
+      {
+        "no": 13,
+        "book": "Dan Hamilton, Calculus 1 - Differentiation and Integration, Hamilton Education Guides 2018. (printed WITHOUT a list number in this course; numbered 13 in the Numerical Methods copy of the same list)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Calculus and Linear Algebra)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); : detailed syllabus ingested/verified from  (codes+AAS103E); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Detail header (p.19) prints 'Total Credits of the Course 04' and no L-T-P row; L-T-P 3-1-0 taken from printed Sem-II scheme row 2 (p.5). | Print typos kept verbatim: 'Stake’sand Gauss’s divergence theorem', 'partial differentiate equation', 'types matrices', 'Half range series ,'. | Weightage cells (20%) interleave mid-prose in text layer (unit 3 page-break); relocated to weightage_print. | CO-PO Articulation Matrix printed pp.20-21. | Print quirks (btech_bt_course-structure_2026-27.pdf): Detail page does not print L-T-P; L-T-P 3-1-0 taken from scheme-table row 2 (Sem-I). | Printed typo kept verbatim: 'derivative by first principal' (Unit-1). | Unit-3 linear ODE printed as italic math (𝑑𝑦/𝑑𝑥 + 𝑝𝑦= 𝑞); transcribed 'dy/dx + py= q'. | Printed typo kept verbatim: 'Ordinary Diffrential Equations' (Reference Book 7). | Print quirks (btech_cse_course-structure_2026-27.pdf): Unit 2 prints 'Dirichlet,s Integral' (apostrophe typo) — verbatim. | Reference book 'Ordinary Diffrential Equations' (spelling typo) — verbatim. | 13th reference book printed without a list number on pp.16. | Print quirks (): name filled from printed scheme cell (deterministic pairing) | re-extracted from detail page p.16 (B37 verify repair) | detail re-extraction returned scheme-row-only (print evidence)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

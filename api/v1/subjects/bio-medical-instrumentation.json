@@ -1,0 +1,171 @@
+{
+  "data": {
+    "rr_id": "S0322",
+    "subject_id": "bio-medical-instrumentation",
+    "subject": "Bio-Medical Instrumentation",
+    "subject_name_print": "BIO-MEDICAL INSTRUMENTATION | detailed-doc print: BIO-MEDICAL INSTRUMENTATION PRACTICES | detailed-doc print: AI in Bio-Medical Instrumentation | detailed-doc print: AI in Bio-Medical Instrumentation",
+    "primary_code": "REE062",
+    "all_codes": [
+      "REE062",
+      "KEN051",
+      "EIC-802",
+      "BIC701"
+    ],
+    "code_history_all": "REE062 (2018-19, sem-6) -> KEN051 (2020-21) - codes printed with detailed syllabus in btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf -> EIC-802 (2011-12) - codes printed with detailed syllabus in btech_ic_y4_syllabus_2011-12.pdf -> BIC701 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electronics &Transducers",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamental concepts and terminology of Artificial Intelligence, enabling them to discuss \nand comprehend AI-related topics."
+      },
+      {
+        "no": 2,
+        "text": "Describe the Man-Instrumentation system Components, Problems encountered in measuring living system."
+      },
+      {
+        "no": 3,
+        "text": "Design Electrocardiography – ECG amplifiers, Electrodes and Leads, ECG –Single channel, Three channel, \nVector Cardiographs, ECG System for Stresses testing, Holter recording, Blood pressure measurement."
+      },
+      {
+        "no": 4,
+        "text": "Realization of Physiology of Respiratory system. Measurement of breathing mechanism Spirometer. \nRespiratory Therapy equipments."
+      },
+      {
+        "no": 5,
+        "text": "Recognize the basics of Electroretinogram, Electro-oculogram, Ophthalmoscope, Tonometer for eye pressure \nmeasurement. Diagnostic techniques."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction To Artificial Intelligence: Definition – Future of Artificial Intelligence – \nCharacteristic of Intelligent Agents – Typical Intelligent Agents –Problem Solving Approach to \nTypical AI problems. Problem solving by Searching: Uninformed and informed strategies and \nimplementation; Path planning; Constraint Satisfaction Problems (CSP). \nKnowledge Representation: Logical Agents– Propositional and first order Predicate    logic-–\ninference– Knowledge representation and Automated Planning– Uncertain Knowledge and \nReasoning: Quantifying uncertainty– probabilistic reasoning;"
+      },
+      {
+        "no": 2,
+        "text": "Introduction of Bio-Medical Instrumentation System: Man- Instrumentation system \nComponents, Problems encountered in measuring a living system. Basics of Anatomy and \nPhysiology of the body.  \nBioelectric potentials: Resting and action potentials, propagation of action potential, The \nPhysiological potentials – ECG, EEG, EMG, ERG, EOG and Evoked responses.  \nElectrodes and Transducers: Electrode theory, Biopotential Electrodes- Surface electrodes, \nNeedle electrodes, Microelectrodes, Biomedical Transducer."
+      },
+      {
+        "no": 3,
+        "text": "Cardiovascular Measurements: Electrocardiography – ECG amplifiers, Electrodes and Leads, \nECG –Single channel, Three channel, Vector Cardiographs, ECG System for Stresses testing, \nHolter recording, Blood pressure measurement, Heart sound measurement. Pacemakers and \nDefibrillators. Patient Care & Monitoring: Elements of intensive care monitoring, displays, \ndiagnosis, Calibration & Reparability of patient monitoring equipment. Processing of \nphysiological signals (ECG, EEG) using AI algorithms."
+      },
+      {
+        "no": 4,
+        "text": "Respiratory system Measurements: Physiology of Respiratory system. Measurement of \nbreathing mechanism – Spirometer.  \nAI powered Respiratory Therapy equipments: Inhalators, Ventilators & Respirators, \nHumidifiers, and Nebulizers & Aspirators.  \nNervous System Measurements using AI algorithms: Physiology of nervous system, Neuronal \ncommunication, Neuronal firing measurements."
+      },
+      {
+        "no": 5,
+        "text": "Ophthalmology Instruments: Electroretinogram, Electro-oculogram, Ophthalmoscope, \nTonometer for eye pressure measurement.  \nDiagnostic Techniques using AI algorithms: Ultrasonic diagnosis, Eco-cardiography, Eco-\nencephalography, Ophthalmic scans, X-ray & Radio-isotope diagnosis and therapy, CAT-Scan, \nEmission computerized tomography, MRI"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S. Russell and P. Norvig, “Artificial Intelligence: A Modern Approach, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "R. S. Khandpur, “Handbook of Biomedical Instrumentation”, 3rd Ed., Mc Graw Hill Education."
+      },
+      {
+        "no": 3,
+        "book": "Cromwell, “Biomedical Instrumentation and Measurements” PHI"
+      },
+      {
+        "no": 4,
+        "book": "Chatterjee & Miller, “Biomedical Instrumentation Systems,” Cengage."
+      },
+      {
+        "no": 5,
+        "book": "S. K. Venkata Ram, “Bio-Medical Electronics &Instrumentation (Revised)”, Galgotia."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M. Tim Jones, “Artificial Intelligence: A Systems Approach (Computer Science)”, Jones and Bartlett Publishers; \n1st Edition, 2008."
+      },
+      {
+        "no": 2,
+        "book": "J. G. Webster (editor), “Medical Instrumentation Application & Design”, 3rd Ed WILEY, India"
+      },
+      {
+        "no": 3,
+        "book": "J. G. Webster, “Bio- Instrumentation”, Wiley"
+      },
+      {
+        "no": 4,
+        "book": "S. Ananthi, “A Text Book of Medical Instruments”, New Age International"
+      },
+      {
+        "no": 5,
+        "book": "Carr & Brown, “Introduction to Biomedical Equipment Technology”, Pearson"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted; #5f58df14a6a5bcf9 pp.as-drafted; btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted",
+    "source_scheme_line": "btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (BIO-MEDICAL INSTRUMENTATION)",
+    "source_history": "btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (first ingestion 2018-19); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (detailed syllabus ingested 2011-12); #5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_eee-ece-ee_y3_syllabus_2018-19.pdf; 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2011-12: detailed syllabus ingested/verified from btech_ic_y4_syllabus_2011-12.pdf (codes+EIC-802); : detailed syllabus ingested/verified from  (codes+BIC701); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (session=2025-26, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_eee-ece-ee_y3_syllabus_2018-19.pdf): Unit-IV prints body text only (no sub-title heading). | Printed heading 'Text Book:' (singular); Reference Books numbering restarts at 1 as printed; reference list spans pp.28-29. | Printed typos kept verbatim: 'Blood gas,PH' (unit II), 'Blood flow &Heart' (unit II), 'Weibell&F.A.Pfieffer' (text book), 'R.S. Khanpur' (book 1), 'Restone Publishing Company' (book 2), 'Webester' (book 3), 'Pace-maker' (unit V). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Pool-list name 'Bio-Medical Instrumentation' vs detail header 'BIO-MEDICAL INSTRUMENTATION PRACTICES' ('PRACTICES' suffix only in detail header) - both printed forms kept. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 4). | Subject code not printed in the detail section; code KEN051 taken from the p.2 DEPARTMENT ELECTIVE - I pool list (note KEN prefix; the scheme slot prints 'KE*051-KE*054'). | Printed typos kept verbatim: 'Transducers use for biomedical applications', 'Blood flow &Heart sound', 'theretypes', 'R.S. Khanpur', 'J.G. Webester', 'Restone Publishing Company', 'Basic Electronics &Transducers', Unit-V no trailing period. | Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Scheme table (p.2 row 4) prints the name 'Biomedical Instrumentation'; the syllabus heading (p.13) prints 'EIC-802 BIO-MEDICAL INSTRUMENTATION'. | Each unit prints 2-3 sub-rows with separate Text No./Chapter and LECTURES cells; recorded in order in unit_text_chapter_print / unit_lectures_print (unit totals 8 each, 40 overall). | TEXT BOOKS / REFERENCE BOOKS blocks printed above the heading (p.13 top); textbook 2 printed 'Bio-Medical Electronics &Instrumentation' (no space after &, sic). | REFERENCE BOOKS item 5 printed with its number on its own line ('5.' then 'Pandey & Kumar, ...') in the text layer; ref 2 prints 'Bio- Instrumentation' with stray space (sic). | Print quirks (): Extra spaces in 'Predicate    logic-–' | Missing closing quote in textbook 1 | Hyphenation in 'Man- Instrumentation' | Possible typo 'Eco-cardiography' and 'Eco-encephalography' | Possible typo 'Reparability' | Hyphen in 'Bio- Instrumentation' | No space in '&Instrumentation' | Print quirks (btech_y4_syllabus_2025-26.pdf): Extra spaces in 'Predicate    logic-–' | Missing closing quote in textbook 1 | Hyphenation in 'Man- Instrumentation' | Possible typo 'Eco-cardiography' and 'Eco-encephalography' | Possible typo 'Reparability' | Hyphen in 'Bio- Instrumentation' | No space in '&Instrumentation'",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

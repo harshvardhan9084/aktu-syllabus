@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0057",
+    "subject_id": "advanced-foundation-design",
+    "subject": "Advanced Foundation Design",
+    "subject_name_print": "Advanced Foundation Design | detailed-doc print: 6.5 (A) NCE-011: ADVANCED FOUNDATION DESIGN",
+    "primary_code": "ECE011",
+    "all_codes": [
+      "ECE011",
+      "NCE011"
+    ],
+    "code_history_all": "ECE011 (2010-11, sem-6) -> NCE011 (2015-16) - codes printed with detailed syllabus in btech_ce_syllabus_2015-16.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3;4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Modern methods of soil investigations,Geophysical methods; soil resistivity methods seismic refraction method,stress below ground due to loads"
+      },
+      {
+        "no": 2,
+        "text": "Bearing capacity and settlement analysis of shallow foundations: Meyerhof and Hansen’s bearing capacity equations, BIS bearing capacity equation, immediate and consolidation settlements in cohesive soil, De‐Beer and schmmertman’s methods of settlement prediction in non cohesive soil."
+      },
+      {
+        "no": 3,
+        "text": "Classification of piles, load carrying capacity of single piles in clay, silt and sand by dynamic and static methods, Pile load test, Pile group, Negative skin friction, Settlement of pile group."
+      },
+      {
+        "no": 4,
+        "text": "Foundation on expansive soil, Construction on expansive soil, Alteration of soil condition, under‐reamed piles. Elements of well foundation, Shape, Depth of scour, Well sinking, Tilt, shift and their prevention."
+      },
+      {
+        "no": 5,
+        "text": "Stability of slopes, Limit equilibrium method, Method of slices, Simplified Bishop method, Stability Charts. Soil behavior under dynamic loads,Machine foundation: classification, definitions, design principle in brief, Barken’s method."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. R. Arora – Soil Mechanics & Foundation Engineering."
+      },
+      {
+        "no": 2,
+        "book": "Alam Singh – Modern Geotechnical Engineering."
+      },
+      {
+        "no": 3,
+        "book": "Gopal Ranjan and A. S. R. Rao – Basic and Applied Soil Mechanics"
+      },
+      {
+        "no": 4,
+        "book": "J. E. bowles – Analysis and Design of Foundation."
+      },
+      {
+        "no": 5,
+        "book": "V. N. S. Murthy – Soil Mechanics and Foundation Engineering."
+      },
+      {
+        "no": 6,
+        "book": "B. M. Das – Foundation Engineering, CENGAGE Learning"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J. E. bowles – Analysis and Design of Foundation."
+      },
+      {
+        "no": 2,
+        "book": "V. N. S. Murthy – Soil Mechanics and Foundation Engineering."
+      },
+      {
+        "no": 3,
+        "book": "B. M. Das – Foundation Engineering, CENGAGE Learning"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_syllabus_2015-16.pdf#155474986bb7ff5e pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (Advanced Foundation Design)",
+    "source_history": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (first ingestion 2010-11); btech_ce_syllabus_2015-16.pdf#155474986bb7ff5e pp.as-drafted (detailed syllabus ingested 2015-16)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_ce_syllabus_2010-11.pdf; 2015-16: detailed syllabus ingested/verified from btech_ce_syllabus_2015-16.pdf (unit1, unit5, P, credit, textbooks, name_print, codes+NCE011); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_syllabus_2010-11.pdf): L-T-P printed as grid 'L T P / 3 1 0' on subject page | CONFLICT: VI Sem scheme row prints Dept Elective-I as 2-1-0, 15/10/25/50/75, credit 2; subject page prints L-T-P 3-1-0; page used for ltp; marks CT30/TA20/ESE100 per page with sessional_total=50, total=150 derived | credit 2 from scheme row | Print quirks (btech_ce_syllabus_2015-16.pdf): Departmental Elective-1 pool (NCE-011 to NCE-014); scheme table row 5 prints the pool range 'NCE 011 -014' rather than the individual code; individual code from elective list (p3) and subject heading. | Combined book list 'Text & Reference Books:' 1-6. | Printed typos kept: 'schmmertman’s' (Unit-2); 'J. E. bowles' (lowercase b, ref 4); stray spaces before commas ('investigations ,Geophysical', 'method ,stress', 'loads ,Machine'); U+2010 hyphens in 'De‐Beer', 'under‐reamed'. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "6",
+        "program_year": "3;4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

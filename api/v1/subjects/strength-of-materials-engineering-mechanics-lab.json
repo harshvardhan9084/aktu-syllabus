@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S2756",
+    "subject_id": "strength-of-materials-engineering-mechanics-lab",
+    "subject": "Strength of Materials & Engineering Mechanics Lab",
+    "subject_name_print": "[KAG351] STRENGTH OF MATERIALS & ENGINEERING MECHANICS LAB",
+    "primary_code": "KAG351",
+    "all_codes": [
+      "KAG351"
+    ],
+    "code_history_all": "KAG351 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct experiments determine the strength and other mechanical properties of the specimen."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the behavior of the material under different loading conditions."
+      },
+      {
+        "no": 3,
+        "text": "Experiment of torsion test enables us to determine the value of modulus of rigidity of a metallic specimen."
+      },
+      {
+        "no": 4,
+        "text": "Perform experiment analyze the hardness and impact strength of the specimen."
+      },
+      {
+        "no": 5,
+        "text": "Experiment demonstrates the impact of load on the materials."
+      },
+      {
+        "no": 6,
+        "text": "Experiment provides the information of behavior of the materials."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To perform the tension test on metal specimen (M.S. C.I.), to observe the behavior of materials under load, to calculate the value of E, ultimate stress, permissible stress, percentage elongation etc. and to study its fracture."
+      },
+      {
+        "no": 2,
+        "exp": "To perform the compression test on; Concrete cylinders & cubes, C.I., M.S. & Wood specimens and to determine various physical and mechanical properties."
+      },
+      {
+        "no": 3,
+        "exp": "To conduct torsion test on mild steel or cast iron specimen to find out the modulus of rigidity."
+      },
+      {
+        "no": 4,
+        "exp": "To perform the Rockwell, Vicker’s and Brinell’s Hardness tests on the given specimens."
+      },
+      {
+        "no": 5,
+        "exp": "To perform the Drop Hammer Test, Izod Test and Charpay’s impact tests on the given specimens."
+      },
+      {
+        "no": 6,
+        "exp": "To verify the Parallelogram Law of Forces."
+      },
+      {
+        "no": 7,
+        "exp": "To Study the Mechanical properties of engineering materials."
+      },
+      {
+        "no": 8,
+        "exp": "To determine the Coefficient of Friction between two surfaces on a horizontal plane."
+      },
+      {
+        "no": 9,
+        "exp": "To determine the Coefficient of Friction between two surfaces on a inclined plane."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG351] STRENGTH OF MATERIALS & ENGINEERING MECHANICS LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed as part of the KAG301 syllabus (p.4) under the heading '[KAG351] STRENGTH OF MATERIALS & ENGINEERING MECHANICS LAB'. | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl. | Books printed under the heading 'Suggested Reading:' (not 'Textbooks'/'Reference Books'); kept verbatim in suggested_reading ('NewDelhi', 'H.Shames,2005' spacing kept). | Scheme row (p.2 Sem-III Sl.6) prints L-T-P 0-0-2, CT 25, TA 25, Total 50, Credit 1; no End-Semester marks printed (blank cells) — ese/total omitted. | No objectives or prerequisites printed for the lab. | W3: no K-levels in any cited doc's text layer (deterministic scan + mercury-3 REX zero-null verdict, 2026-11-09) — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

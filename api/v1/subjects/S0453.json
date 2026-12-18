@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S0453",
+    "subject_id": "carpet-testing-analysis-lab",
+    "subject": "Carpet Testing & Analysis Lab",
+    "subject_name_print": "Carpet Analysis and Testing Lab",
+    "primary_code": "KCT-652",
+    "all_codes": [
+      "KCT-652"
+    ],
+    "code_history_all": "KCT-652 (2020-21, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 25,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To operate and find out tuft withdrawal force of tufts of carpet\", \"To determine thickness of carpet and learn operation of thickness gauge.\", \"To operate and learn operation of carpet dynamic loading tester.\", \"To learn testing of flammability of carpet by 16 CFR 1630/1631 method.\", \"To learn testing of flammability of carpet by 4790 method.\", \"To learn compressibility and thickness recovery of carpet.\", \"To learn operation of hexapod tumbler tester and find out appearance retention of carpet.\", \"To learn analysis of hand knotted, hand tufted and machine made carpets.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Operate Tuft Withdrawal Tensometer/UTM and determine TWF of carpet"
+      },
+      {
+        "no": 2,
+        "text": "Operate Thickness Gauge Tester and determine thickness of carpet."
+      },
+      {
+        "no": 3,
+        "text": "Find out thickness loss under carpet dynamic loading."
+      },
+      {
+        "no": 4,
+        "text": "Apply knowledge of flammability of carpet by 16 CFR 1630/1631 method and evaluate flammability of carpet."
+      },
+      {
+        "no": 5,
+        "text": "Apply knowledge of flammability of carpet by 4790 method and evaluate flammability of carpet."
+      },
+      {
+        "no": 6,
+        "text": "Apply knowledge and determine compressibility and thickness recovery of carpet."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of tuft withdrawal force using tuft withdrawal tensometer/UTM."
+      },
+      {
+        "no": 2,
+        "exp": "Determination of thickness of carpet using portable thickness gauge."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of thickness loss under dynamic loading."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of thickness loss under static loading."
+      },
+      {
+        "no": 5,
+        "exp": "Measurement of pile height of carpet using leaf gauge."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of c."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of Abrasion resistance of carpet and weight loss in carpet."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of degree of appearance retention of a carpet using Hexapod Tumbler Tester."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of flammability of carpet by 16 CFR 1630/1631 method."
+      },
+      {
+        "no": 10,
+        "exp": "Determination of flammability of carpet by BS 4790 method."
+      },
+      {
+        "no": 11,
+        "exp": "Analysis of hand knotted carpet sample"
+      },
+      {
+        "no": 12,
+        "exp": "Analysis of hand tufted carpet."
+      },
+      {
+        "no": 13,
+        "exp": "Analysis of machine made carpet"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted (Carpet Analysis and Testing Lab)",
+    "source_history": "btech_carpet-textile_y3_model-curriculum_2020-21.pdf#641f700a7ab5d96d pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_carpet-textile_y3_model-curriculum_2020-21.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B.TECH. THIRD YEAR CARPET & TEXTILE TECHNOLOGY' (model-curriculum 2020-21) (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '3' from the same cover evidence (repair_b13_branch_scope.py); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_carpet-textile_y3_model-curriculum_2020-21.pdf): detailed page prints 'KCT 652 Carpet Analysis and Testing Lab (L-T-P: 0-0-2) CREDIT 1' | name variant: scheme table prints 'Carpet Testing & Analysis Lab' vs detailed heading 'Carpet Analysis and Testing Lab' (scheme name used as name) | scheme table lab row prints CT/TA/Total blank; PS 25 and PE 25, Total 50 | experiment 6 prints truncated 'Determination of c.' — transcribed verbatim (incomplete print) | objective 5 and experiment 10 print '4790 method'/'BS 4790 method' as printed | printed NOTE: 'Any ten of above experiments depending on availability of instruments/raw materials.' | no K-levels (K1-K5) printed for course outcomes | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

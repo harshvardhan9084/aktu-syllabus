@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S1030",
+    "subject_id": "employability-career-planning",
+    "subject": "EMPLOYABILITY & CAREER PLANNING",
+    "subject_name_print": "EMPLOYABILITY & CAREER PLANNING",
+    "primary_code": "BMBF352",
+    "all_codes": [
+      "BMBF352"
+    ],
+    "code_history_all": "BMBF352 (2025-26)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Develop self-awareness, leadership qualities, and professional competencies required for managerial success.\", \"2. Enhance communication, analytical, critical thinking, and decision-making skills for business environments.\", \"3. Strengthen employability through career planning, aptitude development, presentation skills, and placement readiness.\", \"4. Foster ethical leadership, teamwork, corporate professionalism, and social responsibility.\", \"5. Prepare students for successful careers through experiential learning, industry interaction, and reflective professional development.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate self-awareness, professional ethics, leadership qualities, and interpersonal effectiveness in managerial contexts."
+      },
+      {
+        "no": 2,
+        "text": "Apply communication, analytical, presentation, and reasoning skills to solve professional and managerial problems."
+      },
+      {
+        "no": 3,
+        "text": "analyse business situations using critical thinking, decision-making tools, and managerial judgment."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate career opportunities, organizational expectations, and professional development strategies for employability."
+      },
+      {
+        "no": 5,
+        "text": "Develop a comprehensive career portfolio demonstrating professional competencies, industry readiness, lifelong learning, and personal branding."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K5\", \"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Covey, Stephen R.; The 7 Habits of Highly Effective People; Simon & Schuster."
+      },
+      {
+        "no": 2,
+        "book": "Carnegie, Dale; How to Win Friends and Influence People; Simon & Schuster."
+      },
+      {
+        "no": 3,
+        "book": "Goleman, Daniel; Emotional Intelligence; Bantam Books."
+      },
+      {
+        "no": 4,
+        "book": "Cottrell, Stella; Critical Thinking Skills; Palgrave Macmillan."
+      },
+      {
+        "no": 5,
+        "book": "Carnegie, Dale; The Quick and Easy Way to Effective Speaking; Pocket Books."
+      },
+      {
+        "no": 6,
+        "book": "Tracy, Brian; Eat That Frog!; Berrett-Koehler Publishers."
+      },
+      {
+        "no": 7,
+        "book": "Harvard Business Review; HBR Guide to Persuasive Presentations; Harvard Business Review Press."
+      },
+      {
+        "no": 8,
+        "book": "Reynolds, Garr; Presentation Zen; New Riders."
+      },
+      {
+        "no": 9,
+        "book": "Booth, Wayne C., Colomb, Gregory G., & Williams, Joseph M.; The Craft of Research; University of Chicago Press."
+      },
+      {
+        "no": 10,
+        "book": "World Economic Forum; The Future of Jobs Report (Latest Edition)."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Develop self-awareness, leadership qualities, and professional competencies required for managerial success."
+      },
+      {
+        "no": 2,
+        "exp": "Enhance communication, analytical, critical thinking, and decision-making skills for business environments."
+      },
+      {
+        "no": 3,
+        "exp": "Strengthen employability through career planning, aptitude development, presentation skills, and placement readiness."
+      },
+      {
+        "no": 4,
+        "exp": "Foster ethical leadership, teamwork, corporate professionalism, and social responsibility."
+      },
+      {
+        "no": 5,
+        "exp": "Prepare students for successful careers through experiential learning, industry interaction, and reflective professional development."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_banking-fin-services_y2_syllabus_2025-26.pdf#d504bfc2498fba88 pp.as-drafted",
+    "source_scheme_line": "mba_banking-fin-services_y2_syllabus_2025-26.pdf#d504bfc2498fba88 pp.as-drafted (EMPLOYABILITY & CAREER PLANNING)",
+    "source_history": "mba_banking-fin-services_y2_syllabus_2025-26.pdf#d504bfc2498fba88 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mba_banking-fin-services_y2_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: lab_course_no_units_numbered_topic_list | Print quirks (mba_banking-fin-services_y2_syllabus_2025-26.pdf): Course content is presented as a table with 15 numbered items (Sl. No., Course Content, Activities/Exercises) rather than traditional units. | Two sets of COs appear in the document; the first set (internship-related) belongs to a preceding course, the second set is for this course. | Course Credit is printed as 'Nil'. | Suggested Learning Resources item 11 is 'Daily news especially on business, economics and industry trends.' which is not a book. | No explicit semester is printed; header indicates 'Second Year' only. | no unit structure printed for this course; the detail page (p.14) prints a numbered topic list captured verbatim under experiments (B41 KMBI506/RMBI506 class)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

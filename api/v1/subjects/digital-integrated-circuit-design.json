@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S0866",
+    "subject_id": "digital-integrated-circuit-design",
+    "subject": "DIGITAL INTEGRATED CIRCUIT DESIGN",
+    "subject_name_print": "DIGITAL INTEGRATED CIRCUIT DESIGN",
+    "primary_code": "BVL051",
+    "all_codes": [
+      "BVL051"
+    ],
+    "code_history_all": "BVL051 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the digital design flow, including RTL-to-GDSII, and the importance of synthesis in ASIC/FPGA design."
+      },
+      {
+        "no": 2,
+        "text": "Write efficient RTL code in Verilog/VHDL and apply synthesis optimizations."
+      },
+      {
+        "no": 3,
+        "text": "Perform Static Timing Analysis (STA) by understanding timing parameters and constraints."
+      },
+      {
+        "no": 4,
+        "text": "Apply functional verification methods and use tools such as Conformal LEC for equivalence checking."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Synthesis and Digital Design Flow:  \nIntroduction to ASIC and FPGA Design Flow: RTL-to-GDSII flow, Role of \nsynthesis in digital design Basics of Hardware Description Languages (HDLs): \nSystem Verilog vs. VHDL for synthesis, RTL coding guidelinesandstyles for \nefficient synthesis. \nIntroduction to Pre-Synthesis Analysis and RTL Quality Checks using Lint, CDC, \nRDC, and Formal Verification technologies such as Siemens Questa SFV, Cadence \nJasperGold and Verisium, Synopsys VC Formal and SpyGlass, etc."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Logic Synthesis: Definition and purpose of synthesis, technology-\nindependent vs. technology-dependent optimizations, synthesis tools overview \n(Siemens EDA – Precision RTL/Aprisa, Cadence – Genus/Innovus, Synopsys – \nDesign Compiler/IC Compiler II), etc."
+      },
+      {
+        "no": 3,
+        "text": "Static Timing Analysis (STA) Basics: Fundamentals of Timing Analysis: Setup \ntime, hold time, propagation delay, Clock period, clock skew, and clock jitter."
+      },
+      {
+        "no": 4,
+        "text": "Timing Paths: Types of Timing Paths in a Digital Circuit: Data path, clock path, \nasynchronous paths, Critical path analysis. Timing Models and STA Basics: \nTransition time, cell delay, net delay, Wire-load models, parasitic extraction."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Static Timing Analysis (STA), Introduction to Gate-Level \nSimulation (GLS) and verification, understanding Standard Delay Format (SDF), \nGLS using Siemens QuestaSim, Cadence Xcelium, or Synopsys VCS, Functional \nVerification using Siemens Questa Formal/Questa SFV, Cadence JasperGold, or \nSynopsys VC Formal, Pre- and Post-Synthesis Analysis, and Introduction to Power \nAnalysis using Siemens PowerPro, Cadence Joules, or Synopsys PrimePower."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Digital Integrated Circuit Design: From VLSI Architectures to CMOS Fabrication, Hubert Kaeslin, Cambridge University Press, 2008."
+      },
+      {
+        "no": 2,
+        "book": "Verilog HDL: A Guide to Digital Design and Synthesis, Samir Palnitkar, Pearson, 2nd Edition, 2003."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Introduction to VLSI Design Flow, SnehSaurabh, Cambridge University Press 2023."
+      },
+      {
+        "no": 2,
+        "book": "The Designer's Guide to VHDL, Peter J. Ashenden, Morgan Kaufmann, 3rd Edition, 2008."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "#4841a4ca5373183c pp.as-drafted (DIGITAL INTEGRATED CIRCUIT DESIGN)",
+    "source_history": "#4841a4ca5373183c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): RTL coding guidelinesandstyles (missing space between 'guidelines' and 'styles') | SnehSaurabh (no space between first and last name) | Syllabus spans pages 11-12 of the curriculum document | Note about EDA tools appears after Unit V, not part of any unit | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: print_category -> departmental-elective at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.2 | W10c2 reaudit: KEEP (departmental-elective) sub-header departmental-elective governs inside one table (no column-header/semester break/intervening header between header and code) at btech_vlsi_y3_syllabus-rev_2025-26.pdf#4841a4ca5373183c p.2",
+    "quality_flags": "kls_not_printed;corrected_W10C_CATEGORY;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010139",
+        "branch": "Electronics Engineering (VLSI Design and Technology)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

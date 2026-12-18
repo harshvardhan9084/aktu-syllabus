@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S2110",
+    "subject_id": "operating-systems-bca",
+    "subject": "Operating Systems",
+    "subject_name_print": "BBC403: OPERATING SYSTEMS | detailed-doc print: Operating Systems",
+    "primary_code": "BBC403",
+    "all_codes": [
+      "BBC403"
+    ],
+    "code_history_all": "BBC403 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain main components, services, types and structure of operating systems."
+      },
+      {
+        "no": 2,
+        "text": "Apply the various algorithms and techniques to handle the various concurrency control issues."
+      },
+      {
+        "no": 3,
+        "text": "Compare and apply various CPU scheduling algorithms for process execution."
+      },
+      {
+        "no": 4,
+        "text": "Identify occurrence of deadlock and describe ways to handle it."
+      },
+      {
+        "no": 5,
+        "text": "Explain and apply various memory, I/O and disk management techniques."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Operating System Structure- Layered structure, System Components, Operating system functions, Classification of Operating systems- Batch, Interactive, Time-sharing, Real-Time System, Multiprocessor Systems, Multiuser Systems, Multi process Systems, Multithreaded Systems, Operating System services, Reentrant Kernels, Monolithic and Microkernel Systems."
+      },
+      {
+        "no": 2,
+        "text": "Concurrent Processes: Process Concept, Principle of Concurrency, Producer / Consumer Problem, Mutual Exclusion, Critical Section Problem, Dekker’s solution, Peterson’s solution, Semaphores, Test and Set operation, Classical Problem in Concurrency- Dining Philosopher Problem, Sleeping Barber Problem, Inter Process Communication models and Schemes, Process generation."
+      },
+      {
+        "no": 3,
+        "text": "CPU Scheduling: Scheduling Concepts, Performance Criteria, Process States, Process Transition Diagram, Schedulers, Process Control Block (PCB), Process address space, Process identification information, Threads and their management, Scheduling Algorithms, Multiprocessor Scheduling. Deadlock: System model, Deadlock characterization, Prevention, Avoidance and detection, Recovery from deadlock."
+      },
+      {
+        "no": 4,
+        "text": "Memory Management: Basic bare machine, Resident monitor, Multiprogramming with fixed partitions, Multiprogramming with variable partitions, Protection schemes, Paging, Segmentation, Paged segmentation, Virtual memory concepts, Demand paging, Performance of demand paging, Page replacement algorithms, Thrashing, Cache memory organization, Locality of reference."
+      },
+      {
+        "no": 5,
+        "text": "I/O Management and Disk Scheduling: I/O devices, and I/O subsystems, I/O buffering, Disks to rage and disk scheduling, RAID. File System: File concept, File organization and access mechanism, File directories, and File sharing, File system implementation issues, File System protection and security."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz A., Galvin P.B. and Gagne G., “Operating Systems Concepts”, Wiley Publication"
+      },
+      {
+        "no": 2,
+        "book": "Halder S. and Arvind A. A “Operating Systems”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Dietel H.M, “An Introduction to Operating System”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Stallings W., “Operating Systems: Internals and Design Principles”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "Harris J.A., “Operating Systems (Schaum’s Outlines)”, McGraw Hill Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN3 | BBC403 | Operating Systems | L:3 T:1 P:0 | CT:20 TA:10 CT+TA:30 | ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (P, lpu, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Unit V prints 'Disks to rage and disk scheduling' (probable 'Disk storage'; confirmed in PDF page render of p.30) — verbatim. | Book 1 prints without trailing period; book 2 prints 'Arvind A. A “Operating Systems”' (comma missing) — as printed. | Suggested Readings items 1-3 print on p.30, items 4-5 continue on p.31. | subject_id 'operating-systems' is owned by another course's row; id suffixed to 'operating-systems-bca' for global uniqueness (course boundaries are real, RULES §1b) | Print quirks (bca_y2_syllabus_2025-26.pdf): Unit 5 prints 'Disks to rage and disk scheduling' (likely 'Disks storage') — as printed. | Unit 1 prints 'Multi process Systems' — as printed. | Book 1 ends without a period ('Wiley Publication'); book 2 prints 'Arvind A. A \"Operating Systems\"' without comma — as printed. | Book 3 prints 'Dietel H.M,' without period after M — as printed. | W10c probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2 | W10c2 probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.None | W10f probe: code_found_no_header at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2; bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.30",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

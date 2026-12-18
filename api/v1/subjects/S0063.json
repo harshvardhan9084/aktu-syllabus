@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0063",
+    "subject_id": "advanced-machine-learning",
+    "subject": "Advanced Machine Learning",
+    "subject_name_print": "ADVANCED MACHINE LEARNING",
+    "primary_code": "KML061",
+    "all_codes": [
+      "KML061"
+    ],
+    "code_history_all": "KML061 'Advanced Machine Learning' (2022-23 CSE-AI, sem-6 Dept. Elective-III member, 3-0-0 slot, 3 cr) - first print in registry",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": "2022-23 scheme (elective slot): sessional CT 30 + TA 20 (=50), ESE 100, total 150.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand advanced concepts and methods of machine learning and to develop an understanding of the role of machine learning in massive scale automation."
+      },
+      {
+        "no": 2,
+        "text": "Apply various machine learning algorithms in a range of real-world applications."
+      },
+      {
+        "no": 3,
+        "text": "Integrate and apply their expertise to produce solutions for real-world problems."
+      },
+      {
+        "no": 4,
+        "text": "Comparative Analysis of different Machine Learning Algorithms"
+      },
+      {
+        "no": 5,
+        "text": "Interpret and Analyze results with reasoning using different ML techniques."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K3\", \"K4/K5\", \"K4\", \"K4/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Artificial Neural Network Introduction to ANN, Perceptron, Cost Function, Gradient Checking, multi-layer perceptron and backpropagation algorithm that is used to help learn parameters for a neural network, Random Initialization"
+      },
+      {
+        "no": 2,
+        "text": "Bayesian Learning Probability theory and Bayes rule, Naive Bayes learning algorithm, Bayes nets."
+      },
+      {
+        "no": 3,
+        "text": "Decision Trees Representing concepts as decision trees, Recursive induction of decision trees, best splitting attribute: entropy and information gain. Searching for simple trees and computational complexity, Overfitting, noisy data, and pruning."
+      },
+      {
+        "no": 4,
+        "text": "Reinforcement Learning Reinforcement earning through feedback network, function approximation."
+      },
+      {
+        "no": 5,
+        "text": "Ensemble Methods Bagging, boosting, stacking and learning with ensembles. Random Forest"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Tom Mitchell, Machine Learning, McGraw Hill, 1997."
+      },
+      {
+        "no": 2,
+        "book": "Jeeva Jose, Introduction to Machine Learning, Khanna Book Publishing 2020."
+      },
+      {
+        "no": 3,
+        "book": "Rajiv Chopra, Machine Learning, Khanna Book Publishing 2021"
+      },
+      {
+        "no": 4,
+        "book": "EthemApaydin, Introduction to Machine Learning, 2e. The MIT Press, 2010."
+      },
+      {
+        "no": 5,
+        "book": "Kevin P. Murphy, Machine Learning: a Probabilistic Perspective, The MIT Press, 2012."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE3-CSEAI-3Y",
+    "choice_group_policy": "Departmental Elective-III (Sem-VI): the five printed members (KAI061, KDS061, KML061, KML062, KDS063) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.28; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-4 (Dept. Elective-III slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-III list, member 3)",
+    "source_history": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-III member) with full detailed syllabus (5 COs, 5 units, 5 textbooks).; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (lpu, textbooks, kls); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (textbooks)",
+    "notes": "CO2's KL is printed 'K3, K3' (duplicated level) - kept as printed. 'Reinforcement earning' (unit IV) and 'Apaydin' are printed typos kept as-is. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 3 under the printed 'Departmental Elective-III' pool on p.3. | CO-2 KL prints 'K3, K3' (duplicated level, kept verbatim). | Unit-I lecture count prints with leading spaces ('     08'); Unit-4 prints 'Reinforcement earning through feedback network' ('earning' typo, kept verbatim). | Book 4 prints 'Ethem Apaydin' (vs 'Alpaydin' in KAI601 book 2); kept verbatim. | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): CO2 K-levels print as 'K3, K3' (duplicate K3, kept verbatim) | Unit IV prints 'Reinforcement earning' (for Reinforcement learning, kept verbatim) | CO1/CO2/CO3/CO5 texts are followed by a blank line before their K-level in the text layer (layout artifact); Unit I lecture count prints with leading spaces ('     08') | Text book 4 prints 'EthemApaydin' without space (for Ethem Alpaydin, kept verbatim)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

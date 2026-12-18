@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1004",
+    "subject_id": "elementary-agriculture",
+    "subject": "ELEMENTARY AGRICULTURE",
+    "subject_name_print": "ELEMENTARY AGRICULTURE",
+    "primary_code": "RAG104",
+    "all_codes": [
+      "RAG104"
+    ],
+    "code_history_all": "RAG104 (2016-17, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to soils,Soil Characteristics, Nature and origin of soil, Soil forming rocks and minerals, their classification and composition, Soil forming processes, Classification of soils, Soil taxonomy orders,Important soil physical properties; and their importance, Soil particle distribution, Soil inorganic colloids – their composition, Properties and origin of charge, Ion exchange in soil and nutrient availability;"
+      },
+      {
+        "no": 2,
+        "text": "Soil Organic Matter-Its composition and decomposition, effect on soil fertility, Soil reaction – acid, saline and sodic soils, Quality or irrigation water, Essential plants nutrients. Functions and deficiency symptoms in plants, important inorganic fertilizers and their reactions in soils. Use of saline and sodic water for crop production, Gypsum requirement for reclamation of sodic soils and neutralising RSC; Liquid fertilisers and their solubility and compatibility."
+      },
+      {
+        "no": 3,
+        "text": "Definition and scope of agronomy,Classification of crops, Effect of different weather parameters on crop growth and development,Principles of tillage, tilth and its characteristics, Soil water plant relationship and water requirement of crops, Crop rotation,Cropping systems,Relay cropping,Mixed cropping, Organic farming-Sustainable agriculture. Soil water plant relationship, crop coefficients, cropping scheme and pattern, water requirement of crops and critical stages for irrigation."
+      },
+      {
+        "no": 4,
+        "text": "Scope of horticultural and vegetable crops, Soil and climatic requirements for fruits, Soil and climatic requirements for Vegetables, Soil and climatic requirements for Floriculture crops, Improved varieties of horticulture crops, High-tech horticulture- Polyhouses for flowers and vegetables (in-brief), seed rate and seed treatment for vegetable crops; macro and micro propagation methods, plant growing structures, pruning and training, Extraction and storage of vegetables seeds. Major pests and diseases and their management in horticulture crops."
+      },
+      {
+        "no": 5,
+        "text": "layout and planting methods, Nursery raising, Harvesting, Grading and packaging, Post harvest practices, Garden tools, management of orchard, Extraction and storage of vegetables seeds. Introduction of soil mechanics, field of soil mechanics."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "T D Biswas, S K Mukherjee ‘Soil Science’ –TMH Publication"
+      },
+      {
+        "no": 2,
+        "book": "T. Yellamanda Reddy, G.H Sankara Reddy ‘Principle of Agronomy’ - Kalyani Publication"
+      },
+      {
+        "no": 3,
+        "book": "Jitendra Singh ‘Basic Horticulture’.Kalyani Publishers"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Mehta. K. K. Reclamation of Alkali Soil in India, Oxford & IBH Publication"
+      },
+      {
+        "no": 2,
+        "book": "Maharaj Singh. Education for Sustainable Agriculture. Indian J. Agron"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (ELEMENTARY AGRICULTURE)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_syllabus_2016-17.pdf): Book list labelled 'Reference Material:' (kept as reference_books). Unit-5 opens lowercase 'layout and planting methods' (verbatim).",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

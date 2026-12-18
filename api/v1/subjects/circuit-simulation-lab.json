@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S0498",
+    "subject_id": "circuit-simulation-lab",
+    "subject": "Circuit Simulation Lab",
+    "subject_name_print": "CIRCUIT AND SIMULATION LAB | detailed-doc print: CIRCUIT SIMULATION LAB",
+    "primary_code": "KEE451",
+    "all_codes": [
+      "KEE451"
+    ],
+    "code_history_all": "KEE451 (2019-20, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the knowledge of basic circuital law, nodal and mesh analysis for given circuit."
+      },
+      {
+        "no": 2,
+        "text": "Analysis of the AC and DC circuits using simulation techniques."
+      },
+      {
+        "no": 3,
+        "text": "Analysis of transient response of AC circuits."
+      },
+      {
+        "no": 4,
+        "text": "Evaluation and analysis of two-port network parameters."
+      },
+      {
+        "no": 5,
+        "text": "Estimation of parameters of different filters."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K2\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Verification of principle of Superposition with AC sources using Multisim/ PSPICE."
+      },
+      {
+        "no": 2,
+        "exp": "Verification of Thevenin and Maximum Power Transfer theorems in AC Circuits using Multisim/ PSPICE."
+      },
+      {
+        "no": 3,
+        "exp": "Verification of Norton theorems in ACCircuits using Multisim/ PSPICE."
+      },
+      {
+        "no": 4,
+        "exp": "Verification of Tellegen’s theorem for two networks of the same topology using Multisim/ PSPICE."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of Z and h-parameters (DC only) for a network and computation of Y and ABCD Parameters using Multisim/ PSPICE."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of driving point and transfer functions of a two port ladder network and verify with theoretical values using Multisim/ PSPICE."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of transient response of current in RL and RC circuits with step voltageinput."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of transient response of current in RLC circuit with step voltage inputforunder damped, critically damped and over damped cases."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of image impedance and characteristic impedance of T and Πnetworks, using O.C. and S.C. tests."
+      },
+      {
+        "no": 10,
+        "exp": "Verification of parameter properties in inter-connected two port networks: series, paralleland cascade using Multisim/ PSPICE."
+      },
+      {
+        "no": 11,
+        "exp": "Determination of frequency response of a Twin – T-notch filter."
+      },
+      {
+        "no": 12,
+        "exp": "To determine attenuation characteristics of a low pass / high pass active filters."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (CIRCUIT AND SIMULATION LAB)",
+    "source_history": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (first ingestion 2019-20); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y2_model-curriculum_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (L, T, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): Name mismatch between print forms: scheme table (p.2) prints 'Circuit Simulation Lab', detail header (p.14) prints 'CIRCUIT AND SIMULATION LAB' — both kept. | Experiments header printed: 'List of Experiments' + 'Ten experiments to be performed' — but 12 experiments are printed (count mismatch kept as printed). | Printed typos kept verbatim: 'ACCircuits', 'step voltageinput', 'step voltage inputforunder damped', 'paralleland cascade', 'Πnetworks', 'Twin – T-notch filter'. | Pre-requisite line printed: 'Pre-requisites of course: Basic Electrical Engineering'. | No unit-theory table, no textbooks/reference books printed for this lab. | Subject code not printed in the detail section; code KEE451 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): Printed experiment-note kept verbatim: 'List of Experiments' followed by 'Ten experiments to be performed' (p.14), although 12 experiments are printed. | Printed typos kept verbatim: 'ACCircuits' (exp 3), 'step voltageinput' (exp 7), 'inputforunder' (exp 8), 'T and Πnetworks' (exp 9), 'paralleland cascade' (exp 10), 'Twin – T-notch filter' (exp 11). | Pre-requisite printed as 'Pre-requisites of course: Basic Electrical Engineering' (p.14). | No textbooks/reference books, no unit-theory table printed for this lab. | Subject code not printed in the detail section; code KEE451 taken from the p.2 scheme table.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

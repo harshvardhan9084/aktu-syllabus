@@ -1,0 +1,164 @@
+{
+  "data": {
+    "rr_id": "S1562",
+    "subject_id": "industrial-electronics",
+    "subject": "Industrial Electronics",
+    "subject_name_print": "NEC 021 INDUSTRIAL ELECTRONICS | detailed-doc print: Industrial Electronics | detailed-doc print: NEC 021 Industrial Electronics | detailed-doc print: Industrial Electronics | detailed-doc print: INDUSTRIAL ELECTRONICS | detailed-doc print: REC061 IN",
+    "primary_code": "NEC-021",
+    "all_codes": [
+      "NEC-021",
+      "KEC-052",
+      "REC061",
+      "KECZ-052",
+      "BECZ062"
+    ],
+    "code_history_all": "NEC-021 (2016-17, sem-6) -> KEC-052 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC061 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-052 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ062 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the characteristics, operation of power switching devices and identify their ratings and applications."
+      },
+      {
+        "no": 2,
+        "text": "Recognize the requirement of SCR Protection and describe the Functioning of SCR."
+      },
+      {
+        "no": 3,
+        "text": "Analyze and design Power Converter based on SCR for various Industrial Applications."
+      },
+      {
+        "no": 4,
+        "text": "Explain High Frequency Heating Systems, Timers, Relevant Sensors & Actuator and their application in industrial setting."
+      },
+      {
+        "no": 5,
+        "text": "Explain and apply Data Communication, Telemetry & SCADA System in industrial applications."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Power Switching Devices: Description of working & constructional features, Switching Characteristics, ratings and Applications of Power Transistor, Power MOSFET, SCR, DIAC, TRIAC, IGBT and MCT."
+      },
+      {
+        "no": 2,
+        "text": "SCR Performance and Applications: Protection of SCR, SCR Triggering and Commutation Circuits/Methods, Series and Parallel operation of SCR, two transistor model of SCR, Describe Construction & Working of Opto- Isolators, Opto-TRIAC, Opto-SCR."
+      },
+      {
+        "no": 3,
+        "text": "Power Converter Performance & Applications: Introduction to Basic Power Converters Architecture - Single Phase, there performance under different types of Loads, Average/RMS output Voltage & Current, Freewheeling Diode, Feedback Diode, State Relay using Opto SCR, SMPS and UPS functioning through Block Diagrams."
+      },
+      {
+        "no": 4,
+        "text": "Timers & Delay Elements, High Frequency Power Heating, Sensor and Actuators: RC Base Constant Timers, Timer Circuits using SCR, IC-555, Programmable Timer and their Industrial Applications, Induction Heating and Dielectric Heating System and Their Applications, Sensors, Transducers, and Transmitters for Measurement, Control & Monitoring: Thermoresistive Transducer, Photoconductive Transducers, Pressure Transducers, Flow Transducers, Level Sensors, Speed Sensing, Vibration Transducers, Variable-Frequency Drives, Stepper Motors and Servomotor Drives."
+      },
+      {
+        "no": 5,
+        "text": "Automation and Control: Data Communications for Industrial Electronics, Telemetry, SCADA & Automation, AC & DC Drives, Voltage & Power Factor Control through Solid State Devices, Soft Switching, Industrial Robots."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M.H. Rashid, “Power Electronics: Circuits, Devices & Applications”, Pearson, 4rd Edition, 2013."
+      },
+      {
+        "no": 2,
+        "book": "P.C.Sen, “Power Electronics”, McGraw Hill Education (India) Pvt. Ltd 2nd Ed, 2017"
+      },
+      {
+        "no": 3,
+        "book": "V.R. Moorthy, “Power Electronics: Devices, Circuits and Industrial Applications” Oxford University Press, 2007."
+      },
+      {
+        "no": 4,
+        "book": "B. Paul, Industrial Electronic and Control, Prentice Hall of India Private Limited (2004)."
+      },
+      {
+        "no": 5,
+        "book": "Ned Mohan, T.M. Undeland and W.P. Robbins, “Power Electronics: Converters, Applications and Design”, Wiley India Ltd, 2008."
+      },
+      {
+        "no": 6,
+        "book": "P.S. Bhimbra, “Power Electronics”, Khanna Publishers."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Thomas E. Kissell, Industrial Electronics: Applications for Programmable Controllers, Instrumentation and Process Control, and Electrical Machines and Motor Controls, 3rd edition, 2003, Prentice Hall."
+      },
+      {
+        "no": 2,
+        "book": "Chakrabarti & Rai, “Fundamentals of Power Electronics & Drives” Dhanpat Rai & Sons."
+      },
+      {
+        "no": 3,
+        "book": "S.N.Singh, “A Text Book of Power Electronics” Dhanpat Rai &Sons."
+      },
+      {
+        "no": 4,
+        "book": "G.K. Dubey, Power Semiconductor Controlled Drives, Prentice Hall inc. (1989)."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NEC 021 INDUSTRIAL ELECTRONICS)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (unit2, unit3, unit4, P, name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, textbooks, refbooks, name_print); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (name_print); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2018-19: detailed syllabus ingested/verified from btech_ei_y3_scheme-syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit4, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, kls, name_print...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Only FOUR units (1-4) are printed; no Unit-V appears (p.23). | Print typos: 'Breaking Modes' in unit 3 (for Braking), unbalanced quotes (‖ without opening “) on textbook 2 and reference book 2 (text-layer smart-quote artifact). | Print quirks (btech_ece_syllabus_2016-17.pdf): Only Units I-IV printed (no Unit V) — Departmental Elective - II subject (2-1-0), 8 lectures per unit. | Reference book 2 ends with a comma instead of period (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): Only 4 units (I-IV) printed on p.21; no Unit-V in this document. | Spacing as printed: 'Thyristor -Operation', 'V- I characteristics', 'Two quadrant Converters),Performance' (missing space after paren), '(One quadrant)' vs '(Two quadrant Converters)'. | Unit 3 print typo 'Breaking Modes' (Braking) kept; unit 3 ends without period ('D.C. Chopper Drives'). | Ref book 2 ends with a comma in print ('Oxford University Press,'). | Print quirks (btech_ece_syllabus_2020-21.pdf): Text Books list prints six entries (1-6) before the Reference Books section, which starts on the next page (p.10). | Verbatim typos kept: '4rd Edition' (Book 1), 'there performance' (Unit III), 'State  Relay' (Unit III, for Solid State Relay), double comma in Unit II ('two transistor model of SCR, , Describe'), 'P.C.Sen', 'S.N.Singh', 'Dhanpat Rai &Sons'. | CO lead prints '...students will be able to:' (differs from other subjects' lead). | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Elective pool: DEPTT ELECTIVE COURSE–2 (scheme row 'REC061-065 Deptt. Elective Course 2', 3--1--0). | Print quirks (btech_ei_syllabus_2020-21.pdf): Print quirks kept verbatim: Unit II 'two transistor model of SCR, , Describe' (doubled comma) and 'Opto- Isolators'; Unit III 'there performance' and 'State Relay using Opto SCR'; Unit IV 'Monitoring : Thermoresistive' (space before colon); Text Book 1 '4rd Edition'; Text Book 6 'Bhimbra'. | Text Books block prints 6 numbered entries (pp.11); Reference Books block prints on the following page (p.12) before the COs. | CO intro line prints 'At the end of this course students will be able to:' (variant phrasing). | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): '(Two quadrant Converters),Performance' no space after paren (Unit II); 'stepup/Down' (Unit III); 'Breaking Modes' (Unit III) printed verbatim. | Reference-book prints run words/punctuation together: 'Press,2007', 'Electronics”,PHI', 'Chakrabarti& Rai', '&Drives”Dhanpat', 'Electronics:Converters', 'Electronics”,Dhanpat' (p.25). | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Unit II prints a double comma 'of SCR, , Describe' — verbatim. | Unit III prints 'there performance' (sic) and 'State Relay using Opto SCR' — verbatim. | Text book 1 prints '4rd Edition' (sic) — verbatim. | Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): Subject title prints 'INDUSTRIAL ELECTRONICS(BECZ062)' with no space before the code paren (kept verbatim). | Unit II prints double comma 'SCR, , Describe' (kept verbatim); Unit III prints 'there performance' (for 'their', kept verbatim) and 'State Relay using Opto SCR'. | Textbook 1 prints '4rd Edition' (kept verbatim); textbook 3 prints 'S.N.Singh' and reference book 3 prints 'Rai &Sons' (spacing kept verbatim). | Units I-V print on PDF p.26 (printed Page 27) while Text Books/Reference Books print on PDF p.27 (printed Page 28).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S2085",
+    "subject_id": "object-oriented-systems-and-c",
+    "subject": "Object Oriented Systems and C++",
+    "subject_name_print": "OBJECT ORIENTED SYSTEMS AND C++",
+    "primary_code": "ECS-039",
+    "all_codes": [
+      "ECS-039",
+      "NCS-039"
+    ],
+    "code_history_all": "ECS-039 (2009-10, sem-7) -> NCS-039 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Object & classes, Links and Associations, Generalization and Inheritance, Aggregation, Abstract classes, Generalization, Multiple Inheritance, Meta data."
+      },
+      {
+        "no": 2,
+        "text": "Events  and States, Operations and Methods, Nested state diagrams, Concurrency, Relation of Object and Dynamic Models."
+      },
+      {
+        "no": 3,
+        "text": "Functional Models, Data flow diagrams, Specifying Operations, Constraints, OMT Methodologies, examples and case studies to demonstrate methodology"
+      },
+      {
+        "no": 4,
+        "text": "Principles of object oriented programming, Tokens, Expressions, classes, Functions, Constructors, Destructors,Functions overloading, Operator Overloading, I/O Operations. Real life applications, Inheritance Extended Classes, Pointer. Virtual functions, Polymorphisms, Working with files, Class templates, Function templates,Exception handling, String manipulation. Translating object oriented design into implementations."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Unix/Linux operating systems. Concept of file system, handling ordinary files,concept of shell, vi editor, Basic ile attributes, concept of process, Basic system administration."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rambaugh James etal, \"Object Oriented Design and Modeling\",PHI-1997"
+      },
+      {
+        "no": 2,
+        "book": "Balagurusamy E,\" Object Oriented Programming with C++\", TMH,2001 '"
+      },
+      {
+        "no": 3,
+        "book": "Sumitabha Das “Unix concepts & application” TMH"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Dillon and Lee, \"Object Oriented Conceptual Modeling\", New Delhi PHI-1993"
+      },
+      {
+        "no": 2,
+        "book": "Lipman, Stanley B, Jonsce Lajoie, C++ Primer Reading\", AWL, 1999"
+      },
+      {
+        "no": 3,
+        "book": "Stephen R. Shah, \"Introduction to Object Oriented Analysis and Design\", TMH"
+      },
+      {
+        "no": 4,
+        "book": "Berzin Joseph, \"Data Abstraction: the object oriented approach using C++\", McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Budd, Timothy, \"An Introduction to Object Oriented Programming\", Pearson 2000"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (OBJECT ORIENTED SYSTEMS AND C++)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (P, refbooks); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NCS-039); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Detailed header prints 'ECS -039         OBJECT ORIENTED SYSTEMS AND C++'. | Printed typos kept: 'Destructors,Functions', 'templates,Exception', 'Basic ile attributes', 'Rambaugh James etal', 'Lipman', 'Jonsce Lajoie', 'Berzin Joseph', trailing stray quote in book 2, ref 8 printed '8    Budd' (no dot). | Elective-III pool (p8); Semester VII scheme slot 'Departmental Elective-III' (EEE-031- EEE-034); printed under section header 'ELECTIVE-III' (p45). | Print quirks (btech_en_syllabus_2009-10.pdf): Print typos kept: ‘Rambaugh James etal’, ‘Destructors,Functions’ (missing space), ‘Basic ile attributes’ (for file), ‘templates,Exception’ (missing space), trailing apostrophe after ‘TMH,2001 '’, ‘Jonsce Lajoie’, ‘Berzin Joseph’, ‘Lipman’. | Unit-4 text spans the printed page break (pp.45-46). | Reference book numbering restarts at 1, as printed. | Print quirks (btech_ee_y4_syllabus.pdf): Code printed as 'NCS – 039' (en-dash with spaces) in detail page; scheme table prints 'NCS-039' | 'Basic ile attributes' appears to be a typo for 'file attributes' | Trailing apostrophe after 'TMH,2001' in textbook 2 | 'Jonsce Lajoie' in reference book 2 may be a typo for 'Josee Lajoie' | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | compound/en-dashed code print(s) 'NCS–039' split to atomic codes ['NCS-039'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class; en-dash U+2013 print) | Print quirks (btech_en_y4_syllabus.pdf): Title printed as 'OBJECT ORIENTED SYSTEMS AND  C++' with double space before C++ on detail page | Textbook 2 has stray apostrophe at end: 'TMH,2001  ' | 'Basic ile attributes' appears to be a typo for 'file attributes' | Unit-V has colon after number while Units I-IV do not | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | compound/en-dashed code print(s) 'NCS–039', 'NCS-039' split to atomic codes ['NCS-039'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class; en-dash U+2013 print)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

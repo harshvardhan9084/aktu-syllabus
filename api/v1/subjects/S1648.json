@@ -1,0 +1,129 @@
+{
+  "data": {
+    "rr_id": "S1648",
+    "subject_id": "international-logistics-and-documentation",
+    "subject": "International Logistics and Documentation",
+    "subject_name_print": "International Logistics and Documentation",
+    "primary_code": "NMBAIB02",
+    "all_codes": [
+      "NMBAIB02"
+    ],
+    "code_history_all": "NMBAIB02 (2013-14)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2013-14",
+    "first_introduced_session": "2013-14",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"This paper deals with a broad conceptual focus on the problems - related documentation in export and import and scenario of logistics in world place.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "International Distribution system and Logistics – International marketing channel decision, importance and\nscope of channel decisions, channels between nations, international physical distribution decisions, nature of\nphysical distribution"
+      },
+      {
+        "no": 2,
+        "text": "Transportation – Importance of effective transportation system, service choices and their characteristics, cost\ncharacteristics and role fixation, In-company management vs. outsourcing, shipping structure – Sea borne\ntrade, international shipping characteristics, important international sea routes, liner & tramp operations, liner\nfreighting, CFC and ICD, Indian shipping – growth, policy and problems, major Indian ports,  International Air\nTransport, freight rates, India’s exports and imports by air – problems and prospects, Air cargo, I.A.T.A."
+      },
+      {
+        "no": 3,
+        "text": "Documentation - Naming the enterprise, forms of ownership, opening a bank account,   Need for\ndocumentation, Process of obtaining Export and Import License:- general registrations, registrations with RBI,\nregistration with Licensing authorities, registration with appropriate EPC/Commodity Board’s. Main\ncommercial documents: statutory documents for exporting country, statutory documents for importing country,\nand documents for claiming export benefits."
+      },
+      {
+        "no": 4,
+        "text": "International Trade Terms – International Trade Terms – trade contract and trade terms, credit risk\nmanagement and payment terms, LC & parties involved, types of LC, UCPDC – major clauses, consignment\nsale, transit risk management – contract of cargo insurance parties, Insurance policy and certificate, cargo loss\nclauses – procedure and documentation"
+      },
+      {
+        "no": 5,
+        "text": "Clearance – excise duty – definition, types of duties, legal framework – central excise act and rules, tariffs,\ncustoms act 1962, customs tariffs act 1975, foreign trade act 1992, physical examination of goods, EDI and\ncustom operations"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Johnson J, Wood D- Contemporary Logistics."
+      },
+      {
+        "no": 2,
+        "book": "Reji Ismail- Logistic Management (ExcelBooks)"
+      },
+      {
+        "no": 3,
+        "book": "Dornier- Global Operation & Logistic Management (John Wiley)"
+      },
+      {
+        "no": 4,
+        "book": "Khanna K K - Physical Distribution Management : Logistical Approach (Himalaya, 2007)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Johnson J, Wood D- Contemporary Logistics."
+      },
+      {
+        "no": 2,
+        "book": "Reji Ismail- Logistic Management (ExcelBooks)"
+      },
+      {
+        "no": 3,
+        "book": "Dornier- Global Operation & Logistic Management (John Wiley)"
+      },
+      {
+        "no": 4,
+        "book": "Khanna K K - Physical Distribution Management : Logistical Approach (Himalaya, 2007)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_syllabus_2013-14.pdf#01412a9dc739ca69 pp.as-drafted; mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af pp.as-drafted",
+    "source_scheme_line": "mba_syllabus_2013-14.pdf#01412a9dc739ca69 pp.as-drafted (International Logistics and Documentation)",
+    "source_history": "mba_syllabus_2013-14.pdf#01412a9dc739ca69 pp.as-drafted (first ingestion 2013-14); mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af pp.as-drafted (detailed syllabus ingested 2013-14)",
+    "change_note_vs_previous": "First ingestion (2013-14): verbatim from mba_syllabus_2013-14.pdf; 2013-14: detailed syllabus ingested/verified from mba_y2_syllabus_2013-14.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, objectives); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (mba_syllabus_2013-14.pdf): Double space in 'the  problems' in course objectives | Double comma in 'payment terms,, LC' in Unit IV | Extra spaces in 'opening a bank account,   Need for' in Unit III | Line breaks within sentences as printed | Print quirks (mba_y2_syllabus_2013-14.pdf): Code printed as 'NMBA IB02' with a space; canonicalized to 'NMBAIB02' | Double comma in 'payment terms,, LC' | Irregular spacing: 'ports,  International Air' and 'account,   Need for' | Odd hyphen in 'problems - related documentation' | Max. Hours: 40 printed but no schema field for it | empty first-pass extraction remedied by targeted REX on the p.47 detail slice (B44 empty-name class); header print attested: '' | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_found_no_header at mba_syllabus_2013-14.pdf#01412a9dc739ca69 p.6; mba_syllabus_2013-14.pdf#01412a9dc739ca69 p.47; mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af p.6; mba_y2_syllabus_2013-14.pdf#28155ba1c3c908af p.47",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

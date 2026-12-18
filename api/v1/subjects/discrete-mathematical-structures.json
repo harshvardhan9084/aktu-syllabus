@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0888",
+    "subject_id": "discrete-mathematical-structures",
+    "subject": "Discrete Mathematical Structures",
+    "subject_name_print": "ECS-303 : DISCRETE MATHEMATICAL STRUCTURES",
+    "primary_code": "ECS-303",
+    "all_codes": [
+      "ECS-303"
+    ],
+    "code_history_all": "ECS-303 (2009-10, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Set Theory: Introduction, Combination of sets, Multisets, Ordered pairs. Proofs of some general identities on sets. Relations: Definition, Operations on relations, Properties of relations, Composite Relations, Equality of relations, Recursive definition of relation, Order of relations. Functions: Definition, Classification of functions, Operations on functions, Recursively defined functions. Growth of Functions. Natural Numbers: Introduction, Mathematical Induction, Variants of Induction, Induction with Nonzero Base cases. Proof Methods, Proof by counter – example, Proof by contradiction."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Algebraic Structures: Definition, Groups, Subgroups and order, Cyclic Groups, Cosets, Lagrange's theorem, Normal Subgroups, Permutation and Symmetric groups, Group Homomorphisms, Definition and elementary properties of Rings and Fields, Integers Modulo n."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Partial order sets: Definition, Partial order sets, Combination of partial order sets, Hasse diagram. Lattices: Definition, Properties of lattices – Bounded, Complemented, Modular and Complete lattice. Boolean Algebra: Introduction, Axioms and Theorems of Boolean algebra, Algebraic manipulation of Boolean expressions. Simplification of Boolean Functions, Karnaugh maps, Logic gates, Digital circuits and Boolean algebra."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Propositional Logic: Proposition, well formed formula, Truth tables, Tautology, Satisfiability, Contradiction, Algebra of proposition, Theory of Inference. Predicate Logic: First order predicate, well formed formula of predicate, quantifiers, Inference theory of predicate logic."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Trees : Definition, Binary tree, Binary tree traversal, Binary search tree. Graphs: Definition and terminology, Representation of graphs, Multigraphs, Bipartite graphs, Planar graphs, Isomorphism and Homeomorphism of graphs, Euler and Hamiltonian paths, Graph coloring, Recurrence Relation & Generating function: Recursive definition of functions, Recursive algorithms, Method of solving recurrences. Combinatorics: Introduction, Counting Techniques, Pigeonhole Principle, Pólya’s Counting Theory."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Koshy, Discrete Structures, Elsevier Pub. 2008"
+      },
+      {
+        "no": 2,
+        "book": "Kenneth H. Rosen, Discrete Mathematics and Its Applications, 6/e, McGraw-Hill, 2006."
+      },
+      {
+        "no": 3,
+        "book": "B. Kolman, R.C. Busby, and S.C. Ross, Discrete Mathematical Structures, 5/e, Prentice Hall, 2004."
+      },
+      {
+        "no": 4,
+        "book": "E.R. Scheinerman, Mathematics: A Discrete Introduction, Brooks/Cole, 2000."
+      },
+      {
+        "no": 5,
+        "book": "R.P. Grimaldi, Discrete and Combinatorial Mathematics, 5/e, Addison Wesley, 2004."
+      },
+      {
+        "no": 6,
+        "book": "Jean Paul Tremblay, R Manohar, Discrete Mathematical Structures with Application to Computer Science, McGraw-Hill, Inc. New York, NY, 1975."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (ECS-303 : DISCRETE MATHEMATICAL STRUCTURES)",
+    "source_history": "btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_cse_y2_scheme-syllabus_2009-10.pdf; W1(AUTH_TYPO_trembley): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): No Text Books list printed — only a 'References:' list (6 items). | Unit-II 'Lagrange's theorem' is printed with a straight ASCII apostrophe (the only ASCII apostrophe in the document); Unit-V prints 'Pólya’s Counting Theory' with diacritic. | Printed spacing kept verbatim: 'Proof by counter – example', 'Trees : Definition'. | L-T-P printed on the syllabus page as '3 1 0'. | Scheme row (p.2, Sem-III row 5): ECS-303 | Discrete Mathematical Structures | 3 1 0 | 30 20 50 100 150 | Credits 4; syllabus pp.7-8. | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "corrected_AUTH_TYPO_trembley",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

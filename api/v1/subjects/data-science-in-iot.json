@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0739",
+    "subject_id": "data-science-in-iot",
+    "subject": "Data Science in IOT",
+    "subject_name_print": "Data Science in IOT (BCIT601)",
+    "primary_code": "BCIT601",
+    "all_codes": [
+      "BCIT601"
+    ],
+    "code_history_all": "BCIT601 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamentals of data science and its importance."
+      },
+      {
+        "no": 2,
+        "text": "Classify the evolution, roles, stages in data science projects"
+      },
+      {
+        "no": 3,
+        "text": "Analyze the pre-processing and data reduction strategies"
+      },
+      {
+        "no": 4,
+        "text": "Explain the different data visualization and representation techniques"
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the performance of algorithms in data science"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3/K4\", \"K2/K3\", \"K2/K4\", \"K3/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Data Analytics: Defining IoT Analytics and Challenges: The situation, Defining IoT analytics, IoT analytics challenges, Business value concern, IoT Analytics for the Cloud, Types of Analytics: Streaming Analytics, Spatial, Time Series and Prescriptive Analytics"
+      },
+      {
+        "no": 2,
+        "text": "Data Collection: Getting to know your data, Types of Data, Data collection strategies, Data Pre engineering with IoT data, Exploratory Data Analytics, Descriptive Statistics, Mean, Deviation, Skewness and Kurtosis"
+      },
+      {
+        "no": 3,
+        "text": "Data Visualization and Representation: Model Development Simple and Multiple Regression, Model Evaluation using Visualization, Residual Plot, Distribution Plot, Polynomial Regression and Pipelines, Measures for In Evaluation, Prediction and Decision Making, Box Plots, Pivot Table, Heat Map"
+      },
+      {
+        "no": 4,
+        "text": "Strategies to Organize Data for Analytics: Linked Analytical Datasets, Linking together strategy, Economics of IoT Analytics, Cost considerations revenue opportunities, The economics of predictive maintenance Cycle"
+      },
+      {
+        "no": 5,
+        "text": "Application of Analytics in IoT: IoT based applications, Healthcare, Marketing, Finance, Smart surveillance, Agriculture and Weather Forecasting and other domains; Real analysis"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "JojoMoolayil, “Smarter Decisions : The Intersection of IoT and Data Science”, PACKT, 2016."
+      },
+      {
+        "no": 2,
+        "book": "Cathy O’Neil and Rachel Schu"
+      },
+      {
+        "no": 3,
+        "book": "David Dietrich, Barry Heller, Beibei Yang, “Data Science and Big data Analytics”, EMC 2013"
+      },
+      {
+        "no": 4,
+        "book": "Andrew Minteer, “Analytics for the Internet of Things (IoT)” 2017, ISBN 978-1787120730."
+      },
+      {
+        "no": 5,
+        "book": "HwaiyuGeng, Internet of Things and Data Analytics Handbook (1s ISBN 978-1119173649."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (Data Science in IOT (BCIT601))",
+    "source_history": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-iot_y3_syllabus_2024-25.pdf",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Text book 2 is TRUNCATED in print: 'Cathy O’Neil and Rachel Schu' — line ends mid-word, no continuation printed (word-coordinate verified on p.21) | Text book 5 prints 'HwaiyuGeng' (no space) and '(1s ISBN 978-1119173649.' — garbled '(1s' and unbalanced parenthesis, no closing bracket printed | Unit-II prints 'Data Pre engineering' verbatim; Unit-III prints 'Measures for In Evaluation' verbatim | Scheme row and heading print the name as 'Data Science in IOT' (capital IOT)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

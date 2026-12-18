@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S0196",
+    "subject_id": "applied-chemistry-for-advanced-metal-protection-and-sustaina-btech",
+    "subject": "Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems Lab",
+    "subject_name_print": "Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems Lab",
+    "primary_code": "AAS152B",
+    "all_codes": [
+      "AAS152B",
+      "AAS252B"
+    ],
+    "code_history_all": "AAS152B (2026-27, sem-1) / AAS252B (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To determine chemical and physical properties of metals and alloys relevant to mechanical applications\", \"2. To study corrosion of metals in different environments and evaluate protective methods\", \"3. To determine properties of lubricants and fuels relevant to mechanical engineering\", \"4. To characterise electrochemical energy storage devices — batteries and fuel cells\", \"5. To study surface coatings and thin film properties relevant to mechanical systems\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Determine metal hardness and corrosion rate in different environments"
+      },
+      {
+        "no": 2,
+        "text": "Set up galvanic cells, measure OCP, and evaluate corrosion inhibitor efficiency"
+      },
+      {
+        "no": 3,
+        "text": "Measure viscosity, flash point, and calorific value of lubricants and fuels"
+      },
+      {
+        "no": 4,
+        "text": "Determine EMF, verify Nernst equation, and study battery charge-discharge characteristics"
+      },
+      {
+        "no": 5,
+        "text": "Perform electroplating and characterise solar cell I-V behaviour"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Corrosion Engineering – Fontana and Greene"
+      },
+      {
+        "no": 3,
+        "book": "Fuels and Combustion – S.P. Sharma and C. Mohan"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "note_print"
+      },
+      {
+        "no": 2,
+        "exp": "items"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted",
+    "source_scheme_line": "btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems Lab)",
+    "source_history": "btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_me_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_PRINT_BSC: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me_course-structure_2026-27.pdf): Experiment 12 maps to 'Unit IV' although it follows Unit V experiments 10-11 — printed order kept verbatim (p.63). | CO-PO Articulation Matrix printed (p.64) — not transcribed, standard 5x12 matrix. | No units/weightage table printed for this lab subject; only the 12-experiment list. | B29 verify remedy: experiment list re-keyed from plain strings to the RULES §7 {\"no\",\"exp\"} dict shape (no text changed). | subject_id 'applied-chemistry-for-advanced-metal-protection-and-sustaina' is owned by another course's row; id suffixed to 'applied-chemistry-for-advanced-metal-protection-and-sustaina-btech' for global uniqueness (course boundaries are real, RULES §1b)",
+    "quality_flags": "TYPE_RAW;corrected_KLS_BACKFILL;TYPE_UNMAPPED;corrected_TYPE_NORM_PRINT_BSC",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

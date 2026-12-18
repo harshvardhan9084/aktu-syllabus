@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2562",
+    "subject_id": "real-time-system-mca",
+    "subject": "REAL TIME SYSTEM",
+    "subject_name_print": "REAL TIME SYSTEM | detailed-doc print: Real Time Systems",
+    "primary_code": "MCA505(2)",
+    "all_codes": [
+      "MCA505(2)",
+      "NBC9044",
+      "MCAE33",
+      "NMCAE34",
+      "RCA-E43"
+    ],
+    "code_history_all": "MCA505(2) (2004-05) -> NBC9044 (2016-17) - codes printed with detailed syllabus in mca-dd_y4-5_syllabus_2016-17.pdf -> MCAE33 (2010-11) - codes printed with detailed syllabus in mca_y3_syllabus_2010-11.pdf -> NMCAE34 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCA-E43 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I\nIntroduction: Definition, Typical Real Time Applications: Digital Control, High Level Controls, Signal Processing etc.,\nRelease Times, Deadlines, and Timing Constraints, Hard Real Time Systems and Soft Real Time Systems, Reference\nModels for Real Time Systems: Processors and Resources, Temporal Parameters of Real Time Workload, Periodic Task\nModel, precedence constraints and Data Dependency."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II\nReal Time Scheduling: Common Approaches to Real Time Scheduling: Clock Driven Approach, Weighted Round\nRobin Approach, Priority Driven Approach, Dynamic Versus Static Systems, Optimality of Effective-Deadline-First\n(EDF) and Least-Slack-Time-First (LST) Algorithms, Rate Monotonic Algorithm, Offline Versus Online Scheduling,\nScheduling Aperiodic and Sporadic jobs in Priority Driven and Clock Driven Systems."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III\nResources Sharing: Effect of Resource Contention and Resource Access Control (RAC), Non-preemptive Critical\nSections, Basic Priority-Inheritance and Priority-Ceiling Protocols, Stack Based Priority- Ceiling Protocol, Use of\nPriority-Ceiling Protocol in Dynamic Priority Systems, Pre-emption Ceiling Protocol, Access Control in Multiple-UNIT\nResources, Controlling Concurrent Accesses to Data Objects."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV\nReal Time Communication: Basic Concepts in Real time Communication, Soft and Hard RT Communication systems,\nModel of Real Time Communication, Priority-Based Service and Weighted Round-Robin Service Disciplines for\nSwitched Networks, Medium Access Control Protocols for Broadcast Networks, Internet and Resource Reservation\nProtocols"
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V\n Real Time Operating Systems and Databases: Features of RTOS, Time Services, UNIX as RTOS, POSIX Issues,\nCharacteristic of Temporal data, Temporal Consistency, Concurrency Control, Overview of Commercial Real Time\ndatabases"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Real Time Systems by Jane W. S. Liu, Pearson Education Publication."
+      },
+      {
+        "no": 2,
+        "book": "Phillip A Laplanta,SeppoJ.Ovaska Real time System Design and Analysis Tools for practitioner, Wiley"
+      },
+      {
+        "no": 3,
+        "book": "Mall Rajib, “Real Time Systems”, Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "Albert M. K. Cheng, “Real-Time Systems: Scheduling, Analysis, and Verification”, Wiley."
+      },
+      {
+        "no": 5,
+        "book": "KRISHNA, Real-Time Systems, Mc Graw Hills"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Real Time Systems by Jane W. S. Liu, Pearson Education Publication."
+      },
+      {
+        "no": 2,
+        "book": "Mall Rajib, “Real Time Systems”, Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "Albert M. K. Cheng, “Real-Time Systems: Scheduling, Analysis, and Verification”, Wiley."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (REAL TIME SYSTEM)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (detailed syllabus ingested 2016-17); mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (detailed syllabus ingested 2010-11); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2016-17: detailed syllabus ingested/verified from mca-dd_y4-5_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); 2010-11: detailed syllabus ingested/verified from mca_y3_syllabus_2010-11.pdf (codes+MCAE33); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCAE34); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): Only three units are printed; no Unit IV or V. | Typo in Unit-I: 'Prioritites' instead of 'Priorities'. | No references, textbooks, or COs are listed for this subject. | LTP is given as 3 1 0, but no credit or marks are specified. | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | units 4-5 spliced verbatim from the printed detail p.26 (prior extraction stopped at unit 3; unit 4 carries the 'IEEE 802.3 / 802.4 / 802.5' standards prose verbatim — scheme-line tokens are content, not subject codes, B2 remedy) | subject_id 'real-time-system' is owned by another course's row; id suffixed to 'real-time-system-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:real-time-system — kept separate; course boundaries are real. | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Heading prints 'NBC 9044' with a space instead of a hyphen | Elective list on page 2 shows code as just '9044' without the NBC prefix | Unit headings printed as 'UNIT-I:' through 'UNIT-V:' with colons | Print quirks (mca_y3_syllabus_2010-11.pdf): Misspelling 'Charecteristic' in Unit V | Misspelling 'Consistencey' in Unit V | Reference 2 author printed as 'Mall Rajib' (likely 'Rajib Mall') | Reference 3 has space before comma: 'Cheng ,' | Unit III heading has trailing spaces: 'Resources Sharing  ' | Print quirks (mca_y3_syllabus_2015-16.pdf): Printed typo 'Charecteristic' in Unit-V | Printed typo 'Temporal Consistencey' in Unit-V | Reference 2 has a line break after '2.' in the original print | POSIX and Issues appear on separate lines in Unit-V | Print quirks (mca_y3_syllabus_2018-19.pdf): REFRENCES is misspelled (should be REFERENCES) | Leading space before 'Real Time Operating Systems' in UNIT-V | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9a2 probe: print_garbled @ textbooks_structured[4] at mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 p.14 — source print itself ends abruptly (print-faithful storage) | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (REAL TIME SYSTEM) (mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f p.3) | W10g probe: no_print_found @ cited scheme docs scanned (mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f, mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526, mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

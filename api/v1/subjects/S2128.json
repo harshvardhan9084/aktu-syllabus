@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S2128",
+    "subject_id": "optical-networks",
+    "subject": "Optical Networks",
+    "subject_name_print": "Optical Networks",
+    "primary_code": "KEC-073",
+    "all_codes": [
+      "KEC-073",
+      "KEC073",
+      "REC070",
+      "EEC 031",
+      "NEC 802"
+    ],
+    "code_history_all": "KEC-073 (2021-22, sem-7) / KEC073 (2021-22, sem-7) -> REC070 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 031 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 802 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Express the multiplexing techniques, second generation optical networks, optical layer, and optical packet switching."
+      },
+      {
+        "no": 2,
+        "text": "Explain the concept of Principles of operation, Conservation of energy, Isolators and Circulators: Principles of operation."
+      },
+      {
+        "no": 3,
+        "text": "Classify the basics of Multiplexing, SONET/SDH layers, SONET Frame structure, SONET/SDH physical layer, Elements of a SONET/SDH infrastructure."
+      },
+      {
+        "no": 4,
+        "text": "Interpret the knowledge of Routing and wavelength assignment problems, Dimensioning Wavelength Routing Networks, Network Survivability."
+      },
+      {
+        "no": 5,
+        "text": "Analyse the working of OTDM, Synchronization, Header Processing, Buffering, Burst Switching, Deployment Considerations- SONET/SDH core Network."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Optical Network:- Optical Networks: multiplexing techniques, second generation optical networks. The optical layer, optical packet switching. Transmission Basics: wavelength, frequencies and channel spacing, wavelength standards. Non linear Effects: Effective length and area, stimulated brillouin scattering, stimulated raman scattering, Propagation in a non linear medium, self phase modulation, cross phase modulation Four wave mixing"
+      },
+      {
+        "no": 2,
+        "text": "Components:-Couplers: Principles of operation, Conservation of energy, Isolators and circulators: Principles of operation Multiplexers and filters: Gratings, diffraction pattern, Bragg grating, Fiber gratings, Fabry-perot filters, multilayers dielectric thin – film filters, Mach-Zehnder interferometers, Arrayed waveguide grating, Acousto-optic tunable filter, High channel count multiplexer Architecture. Switching : large optical switches, Optical switch Technologies, large electronic switches wavelength converters: Optoelectronic Approch, optical grating, interferometric techniques wave mixing. Crosstalk: Intra-channel crosstalk, interchannel crosstalk, crosstalk in Networks, Bidirectional system crosstalk reduction."
+      },
+      {
+        "no": 3,
+        "text": "Networks- SONET/SDH: Multiplexing, SONET/SDH layers, SONET Frame structure, SONET/SDH physical layer, Elements of a SONET/SDH infrastructure. ATM: Function of ATM, Adaptation layers, Quality of service. IP: Routing and forwarding, QOS, WDM Network elements: Optical line terminals, Optical line amplifiers, Optical add/Drop multiplexers: Architecture, reconfigurable OADMS, Optical cross connects: All optical OXC configuration"
+      },
+      {
+        "no": 4,
+        "text": "WDM Network Design Cost Trade-offs, Light path Topology Design, and Routing and wavelength assignment problems, Dimensioning Wavelength Routing Networks, Network Survivability, Basic Concepts, Protection in SONET/SDH, Protection in client layer, Optical Layer Protection, Different Schemes, Interworking between Layers, Access Networks, Network Architecture Overview, Enhanced HFC, FTTC, PON evolution"
+      },
+      {
+        "no": 5,
+        "text": "Optical Switching, OTDM, Synchronization, Header Processing, Buffering, Burst Switching, Deployment Considerations- SONET/SDH core Network"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "R. Ramaswami, & K. N. Sivarajan, “Optical Networks a Practical perspective”,Morgan Kaufmann Publishers, 3rd Ed."
+      },
+      {
+        "no": 2,
+        "book": "U. Black, “Optical Networks: Third Generation Transport Systems”/ PearsonEducations"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Biswanath Mukherjee “Optical WDM Networks” Springer Pub 2006"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (Optical Networks)",
+    "source_history": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (first ingestion 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ece_y4_syllabus-rcode_2021-22.pdf; 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC070); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 031); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 802); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): COs are printed on page 8 while units/textbooks are on page 7 (subject spans two pages) | p.2 mapping table text layer garbles the title as 'Op / Net / tical / work' (interleaved column fragments) — visible title on subject page is 'Optical Networks' | textbook 2 prints '/ PearsonEducations' without space and with no year — kept verbatim | unit 1 and unit 2 texts end without trailing period — kept as printed | no K-levels printed for COs in this document | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): unit II prints 'Optoelectronic Approch' (sic); textbook 2 prints 'PearsonEducations' (sic) | unit III prints 'Optical line amplifiers,.' and 'reconfigurable OADMS' (sic) | unit III continues across page break pp.7-8 (page 8 starts mid-sentence 'IP: Routing and forwarding...') | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester 8, ltp 3-1-0, credit 4 and marks 30/20/50/100/150 taken from the printed scheme row '2. EEC 03* Departmental Elective-III 3 1 0 30 20 50 100 150 4' (p.2, SEMESTER-VIII table) via the printed 'ELECTIVE III' heading (p.15) and 'Elective – III' list (p.3) | subject_type from printed section header 'ELECTIVE III' (p.15) | LECTURES column prints 8 for Units I-IV; no lecture number printed for Unit V | printed spacing/punctuation kept after whitespace collapse: 'region ,Optical', 'Amplifiers ,Tunable', 'Multiplexing,Spectral efficiency,Crosstalk,Introduction', 'Educations' (book 2) | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Scheme row p.2 prints CREDIT 3 for this subject (other 3-1-0 theory subjects print credit 4) — printed as-is. | Printed typos kept verbatim: 'Optoelectronic Approch ,', 'Optical line amplifiers,.', 'reconfigurable OADMS', 'Pearson Educations', 'brillouin'/'raman' lowercase. | Marks/credit from its own scheme row p.2: 3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit3. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: corroborated_elsewhere @ textbooks_structured[1] at btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f p.17 — same book printed in a different form elsewhere; row's own print not recoverable - stored form kept",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;reviewed_BOOK_TRUNC_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

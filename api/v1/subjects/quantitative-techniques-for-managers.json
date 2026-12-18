@@ -1,0 +1,92 @@
+{
+  "data": {
+    "rr_id": "S2543",
+    "subject_id": "quantitative-techniques-for-managers",
+    "subject": "Quantitative Techniques for Managers",
+    "subject_name_print": "Quantitative Techniques for Managers",
+    "primary_code": "KMLS206",
+    "all_codes": [
+      "KMLS206",
+      "RMB207"
+    ],
+    "code_history_all": "KMLS206 (2020-21) -> RMB207 (2016-17) - codes printed with detailed syllabus in mba_y1_scheme_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Operations Research & Decision Making Environments Operations Research:Uses, \nScope and Applications of Operation Research in managerial decision-making \n.Decision-making environments:- Decision-making under certainty, uncertainty and risk \nsituations; Decision tree approach and its applications."
+      },
+      {
+        "no": 2,
+        "text": "Linear Programming Problem & Transportation Problem Linear programming: \nMathematical formulations of LP Models for product-mix problems; graphical and \nsimplex method of solving LP problems; duality.  \nTransportation problem: Various methods of finding Initial basic feasible solution-North  \nWest Corner Method, Least Cost Method & VAM Method and optimal solution-Stepping \nStone & MODI Method, Maximization Transportation Problem"
+      },
+      {
+        "no": 3,
+        "text": "Assignment model & Game Theory Assignment model: Hungarian Algorithm and its \napplications, Maximization Assignment Problem.  \nGame Theory: Concept of game; Two-person zero-sum game; Pure and Mixed Strategy \nGames; Saddle Point; Odds Method; Dominance Method and Graphical Method for \nsolving Mixed Strategy Game."
+      },
+      {
+        "no": 4,
+        "text": "Sequencing & Queuing Theory Sequencing Problem: Johnsons Algorithm for n Jobs \nand Two machines, n Jobs and Three Machines, Two jobs and m - Machines Problems. \nQueuing Theory: Characteristics of M/M/I Queue model; Application of Poisson and \nExponential distribution in estimating arrival rate and service rate; Applications of Queue \nmodel for better service to the customers."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 pp.as-drafted; mba_y1_scheme_2016-17.pdf#59ddac33a6e03dcc pp.as-drafted",
+    "source_scheme_line": "mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 pp.as-drafted (Quantitative Techniques for Managers)",
+    "source_history": "mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 pp.as-drafted (first ingestion 2020-21); mba_y1_scheme_2016-17.pdf#59ddac33a6e03dcc pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mba_logistics-scm_y1_syllabus_2020-21.pdf; 2016-17: detailed syllabus ingested/verified from mba_y1_scheme_2016-17.pdf (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, codes+RMB207, units_count=4, has_det=TRUE)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mba_logistics-scm_y1_syllabus_2020-21.pdf): repair_b44: code KMLS206 prints ONLY in the scheme table (p.4 row 6, 'Quantitative Techniques for Managers' 3-1-0 30/20/50/100/150); no detail page in this document (recorded B23/B25/B27 zero-GAP class) | Print quirks (mba_y1_scheme_2016-17.pdf): Stray period in Unit I: '.Decision-making' | Missing space after colon in 'Operations Research:Uses,' | Unit V has no content in the extracted text | Bullet points in objectives have extra spaces | W10c probe: no_header_above at mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 p.4 | W10c2 probe: no_header_above at mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 p.None | W10f probe: code_found_no_header at mba_logistics-scm_y1_syllabus_2020-21.pdf#f0fb9f6fa3178d14 p.4",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

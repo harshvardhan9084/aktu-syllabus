@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1265",
+    "subject_id": "flexible-ac-transmission-systems",
+    "subject": "Flexible AC Transmission Systems",
+    "subject_name_print": "FLEXIBLE AC TRANSMISSION SYSTEMS | detailed-doc print: FLEXIBLE  AC TRANSMISSION SYSTEMS",
+    "primary_code": "NEE033",
+    "all_codes": [
+      "NEE033"
+    ],
+    "code_history_all": "NEE033 (, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Reactive power control in electrical power transmission lines - Uncompensated transmission line – series compensation – Basic concepts of  Static  Var  Compensator (SVC) – Thyristor Controlled Series capacitor (TCSC) –  Unified  power  flow controller (UPFC)."
+      },
+      {
+        "no": 2,
+        "text": "Static Var Compensator (SVC) And  Applications\nVoltage control by SVC –  Advantages  of slope  in  dynamic  characteristics  –  Influence  of SVC  on system voltage – Design of SVC voltage regulator –Modelling of SVC for power flow and fast transient stability – Applications: Enhancement of transient stability – Steady state power transfer\nEnhancement of power system damping."
+      },
+      {
+        "no": 3,
+        "text": "Thyristor Controlled Series Capacitor (TCSC) And Applications\nOperation of the TCSC – Different modes of operation  –  Modelling  of  TCSC  –  Variable  reactance model – Modelling for Power Flow and  stability studies. Applications: Improvement of the system stability limit –  Enhancement of system damping."
+      },
+      {
+        "no": 4,
+        "text": "Voltage Source Converter Based Facts  Controllers\nStatic  Synchronous  Compensator  (STATCOM)  –   Principle   of   operation   –   V-I\nCharacteristics. Applications: Steady state power transfer-enhancement of transient stability – prevention of voltage instability. SSSC-operation of SSSC and the control of power flow  –  modelling of SSSC in load flow and transient stability  studies."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "R.Mohan Mathur, Rajiv K.Varma, “Thyristor – Based Facts Controllers for Electrical Transmission Systems”, IEEE press and John Wiley & Sons, Inc, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Narain  G.  Hingorani,   “Understanding   FACTS   -Concepts   and   Technology   of   Flexible AC  Transmission Systems”, Standard Publishers Distributors, Delhi- 110 006, 2011."
+      },
+      {
+        "no": 3,
+        "book": "K.R.Padiyar,”   FACTS   Controllers   in   Power   Transmission    and    Distribution”,    New Age  International(P) Limited, Publishers, New Delhi, 2008."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "A.T. John, “Flexible A.C. Transmission Systems”, Institution of Electrical and Electronic Engineers  (IEEE) 1999."
+      },
+      {
+        "no": 2,
+        "book": "V.K. Sood, HVDC and FACTS controllers – Applications of Static Converters  in  Power  System, APRIL 2004, Kluwer Academic  Publishers, 2004."
+      },
+      {
+        "no": 3,
+        "book": "Xiao – Ping Zang, Christian Rehtanz and Bikash Pal, “Flexible AC Transmission System: Modelling and Control”  Springer, 2012."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (FLEXIBLE AC TRANSMISSION SYSTEMS)",
+    "source_history": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (first ingestion ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ee_y4_syllabus.pdf; : detailed syllabus ingested/verified from btech_en_y4_syllabus.pdf (unit1, unit2, unit3, unit4, P, textbooks, refbooks, name_print); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ee_y4_syllabus.pdf): Extra spaces after 'Applications' in UNIT II. | Line breaks within UNIT IV causing fragmented words like 'Static \\nSynchronous \\nCompensator'. | 'Facts' used instead of 'FACTS' in some places (e.g., 'Facts Controllers'). | Missing space before 'Characteristics' in UNIT IV (it appears as 'V-I \\n Characteristics.'). | dual-branch code cell prints NEE033/NEN033: NEN-033 is currently owned by the BTech building-materials-construction row (2009-10 Civil-branch print of the same code token); the NEN-033 print is kept verbatim in codes_print and NOT claimed by this subject (B19 keep-published-owner ruling; cross-branch code-reuse family recorded for owner reconciliation - same class as NEN-031/NEN-032 keeps) | Print quirks (btech_en_y4_syllabus.pdf): Subject name printed with double spaces: 'FLEXIBLE  AC TRANSMISSION SYSTEMS' | 'Facts' appears with mixed case in 'Voltage Source Converter Based Facts  Controllers' | 'TEXT BOOKS:' and 'REFERENCES:' printed in all caps | No Unit V printed | No L T P line printed for this subject | dual-branch code cell prints NEE033/NEN033: NEN-033 is currently owned by the BTech building-materials-construction row (2009-10 Civil-branch print of the same code token); the NEN-033 print is kept verbatim in codes_print and NOT claimed by this subject (B19 keep-published-owner ruling; cross-branch code-reuse family recorded for owner reconciliation - same class as NEN-031/NEN-032 keeps) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

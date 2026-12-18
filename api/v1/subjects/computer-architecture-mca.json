@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0598",
+    "subject_id": "computer-architecture-mca",
+    "subject": "Computer Architecture",
+    "subject_name_print": "Computer Architecture",
+    "primary_code": "NBC-8055",
+    "all_codes": [
+      "NBC-8055"
+    ],
+    "code_history_all": "NBC-8055 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction:. Digital computer generation, computer types and classifications, functional units and their interconnections, buses, bus architecture, types of buses and bus arbitration. Register, bus and memory transfer. Central Processing Unit: Addition and subtraction of signed numbers, look ahead carry adders. Multiplication: Signed operand multiplication, Booths algorithm and array multiplier. Division and logic operations. Floating point arithmetic operation Processor organization, general register organization, stack organization and addressing modes."
+      },
+      {
+        "no": 2,
+        "text": "Control Unit: Instruction types, formats, instruction cycles and subcycles ( fetch and execute etc), micro-operations, execution of a complete instruction. Hardwire and microprogrammed control: microprogramme sequencing, wide branch addressing, microinstruction with next address field, pre-fetching microinstructions, concept of horizontal and vertical microprogramming."
+      },
+      {
+        "no": 3,
+        "text": "Memory: Basic concept and hierarchy, semiconductor RAM memories, 2D & 2 1/2D memory organization. ROM memories. Cache memories: concept and design issues performance, address mapping and replacement) Auxiliary memories: magnetic disk, magnetic tape and optical disks Virtual memory: concept implementation."
+      },
+      {
+        "no": 4,
+        "text": "Input / Output: Peripheral devices, I/O interface, I/O ports, Interrupts: interrupt hardware, types of interrupts and exceptions. Modes of Data Transfer: Programmed I/O, interrupt initiated I/O and Direct Memory Access. I/O channels and processors. Serial Communication: Synchronous & asynchronous communication, standard communication interfaces."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Carl Hamacher, Zvonko Vranesic and Safwat Zaky, “Computer Organization”, Fifth Edition, Tata McGraw Hill, 2002."
+      },
+      {
+        "no": 2,
+        "book": "William Stallings, “Computer Organization and Architecture – Designing for Performance”, Sixth Edition, Pearson Education, 2003."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Patterson, Computer Organisation and Design, Elsevier Pub. 2009"
+      },
+      {
+        "no": 2,
+        "book": "Vranesic,Hamacher & Zaky, “Computer Organization”, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Mano,” Computer System Architecture”, PHI"
+      },
+      {
+        "no": 4,
+        "book": "John P Hays, “ Computer Organization”, McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Tanenbaum,” Structured Computer Organization', PHI ."
+      },
+      {
+        "no": 6,
+        "book": "P Pal chaudhry, ' Computer Organization & Design', PHI"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (Computer Architecture)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W1(AUTH_TYPO_vravice): primary-field correction per RULES §6b — before-form preserved in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): UNITIII printed without space between UNIT and III | REFRENCE BOOKS misspelled (should be REFERENCE BOOKS) | Last reference book lacks numbering: 'P Pal chaudhry, ' Computer Organization & Design', PHI' | Mismatched parenthesis in Unit III: 'address mapping and replacement)' | UNIT I Introduction: has stray colon after Introduction | 2 1/2D printed with spaces | subject_id 'computer-architecture' is owned by another course's row; id suffixed to 'computer-architecture-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:computer-architecture — kept separate; course boundaries are real. | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_AUTH_TYPO_vravice;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

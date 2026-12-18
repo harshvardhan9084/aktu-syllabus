@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S0704",
+    "subject_id": "cryptography-network-security",
+    "subject": "Cryptography & Network Security",
+    "subject_name_print": "Cryptography & Network Security",
+    "primary_code": "BBC011",
+    "all_codes": [
+      "BBC011"
+    ],
+    "code_history_all": "BBC011 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand various security attacks and their protection mechanism."
+      },
+      {
+        "no": 2,
+        "text": "Apply and analyze various encryption algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Understand functions and algorithms to authenticate messages and study and apply different digital signature techniques."
+      },
+      {
+        "no": 4,
+        "text": "Analyze different types of key distributions."
+      },
+      {
+        "no": 5,
+        "text": "Study and appraise different IP and system security mechanism."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to security attacks, Services and mechanism, Classical encryption techniques substitution ciphers and transposition ciphers, Cryptanalysis, Steganography, Stream and block ciphers. Modern Block Ciphers: Block ciphers principles, Shannon’s theory of confusion and diffusion, Feistel structure, Data encryption standard(DES), Strength of DES, Idea of differential cryptanalysis, Block cipher modes of operations, Triple DES"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to group, field, finite field of the form GF(p), Modular arithmetic, Prime and relative prime numbers, Extended Euclidean Algorithm, Advanced Encryption Standard (AES). Fermat’s and Euler’s theorem, Primality testing, Chinese Remainder theorem, Discrete Logarithmic Problem, Principals of public key crypto systems, RSA algorithm, Security of RSA"
+      },
+      {
+        "no": 3,
+        "text": "Message Authentication Codes: Authentication requirements, Authentication functions, Message authentication code, Hash functions, Birthday attacks, Security of hash functions, Secure hash algorithm (SHA). Digital Signatures: Digital Signatures, Elgamal Digital Signature Techniques, Digital signature standards (DSS), Proof of digital signature algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Key Management and distribution: Symmetric key distribution, Diffie-Hellman Key Exchange, Public key distribution, X.509 Certificates, Public key Infrastructure. Authentication Applications: Kerberos Electronic mail security: pretty good privacy (PGP), S/MIME."
+      },
+      {
+        "no": 5,
+        "text": "IP Security: Architecture, Authentication header, Encapsulating security payloads, Combining security associations, Key management. Introduction to Secure Socket Layer, Secure electronic transaction (SET). System Security: Introductory idea of Intrusion, Intrusion detection, Viruses and related threats, firewalls and Network Security Tools."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stallings W., “Cryptography and Network Security: Principals and Practice”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Frouzan B. A., “Cryptography and Network Security”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Kahate A., “Cryptography and Network Security”, Tata McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Cryptography & Network Security)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): Elective-I pool subject (Sem-V); scheme values taken from the printed 'Elective-I' scheme row (p.2): L-T-P 2-0-0, CT 20, TA 10, Total 30, ESE 70, Total 100, Credit 2.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

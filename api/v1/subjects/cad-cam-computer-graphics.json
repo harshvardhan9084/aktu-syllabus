@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0425",
+    "subject_id": "cad-cam-computer-graphics",
+    "subject": "CAD & CAM computer graphics.",
+    "subject_name_print": "CAD & CAM computer graphics.",
+    "primary_code": "RAG078",
+    "all_codes": [
+      "RAG078"
+    ],
+    "code_history_all": "RAG078 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Introduction to CAD/CAED/CAE, Elements of CAD, Essential requirements of CAD, Concepts of integrated CAD/CAM, Necessity & its importance, Engineering Applications Computer Graphics-I CAD/CAM systems, Graphics Input devices-cursor control Devices, Digitizers, Keyboard terminals, Image scanner."
+      },
+      {
+        "no": 2,
+        "text": "Speech control devices and Touch, panels, Graphics display devices-Cathode Ray Tube, Random & Raster scan display, Colour CRT monitors, Direct View Storage Tubes, Flat Panel display, Hard copy printers and plotters"
+      },
+      {
+        "no": 3,
+        "text": "Computer Graphics-II Graphics standards, Graphics Software, Software Configuration, Graphics Functions."
+      },
+      {
+        "no": 4,
+        "text": "Output primitives- Bresenham’s line drawing algorithm and Bresenham’s circle generating algorithm."
+      },
+      {
+        "no": 5,
+        "text": "Implementation of CAD in - CAM - CIM - RPT, kinematic analysis, Manufacturability analysis, simulation and Animation – Types – Techniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ibrahim Zeid, \"CAD / CAM - Theory and Practice 2E\", Tata Mcgraw-Hill, New Delhi, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Radhakrishnan.P, \"CAD / CAM / CIM\", New age international, 2008."
+      },
+      {
+        "no": 3,
+        "book": "Chriss Mcmahon and Jimmie Browne, \"CAD/CAM\", Addison Wesly, New York, 2000."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted (CAD & CAM computer graphics.)",
+    "source_history": "btech_ag_y4_syllabus-cbcs_2019-20.pdf#8ca5b389f76d66d5 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ag_y4_syllabus-cbcs_2019-20.pdf): Pool listing (p.2) prints name as 'CAD/CAM computer Graphics'; detailed heading (p.12) prints 'CAD & CAM computer graphics.    (3-1-0)        4' (trailing period in heading kept verbatim; name kept with period). | Reading-list header prints as 'Suggested Reading:.' — kept verbatim. | Unit headings printed as 'UNIT-I', 'Unit-II', 'Unit-III', 'Unit-IV', 'Unit-V'. | Marks not printed per-subject; values taken from the 'Deptt Elective Course -4' slot row (p.2: 3---1---0, 70/20/10/100, credit 4). | No CO/K-level table, no objectives, no prerequisites printed. | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

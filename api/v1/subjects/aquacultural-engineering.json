@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S0229",
+    "subject_id": "aquacultural-engineering",
+    "subject": "Aquacultural Engineering",
+    "subject_name_print": "Aquacultural Engineering,",
+    "primary_code": "EAG-022",
+    "all_codes": [
+      "EAG-022"
+    ],
+    "code_history_all": "EAG-022 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Land survey, area calculation of plane surface of regular and irregular shape as applied to \nmeasurement of land, trapezoidal rule, Simpson’s rule, volume of regular and irregular shape \nas applied to the volume of stacks, sheds, heaps. Farm-types and objectives; Fresh water and \ncoastal aquafarms."
+      },
+      {
+        "no": 2,
+        "text": "Preliminary survey, site selection, topography. Land survey – chain surveying, compass \nsurveying, leveling, plane table surveying and contour surveying; Soil – types, properties, \nclassification, sampling methods and texture analysis."
+      },
+      {
+        "no": 3,
+        "text": "Location, design and construction of hatcheries, race ways and farm complex. Tide-fed / \npump fed farms, creeks, estuarine and marine water source utilization. Open canals and their \ntypes. Sluices and gates."
+      },
+      {
+        "no": 4,
+        "text": "Earth work calculation – ponds, dykes, canals and roads. Design and construction of ponds \nand dykes. Tidal influences and maintenance; Effect of seepage and evaporation and their \ncontrol. Water budgeting. Water distribution system – main feeder channel, drainage channel."
+      },
+      {
+        "no": 5,
+        "text": "Water control structure – types of inlets and outlet and their construction. Computation of \nwater intake and discharge. Aerators – principles, classification and placement. Pumps- types, \ntotal head and horse power. Filters – types and construction."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (Aquacultural Engineering,)",
+    "source_history": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ag_syllabus.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_syllabus.pdf): Subject name printed with trailing comma: 'Aquacultural Engineering,' | 'Tide-fed / pump fed farms' has inconsistent spacing around slash | 'Pumps- types' has unusual hyphen placement",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

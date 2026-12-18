@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S2563",
+    "subject_id": "recombinant-dna-technology",
+    "subject": "Recombinant DNA Technology",
+    "subject_name_print": "Recombinant DNA Technology",
+    "primary_code": "BBI501",
+    "all_codes": [
+      "BBI501"
+    ],
+    "code_history_all": "BBI501 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand vectors and insert preparation (plasmids, phages, cosmids, BAC, YAC; restriction digestion, PCR)."
+      },
+      {
+        "no": 2,
+        "text": "Apply cloning techniques (ligation, modification enzymes, transformation, transfection, and screening)."
+      },
+      {
+        "no": 3,
+        "text": "Construct gene libraries (cDNA, subtractive cDNA, genomic, BAC, YAC)."
+      },
+      {
+        "no": 4,
+        "text": "Apply methods for expression of recombinant proteins in E. coli (expression vectors, promoters, reading frame, purification tags)."
+      },
+      {
+        "no": 5,
+        "text": "Understand the applications of DNA technology in diagnostics, therapeutics, agriculture, and genome editing, including AI-based rapid diagnostic technologies."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "VECTORS AND INSERT: Vehicles for gene cloning - Biology of plasmids, Plasmid based vectors, Bacteriophage, Phage vectors, Cosmids, Phasmids, BAC and YAC vectors; Insert preparation- Restriction Digestion-Restriction enzymes, Polymerase chain reaction –Polymerase, Creation of restriction site by PCR."
+      },
+      {
+        "no": 2,
+        "text": "CLONING TECHNIQUE: Ligation –Ligase, cohesive, Blunt end ligation; Other Modification enzymes – Nucleases, Phasphatase, Kinase; Transformation-Preparation of competent cell, chemical and electrical transformation; Transfection; Recombinant selection and screening -Blotting technique."
+      },
+      {
+        "no": 3,
+        "text": "CONSTRUCTION OF GENE LIBRARIES: Construction of cDNA library- construction subtractive cDNA library – construction of genomic DNA library – BAC library – YAC library."
+      },
+      {
+        "no": 4,
+        "text": "EXPRESSION OF RECOMBINANT PROTEIN IN E. COLI: Plasmid expression vectors-general features, promoters used in expression vectors -cloning of genes in correct reading frame in expression vector- purification of recombinant protein using Histidine tag, GST tag, chitin."
+      },
+      {
+        "no": 5,
+        "text": "APPLICATION OF DNA TECHNOLOGY: Applications of rDNA technology in Diagnostics and Therapeutics - HIV diagnosis, Human Insulin, Growth hormone; Recombinant Vaccines, Agricultural Technologies - Golden rice, Insect resistant crops, Genome Editing Tools using CRISPR Cas9 – Principle mechanism application ethics; Artificial Intelligence Application in RDT."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jerney D. Wale and Malcolm Von Schants, “From Genes to Genomes: Concepts and Applications of DNA Technology”, John Wiley & Sons, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Sandy B. Primrose, Richard M. Twyman, “Principles of gene manipulation”, 7th edition, Blackwell Publishing, 2006."
+      },
+      {
+        "no": 3,
+        "book": "T A Brown, Gene cloning and DNA analysis, 6th edition, Blackwell Publishing, 2010."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Print typos kept verbatim: Unit-II 'Phasphatase' (for Phosphatase); Textbook 1 authors printed 'Jerney D. Wale and Malcolm Von Schants'. | Detailed-syllabus locator: pp.5-6.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

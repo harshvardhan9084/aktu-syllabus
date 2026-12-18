@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S1920",
+    "subject_id": "microcontroller-and-bio-medical-application",
+    "subject": "MICROCONTROLLER AND BIO-MEDICAL APPLICATION",
+    "subject_name_print": "MICROCONTROLLER AND BIO-MEDICAL APPLICATION | detailed-doc print: EBM 602 MICROCONTROLLER AND BIOMEDICAL APPLICATIONS | detailed-doc print: MICROCONTROLLER AND BIOMEDICAL APPLICATIONS",
+    "primary_code": "EBM-602",
+    "all_codes": [
+      "EBM-602",
+      "RBM601",
+      "RBM-601"
+    ],
+    "code_history_all": "EBM-602 (2010-11, sem-6) -> RBM601 + RBM-601 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: 8051, Comparison with microprocessor, pin diagram explanation, internal diagram 8051."
+      },
+      {
+        "no": 2,
+        "text": "Instruction Set: Addressing mode, data transfer instruction, logical, arithmetic instruction, bit instruction, branching instruction."
+      },
+      {
+        "no": 3,
+        "text": "Timers: Mode of timers, simple programming, generation of square wave. 8051 connection to RS 232 Interrupts: Interrupt priority in 8051, generation of waveforms using interrupt, serial interface using interrupt."
+      },
+      {
+        "no": 4,
+        "text": "Interfacing of memory, intelligent LCD, 8255, ADC, DAC, LED display."
+      },
+      {
+        "no": 5,
+        "text": "Applications: Introduction to DSP processor, Applications of microcontrollers and computers in biomedical engineering, microcontrollers in embedded biomedical applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Micro controllers & its applications by B.S. Chhabra, Dhanpat Rai Pub. Co., India"
+      },
+      {
+        "no": 2,
+        "book": "8051mC, Scott Mackenizie, PHI, Englewood Cliffs, New Jersey."
+      },
+      {
+        "no": 3,
+        "book": "Myke Predko,’Programnming & Customizing the 8051 Microcontroller,’ Tata McGraw-Hill Pub. Co. Ltd., New Delhi."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "8051 m C Architecture Programming & Applications, K.J. Ayata: Penram International Publishers, India."
+      },
+      {
+        "no": 2,
+        "book": "S.K. Venkata Ram,’Advanced Microprocessor & Microcontrollers, Luxmi Pub. Pvt. Ltd., New Delhi"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (MICROCONTROLLER AND BIO-MEDICAL APPLICATION)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (unit2, unit3, unit4, unit5, P, textbooks, refbooks, name_print); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (unit2, T, credit, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | '8051m C' / '8051 m C' in book titles - micro symbol dropped from text layer (print likely '8051 uC'); typos 'Mackenizie', 'Programnming', 'Ayata', 'Luxmi' kept verbatim. | Scheme prints name 'Microcontroller & Bio- Medical Applications'; subject page prints 'MICROCONTROLLER AND BIO-MEDICAL APPLICATION'. | Printed p.16. | Print quirks (btech_bme_syllabus_2011-12.pdf): Unit 3 combines 'Timers', '8051 connection to RS 232' and 'Interrupts' fragments as printed (no Unit 3 sub-break). | Printed typos kept verbatim: '8051mC', 'Mackenizie', 'Programnming', 'm C' (for µC), 'K.J. Ayata' (Ayala), unterminated quote in ref [2]. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Code prints 'RBM-601' (with dash) in the Sem VI scheme table and 'RBM601' on the syllabus page; both printed forms recorded. | Scheme table (p.3) prints the name 'Microcontroller & Biomedical Applications'; the syllabus page prints 'MICROCONTROLLER AND BIOMEDICAL APPLICATIONS'. | Text book 3 prints 'Programnming' as printed. | Text book 2 prints '8051mC, Scott Mackenizie' as printed. | Reference book 1 prints 'K.J. Ayata' as printed.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S1704",
+    "subject_id": "introduction-to-uav",
+    "subject": "Introduction To UAV",
+    "subject_name_print": "Introduction To UAV",
+    "primary_code": "KAE062",
+    "all_codes": [
+      "KAE062",
+      "BAE062"
+    ],
+    "code_history_all": "KAE062 (2020-21, sem-6) -> BAE062 (2024-25) - codes printed with detailed syllabus in btech_ae_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basic types and configurations of aircraft layouts, composition and balancing loads effects on UAV."
+      },
+      {
+        "no": 2,
+        "text": "Understand the different types of power plants,   characteristics and the procedures for the propeller configuration in UAV."
+      },
+      {
+        "no": 3,
+        "text": "Apply the concept of maneuvers such as gliding flight and calculations of CG of UAV and understanding the of aircraft design standards."
+      },
+      {
+        "no": 4,
+        "text": "Understand with good knowledge about the navigation-ground control software system of UAV."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of design of new prototype of aircrafts and able to present new layout or plan special designs and specifications of UAV."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 8, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I  \n(8 Hours)\nIntroduction to UAV\nHistory of UAV –classification – Introduction to Unmanned Aircraft Systems models and prototypes System Composition-applications."
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II  \n(8 Hours)\nDesign of UAV Systems\nIntroduction to Design and Selection of the System- Aerodynamics and Airframe Configurations Characteristics of Aircraft Types- Design Standards and Regulatory Aspects- UK,USA and Europe, Design for Stealth-control surfaces-specifications."
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III                                                                                                                        \n\n(8 Hours)\nAvionics Hardware\nAutopilot – AGL-pressure sensors-servos-accelerometer –gyros-actuators- power supply-processor, integration, installation, configuration, and testing."
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV                                                                                                                               \n\n(8 Hours)\nCommunication Payloads and Controls\nPayloads-Telemetry-tracking-Aerial photography-controls- PID feedback-radio control frequency range modems-memory system-simulation-ground test-analysis- trouble shooting."
+      },
+      {
+        "no": 5,
+        "text": "UNIT-V                                                                                                                             \n\n(8 Hours)\nDevelopment of UAV Systems\nWaypoints navigation-ground control software- System Ground Testing- System In-flight Testing Future Prospects and Challenges-Case Studies – Mini and Micro UAVs."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Reg.  Austin “Unmanned Aircraft Systems UAV design, development”, Wiley, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Robert C. Nelson, Flight Stability and Automatic Control, McGraw-Hill, Inc, 1998."
+      },
+      {
+        "no": 3,
+        "book": "Kimon P. Valavanis, “Advances in Unmanned Aerial Vehicles: to Autonomy”, Springer,2007."
+      },
+      {
+        "no": 4,
+        "book": "PaulGFahlstrom, Thomas J Gleason,“IntroductiontoUAVSystems”,UAVSystems,Inc,1998."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted; btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted",
+    "source_scheme_line": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (4 KAE 061‐064 Department Elective‐III 3 0 0 30 20 50 100 150 3)",
+    "source_history": "btech_ae_syllabus_2020-21.pdf#79172c23f8944b53 pp.as-drafted (first ingestion 2020-21); btech_ae_y3_syllabus_2024-25.pdf#b21ac25a9ec74750 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ae_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ae_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co4, T, P...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ae_syllabus_2020-21.pdf): TOC (p.2) prints L-T-P/Credits \"0 0 2 / 1\"; subject page and the Semester-VI scheme print 3 0 0 / 3 (subject-page values recorded). | Book item 4 prints run-together words \"\"IntroductiontoUAVSystems\",UAVSystems,Inc,1998.\" in the text layer; transcribed as printed. | Print quirks (btech_ae_y3_syllabus_2024-25.pdf): locator: p.39 | Department Elective-III (scheme pool 'BAE 061-064', p.2). | All five units print '(8 Hours)' — uniform; lectures_per_unit recorded as 8. | Combined book list printed under header 'Books and References:'; textbooks key left empty. | Book 4 prints with space-collapsed tokens (kerning artifact): 'PaulGFahlstrom, Thomas J Gleason,“IntroductiontoUAVSystems”,UAVSystems,Inc,1998.' — transcribed as decoded. | Printed oddities kept verbatim: 'History of UAV –classification –', 'understanding the of aircraft design standards', 'Springer,2007.'",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

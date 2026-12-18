@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1730",
+    "subject_id": "java-programming",
+    "subject": "Java Programming",
+    "subject_name_print": "Java Programming | detailed-doc print: BBC401: JAVA PROGRAMMING | detailed-doc print: Java Programming",
+    "primary_code": "BBC401",
+    "all_codes": [
+      "BBC401"
+    ],
+    "code_history_all": "BBC401 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "List the significance, key features, and principles of Object-Oriented Programming in Java."
+      },
+      {
+        "no": 2,
+        "text": "Analyze basic structural, behavioral, and architectural models using object-oriented software engineering in Java."
+      },
+      {
+        "no": 3,
+        "text": "Illustrate object-oriented modeling techniques and build GUI/web-based applications using Java APIs."
+      },
+      {
+        "no": 4,
+        "text": "Use the core Java features like abstraction, encapsulation, constructors, and garbage collection in Java programs."
+      },
+      {
+        "no": 5,
+        "text": "Utilize Java generics and file handling mechanisms effectively for modular programming."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: History of Java, Characteristics of Java, The Java Environment, Java Source File Structure and Compilation. Fundamental Programming Structures in Java: Data type, Variables, Comments, Operators, Methods & Classes, Constructors, Arrays, Control Statements, Access specifies."
+      },
+      {
+        "no": 2,
+        "text": "Inheritance, Interfaces, and Packages: OOP in Java, Inheritance and its types, super and this keyword, final and static keyword, method overloading and overriding, abstract classes and methods. Defining an interface, implement interfaces, accessing implementations through interface references, extending interface.  Packages- Defining, creating and accessing a package, importing packages."
+      },
+      {
+        "no": 3,
+        "text": "Exception handling & File I/O:  Define Exception, advantages of exception handling, Exception hierarchy, checked exceptions and unchecked exceptions, usage of try, catch, throw, throws and finally, creating own exception. Introduction to file I/O(Input/Output)."
+      },
+      {
+        "no": 4,
+        "text": "Java Awt & Swing: Differences Swing and AWT, Creating a Swing Applet and Application, Programming using Panes, Labels, Text fields, Buttons, Scroll Bars, Lists, Combo box, Progress Bar, Menus and Toolbars, Layouts, Windows, Dialog Boxes, Inner frame. JDBC: Introduction to JDBC, Java.sql package, Introduction to MySQL Database, Server and connectivity to remote database."
+      },
+      {
+        "no": 5,
+        "text": "Java Servlets: Servlet basics, Servlet API basic, Life cycle of a Servlet, Running Servlet, Debugging Servlets, Thread-safe Servlets, HTTP Redirects, Cookies, Introduction to Java Server pages (JSP)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Radha Krishna P., “Object Oriented Programming through Java”, Universities Press."
+      },
+      {
+        "no": 2,
+        "book": "Eckel B., “Thinking in Java”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Malhotra S. and Choudhary S., “Programming in Java”, Oxford University Press."
+      },
+      {
+        "no": 4,
+        "book": "Schildt H., “Java: The Complete Reference”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Horstmann C.S., “Core Java Volume I – Fundamentals”, Pearson Education."
+      },
+      {
+        "no": 6,
+        "book": "Basham B., Sierra K. and Bates B., “Head First Servlets and JSP”, O'Reilly Media."
+      },
+      {
+        "no": 7,
+        "book": "Balagurusamy E., “Programming with Java: A Primer”, McGraw-Hill Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN1 | BBC401 | Java Programming | 3 1 0 | CT:20 TA:10 CT+TA:30 ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (unit2, unit3, P, name_print); 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (unit2, unit3, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Unit 1 prints 'Access specifies' (likely 'Access specifiers') — as printed. | Unit 3 prints 'Exception handling & File I/O:  Define Exception' with double space after colon — as printed. | CO1 KL prints 'K1 ' with trailing space in text layer — trimmed to 'K1'. | CO5 KL prints ' K3' with leading space in text layer — trimmed to 'K3'. | Print quirks (bca_y2_syllabus_2025-26.pdf): CO labels print 'CO1'..'CO5' without space; CO5 prints a leading space before its K-level (' K3') in the text layer — as printed. | Unit I prints 'Access specifies.' (probable 'specifiers') — verbatim; book 6 prints \"O'Reilly\" with straight apostrophe (BBC302 book 5 prints 'O’ Reilly' curly) — as printed. | Syllabus COs+units print on p.26, Suggested Readings on p.27. | W10c probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2 | W10c2 probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.None | W10f probe: code_found_no_header at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2; bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.26",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

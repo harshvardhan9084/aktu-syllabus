@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S0294",
+    "subject_id": "basic-element-of-mechanical-engineering-lab",
+    "subject": "BASIC ELEMENT OF MECHANICAL ENGINEERING LAB",
+    "subject_name_print": "BASIC ELEMENT OF MECHANICAL ENGINEERING LAB",
+    "primary_code": "RAG252",
+    "all_codes": [
+      "RAG252"
+    ],
+    "code_history_all": "RAG252 (2016-17, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Callisters Materials Science and Engineering, by William D. Callister, Jr, (Adopted by R. Balasubramaniam), Wiley India Pvt. Ltd."
+      },
+      {
+        "no": 2,
+        "book": "Manufacturing Technology by P.N. Rao. TMH"
+      },
+      {
+        "no": 3,
+        "book": "Manufacturing Engineering & Technology by Kalpakjian, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Metrology of Measurements by Bewoor and Kulkarni, TMH"
+      },
+      {
+        "no": 5,
+        "book": "Engineering Thermodynamics by P.K.Nag, TMH"
+      },
+      {
+        "no": 6,
+        "book": "Thermodynamics- An Engineering App"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "(a)  Experiments on heat treatment such as annealing, normalizing, quenching, case hardening and   comparison of hardness before and after heat treatment."
+      },
+      {
+        "no": 2,
+        "exp": "(b)  Study of corrosion and its effects."
+      },
+      {
+        "no": 3,
+        "exp": "(c)  Strength test of a given mild steel specimen on UTM with full details and stress versus strain plot on the machine."
+      },
+      {
+        "no": 4,
+        "exp": "(d)  To study the Pattern making with proper allowance."
+      },
+      {
+        "no": 5,
+        "exp": "(e)  Study the working of simple measuring instruments- Vernier callipers, micrometer, and tachometer."
+      },
+      {
+        "no": 6,
+        "exp": "(f) Sand testing methods (at least one, such as grain fineness number determination)"
+      },
+      {
+        "no": 7,
+        "exp": "(g) Study of NDT (non-destructive testing) methods like magnetic flaw detector, ultrasonic flaw detector, eddy current testing machine, dye penetrant tests."
+      },
+      {
+        "no": 8,
+        "exp": "(h) Creep test on creep testing machine."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (BASIC ELEMENT OF MECHANICAL ENGINEERING LAB)",
+    "source_history": "btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ag_syllabus_2016-17.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_syllabus_2016-17.pdf): Subject page header prints 'RAG- 252 BASIC ELEMENT OF MECHANICAL ENGINEERING LAB' while scheme table p.3 prints 'Elements of Mechanical Engg Lab' (name print conflict recorded, no code conflict). | Combined 'Books and References:' list (6 items) printed p.17 after lab experiments; not split into text/reference by the document (recorded under textbooks). Item 6 'Thermodynamics- An Engineering App' is TRUNCATED in print (likely 'Approach'); kept verbatim. | Book list serves the Elements of Mechanical Engineering course pair (RAG-203 + RAG-252).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

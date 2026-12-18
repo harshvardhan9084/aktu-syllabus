@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S2892",
+    "subject_id": "theory-of-machine-and-machine-design",
+    "subject": "Theory of Machine and Machine Design",
+    "subject_name_print": "THEORY OF MACHINE AND MACHINE DESIGN",
+    "primary_code": "KAG401",
+    "all_codes": [
+      "KAG401",
+      "RME408"
+    ],
+    "code_history_all": "KAG401 (2019-20, sem-4) -> RME408 (2017-18) - codes printed with detailed syllabus in btech_ag_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Engineering Course",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic knowledge of mathematics and physics of secondary level.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basic mechanism and design principle of machines."
+      },
+      {
+        "no": 2,
+        "text": "Understand the design criteria and mechanism of gears."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the failure criteria’s of the system."
+      },
+      {
+        "no": 4,
+        "text": "Understand the concept of air conditioning systems."
+      },
+      {
+        "no": 5,
+        "text": "Understand the types and control of transmission"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Module 1: Introduction to machine and design Principle of design, Phases of design, design considerations. Elements, links, pairs, kinematics chain, and mechanisms. Classification of pairs and mechanisms. Lower and higher pairs. Four bar chain, slider crank chain and their inversions. Cam, Types of cam, Terminology used in cam-follower system, Cam profile."
+      },
+      {
+        "no": 2,
+        "text": "Module 2: Types of gears. Law of gearing, velocity of sliding between two teeth in mesh. Involute and cycloidal profile for gear teeth. Spur gear, nomenclature, interference and undercutting. Introduction to helical, spiral, bevel and worm gear, Design of spur and helical gears. Gear train, Determination of velocity ratio and train value by using tabular method."
+      },
+      {
+        "no": 3,
+        "text": "Module 3: Types of loads and stresses, theories of failure, factor of safety, selection of allowable Stress. Stress concentration. Elementary fatigue and creep aspects. Design of Cotter joints, knuckle joint and, Design of flange couplings."
+      },
+      {
+        "no": 4,
+        "text": "Module 4: Introduction to Belt drives, types of drives, belt materials, Length of belt, power transmitted, Velocity ratio, belt size for flat and V belts. Effect of centrifugal tension, Creep and Slip on power transmission, Bearing-Rolling friction, anti friction bearings. Types of governors. Constructional details and analysis of Watt, Porter, Proell governor."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted; btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (THEORY OF MACHINE AND MACHINE DESIGN)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20); btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_ag_y2_scheme-syllabus_2017-18.pdf (codes+RME408); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed subject pages p.9-10. Header table prints: L-T-P '3—0—0' (em dashes), Theory Marks 100, Sessional Test 30, Assig/Att. 20, Total 150, Credit 3; corroborated by Sem-IV scheme row (p.2 Sl.3, credit 3). | NO MODULE 5: the detailed syllabus prints only Modules 1-4 (p.9); the lab heading follows Module 4 directly — units end at 4, nothing invented. | CO5 prints without a trailing period; CO3 prints 'criteria’s' verbatim. | Its lab is detailed on p.9-10 under the heading '[KAG451] THEORY OF MACHINE AND MACHINE DESIGN LAB' — but the Sem-IV scheme table (p.2 Sl.7) prints KAG452 for this lab name: code swap flagged (see document quirks). | Scheme table row prints name 'Theory of  Machine and Machine Design' (double space) vs detail header 'THEORY OF MACHINE AND MACHINE DESIGN'. | Print quirks (btech_ag_y2_scheme-syllabus_2017-18.pdf): Detail heading (p.11) prints 'RME408: THEORY OF MACHINE AND MACHINE DESIGN'; scheme row (p.3) prints 'Theory of Machines & Machine Design' — name variant kept verbatim. | Prints Unit I–IV only; no Unit V printed. | Book list printed under single label 'Suggested Reading:'. | No course outcomes, K-levels, objectives or prerequisites printed.",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

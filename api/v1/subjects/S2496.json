@@ -1,0 +1,200 @@
+{
+  "data": {
+    "rr_id": "S2496",
+    "subject_id": "programming-languages",
+    "subject": "Programming Languages",
+    "subject_name_print": "Programming Languages | detailed-doc print: Programming Languages (Common to all) | detailed-doc print: Programming Languages | detailed-doc print: Programming Languages | detailed-doc print: Programming Languages | detailed-doc print: Programming La",
+    "primary_code": "ACS101",
+    "all_codes": [
+      "ACS101"
+    ],
+    "code_history_all": "ACS101 (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 15,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Write, compile, and run programs in C and Python\", \"2. Use variables, operators, and control flow to solve simple problems\", \"3. Write and use functions; understand arrays and basic string operations\", \"4. Get familiar with Python built-in data types\", \"5. Apply Python to a small task in an emerging domain — data, automation, or IoT\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Write, compile, and run C programs using variables, operators, and I/O"
+      },
+      {
+        "no": 2,
+        "text": "Use control flow and functions in C to solve simple computational problems"
+      },
+      {
+        "no": 3,
+        "text": "Work with arrays and strings in C and understand pointer concept"
+      },
+      {
+        "no": 4,
+        "text": "Implement basic operations using Python built-in data structures."
+      },
+      {
+        "no": 5,
+        "text": "Apply Python to read files, plot data, and perform a simple emerging domain task"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Programming Basics (C): 1. Structure of a C program; compilation and execution 2. Data types, variables, constants, operators (arithmetic, relational, logical) 3. Input/output — scanf/printf in C 4. Type conversion; simple expressions Real connect: C powers embedded systems, microcontrollers, and OS kernels."
+      },
+      {
+        "no": 2,
+        "text": "Decision Making and Control Flow (C): 1. Control Statements 2. Loops — for, while, do-while; break and continue 3. Functions — definition, call, return; call by value 4. Recursion — factorial and Fibonacci (simple examples only) Real connect: Control flow is the brain of every program — from traffic signal logic to drone autopilot decision-making."
+      },
+      {
+        "no": 3,
+        "text": "Advanced Programming Concepts (C): 1. 1D array — declaration, input, output, traversal 2. Simple operations — find max, min, sum, average 3. Strings in C — gets/puts, strlen, strcpy, strcmp 4. Pointer — concept of address and pointer variable (concept only, not deep) 5. Structures, 6. File Handling Real connect: Arrays store sensor readings, image pixels, and stock prices. Pointers are the foundation of memory management in embedded systems."
+      },
+      {
+        "no": 4,
+        "text": "Python Introduction: 1. Why Python — where it is used (AI, Data Science, Web, Automation) 2. Python basics — variables, data types, print, input, operators 3. Python control flow — if/else, for loop, while loop 4. Python functions — def, return, default arguments Real connect: Python is #1 in AI/ML, Data Science, and automation — same syntax, more power, less boilerplate."
+      },
+      {
+        "no": 5,
+        "text": "Python Data Structures and Emerging Applications 1. Python list, tuple, dictionary, set — basic operations only 2. File handling — read and write a text file; read a CSV (2–3 lines) 3. Introduction to NumPy — array, mean, simple arithmetic (5 lines) 4. Introduction to Matplotlib — plot a simple line graph (5 lines) 5. One mini-demo — IoT sensor simulation Real connect: Python lists power NumPy which powers TensorFlow. Matplotlib plots are used in every engineering report and data science notebook. This unit opens the door to AI, IoT, and Data Science using the same Python basics learnt in Unit IV."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Problem Solving and Programming in C, Sridhar & Hariharan, Pearson"
+      },
+      {
+        "no": 2,
+        "book": "Basic Computer Engineering, 2ed, Sanjay Silakari, Rajesh K. Shukla, Wiley & Sons"
+      },
+      {
+        "no": 3,
+        "book": "Python Programming, Sridhar, Indumathi & Hariharan, Pearson"
+      },
+      {
+        "no": 4,
+        "book": "Let Us C – Yashavant Kanetkar (BPB) — for C basics"
+      },
+      {
+        "no": 5,
+        "book": "Python Crash Course – Eric Matthews (No Starch Press) — for Python units"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Week 1 (C): Print your name and branch. Add two numbers entered by user. Find area of a rectangle."
+      },
+      {
+        "no": 2,
+        "exp": "Week 2 (C): Swap two numbers. Check if a number is even or odd. Simple calculator (+, –, ×, ÷) using if-else."
+      },
+      {
+        "no": 3,
+        "exp": "Week 3 (C): Find the largest of three numbers. Grade calculator (marks → A/B/C/D/F). Day name using switch-case."
+      },
+      {
+        "no": 4,
+        "exp": "Week 4 (C): Print multiplication table of N. Sum of first N natural numbers using loop. Count digits in a number."
+      },
+      {
+        "no": 5,
+        "exp": "Week 5 (C): Print prime numbers from 1 to Fibonacci series (first 10 terms). Reverse a number."
+      },
+      {
+        "no": 6,
+        "exp": "Week 6 (C): Factorial using function. Check palindrome number using function. Find GCD of two numbers."
+      },
+      {
+        "no": 7,
+        "exp": "Week 7 (C): Recursive factorial. Recursive Fibonacci. Sum of digits using recursion."
+      },
+      {
+        "no": 8,
+        "exp": "Week 8 (C): Input array of N numbers; find max and min. Compute average of array. Linear search in array."
+      },
+      {
+        "no": 9,
+        "exp": "Week 9 (C): Count vowels in a string. Reverse a string. Check if string is palindrome."
+      },
+      {
+        "no": 10,
+        "exp": "Week 10 (C): Write a C program to store 5 numbers in an array and print them in reverse order. Write a C program to perform basic string operations such as finding string length, copying and concatenation."
+      },
+      {
+        "no": 11,
+        "exp": "Week 11 (Python): Hello World in Python. BMI calculator. Temperature converter (°C ↔ °F). Compare C vs Python syntax."
+      },
+      {
+        "no": 12,
+        "exp": "Week 12 (Python): Grade calculator in Python. Fibonacci using Python loop. Simple calculator using functions in Python."
+      },
+      {
+        "no": 13,
+        "exp": "Week 13 (Python): List: marks of 5 students — max, min, average. Dictionary: store name and marks of 3 students. Count word frequency in a sentence."
+      },
+      {
+        "no": 14,
+        "exp": "Week 14 (Python): Write student records to a text file. Read and display the file. Read a small CSV and print rows."
+      },
+      {
+        "no": 15,
+        "exp": "Week 15 (Python): NumPy: create array, compute mean. Matplotlib: plot a line graph of marks. Mini-demo: simulate 5 IoT temperature readings and plot."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Programming Languages)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (detailed syllabus ingested 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, P, experiments, objectives); 2026-27: detailed syllabus ingested/verified from btech_ce_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives); 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5); 2026-27: detailed syllabus ingested/verified from btech_course-structure_2026-27.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (unit4, unit5, name_print); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, objectives, name_print); : scheme-line corroboration from  (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Units table has a third printed column 'Language' (C/Python per unit) — captured in unit_languages_print. | Unit 3 cell prints '5. Structures, 6. File Handling' with comma after Structures — kept verbatim. | Unit 5 heading has no colon after 'Emerging Applications' in print. | Evaluation Pattern here prints component marks (15/15/70) unlike other subjects' percentage-only pattern. | Weightage cells (20%) interleave mid-prose in text layer (units 2, 5 page-breaks); relocated to weightage_print. | CO–PO Articulation Matrix printed p.35. | Print quirks (btech_bt_course-structure_2026-27.pdf): Detail page prints header 'Tutorial Hour — Week-by-Week Practice Problems': 'One tutorial hour per week. Students write and run programs. Problems below are the minimum set — teacher may add variants.' — recorded under experiments. | Detail page does not print L-T-P; L-T-P 2-1-0 taken from scheme-table row 4 (Sem-I). | Evaluation Pattern printed as CT 15 (15%) / TA 15 (15%) / End Semester Examination 70 (70%). | Print quirks (btech_ce_course-structure_2026-27.pdf): Unit IV heading printed 'Unit IV –Python Introduction:' without space after dash; Unit V heading has no trailing colon. | Unit II body starts with '• Control Statements' — sub-bullets of control flow spill onto p.29 (page break inside unit cell). | Unit III prints a bare '• Structures,' item ending with comma. | Print quirks (btech_che_course-structure_2026-27.pdf): CO–PO Articulation Matrix printed (p.35) — values not transcribed (no field in draft spec). | Detail header prints 'Title' (not 'Title of the Course') and a 'Tools' row. | Unit table column header printed as 'Language Topics' (Language is a separate column); unit text keeps the language prefix as printed. | Print quirks (btech_ece_course-structure_2026-27.pdf): Semester 1 from scheme table (Semester-I only; Sem-II uses ACS201). | Detail page header prints 'Title' (not 'Title of the Course'); no L-T-P printed on detail page (L-T-P 2-1-0 from scheme row). | Detail Evaluation Pattern prints CT 15 (15%), TA 15 (15%), ESE 70 (70%) — CT/TA marks split recorded in marks.sessional_ct/sessional_ta. | Course Content table has a 'Language Topics' header (columns Unit | Language | Topics); Language cell values appended to unit text as 'Language: <print>'. | Unit 3 prints numbered item '5. Structures, 6. File Handling' (trailing comma after 'Structures,') — kept verbatim. | Print quirks (btech_ee_course-structure_2026-27.pdf): Detail page header row prints 'Title' (not 'Title of the Course') for 'Programming Languages'. | Unit header column titled 'Language Topics' (C/Python language printed inside unit cells, transcribed verbatim). | L-T-P not printed on detail page; 2-1-0 taken from scheme row (p.2). Marks split CT 15 / TA 15 printed in Evaluation Pattern (p.33). | Print quirks (btech_me_course-structure_2026-27.pdf): Unit table header prints 'Unit Language Topics Weightage' (no Description column) — language per unit recorded in unit_language_print. | CO-PO Articulation Matrix printed (p.32) — not transcribed, standard 5x12 matrix. | Print quirks (): scheme table row only (p.2); detailed syllabus not printed in this document | detail re-extraction returned scheme-row-only (print evidence) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

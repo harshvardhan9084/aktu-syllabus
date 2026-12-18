@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S2139",
+    "subject_id": "organization-lab",
+    "subject": "ORGANIZATION LAB",
+    "subject_name_print": "ORGANIZATION LAB",
+    "primary_code": "MCA172",
+    "all_codes": [
+      "MCA172"
+    ],
+    "code_history_all": "MCA172 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study and Bread Board Realization of Logic Gates. K-Map, Flip-Flop  \n             equation, realization of characteristic and excitation table of various  \n             Flip Flops."
+      },
+      {
+        "no": 2,
+        "exp": "Implementation of Half Adder, Full Adder and Subtractor."
+      },
+      {
+        "no": 3,
+        "exp": "Implementation of Ripple Counters and Registers."
+      },
+      {
+        "no": 4,
+        "exp": "Implementation of Decoder and Encoder circuits."
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of Multiplexer and D-Multiplexer circuits."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (ORGANIZATION LAB)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): L T P values are printed after all subjects, not under each one | Bullet marker '•' appears on its own line before each experiment | First experiment text wraps across multiple lines with indentation | Code for adjacent subject printed as 'MCA - 173' with spaces around hyphen",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

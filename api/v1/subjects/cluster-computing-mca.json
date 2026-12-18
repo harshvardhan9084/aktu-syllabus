@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0513",
+    "subject_id": "cluster-computing-mca",
+    "subject": "CLUSTER COMPUTING",
+    "subject_name_print": "CLUSTER COMPUTING",
+    "primary_code": "NBC-9052",
+    "all_codes": [
+      "NBC-9052"
+    ],
+    "code_history_all": "NBC-9052 (2016-17, sem-9)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic concepts in Distributed Systems\nNotion of time Distributed Mutual exclusion, Consensus, Failure models Paradigms for process\ninteraction in distributed programs, Programming Paradigms, Shared memory, Message passing,\nWorkflows"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Cluster Computing, Cluster Middleware: An Introduction, Early Cluster Architecture and High\nThroughput Computing Clusters, Networking, Protocols and I/O for Clusters, Setting Up and Administering a Cluster"
+      },
+      {
+        "no": 3,
+        "text": "Cluster Technology for High Availability, Performance Models and Simulation, Process Scheduling, Load Sharing and\nLoad Balancing, Distributed Shared Memory,"
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Grid Architecture, Characterization of Grid, and Grid related standard bodies, Grid types, Topologies,\nComponents and Layers, Comparison with other approaches."
+      },
+      {
+        "no": 5,
+        "text": "System Infrastructure, Traditional paradigms for distributed computing, Web Services, Grid standards: OGSA and WSRF,\nCase Studies of Cluster Systems: Beowulf, COMPaS, NanOS and PARAM"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Grid and Cluster Computing, Prabhu C.S.R, PHI Learning Private Limited"
+      },
+      {
+        "no": 2,
+        "book": "A networking Approach To Grid Computing by Daniel Minoli (Chapter 1) (John Wiley\nand Sons, INC Publication)"
+      },
+      {
+        "no": 3,
+        "book": "Distributed and Cloud Computing, First Edition, Geoffrey C. Fox, KaiHwang, Jack J.\nDongarra, Elsevier India Pvt. Ltd.-New Delhi"
+      },
+      {
+        "no": 4,
+        "book": "Fran Berman, Geoffrey C. Fox, Anthony J.G Hey Grid Computing making the global\ninfrastructure a Reality"
+      },
+      {
+        "no": 5,
+        "book": "High Performance Cluster Computing: Architectures and Systems, Vol. 1, Prentice Hall"
+      },
+      {
+        "no": 6,
+        "book": "In search of clusters (2nd ed.), Gregory F. Pfister, IBM, Austin, TX, Prentice-Hall"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (CLUSTER COMPUTING)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Unit headings use inconsistent capitalization (UNIT I: vs UNIT II:) | Some lines wrap mid-sentence in unit text | Reference entries 2 and 3 wrap across lines | subject_id 'cluster-computing' is owned by another course's row; id suffixed to 'cluster-computing-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:cluster-computing — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

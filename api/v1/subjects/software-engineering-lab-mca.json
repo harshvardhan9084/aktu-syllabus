@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S2690",
+    "subject_id": "software-engineering-lab-mca",
+    "subject": "Software Engineering Lab",
+    "subject_name_print": "Software Engineering  Lab | detailed-doc print: Software Engineering Lab | detailed-doc print: Software Engineering Lab",
+    "primary_code": "MCA-573",
+    "all_codes": [
+      "MCA-573",
+      "KCA352",
+      "BMC352"
+    ],
+    "code_history_all": "MCA-573 (2004-05) -> KCA352 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC352 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course, the student will be able to understand\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Identify ambiguities, inconsistencies and incompleteness from a requirements \nspecification and state functional and non-functional requirement."
+      },
+      {
+        "no": 2,
+        "text": "Identify different actors and use cases from a given problem statement \nand draw use case \ndiagram to associate use cases with different types of \nrelationship."
+      },
+      {
+        "no": 3,
+        "text": "Draw a class diagram after identifying classes and association among them."
+      },
+      {
+        "no": 4,
+        "text": "Graphically represent various UML diagrams and associations among them \nand identify the logical sequence of activities undergoing in a system, and \nrepresent them pictorially."
+      },
+      {
+        "no": 5,
+        "text": "Able to use modern engineering tools for specification, design, implementation \nand testing."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Prepare a SRS document in line with the IEEE recommended standards."
+      },
+      {
+        "no": 2,
+        "exp": "Draw the use case diagram and specify the role of each of the actors."
+      },
+      {
+        "no": 3,
+        "exp": "Prepare state the precondition, post condition and function of each use case."
+      },
+      {
+        "no": 4,
+        "exp": "Draw the activity diagram."
+      },
+      {
+        "no": 5,
+        "exp": "Identify the classes. Classify them as weak and strong classes and draw the class diagram."
+      },
+      {
+        "no": 6,
+        "exp": "Draw the sequence diagram for any two scenarios."
+      },
+      {
+        "no": 7,
+        "exp": "Draw the collaboration diagram."
+      },
+      {
+        "no": 8,
+        "exp": "Draw the state chart diagram."
+      },
+      {
+        "no": 9,
+        "exp": "Draw the component diagram."
+      },
+      {
+        "no": 10,
+        "exp": "Draw the deployment diagram."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (Software Engineering  Lab)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (co1, co2, co3, co4, co5, L, T, credit...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (co1, co2, experiments, session=2025-26, name_print, codes+BMC352); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): LTP row printed twice as 'L   T   P' followed by '0' and '0 3' on separate lines | Subject name contains double space between 'Engineering' and 'Lab' | Code printed with hyphen 'MCA-573' instead of space | Note about major assignment appears after item 8 without numbering | subject_id 'software-engineering-lab' is owned by another course's row; id suffixed to 'software-engineering-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:software-engineering-lab — kept separate; course boundaries are real. | Print quirks (mca_y2_syllabus_2021-22.pdf): \"Draw the deployment diagram\" is repeated at the end of the note, duplicating experiment 10 | CO 1 contains double space in \"and  state functional\" | CO 2 contains multiple spaces in \"use case             diagram\" | Experiment 3 reads \"Prepare state the precondition\" (likely printed typo for \"Prepare the precondition\") | Print quirks (mca_y2_syllabus_2025-26.pdf): Course Outcome ( CO) header has extra space inside parentheses | Detailed syllabus for this lab subject lists experiments instead of units | Introductory line 'For any given case/ problem statement do the following;' precedes the experiment list, with a space after the slash | Trailing note: 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner.' | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ credit at mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 p.2 newest-print-wins printed[L=0.0 P=3.0 T=0.0 credit=2.0 ese_te_pe=50.0 sessional_ct=30.0 sessional_ta=20.0 sessional_total=50.0 total_marks=100.0] row=S. No. Subject Code Subject Name Periods Sessional ESE Total Credit | L T P CT TA Total | 1. BMC301 Python Pro",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "data": {
+    "rr_id": "S1851",
+    "subject_id": "materials-management",
+    "subject": "Materials Management",
+    "subject_name_print": "Materials Management",
+    "primary_code": "RMBOP02",
+    "all_codes": [
+      "RMBOP02"
+    ],
+    "code_history_all": "RMBOP02 (2017-18)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. To help students to know about functionality of materials management in business\", \"2. To help students to understand the different tools used to storing material efficiently\", \"3. To help students to understand the complete process of Purchasing.\", \"4. To help students to understand the different techniques of reducing inventory cost.\", \"5. To help students to understand the process buying material internationally.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Need of Material Management, Meaning and concept of integrated Materials management, \ninterdepartmental relationships, organizational structure of materials management department, \nUnderstanding of Materials research, General corporate policy of materials management"
+      },
+      {
+        "no": 2,
+        "text": "Purpose, location and layout of stores Store system and procedures (receipt, storing, issuing of \nMaterial),Codification and standardization: nature and process of codification, advantage of \ncodification, need and benefit of standardization, KODAC and BRISCH systems, Surplus, obsolete \nand scrap management,disposal of scrap, material handling systems, store accounting and stock \nverification,Case studies"
+      },
+      {
+        "no": 3,
+        "text": "Purchasing functions and purchasing systems, 8 R’s of purchase,types of purchases, purchase \nbudget, price forecasting techniques, buying seasonal commodities purchasing under uncertainties, \npurchasing of Capital equipments, purchase policy of High Consumption Value items like raw \nmaterials, public buying (DGS&D), Buying through Tenders, Insurance in Buying, Legal Aspects \nof purchase."
+      },
+      {
+        "no": 4,
+        "text": "Meaning of inventory, Types of inventory,Static- risk model of inventory, dynamic-certain EOQ \nmodel, ABC Analysis, Cost sensitivity analysis, Q System and P \nSystem of Inventory management, The system of calculating maximum minimum order quantity and \nsafety stocks."
+      },
+      {
+        "no": 5,
+        "text": "Material requirement planning, Hybrid,MRP, GIT Materials planning, Outsourcing and off shoring, \nimport substitutions, sourcing material internationally (imports), procedure for importing the \nmaterial and its documentation, ERP in materials management"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Materials Management : An Integrated Approach, P Gopalakrishnan, PHI"
+      },
+      {
+        "no": 2,
+        "book": "Production and operations management, Bedi, Oxford University Press"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted",
+    "source_scheme_line": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted (Materials Management)",
+    "source_history": "mba_syllabus_2017-18.pdf#f08a94f197845778 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mba_syllabus_2017-18.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_syllabus_2017-18.pdf): Unit 1 has no trailing period after 'management' | Unit 2 has trailing colon after 'Stores Management:' | Unit 4 printed as 'Unit4 :Inventory models:' (missing space) | Spaces before commas in several places (e.g., 'relationships ,', 'storing ,', 'issuing of' etc.) | Line break within 'Q System and P System' splits across lines | Odd phrase 'Static- risk model' with hyphen-space | Odd phrase 'Hybrid ,MRP' with comma before MRP | Odd phrase 'GIT Materials planning' (likely typo for JIT) | Odd phrase 'off shoring' with space | Odd phrase 'import substitutions ,' with space before comma | Odd phrase 'documentation ,' with space before comma | Odd phrase 'verification ,Case' with space before comma | Odd phrase 'equipments ,' with space before comma | Odd phrase '(DGS&D) ,' with space before comma | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_header_above at mba_syllabus_2017-18.pdf#f08a94f197845778 p.3 | W10c2 probe: no_header_above at mba_syllabus_2017-18.pdf#f08a94f197845778 p.None | W10f probe: code_found_no_header at mba_syllabus_2017-18.pdf#f08a94f197845778 p.3",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

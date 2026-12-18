@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1615",
+    "subject_id": "instrumentation",
+    "subject": "INSTRUMENTATION",
+    "subject_name_print": "Instrumentation. (DE-II lists pp.5/p.38) / EPL 021: Instrumentation (syllabus page)",
+    "primary_code": "EPL021",
+    "all_codes": [
+      "EPL021"
+    ],
+    "code_history_all": "EPL021 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": "6/8/8/8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic measurement/control set-up: Fundamentals of measurement, basic standards and accuracy of measurement, types of I/P quantities, generalized configuration and functional description of measuring instruments, causes and types of experimental errors"
+      },
+      {
+        "no": 2,
+        "text": "Transducers: Displacement, Velocity, Stress, Strain, Pressure, Flow, Level,Density and magnetic properties.NDT testing: Ultrasonic, X-ray, Electromagnetic testing. Temperature transducers and measurement: Thermocouple, pyrometer, Study of hot film and hot wire anemometry. Recorder, Data loggers and Data processing Systems."
+      },
+      {
+        "no": 3,
+        "text": "Controllers: Two steps, Proportional, Integral. Differential and Composite controllers, Transient Response and Stability of control systems, Safety and control strategy in furnace instrumentation, material handling systems"
+      },
+      {
+        "no": 4,
+        "text": "Analytical instrumentation systems: gas analyser, Spectrophotometer, Atomicabsorption, Atomic Emission, Chromatography etc. Application of Instrumentation and control in Metallurgical Engg."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Process Measurement- B.G. Ciptak"
+      },
+      {
+        "no": 2,
+        "book": "Process Control- B.G. Ciptak"
+      },
+      {
+        "no": 3,
+        "book": "Handbook of Analytical Instrumentation-R.S. Khandpur"
+      },
+      {
+        "no": 4,
+        "book": "Instrumentation Handbook-Considine"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted",
+    "source_scheme_line": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (Instrumentation. (DE-II lists pp.5/p.38) / EPL 021: Instrumentation (syllabus page))",
+    "source_history": "btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_plastic_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_plastic_syllabus_2009-10.pdf): Hour numbers 6/8/8/8 recorded in lectures_per_unit. | Reference Books heading; 'Ciptak' (for Liptak?) and 'Considyne' typos kept verbatim. | Typos kept verbatim: 'Level,Density', 'properties.NDT', 'Atomicabsorption', 'Metallurgical Engg' in a plastics elective. | W12a (owner directive D2 2026-11-13): noted typo(s) Considyne FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

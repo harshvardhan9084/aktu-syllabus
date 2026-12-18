@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S1960",
+    "subject_id": "mine-surveying-i",
+    "subject": "Mine Surveying – I",
+    "subject_name_print": "BMN303- MINE SURVEYING – I",
+    "primary_code": "BMN303",
+    "all_codes": [
+      "BMN303"
+    ],
+    "code_history_all": "BMN303 (2024-25, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Understand the basics, objectives, and principles of surveying.\", \"Learn distance and angular measurement techniques using surveying instruments.\", \"Master levelling methods and use of levelling instruments.\", \"Study Total Station principles and applications in surveying.\", \"Grasp contouring concepts and perform plane table surveying for area and volume computation.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand surveying principles and perform accurate linear measurements."
+      },
+      {
+        "no": 2,
+        "text": "Apply angular measurement techniques and adjust traverses."
+      },
+      {
+        "no": 3,
+        "text": "Perform various levelling operations and data reduction."
+      },
+      {
+        "no": 4,
+        "text": "Use Total Station for precise distance and angle measurements."
+      },
+      {
+        "no": 5,
+        "text": "Conduct contouring and plane table surveys for area and volume calculations."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Surveying: Definition, objective, classification and principles of surveying.\nLinear Measurement: Instruments for measuring distances; Ranging and taping survey lines; Chain surveying – principle, field work, off-sets, booking and plotting, obstacles in taping."
+      },
+      {
+        "no": 2,
+        "text": "Angular Measurement: Bearing of lines; Rectangular coordinate system; Essentials of the microoptic theodolite; Measurement of horizontal and vertical angles; Temporary and permanent adjustments; Theodolite traversing; Computation of co- ordinates; Adjustment of traverse; Temporary and permanent adjustments."
+      },
+      {
+        "no": 3,
+        "text": "Levelling: Definition & terminology; Levelling instruments types - tilting, auto set and digital levels; Levelling staves; Different types of levelling - differential, profile, cross-sectional and reciprocal levelling; Booking and reduction methods; Underground levelling; Temporary and permanent adjustments of levels."
+      },
+      {
+        "no": 4,
+        "text": "Total Station: Principle of electronic measurement of distance and angles; construction and working with Total Station; Errors; Application and recent developments in Total Station."
+      },
+      {
+        "no": 5,
+        "text": "Contours: Concepts; Characteristics of contour; Contour Interval; Methods of contouring and uses of contours.\nPlane Table Surveying: Methods; Detail surveying and contouring using plane table and microoptic alidade, Computation of areas and volumes."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Punmia, B. C. (2005), Surveying Vol. 1 and II"
+      },
+      {
+        "no": 2,
+        "book": "Schofield, W. and Breach M. (2006), Engineering Surveying"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bannister, A. and Raymond S., Surveying"
+      },
+      {
+        "no": 2,
+        "book": "Advances in Surveying Technology: Lecture Notes by faculty"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (SN5 | BMN303 | Mine Surveying – I | T | PC | 2 1 0 | CT:20 TA:10 CT+TA:30 TE/PE:70 | Total:100 | Cr:3)",
+    "source_history": "B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (first ingestion 2024-25); B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf#51bd6d355e13d6e1 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf (P); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: units_cos_books_printed | Print quirks (B.Tech_2nd_Year_Mining_Engg_Evaluation_scheme_2024-25.pdf): Unit headers 'UNIT I (8 Hours)'.. run inline in text flow; 'Computation of co- ordinates' spacing as printed. | Line-wrap artifact: 'UNIT II (8\nHours)' and 'UNIT V (8 Hours)' split across lines in the text layer (visible print is intact). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

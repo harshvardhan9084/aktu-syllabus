@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0891",
+    "subject_id": "discrete-mathematics-for-mba",
+    "subject": "Discrete Mathematics for MBA",
+    "subject_name_print": "DISCRETE MATHEMATICS FOR MBA",
+    "primary_code": "RAS207",
+    "all_codes": [
+      "RAS207"
+    ],
+    "code_history_all": "RAS207 (2017-18, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Set Theory: Definition of sets, Venn Diagrams, proofs of some general identities on sets. \nRelation: Definition, types of relation, composition of relations, Pictorial representation of \nrelation, equivalence relation, partial ordering relation. \nFunction: Definition, type of functions, one to one, into and onto function, inverse function, \ncomposition of functions, recursively defined functions."
+      },
+      {
+        "no": 2,
+        "text": "Mathematical Induction: Piano’s axioms, Mathematical Induction Discrete Numeric \nFunctions and Generating functions, Simple Recurrence relation with constant coefficients, \nLinear recurrence relation without constant coefficients."
+      },
+      {
+        "no": 3,
+        "text": "Algebraic Structures: Properties, Semi group, Monoid, Group, Abelian group, Properties of \ngroup, Subgroup, Cyclic group, Cosets, Permutation groups, Homomorphism, Isomorphism \nand Automorphism of groups"
+      },
+      {
+        "no": 4,
+        "text": "Propositional Logic: Preposition, First order logic, Basic logical operations, Tautologies, \nContradictions, Algebra of Proposition, Logical implication, Logical equivalence, Normal \nforms, Inference Theory, Predicates and quantifiers,"
+      },
+      {
+        "no": 5,
+        "text": "Posets, Hasse Diagram and Lattices: Introduction, Ordered set, Hasse diagram of partially \nordered set, Isomorphic ordered set, Well ordered set, Properties of Latticesand \ncomplemented lattices."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Tremblay JP and Manohar R., “Discrete Mathematical Structures with Application to \nComputer Science”, Tata McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Lipschutz S. and Lipson M., “Discrete Mathematics”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Rosen KH, “Discrete Mathematics and its Applications”, Tata McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Sarkar SK, “A Textbook of Discrete Mathematics”, S. Chand Publishing."
+      },
+      {
+        "no": 5,
+        "book": "Sharma JK, “Discrete Mathematics’, Trinity Press."
+      },
+      {
+        "no": 6,
+        "book": "Gupta S. B., “Discrete Mathematics and Structures”, University Science Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (DISCRETE MATHEMATICS FOR MBA)",
+    "source_history": "mca-integrated_y1_scheme-syllabus_2017-18.pdf#7a5ca0422590c615 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca-integrated_y1_scheme-syllabus_2017-18.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mca-integrated_y1_scheme-syllabus_2017-18.pdf): Piano’s axioms likely intended as Peano's axioms (printed as-is) | Latticesand missing space between Lattices and and | Reference 5 has mismatched quotes: “Discrete Mathematics’, Trinity Press | Preposition likely intended as Proposition in UNIT-IV | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

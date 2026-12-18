@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S1555",
+    "subject_id": "industrial-automation-plc-lab",
+    "subject": "INDUSTRIAL AUTOMATION & PLC LAB",
+    "subject_name_print": "INDUSTRIAL AUTOMATION & PLC  LAB | detailed-doc print: INDUSTRIAL AUTOMATION & PLC LAB    [L T P: 0 0 2] | detailed-doc print: INDUSTRIAL AUTOMATION & PLC LAB | detailed-doc print: INDUSTRIAL AUTOMATION & PLC LAB",
+    "primary_code": "REE751",
+    "all_codes": [
+      "REE751",
+      "KEE751",
+      "KEN751"
+    ],
+    "code_history_all": "REE751 (2019-20, sem-7) -> KEE751 (2021-22) - codes printed with detailed syllabus in btech_ee_y4_syllabus_2021-22.pdf -> KEN751 (2021-22) - codes printed with detailed syllabus in btech_en_y4_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 25,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study hardware and software platforms for DCS"
+      },
+      {
+        "no": 2,
+        "exp": "Simulate analog and digital function blocks"
+      },
+      {
+        "no": 3,
+        "exp": "Study, understand and perform experiments on timers and counters"
+      },
+      {
+        "no": 4,
+        "exp": "Logic implementation for traffic Control Application"
+      },
+      {
+        "no": 5,
+        "exp": "Logic implementation for Bottle Filling Application"
+      },
+      {
+        "no": 6,
+        "exp": "Tune PID controller for heat exchanger using DCS"
+      },
+      {
+        "no": 7,
+        "exp": "FBD for auto-clavable laboratory fermenter"
+      },
+      {
+        "no": 8,
+        "exp": "Develop graphical user interface for the fermenter plant"
+      },
+      {
+        "no": 1,
+        "exp": "Study hardware and software used in PLC"
+      },
+      {
+        "no": 2,
+        "exp": "Implementation Logic Gates"
+      },
+      {
+        "no": 3,
+        "exp": "Implementation of DOL Starter"
+      },
+      {
+        "no": 4,
+        "exp": "Implementation of On-Delay Timer"
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of Off-Delay Timer"
+      },
+      {
+        "no": 6,
+        "exp": "Implementation of Up-Down Counter"
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of PLC Arithmetic Instructions"
+      },
+      {
+        "no": 8,
+        "exp": "Implementation of PID Controller"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (INDUSTRIAL AUTOMATION & PLC  LAB)",
+    "source_history": "btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (first ingestion 2019-20); btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (detailed syllabus ingested 2021-22); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y4_syllabus-cbcs_2019-20.pdf; 2021-22: detailed syllabus ingested/verified from btech_ee_y4_syllabus_2021-22.pdf (L, T, sessional_total, total_marks, experiments, name_print, codes+KEE751); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (sessional_total, total_marks, name_print); 2021-22: detailed syllabus ingested/verified from btech_en_y4_syllabus_2021-22.pdf (sessional_total, ese_te_pe, total_marks, experiments, name_print, codes+KEN751); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): lab subject; no units/experiment list printed - only virtual-lab links note (p.8) | scheme row p.2: ESE 50, CT blank, TA 50, Total 100; name_print keeps the double blank in 'PLC  LAB' as printed | no COs/textbooks printed | Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Detailed syllabus = experiment list only (p.3): 'List of Experiments: minimum 10 nos. of experiments to be performed from following sets,' with sets 'A) Industrial Automation' (8 items) and 'B) PLC' (8 items); experiment numbering restarts per set | No units, COs, textbooks or reference books printed for this subject | Virtual lab links note printed on p.3 recorded in non_subject_rows (kind 'note') | Page-3 heading prints 'INDUSTRIAL AUTOMATION & PLC LAB    [L T P: 0 0 2]' | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): lab subject; no units/experiment list printed - only virtual-lab links note (p.7) | scheme row p.2 row 6: ESE 50, CT blank, TA 50, Total 100, Credit 1 (column mapping corroborated by printed TOTAL row) | no COs/textbooks printed | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Printed header line: 'INDUSTRIAL AUTOMATION & PLC LAB [L T P: 0 0 2]' | Intro print: 'List of Experiments: minimum 10 nos. of experiments to be performed from following sets,' | Experiments printed in two sets: 'A) Industrial Automation:' (items 1-8) then 'B) PLC' (items 1-8); each set numbered 1-8, numbers repeated verbatim in the experiments list (first 8 = set A, last 8 = set B). | Printed note kept verbatim: 'Note: - virtual lab links: For Industrial Automation: http://ial-coep.vlabs.ac.in/List%20of%20experiments.html?domain=Electrical%20Engineering For PLC: http://plc-coep.vlabs.ac.in/List%20of%20experiments.html?domain=Electrical%20Engineering' | Printed spellings kept verbatim: 'auto-clavable laboratory fermenter', 'Implementation Logic Gates' (no 'of'). | Marks from scheme row 5 (p.2): PS (practical sessional) 25, PE (practical end-sem) 25, Total 50, Credit 1; CT/TA/sessional-Total/TE cells printed blank; mapping verified from PDF word coordinates. | Code KEN751 printed only in scheme table (p.2), not on the lab page.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

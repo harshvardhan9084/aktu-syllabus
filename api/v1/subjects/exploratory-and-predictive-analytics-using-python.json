@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S1181",
+    "subject_id": "exploratory-and-predictive-analytics-using-python",
+    "subject": "EXPLORATORY AND PREDICTIVE ANALYTICS USING PYTHON",
+    "subject_name_print": "EXPLORATORY AND PREDICTIVE ANALYTICS USING PYTHON",
+    "primary_code": "BMBA201",
+    "all_codes": [
+      "BMBA201"
+    ],
+    "code_history_all": "BMBA201 (2024-25, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To introduce students to the basics of Python programming, focusing on fundamental concepts and building a foundation for data analysis.\", \"To equip students with the skills to effectively handle and manipulate data using Pandas, essential for data preparation and analysis.\", \"To develop students' ability to perform exploratory data analysis, focusing on summarizing, visualizing, and interpreting data to gain insights.\", \"To introduce students to predictive analytics and basic machine learning concepts, providing an understanding of how to build and evaluate predictive models.\", \"To provide students with hands-on experience in applying exploratory and predictive analytics techniques to real-world business problems.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Students will be able to write simple Python programs using basic syntax, control structures, and functions."
+      },
+      {
+        "no": 2,
+        "text": "Students will be able to clean, manipulate, and transform data in Pandas DataFrames, preparing datasets for analysis."
+      },
+      {
+        "no": 3,
+        "text": "Students will be able to perform exploratory data analysis, including calculating descriptive statistics and creating visualizations to identify patterns in data."
+      },
+      {
+        "no": 4,
+        "text": "Students will be able to build and evaluate a simple predictive model using linear regression, understanding key metrics like R-squared and RMSE."
+      },
+      {
+        "no": 5,
+        "text": "Students will be able to apply analytics techniques to a business case study, interpret the results, and make data-driven recommendations."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K6\", \"K4\", \"K4\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Python: Overview of Python, its applications in business analytics, and setting up Python environment (Anaconda, Jupyter Notebook). Basic Python Syntax: Variables, data types, operators, and expressions. Control Structures: Conditional statements (if, else, elif), loops (for, while), and iteration techniques. Functions and Modules: Defining functions, using built-in functions, importing and using Python libraries. Basic Input/Output Operations: Reading from and writing to files, handling user input."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Pandas: Understanding data structures in Pandas (Series, Data Frames). Data Importing and Exporting: Reading data from CSV, Excel, and other file formats, writing data to files. Data Cleaning: Handling missing data, removing duplicates, and data filtering. Data Manipulation: Sorting, indexing, and grouping data, merging and concatenating Data Frames. Working with Dates and Times: Handling date and time data, extracting and modifying date and time components."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to EDA: Importance of EDA in business analytics, steps in performing EDA. Descriptive Statistics: Calculating and interpreting mean, median, mode, variance, standard deviation, and quartiles. Data Visualization with Matplotlib and Seaborn: Creating basic plots (line, bar, histogram, boxplot), customizing plots (titles, labels, colors). Advanced Visualization Techniques: Pair plots, heatmaps, and correlation matrices. Identifying Patterns and Trends: Analyzing relationships between variables, detecting outliers, and understanding distributions."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Predictive Analytics: Understanding predictive analytics, use cases in business. Introduction to Machine Learning: Overview of supervised vs. unsupervised learning, key concepts (features, labels, training, testing). Linear Regression: Understanding and implementing simple linear regression, evaluating model performance (R-squared, MAE, RMSE). Introduction to Classification: Basics of classification, implementing logistic regression, confusion matrix, accuracy, precision, recall. Introduction to Scikit-Learn: Using Scikit-Learn for building and evaluating machine learning models."
+      },
+      {
+        "no": 5,
+        "text": "Case Study 1: Sales Data Analysis: Performing EDA and visualization on sales data, identifying key trends and patterns. Case Study 2: Customer Segmentation: Using clustering techniques (e.g. K-Means) for customer segmentation and analysis. Case Study 3: Predictive Modeling: Building a predictive model for customer churn, interpreting results, and making business recommendations."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython\" by Wes McKinney, O'Reilly Publication"
+      },
+      {
+        "no": 2,
+        "book": "Introduction to Machine Learning with Python: A Guide for Data Scientists\" by Andreas C. Müller and Sarah Guido, O'Reilly Pulication"
+      },
+      {
+        "no": 3,
+        "book": "Python Data Science Handbook: Essential Tools for Working with Data by Jake Vander Plas, Shroff/O'Reilly Publication"
+      },
+      {
+        "no": 4,
+        "book": "Python Crash Course: A Hands-On, Project-Based Introduction to Programming\" by Eric Matthes"
+      },
+      {
+        "no": 5,
+        "book": "Hands-On Data Analysis with Pandas by Stefanie Molin"
+      },
+      {
+        "no": 6,
+        "book": "Data Science for Business: What You Need to Know about Data Mining and Data-Analytic Thinking by Foster Provost and Tom Fawcett, Kindle Edition"
+      },
+      {
+        "no": 7,
+        "book": "Think Stats: Exploratory Data Analysis by Allen B. Downey, O'Reilly Publication"
+      },
+      {
+        "no": 8,
+        "book": "An Introduction to Statistical Learning with Applications in R\" by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani, Springer"
+      },
+      {
+        "no": 9,
+        "book": "Practical Statistics for Data Scientists: 50 Essential Concepts by Peter Bruce and Andrew Bruce, O'Reilly Publication"
+      },
+      {
+        "no": 10,
+        "book": "Machine Learning using Python by Manaranjan Pradhan and U. Dinesh Kumar, Wiley"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted",
+    "source_scheme_line": "mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted (EXPLORATORY AND PREDICTIVE ANALYTICS USING PYTHON)",
+    "source_history": "mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mba_business-analytics_y1_syllabus_2024-25.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_business-analytics_y1_syllabus_2024-25.pdf): Suggested readings items 1, 2, 4, 8 have closing quotation marks without matching opening quotes | Reference 2 has typo 'Pulication' instead of 'Publication' | Course Outcome table header repeats 'Course Outcome' twice | No L-T-P breakdown printed; only Course Credit and Contact Hours | Contact Hours: 40 hours printed but not represented in schema",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

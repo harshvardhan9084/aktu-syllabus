@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S2300",
+    "subject_id": "physics-of-process-engineering-materials",
+    "subject": "Physics of Process Engineering Materials",
+    "subject_name_print": "Physics of Process Engineering Materials",
+    "primary_code": "AAS101G",
+    "all_codes": [
+      "AAS101G",
+      "AAS201G"
+    ],
+    "code_history_all": "AAS101G (2026-27, sem-1 & 2) / AAS201G (2026-27, sem-1 & 2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "scheme row cell: BSC (detail header prints no Course Category row)",
+    "program_year": "1",
+    "semester_slots": "1 & 2",
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the physical and structural properties of materials.\", \"To understand the fundamental principles of fluid physics and rheology to design and optimize systems.\", \"To understand the foundational concepts and principles of quantum mechanics.\", \"To understand the fundamental principles of thermal physics and enabling the analysis of thermal processes and systems.\", \"To comprehend the principles and applications of photonics.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand & implement the physical and structural properties of materials."
+      },
+      {
+        "no": 2,
+        "text": "Apply the fundamental principles of fluid physics and rheology to design and optimize systems."
+      },
+      {
+        "no": 3,
+        "text": "Understand the foundational concepts and apply the principles of quantum mechanics."
+      },
+      {
+        "no": 4,
+        "text": "Understand the fundamental principles of thermal physics and enabling the analysis of thermal processes and systems."
+      },
+      {
+        "no": 5,
+        "text": "Comprehend the principles and applications of photonics."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Structure and properties of materials Atomic structure, types of bonding (ionic, covalent, metallic), crystal structures (BCC, FCC, HCP), lattice parameters, stress and strain, elastic modulus (Young's, Bulk, Shear)."
+      },
+      {
+        "no": 2,
+        "text": "Fluid Physics and Rheology Properties of fluids, Newtonian and non-Newtonian fluids, viscosity, viscosity measurement, surface tension, capillarity, fluid statics and pressure, Archimedes' principle, Bernoulli's theorem, flow through pipes, pressure drop, fluidization, rheology of slurries and polymers."
+      },
+      {
+        "no": 3,
+        "text": "Fundamentals of Quantum Mechanics Inadequacy of classical mechanics, de-Broglie concept of matter waves, Davisson and Germer experiment, wave packet, phase velocity, group velocity, Heisenberg’s uncertainty principle and its applications, time-dependent and time-independent Schrodinger wave equations, particle confined in one dimensional box, wave function and its physical interpretation."
+      },
+      {
+        "no": 4,
+        "text": "Thermal Physics Laws of thermodynamics, heat conduction, convection and radiation, heat capacity, thermal expansion, thermal conductivity, melting and solidification, thermal resistance, enthalpy and entropy, equations of state, Newton's law of cooling."
+      },
+      {
+        "no": 5,
+        "text": "Photonics Fiber optics: Fundamental idea about optical fiber, acceptance angle, acceptance cone, numerical aperture, principle of light propagation in optical fiber, attenuation and attenuation coefficient in fiber. Laser: Interaction of radiation with matter (absorption, spontaneous and stimulated emission), principle of laser operation, Einstein’s coefficients, Ruby laser, He-Ne laser, laser applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Physics: Theory and Practical- Katiyar and Pandey (Wiley India)"
+      },
+      {
+        "no": 2,
+        "book": "Chemical Engineering Fluid Mechanics – Darby and Chhabra (CRC Press)"
+      },
+      {
+        "no": 3,
+        "book": "Concepts of Modern Physics - Aurthur Beiser (Mc-Graw Hill)"
+      },
+      {
+        "no": 4,
+        "book": "Engineering Physics Theory and Experiments-Srivastava and Yadav (New Age International)"
+      },
+      {
+        "no": 5,
+        "book": "Introduction to Quantum Mechanics – David J. Griffiths (Prentice Hall)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted",
+    "source_scheme_line": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (Physics of Process Engineering Materials)",
+    "source_history": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_che_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_che_course-structure_2026-27.pdf): CO-PO Articulation Matrix printed (pp.10) — values not transcribed (no field in draft spec). | Scheme rows print code suffix G (AAS101G/AAS201G) for the Physics option while the course detail page prints AAS101F/AAS201F; all printed forms recorded in codes. | Scheme row 1 pairs two option subjects (Physics / Applied Chemistry); L-T-P, marks and category are from the shared paired row. | patch-b15 code adjudication: the CH detail pages print AAS101F/AAS201F (shared template print) while the CH-stream scheme table prints AAS101G/AAS201G for this subject; AAS101F;AAS201F are PUBLISHED as owned by 'Physics of Materials and Biomaterials' (BT stream 2026-27, btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9) whose unit canon (u1 Quantum Mechanics: de-Broglie, Davisson-Germer, wave packets) differs from this subject's canon (u1 Structure and properties of materials: bonding, crystal structures BCC/FCC/HCP, stress/strain) — different subjects under a shared template print (RULES §11), so the F-codes stay with their published owner and are NOT claimed here (G2); ownership codes: AAS101G;AAS201G.",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "1 & 2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

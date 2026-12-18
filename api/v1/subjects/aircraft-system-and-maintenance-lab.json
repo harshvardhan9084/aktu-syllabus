@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0138",
+    "subject_id": "aircraft-system-and-maintenance-lab",
+    "subject": "Aircraft System and Maintenance Lab",
+    "subject_name_print": "Aircraft System and Maintenance Lab | detailed-doc print: AIRCRAFT SYSTEMS AND MAINTENANCE LAB",
+    "primary_code": "KAE-771",
+    "all_codes": [
+      "KAE-771",
+      "KAE-751",
+      "BAE751"
+    ],
+    "code_history_all": "KAE-771 (2021-22, sem-7) / KAE-751 (2021-22, sem-7) -> BAE751 (2025-26) - codes printed with detailed syllabus in btech_ae_y4_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 25,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Identify and explain key avionics and navigation systems."
+      },
+      {
+        "no": 2,
+        "text": "Test landing gear and pressurization systems; interpret cockpit indicators."
+      },
+      {
+        "no": 3,
+        "text": "Understand the working principle of key flight instruments."
+      },
+      {
+        "no": 4,
+        "text": "Identify aircraft components; describe hydraulic, pneumatic, and brake systems."
+      },
+      {
+        "no": 5,
+        "text": "Apply practical skills to maintain and troubleshoot aircraft systems ensuring airworthiness."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Familiarization with various avionics systems such as High Frequency (HF) receiver and Very High Frequency (VHF) receiver."
+      },
+      {
+        "no": 2,
+        "exp": "Functional test of aircraft landing gear retraction system and verification of relevant cockpit indications."
+      },
+      {
+        "no": 3,
+        "exp": "Familiarization with pressure devices including Pitot-static system, altimeters, and vertical speed indicator."
+      },
+      {
+        "no": 4,
+        "exp": "Familiarization with direct-reading temperature indicating systems."
+      },
+      {
+        "no": 5,
+        "exp": "Familiarization with artificial horizons, slip indicators, and directional gyros."
+      },
+      {
+        "no": 6,
+        "exp": "Familiarization with magnetic compass and direct-reading compass."
+      },
+      {
+        "no": 7,
+        "exp": "Familiarization with fuel quantity indicating system."
+      },
+      {
+        "no": 8,
+        "exp": "Familiarization with airspeed indicator, Machmeter, and altitude reporting/alerting systems."
+      },
+      {
+        "no": 9,
+        "exp": "Familiarization with Automatic Direction Finding (ADF) system, VHF Omni Range (VOR), and Instrument Landing Systems (ILS)."
+      },
+      {
+        "no": 10,
+        "exp": "Functional test of aircraft pressurization system."
+      },
+      {
+        "no": 11,
+        "exp": "Identification of various aircraft components and pipelines with color coding."
+      },
+      {
+        "no": 12,
+        "exp": "Study of hydraulic systems of various aircraft."
+      },
+      {
+        "no": 13,
+        "exp": "Study of pneumatic systems of various aircraft."
+      },
+      {
+        "no": 14,
+        "exp": "Study of brake systems of various aircraft."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted; btech_ae_y4_syllabus_2025-26.pdf#f203b50ecf038f52 pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted (Aircraft System and Maintenance Lab)",
+    "source_history": "btech_ae_y4_syllabus_2021-22.pdf#6eec1505e6f7eab9 pp.as-drafted (first ingestion 2021-22); btech_ae_y4_syllabus_2025-26.pdf#f203b50ecf038f52 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ae_y4_syllabus_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from btech_ae_y4_syllabus_2025-26.pdf (co1, co2, co3, co4, co5, L, T, total_marks...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ae_y4_syllabus_2021-22.pdf): Scheme table (p.2) prints code 'KAE 751' for 'Aircraft Systems & Maintenance Lab' while the subject page (p.3) prints 'Subject Code:KAE-771' — both codes recorded on this subject. | Name variant: 'Aircraft System and Maintenance Lab' (p.3) vs scheme 'Aircraft Systems & Maintenance Lab' (p.2). | No unit/theory syllabus printed for the lab; experiment list printed under preamble 'Minimum 10 out of following such Experiments (or such experiments)'. | Marks taken from the printed Semester-VII scheme row (PS 25, TE 25, Total 50); CT/TA printed blank. | Print quirks (btech_ae_y4_syllabus_2025-26.pdf): Scheme table (p.2) prints CT/TA/Total blank for this lab; marks printed as PS=50, PE=50, Total=100 (column positions verified in text layer).",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

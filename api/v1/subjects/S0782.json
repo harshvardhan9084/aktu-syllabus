@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S0782",
+    "subject_id": "deep-learning-mca",
+    "subject": "DEEP LEARNING",
+    "subject_name_print": "DEEP LEARNING",
+    "primary_code": "RCAI033",
+    "all_codes": [
+      "RCAI033"
+    ],
+    "code_history_all": "RCAI033 (2021-22, sem-9)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "9",
+    "semesters": [
+      9
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Machine Learning- Introduction, Types, Linear models, Introduction of Neural Network, Training a neural \nnetwork, Activation functions, Loss functions, Hyper parameters, Neural networks as universal function \napproximates, Road to deep learning."
+      },
+      {
+        "no": 2,
+        "text": "Deep Networks : Introduction and history of deep learning, Probabilistic theory of deep learning, Common \narchitectural principles of deep networks, Building blocks of deep networks, Comparison with shallow networks, \nDeep belief networks, Generative Adversarial Networks (GAN), Semi-supervised Learning."
+      },
+      {
+        "no": 3,
+        "text": "Convolutional Neural Networks: From fully connected network to convolutions, Common convolutional \narchitectural patterns, Configuring convolutional layers, Configuring pooling layers, Transfer learning, \nConvolutional neural network – LeNet, AlexNet, VGG, NiN, GoogLeNet, Batch normaization, ResNet, \nDenseNet."
+      },
+      {
+        "no": 4,
+        "text": "Recurrent Neural Networks : Sequence models, Language models, Implementation of recurrent neural \nnetworks, GRU, LSTM, Deep recurrent neural networks, Bidirectional recurrent neural networks, Machine \ntranslation, Encoder-decoder architecture, Sequence to sequence."
+      },
+      {
+        "no": 5,
+        "text": "Optimization: Optimization in deep learning, Convexity, Gradient descent, Stochastic gradient descent.   \nApplications: Speech and audio processing, Natural language processing, Information retrieval, Object \nrecognition and computer vision."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Goodfellow I., Bengio Y. and Courville A., “Deep Learning”, MIT Press."
+      },
+      {
+        "no": 2,
+        "book": "Shalizi C. R., “Advanced Data Analysis from an Elementary Point of View”, Cambridge University Press."
+      },
+      {
+        "no": 3,
+        "book": "Deng L. and Yu D., “Deep Learning- Methods and Applications”, Now Publishers."
+      },
+      {
+        "no": 4,
+        "book": "Nielsen M., “Neural Networks and Deep Learning”, Determination Press."
+      },
+      {
+        "no": 5,
+        "book": "Patterson J. and Gibson A., “Deep Learning – A Practitioner’s Approach”, O’Reilly."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (DEEP LEARNING)",
+    "source_history": "mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y5_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y5_syllabus_2021-22.pdf): Printed typo: 'Batch normaization' (should be 'normalization') in UNIT-III | Printed typo: 'approximates' (should be 'approximators') in UNIT-I | Printed 'architectural' (variant spelling) appears multiple times | subject_id 'deep-learning' is owned by another course's row; id suffixed to 'deep-learning-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:deep-learning — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "9",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2000",
+    "subject_id": "modern-techniques-in-cellular-biology-theory",
+    "subject": "Modern Techniques in Cellular Biology (Theory)",
+    "subject_name_print": "Modern Techniques in Cellular Biology (Theory)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP708T (2026-27, sem-7) - BP708T slot print owned by current-good-manufacturing-practices-cgmp-elective-pool per the 2026-27 era scheme (elective-pool row owns the printed slot code (B06-prep rule 1)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 1,
+    "T": null,
+    "P": null,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Learn the basics of five key cell-biology tools: CRISPR editing, flow cytometry, live-cell imaging, single-cell RNA-seq, and advanced fluorescence microscopy.\", \"2. Plan good experiments by picking the right reagents, controls, and settings for each technique.\", \"3. Get hands-on practice using at least one workflow from every unit.\", \"4. Read and understand the data these methods produce plots, images, and gene-expression maps.\", \"5. Apply the methods responsibly by considering safety, ethics, and real-world biomedical uses.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain key principles of CRISPR editing, flow cytometry/FACS, live-cell imaging, single-cell RNA-seq, and advanced fluorescence microscopy."
+      },
+      {
+        "no": 2,
+        "text": "Design and carry out one basic protocol for each technique (e.g. gRNA design, four-colour FACS run, 12-h time-lapse capture, scRNA-seq data import, confocal Z-stack acquisition)."
+      },
+      {
+        "no": 3,
+        "text": "Interpret the resulting data by creating clear plots, images, or cluster maps and extracting at least one biological conclusion from each."
+      },
+      {
+        "no": 4,
+        "text": "Choose the right technique for a given cellular-biology question and justify the choice with brief technical and practical reasoning."
+      },
+      {
+        "no": 5,
+        "text": "Apply essential safety, ethical, and data-quality guidelines while performing and reporting every experiment"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "CRISPR & Genome Editing CRISPR-Cas9 mechanics, guide-RNA design and DNA repair outcomes, contrasts knock-outs, knock-ins and base-editing, and shows how dCas9 fusions enable gene activation or repression. Students compare delivery routes plasmid,  ribonucleoprotein,  viral  and  lipid-nanoparticle  then 3 evaluate off-target detection strategies before a mini-lab in which they design a gRNA and screen predicted off-targets."
+      },
+      {
+        "no": 2,
+        "text": "Flow Cytometry & Cell Sorting Learners review flow-cytometer fluidics, optics and fluorochrome chemistry, interpret forward/side scatter plots for cell size and granularity, and build multi-colour antibody panels with compensation. They perform cell-cycle, apoptosis and immunophenotyping assays, study FACS sorting logic and viability checks, and finish with a hands-on run of a four-colour immunophenotyping panel."
+      },
+      {
+        "no": 3,
+        "text": "Live-Cell Imaging This unit covers phase-contrast, DIC and fluorescence time-lapse microscopy, stressing environmental control through on-stage incubators and microfluidic perfusion. Students deploy fluorescent reporters such as GFP fusions and calcium biosensors to track motility, division and signaling, learn to minimise phototoxicity and manage large image datasets, then conduct a 12-hour GFP-cell time-lapse demo."
+      },
+      {
+        "no": 4,
+        "text": "Single-Cell RNA-Seq & Multi-Omics Participants examine single-cell isolation by droplets, microwells or FACS, walk through barcoding, library preparation and sequencing, and run a basic bioinformatics pipeline for quality control, normalization, clustering and UMAP/t-SNE visualization. They identify cell types, trajectories and rare populations, glimpse CITE-seq and spatial transcriptomics, and explore a public scRNA-seq dataset in R/Python during a workshop."
+      },
+      {
+        "no": 5,
+        "text": "Advanced Fluorescence & Super-Resolution Microscopy Confocal and two-photon fundamentals, followed by super-resolution strategies STED, SIM and PALM/STORM plus functional techniques such as FRET, FRAP and FLIM for probing protein interactions and dynamics. Learners plan multiplexed staining with spectral imaging, discuss clinical applications including FISH and diagnostic immunofluorescence, and acquire and process a confocal z-stack in a practical sessions."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Brown TA. Gene Cloning and DNA Analysis: An Introduction. 8th ed. Hoboken: Wiley-Blackwell; 2023."
+      },
+      {
+        "no": 2,
+        "book": "Ormerod MG. Flow Cytometry: A Practical Approach. 4th ed. Oxford: Oxford University Press; 2014."
+      },
+      {
+        "no": 3,
+        "book": "Goldman RD, Swedlow JR, editors. Live Cell Imaging: A Laboratory Manual. 2nd ed. Cold Spring Harbor: CSHL Press; 2010."
+      },
+      {
+        "no": 4,
+        "book": "Tang F, Van Oudenaarden A, editors. Single-Cell RNA Sequencing: Methods and Protocols. 2nd ed. New York: Humana Press; 2021."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP708T | AEC* – Elective 6 (Theory) | 1 | 10 | 10 | 1 Hr | 20 | 30 | 1.5 Hr | 50 | 1)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP708T dropped to narrative (owner: current-good-manufacturing-practices-cgmp-elective-pool); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: elective-pool-code-slot (AKTU print: APPENDIX 'List of Recommended Electives (AEC/SEC/VAC)' assigns ONE code to SEVERAL candidate courses — p.220 + per-course appendix sections) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

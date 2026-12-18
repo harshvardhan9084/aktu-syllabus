@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1169",
+    "subject_id": "ethical-hacking",
+    "subject": "Ethical Hacking",
+    "subject_name_print": "ETHICAL HACKING(BCCS054) | detailed-doc print: BCCS701                                Ethical Hacking",
+    "primary_code": "BCCS054",
+    "all_codes": [
+      "BCCS054",
+      "BCCS701"
+    ],
+    "code_history_all": "BCCS054 (2024-25, sem-5) -> BCCS701 (2025-26) - codes printed with detailed syllabus in btech_cse-cyber-security_y4_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To understand the basics of computer based vulnerabilities."
+      },
+      {
+        "no": 2,
+        "text": "To explore different foot printing, reconnaissance and scanning methods."
+      },
+      {
+        "no": 3,
+        "text": "To understand hacking options available in Web and wireless applications."
+      },
+      {
+        "no": 4,
+        "text": "To explore the options for network protection."
+      },
+      {
+        "no": 5,
+        "text": "To practice tools to perform ethical hacking to expose the vulnerabilities."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION\nEthical Hacking Overview - Role of Security and Penetration Testers .- Penetration-Testing Methodologies- Laws of the Land - Overview of TCP/IP- The Application Layer - The Transport Layer - The Internet Layer - IP Addressing .- Network and Computer Attacks - Malware - Protecting Against Malware Attacks.- Intruder Attacks - Addressing Physical Security"
+      },
+      {
+        "no": 2,
+        "text": "FOOT PRINTING, RECONNAISSANCE AND SCANNING NETWORKS\nFootprinting Concepts - Footprinting through Search Engines, Web Services, Social Networking Sites, Website, Email - Competitive Intelligence - Footprinting through Social Engineering - Footprinting Tools - Network Scanning Concepts - Port-Scanning Tools - Scanning Techniques - Scanning Beyond IDS and Firewall"
+      },
+      {
+        "no": 3,
+        "text": "ENUMERATION AND VULNERABILITY ANALYSIS\nEnumeration Concepts - NetBIOS Enumeration – SNMP, LDAP, NTP, SMTP and DNS Enumeration - Vulnerability Assessment Concepts - Desktop and Server OS Vulnerabilities - Windows OS Vulnerabilities - Tools for Identifying Vulnerabilities in Windows- Linux OS Vulnerabilities- Vulnerabilities of Embedded Oss"
+      },
+      {
+        "no": 4,
+        "text": "SYSTEM HACKING\nHacking Web Servers - Web Application Components- Vulnerabilities - Tools for Web Attackers and Security Testers Hacking Wireless Networks - Components of a Wireless Network – Wardriving- Wireless Hacking - Tools of the Trade"
+      },
+      {
+        "no": 5,
+        "text": "NETWORK PROTECTION SYSTEMS\nAccess Control Lists. - Cisco Adaptive Security Appliance Firewall - Configuration and Risk Analysis Tools for Firewalls and Routers - Intrusion Detection and Prevention Systems - Network- Based and Host-Based IDSs and IPSs - Web Filtering - Security Incident Response Teams – Honeypots."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Michael T. Simpson, Kent Backman, and James E. Corley, “Hands-On Ethical Hacking and Network Defense”, Course Technology, Delmar Cengage Learning, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Robert C. Nelson, “Flight Stability and Automatic Control”, McGraw-Hill, Inc, 1998."
+      },
+      {
+        "no": 3,
+        "book": "P. H. Engebretson, “The Basics of Hacking and Penetration Testing: Ethical Hacking and Penetration Testing Made Easy”, 2nd ed. Syngress, Elsevier, 2013."
+      },
+      {
+        "no": 4,
+        "book": "D. Stuttard and M. Pinto, “The Web Application Hacker’s Handbook: Finding and Exploiting Security Flaws”, 2nd ed. John Wiley & Sons, 2011."
+      },
+      {
+        "no": 5,
+        "book": "J. Seitz and T. Arnold, “Black Hat Python: Python Programming for Hackers and Pentesters”, 2nd ed. No Starch Press, 2021."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted",
+    "source_scheme_line": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (ETHICAL HACKING(BCCS054))",
+    "source_history": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (first ingestion 2024-25); btech_cse-cyber-security_y4_syllabus_2025-26.pdf#5f9851faa5ed282e pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-cyber-security_y3_syllabus_2024-25.pdf; 2025-26: detailed syllabus ingested/verified from btech_cse-cyber-security_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...)",
+    "notes": "Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Detail heading prints 'ETHICAL HACKING(BCCS054)' with no space before the parenthesis (as printed). | Unit-V prints 'Wlanscanners, Wlansniffers,Hackingtools,Securing Wireless Network' with missing spaces after commas — kept verbatim. | Unit-IV prints 'Hijacking,Types of Session Hijacking' (missing space after comma) — kept verbatim. | Text book 3 prints 'RajatKhare' run together (as printed). | Print quirks (btech_cse-cyber-security_y4_syllabus_2025-26.pdf): p.3 CO table preamble prints 'At the end of course, the student will be able:' (missing 'to') | p.3 Text book 2 prints 'Robert C. Nelson, “Flight Stability and Automatic Control”, McGraw-Hill, Inc, 1998' — unrelated to Ethical Hacking, carried over from another syllabus in the print; transcribed verbatim | p.3 Unit-III prints 'Vulnerabilities of Embedded Oss' — verbatim | Scheme row prints T '-' / P '-' while the detailed syllabus prints 3-0-0 — both verbatim",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1435",
+    "subject_id": "groundwater-management",
+    "subject": "Groundwater Management",
+    "subject_name_print": "Groundwater Management | detailed-doc print: NCE-063: Groundwater Management",
+    "primary_code": "ECE063",
+    "all_codes": [
+      "ECE063",
+      "NCE063"
+    ],
+    "code_history_all": "ECE063 (2010-11, sem-8) -> NCE063 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3;4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, hydrological cycle & definitions, Occurrence of ground water, hydro-geology & aquifers, Ground water movement, Darcy’s law, flow-nets in isotropic medium."
+      },
+      {
+        "no": 2,
+        "text": "Steady and unsteady flow through confined and unconfined aquifers, Dupuits theory, Observation wells, Well Hydraulics: Single& Multiple well system, partially penetrating wells, Image wells, Mutual interference of wells, well losses, specific capacity, Inverse problem i.e. pumping tests for aquifer parameters,"
+      },
+      {
+        "no": 3,
+        "text": "Water Wells: Design of water wells, Well construction, Well completion, Development of wells Pumping equipment for water wells, maintenance of wells, ground water irrigation."
+      },
+      {
+        "no": 4,
+        "text": "Ground Water quality, Contamination of groundwater and its Control, Ground Water Modeling Techniques, Ground water exploration, Surface and Subsurface Investigations of Ground water, Artificial discharge and Recharge of Ground Water, Groundwater drainage,"
+      },
+      {
+        "no": 5,
+        "text": "Ground Water Management Techniques: Groundwater budgeting, groundwater modeling & stimulation, application of GIS and remote sensing in groundwater management. roof-top rainwater harvesting and recharge."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "‘Groundwater Hydrology’ by Todd D. K."
+      },
+      {
+        "no": 2,
+        "book": "‘Groundwater Resource Evaluation’ by Walton W. C."
+      },
+      {
+        "no": 3,
+        "book": "‘Groundwater’ by Raghunath H. M."
+      },
+      {
+        "no": 4,
+        "book": "‘Handbook of Applied Hydrology’ by Chow V. T."
+      },
+      {
+        "no": 5,
+        "book": "‘Irrigation: Theory & Practice’ by Michael A. M."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (Groundwater Management)",
+    "source_history": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (first ingestion 2010-11); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_ce_syllabus_2010-11.pdf; 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (P, lpu, name_print, codes+NCE063)",
+    "notes": "Print quirks (btech_ce_syllabus_2010-11.pdf): subject page prints no L-T-P and no marks; values from VIII Sem scheme Dept Elective-VI row | only 'Recommended References:' list printed (5 bullet items) | unit 2 ends with trailing comma (kept verbatim) | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): Single bulleted list headed 'Recommended References:' (no Text/Reference split). | Printed typos kept verbatim: 'Dupuits theory', 'Single& Multiple well system'. | No COs/K-levels, objectives, eligibility or prerequisites printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "8",
+        "program_year": "3;4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

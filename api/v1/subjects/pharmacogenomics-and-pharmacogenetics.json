@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S2253",
+    "subject_id": "pharmacogenomics-and-pharmacogenetics",
+    "subject": "Pharmacogenomics and Pharmacogenetics",
+    "subject_name_print": "Pharmacogenomics and Pharmacogenetics",
+    "primary_code": "BBI057",
+    "all_codes": [
+      "BBI057"
+    ],
+    "code_history_all": "BBI057 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand historical aspects of pharmacogenetics, pharmacogenomics, biomarkers, and personalized medicine."
+      },
+      {
+        "no": 2,
+        "text": "Apply knowledge of pharmacogenetics in drug metabolism, receptors, and transporters."
+      },
+      {
+        "no": 3,
+        "text": "Explain inter-ethnic drug responses, clinical viewpoints, and related technologies."
+      },
+      {
+        "no": 4,
+        "text": "Explain single nucleotide polymorphisms (SNPs) and technologies for molecular diagnostics."
+      },
+      {
+        "no": 5,
+        "text": "Explain Serial Analysis of Gene Expression (SAGE) for functional biology and disease mapping."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: Historical aspects of Pharmacogenetics- Pharmacogenomics- Biomarkers- and the promise of personalized medicine."
+      },
+      {
+        "no": 2,
+        "text": "PHARMACOGENETICS: Pharmacogenetics of drug metabolism- receptors- drug transporters."
+      },
+      {
+        "no": 3,
+        "text": "DRUG RESPONSE: Inter ethnic drug response- clinical viewpoints- technologies and challenges."
+      },
+      {
+        "no": 4,
+        "text": "SINGLE NUCLEOTIDE POLYMORPHISM: Introduction- technologies for the analysis of SNPs- molecular diagnostics."
+      },
+      {
+        "no": 5,
+        "text": "SAGE: Serial Analysis of Gene Expression (SAGE) - Principle and methodology of SAGE; applications in functional biology; use of SAGE data for mapping of disease loci."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Licinio J. Ma-Li Wong, “Pharmacogenomics: The Search for Individualized Therapies”, Wiley-VCH, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Zdanowicz M, “Concepts in Pharmacogenomics”, ASHP, 2010."
+      },
+      {
+        "no": 3,
+        "book": "Werner Kalow, Rachel F Tyndale, Urs A Meyer, “Pharmacogenomics”, Marcel Dekker Inc., 2001."
+      },
+      {
+        "no": 4,
+        "book": "Adam Hedgecoe, “The Politics of Personalized Medicine- Pharmacogenetics in the Clinic”, Cambridge University Press, first edition, 2004."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI055-BBI058 Departmental Elective-II' (p.2); L-T-P 3-0-0 from detailed syllabus. | Two printed name forms: DE-II pool table (p.3) 'Pharmacogenomics and Pharmacogenetics'; detailed-syllabus header (p.23) 'PHARMACOGENOMICS & PHARMACOGENETICS'. | Detailed-syllabus locator: p.23.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

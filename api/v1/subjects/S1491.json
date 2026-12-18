@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S1491",
+    "subject_id": "hse-for-offshore-and-petroleum-industries",
+    "subject": "HSE for offshore and petroleum industries",
+    "subject_name_print": "HSE for offshore and petroleum industries",
+    "primary_code": "REV061",
+    "all_codes": [
+      "REV061"
+    ],
+    "code_history_all": "REV061 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Safety assurance and assessment\nIntroduction to HSE - Safety assurance - Safety in design and operations -Organizing for safety - Hazard classification and assessment, Hazard evaluation and control - Hazop - Hazop case study - FMEA - Tutorial sheets [8]"
+      },
+      {
+        "no": 2,
+        "text": "Accident modeling, risk assessment & management\nDose assessment, safety regulations - Toxic releases- models and methods -Chemical risk analysis - Chemical exposure index (CEI) - Case studies in oil industries - Quantitative risk assessment - Fire and explosion models -Flammability diagrams - Exposure models - Fire and explosion: prevention methods - Event tree and fault tree analyses [8]"
+      },
+      {
+        "no": 3,
+        "text": "Environmental issues\nEnvironmental impact and management - Impact of oil and gas industry in marine environment -Oil hydrocarbons in marine environment - Chemical disposal of offshore industry [8]"
+      },
+      {
+        "no": 4,
+        "text": "Environmental Management\nEnvironmental management - Dispersion models and atmospheric pollution - Dispersion models continued - Hazard assessment [8]"
+      },
+      {
+        "no": 5,
+        "text": "Safety measures in design and operation\nSafety measure in oil and gas industry - Safety methods in design and operation -Process safety management - Software used in HSE [8]"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "National Safety Council Publication"
+      },
+      {
+        "no": 2,
+        "book": "Environmental Chemistry by Stanley E. Manahan, VIth Ed. Lewis Publishers, London"
+      },
+      {
+        "no": 3,
+        "book": "CPCB Green Book 4.www.moef.gov.in"
+      },
+      {
+        "no": 4,
+        "book": "O P Gupta, \" Environmental Chemistry, Khanna Publishing House."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted",
+    "source_scheme_line": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted (HSE for offshore and petroleum industries)",
+    "source_history": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_env_y3_scheme-syllabus_2018-19.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme row 6 prints subject type 'Core' though slot label is 'DEPTT. ELECTIVE COURSE-II' | Print quirks (btech_env_y3_scheme-syllabus_2018-19.pdf): unit lines print 'UNIT n - <title>' with printed unit titles kept inside unit text | reference numbering prints '3. CPCB Green Book 4.www.moef.gov.in' — item '4.' run in on the same line without break",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

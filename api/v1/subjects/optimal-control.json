@@ -1,0 +1,103 @@
+{
+  "data": {
+    "rr_id": "S2130",
+    "subject_id": "optimal-control",
+    "subject": "Optimal Control",
+    "subject_name_print": "EIC–801 Optimal Control",
+    "primary_code": "EIC-801",
+    "all_codes": [
+      "EIC-801"
+    ],
+    "code_history_all": "EIC-801 (2011-12, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "General Mathematical Procedures:\nFormulation of the optimal control Problem, Calculus of variations, Minimum principle, Dynamic Programming, Numerical Solution of Two-point Boundary value problem."
+      },
+      {
+        "no": 2,
+        "text": "Optimal Feedback Control:\nDiscrete-Time linear State regulator, Continuous-Time Linear state Regulator results of solve other linear problems, Suboptimal Linear regulators, Minimum-time Control of Linear Time-Invariant System."
+      },
+      {
+        "no": 3,
+        "text": "Stochastic Optimal Linear Estimation and Control\nStochastic processes and linear systems, Optimal Estimation for Linear Discrete time Systems Stochastic Optimal Linear Regulator,"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Gopal, “Modern Control Engineering”, New Age International Publishers."
+      },
+      {
+        "no": 2,
+        "book": "B.C. Kuo, “Digital Control Systems”, Oxford University Press"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Brain D.O. Anderson, John B. Moore, “Optimal control Linear Quadratic Methods”, Prentice Hall of India Private Limited"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted",
+    "source_scheme_line": "btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (EIC–801 Optimal Control)",
+    "source_history": "btech_ic_y4_syllabus_2011-12.pdf#37696a8dd3df79ac pp.as-drafted (first ingestion 2011-12)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_ic_y4_syllabus_2011-12.pdf",
+    "notes": "Print quirks (btech_ic_y4_syllabus_2011-12.pdf): Section header above this syllabus (p.12) prints 'THEORY CORE 8th SEMESTER'. | Scheme table (p.2 row 3) prints the name 'Optimal Control Systems'; the syllabus heading (p.12) prints 'EIC–801 Optimal Control' (en-dash in code). | Units IV & V are printed as ONE combined table row labelled 'IV & V' with a single Text No./Chapter cell (2/12) and 16 lectures (recorded under units key '4-5'). | Unit-3 text ends with a trailing comma 'Stochastic Optimal Linear Regulator,' (sic). | Reference Book author printed 'Brain D.O. Anderson' (sic); textbook 2 printed without a trailing period. | Printed lecture counts sum to 40 (8+8+8+16).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

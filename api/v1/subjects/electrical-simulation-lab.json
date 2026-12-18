@@ -1,0 +1,158 @@
+{
+  "data": {
+    "rr_id": "S0975",
+    "subject_id": "electrical-simulation-lab",
+    "subject": "Electrical Simulation Lab",
+    "subject_name_print": "ELECTRICAL SIMULATION LAB",
+    "primary_code": "EEE-453",
+    "all_codes": [
+      "EEE-453"
+    ],
+    "code_history_all": "EEE-453 (2009-10, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Irvine, Calif, “PSPICE Manual” Microsim Corporation, 1992."
+      },
+      {
+        "no": 2,
+        "book": "Paul W. Tuinenga, “SPICE : A guide to circuit Simulation and Analysis Using PSPICE”, Prentice Hall, 1992."
+      },
+      {
+        "no": 3,
+        "book": "M.H. Rashid, “SPICE for Circuits and Electronics Using PSPICE” Prentice Hall of India, 2000."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of various commands of PSPICE."
+      },
+      {
+        "no": 2,
+        "exp": "To determine node voltages and branch currents in a resistive network."
+      },
+      {
+        "no": 3,
+        "exp": "To obtain Thevenin’s equivalent circuit of a resistive network."
+      },
+      {
+        "no": 4,
+        "exp": "To obtain transient response of a series R-L-C circuit for step voltage input."
+      },
+      {
+        "no": 5,
+        "exp": "To obtain transient response of a parallel R-L-C circuit for step current input."
+      },
+      {
+        "no": 6,
+        "exp": "To obtain transient response of a series R-L-C circuit for alternating square voltage waveform."
+      },
+      {
+        "no": 7,
+        "exp": "To obtain frequency response of a series R-L-C circuit for sinusoidal voltage input."
+      },
+      {
+        "no": 8,
+        "exp": "To determine line and load currents in a three phase delta circuit connected to a 3-phase balanced ac supply."
+      },
+      {
+        "no": 9,
+        "exp": "To plot magnitude, phase and step response of a network function."
+      },
+      {
+        "no": 10,
+        "exp": "To determine z,y,g,h and transmission parameters of a two part network."
+      },
+      {
+        "no": 11,
+        "exp": "To obtain transient response of output voltage in a single phase half wave rectifier circuit using capacitance filter."
+      },
+      {
+        "no": 12,
+        "exp": "To obtain output characteristics of CE NPN transistor."
+      },
+      {
+        "no": 13,
+        "exp": "To obtain frequency response of a R-C coupled CE amplifier."
+      },
+      {
+        "no": 14,
+        "exp": "To obtain frequency response of an op-Amp integrator circuit."
+      },
+      {
+        "no": 15,
+        "exp": "To verify truth tables of NOT, ANDor OR gates implemented by NAND gates by plotting their digital input and output signals."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (ELECTRICAL SIMULATION LAB)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (L, T)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Header prints '(List of Experiments (PSPICE based)' (unbalanced parenthesis) — kept verbatim. | Printed note: 'Note: Select any 10 out of the following:'; experiment 15 prints 'ANDor OR' (typo) — kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Header prints unbalanced parenthesis ‘(List of Experiments (PSPICE based)’ — kept verbatim in notes_print. | No text books printed; only ‘Reference Books:’ (3 entries). | L-T-P printed far below the header line in the text layer (layout gap); values 0 0 2 as printed. | Print typo kept: ‘ANDor OR’ (item 15), ‘two part network’ (item 10).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

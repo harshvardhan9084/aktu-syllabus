@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S3049",
+    "subject_id": "wireless-communications-networks-lab",
+    "subject": "Wireless Communications Networks Lab",
+    "subject_name_print": "WIRELESS COMMUNICATIONS NETWORKS LAB",
+    "primary_code": "BAC653A",
+    "all_codes": [
+      "BAC653A",
+      "BAC-653A"
+    ],
+    "code_history_all": "BAC653A (2025-26, sem-6) / BAC-653A (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand network communication using the layered concept, Open System Interconnect (OSI) and the TCP/IP Model."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the services and features of various protocol layers in the data link layer."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate knowledge of multiple access to design an access technique for a particular application."
+      },
+      {
+        "no": 4,
+        "text": "Understand the protocols at different layers of a network hierarchy."
+      },
+      {
+        "no": 5,
+        "text": "Understand the principles and operations behind various application layer protocols like HTTP, SMTP, FTP."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write specifications of the latest desktops and laptops."
+      },
+      {
+        "no": 2,
+        "exp": "Familiarization with Networking Components and devices: LAN Adapters, Hubs, Switches, Routers etc."
+      },
+      {
+        "no": 3,
+        "exp": "Familiarization with Transmission media and Tools: Co-axial cable, UTP Cable, Crimping Tool, Connectors etc."
+      },
+      {
+        "no": 4,
+        "exp": "Preparing straight and cross cables"
+      },
+      {
+        "no": 5,
+        "exp": "Study of various LAN topologies and their creation using network devices, cables and computers."
+      },
+      {
+        "no": 6,
+        "exp": "Configuration of TCP/IP Protocols in Windows and Linux."
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of file and printer sharing."
+      },
+      {
+        "no": 8,
+        "exp": "Designing and implementing Class A, B, C Networks"
+      },
+      {
+        "no": 9,
+        "exp": "Subnet planning and its implementation"
+      },
+      {
+        "no": 10,
+        "exp": "Installation of ftp server and client."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (WIRELESS COMMUNICATIONS NETWORKS LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Text layer emits the title block 'BAC-653A WIRELESS COMMUNICATIONS NETWORKS LAB 0L:0T:2P 1 Credit' after the body content; visual print places the title at top of page 31 (block-order artifact, verified via word coordinates y=69). | No Virtual Lab link printed for this lab. | Experiments list prints without a lab title above it on the page (title at top per coordinates; list follows immediately). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S0209",
+    "subject_id": "applied-chemistry-for-sustainable-structure-material-design",
+    "subject": "Applied Chemistry for Sustainable Structure & Material Design",
+    "subject_name_print": "Applied Chemistry for Sustainable Structure & Material Design",
+    "primary_code": "AAS102A",
+    "all_codes": [
+      "AAS102A",
+      "AAS202A"
+    ],
+    "code_history_all": "AAS102A (2026-27, sem-1) / AAS202A (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the chemistry of construction materials including cement, concrete, steel, and polymers\", \"To apply principles of electrochemistry to analyze and prevent corrosion in structural systems\", \"To study the chemistry of water treatment and its relevance to civil engineering infrastructure\", \"To analyze the chemical basis of sustainable and green building materials\", \"To introduce chemistry of adhesives, sealants, coatings, and advanced composites for structural applications\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the chemistry of cement, concrete, and construction materials and their behavior"
+      },
+      {
+        "no": 2,
+        "text": "Apply electrochemical principles to analyze corrosion mechanisms and select protection strategies"
+      },
+      {
+        "no": 3,
+        "text": "Understand water chemistry and apply treatment principles to civil engineering water systems"
+      },
+      {
+        "no": 4,
+        "text": "Understand the chemistry of sustainable and green building materials and evaluate their performance"
+      },
+      {
+        "no": 5,
+        "text": "Apply chemistry of adhesives, coatings, and composites to structural design and retrofitting"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I –\nChemistry of Construction Materials:\nComposition and hydration chemistry of Portland cement, setting and hardening mechanisms, admixtures and their chemical action, types of concrete (fly ash, slag, silica fume blended), Plaster of paris, Ceremics and Refractory materials, chemistry of lime and gypsum"
+      },
+      {
+        "no": 2,
+        "text": "Unit II – Corrosion Science and Protection: Corrosion and factors influencing corrosion, Electrochemical theory of corrosion, galvanic corrosion, pitting corrosion, crevice corrosion, stress corrosion cracking, corrosion of reinforcement in concrete, cathodic protection, corrosion inhibitors, coatings and surface treatments"
+      },
+      {
+        "no": 3,
+        "text": "Unit III – Water Chemistry and Treatment: Physical and chemical properties of water, hardness and alkalinity, dissolved oxygen, BOD, COD, turbidity, coagulation and flocculation, sedimentation, filtration, disinfection (chlorination, UV, ozonation), wastewater treatment, Hardness removing methods (zeolite and ion exchange method) with numericals"
+      },
+      {
+        "no": 4,
+        "text": "Unit IV – Green and Sustainable Building Materials: Geopolymer chemistry, recycled aggregates, bio-based building materials (bamboo, hemp concrete), thermal insulation materials, cool roofs, Auto healing polymers, recycling of waste produced in constructions and building demolition"
+      },
+      {
+        "no": 5,
+        "text": "Unit V – Adhesives, Sealants, Coatings and Composites: Types and chemistry of adhesives (epoxy, polyurethane, acrylic), sealant chemistry, polymer coatings (epoxy, polyurea), anti-carbonation coatings, fiber-reinforced polymers (FRP) for structural retrofitting, carbon fiber composites, nanotechnology in construction materials, self-healing concrete"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Chemistry of Engineering Materials – C.V. Agarwal"
+      },
+      {
+        "no": 3,
+        "book": "Concrete Technology – M.S. Shetty"
+      },
+      {
+        "no": 4,
+        "book": "Corrosion Engineering – Fontana and Greene"
+      },
+      {
+        "no": 5,
+        "book": "Water Supply Engineering – S.K. Garg"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted",
+    "source_scheme_line": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (Applied Chemistry for Sustainable Structure & Material Design)",
+    "source_history": "btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ce_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ce_course-structure_2026-27.pdf): Print typo 'Ceremics' (for Ceramics) kept verbatim. | Unit I heading printed with line break 'Unit I –' / 'Chemistry of Construction Materials:' (dash separated from title).",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010144",
+        "branch": "Environmental Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

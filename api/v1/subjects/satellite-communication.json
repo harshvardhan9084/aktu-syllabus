@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S2634",
+    "subject_id": "satellite-communication",
+    "subject": "Satellite Communication",
+    "subject_name_print": "SATELLITE COMMUNICATION",
+    "primary_code": "KEC-062",
+    "all_codes": [
+      "KEC-062",
+      "BEC-061",
+      "EEC 021",
+      "EEC-069",
+      "NEN044"
+    ],
+    "code_history_all": "KEC-062 (2020-21, sem-6) -> BEC-061 (2024-25) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2024-25.pdf -> EEC 021 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> EEC-069 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf -> NEN044 () - codes printed with detailed syllabus in btech_en_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define and list the benefits of satellite communication."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate orbital mechanics principles of satellite communication systems and solve problems related to it."
+      },
+      {
+        "no": 3,
+        "text": "Describe a satellite link and identify ways to improve the link performance."
+      },
+      {
+        "no": 4,
+        "text": "Classify new technologies of satellite communication systems as per given specifications."
+      },
+      {
+        "no": 5,
+        "text": "Examine advanced technologies of satellite launching and describe the Indian satellite system."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 8, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Satellite Communication: History, Overview of Satellite Communication, Types of Satellite, Types of Orbit, Satellite services, Advantages & Applications of Satellite communication, Satellite Life phases, Space Debris, Introduction to Geo-synchronous and Geo-stationary satellites."
+      },
+      {
+        "no": 2,
+        "text": "Orbital Mechanics: Orbital Mechanics, Kepler’s Three laws of Planetary Motion, Developing the Equations of the orbit, Look Angle Determination, Earth Stations, Orbital Perturbations, Orbital effects in Communication system performance."
+      },
+      {
+        "no": 3,
+        "text": "Satellite Sub-systems: Seven segments of Satellite communication, Attitude and Orbit control systems, Telemetry, Tracking and command control system, Power supply system. Satellite Link Design: Basic transmission theory, System noise temperature and G/T ratio, Design of down link and uplink, Design of satellite links for specified C/N."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Various Satellite Systems: VSAT, Direct broadcast satellite television and radio, Satellite navigation and the Global positioning systems, GPS position location principle, GPS receivers and codes, Satellite Signal Acquisition, GPS navigation Message, GPS Signal Levels, Timing Accuracy, GPS Receiver Operation."
+      },
+      {
+        "no": 5,
+        "text": "Launchers & Advanced Technologies: Mechanism of Satellite launching, Launch Vehicles, Advanced launching tech like Space X, Intelligent Testing, Control and Decision making for Space, Inter Satellite Link. Indian Satellite Systems: History and Overview of Indian Satellite System, Achievements, GSLV, PSLV, Advanced Technology Vehicle."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.Pratt, A.Bostian, “Satellite Communications”, Wiley India, 2nd Edition,2006."
+      },
+      {
+        "no": 2,
+        "book": "D. Roddy, “Satellite Communications”, TMH, 4th Edition, 2001."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Digital Satellite Communications/ Tri T. Ha./ McGraw-Hill, 2nd Edition"
+      },
+      {
+        "no": 2,
+        "book": "D.C. Agrawal, Satellite communication, Khanna Publishers; 7th Edition."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (SATELLITE COMMUNICATION)",
+    "source_history": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (first ingestion 2020-21); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ece_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2024-25.pdf (T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, lpu...); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 021); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-069); EEC069 ownership recorded per the 2009-10 print (code-reassigned EEC069: owned by multimedia-system; name identity -> satellite-communication); : detailed syllabus ingested/verified from btech_en_y4_syllabus.pdf (codes+NEN044); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_syllabus_2020-21.pdf): A stray '7.' is printed before 'KEC-062' at the top of p.26. | Scheme list (p.3) prints 'Satellite  Communication' with a double space; subject page prints 'SATELLITE COMMUNICATION'. | No Reference Books section is printed for this subject (reference_books is an empty list, not an omission). | Text Book 3 prints slash-separated format: 'Digital Satellite Communications/ Tri T. Ha./ McGraw-Hill, 2nd Edition' (no trailing full stop). | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.23) prints code as 'BEC- 061' (hyphen split across lines). | Scheme table (p.3) prints elective pool range 'BEC-061-064' (Department Elective–III, with en-dash in 'Elective–III' as printed). | Unit III combines two topic blocks (Satellite Sub-systems; Satellite Link Design) with a single lectures value 8 — as printed; Unit V similarly combines Launchers & Advanced Technologies and Indian Satellite Systems. | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester/credit/marks not printed on the syllabus page (printed scheme table on p.2 covers SEMESTER-VIII rows only; the Elective-I/II semester scheme table is not part of this document) | subject_type from printed list header 'Elective – II' (p.3) and section header 'ELECTIVES II' (p.7); scheme equivalent 'Departmental Elective-III' naming appears only for the EEC 03* row | books printed under a single combined heading 'Text/ Reference Books:' | p.3 elective list prints the subject name as 'Satellite Communication' while the syllabus heading prints 'SATELLITE COMMUNICATIONS' | per-unit LECTURES column prints 8 for every unit | Print quirks (btech_en_syllabus_2009-10.pdf): Print typo kept: ‘antennasatellite’ (missing space/newline in print between ‘satellite antennas’ and ‘satellite link design’). | No reference books printed (only ‘Text Books:’). | Sub-headings within units kept inline as printed. | Print quirks (btech_en_y4_syllabus.pdf): Subject code printed as 'NEN-044' in detail heading but as 'NEN044' in scheme table | No reference books printed for this subject | No course outcomes (COs) printed in syllabus | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

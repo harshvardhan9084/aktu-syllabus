@@ -1,8 +1,8 @@
 {
   "name": "AKTU Syllabus Data API",
-  "api_version": "1.2.0",
-  "description": "Static JSON API for the institutes affiliated to Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow, and the courses/branches each institute offers.",
-  "generated_at": "2026-11-19T21:37:06+05:30",
+  "api_version": "1.3.0",
+  "description": "Static JSON API for the institutes affiliated to Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow: their courses and branches, and the subject syllabus of the 5-course charter (B.Tech / B.Pharm / BCA / MCA / MBA) — hierarchy: course -> branch -> subject.",
+  "generated_at": "2026-12-18T13:34:40+05:30",
   "source_repo": "https://github.com/harshvardhan9084/aktu-syllabus",
   "bases": {
     "github_pages": "https://harshvardhan9084.github.io/aktu-syllabus/",
@@ -11,7 +11,8 @@
   },
   "source_files": [
     "/data/raw/institutes.csv",
-    "/data/raw/branches.csv"
+    "/data/raw/branches.csv",
+    "/data/syllabus/syllabus_extreme_rich.csv"
   ],
   "rr_id": {
     "summary": "Every entity carries a frozen RR-ID identifying it across the API and future datasets (see /docs/rr-id-reference.md).",
@@ -20,18 +21,20 @@
       "C": "course = C + university serial (2 digits) + 2-digit course serial within that university",
       "B": "branch = B + university (2) + course (2) + 2-digit branch serial within that course; identifies a (course x branch) offering pair",
       "I": "institute = I + university serial (2 digits) + 3-digit institute serial",
-      "S": "RESERVED for future subjects = S + 4-digit flat serial (subjects are many-to-many with branches, so never hierarchical; relationships will be edge records carrying year/semester)"
+      "S": "subject = S + 4-digit flat serial (subjects are many-to-many with branches, so the ID is never hierarchical; subject x branch relationships are edge records carrying year/semester)"
     },
     "registry": "/api/v1/registry/rr-ids.json",
     "reference": "/docs/rr-id-reference.md",
-    "subjects": "S prefix is reserved for the future syllabus dataset (flat IDs; subject x branch relationships will be edge records carrying year/semester)."
+    "subjects": "S rr_ids are LIVE (v1.3.0): flat 4-digit IDs assigned to every subject of the trusted catalog; subject x branch relationships are edge records carrying year/semester on the edge."
   },
   "counts": {
     "institutes": 784,
     "unique_courses": 26,
     "branch_rows": 2571,
     "universities": 1,
-    "branch_pairs": 153
+    "branch_pairs": 153,
+    "subjects": 3080,
+    "subject_branch_edges": 3090
   },
   "endpoints": [
     {
@@ -75,7 +78,27 @@
       "path": "/api/v1/courses/{slug}.json",
       "count": 26,
       "example": "/api/v1/courses/bachelor-of-technology.json",
-      "description": "One course: every institute offering it."
+      "description": "One course: its branches (with subject counts) + common subjects. Institutes are indexed separately."
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/subjects.json",
+      "count": 3080,
+      "description": "Flat subject registry (5-course charter): codes, credits, semester, links to the full syllabus."
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/subjects/{subject_id}.json",
+      "count": 3080,
+      "example": "/api/v1/subjects/3-d-printingtechniques.json",
+      "description": "One subject: full syllabus (COs, units, books, marks) + provenance + course/branch edges."
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/subjects/{rr_id}.json",
+      "count": 3080,
+      "example": "/api/v1/subjects/S0001.json",
+      "description": "Same payload addressed by the frozen S rr_id."
     },
     {
       "method": "GET",
@@ -107,7 +130,7 @@
       "path": "/api/v1/branches/{rr_id}.json",
       "count": 153,
       "example": "/api/v1/branches/B010101.json",
-      "description": "One (course x branch) pair: every institute offering it."
+      "description": "One (course x branch) pair: the subject list (syllabus) + offering-institute count."
     },
     {
       "method": "GET",
@@ -123,6 +146,17 @@
     }
   ],
   "changelog": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-18T13:34:40+05:30",
+      "changes": [
+        "SUBJECTS ARE LIVE: the trusted AKTU syllabus catalog (asleep/syllabus_catalog, pinned commit ca91ded6) is ingested — 3,080 subjects of the 5-course charter with full syllabus content (COs, units, books, marks) and per-cell provenance",
+        "new endpoints: /api/v1/subjects.json + /api/v1/subjects/{subject_id}.json (and S-rr_id aliases); S rr_ids assigned from the append-only registry",
+        "hierarchy fixed: course pages now list branches (+ common subjects) instead of the institute-offering loop; branch pages now list subjects; institute listings stay in institutes.json / tree.json where they belong",
+        "subject x branch edges carry year/semester as printed (zero-guess: blanks stay blank); unmatched legacy branch prints reported in integrity.json",
+        "data/syllabus/syllabus_extreme_rich.csv published byte-identical from the trusted source"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-11-19T21:37:06+05:30",

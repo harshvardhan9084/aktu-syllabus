@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0509",
+    "subject_id": "cloud-computing-bca",
+    "subject": "Cloud Computing",
+    "subject_name_print": "Cloud Computing",
+    "primary_code": "BBC014",
+    "all_codes": [
+      "BBC014"
+    ],
+    "code_history_all": "BBC014 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concepts of Cloud Computing, key technologies, strengths and limitations of cloud computing."
+      },
+      {
+        "no": 2,
+        "text": "Develop the ability to understand and use the architecture to compute and storage cloud, service and models."
+      },
+      {
+        "no": 3,
+        "text": "Understand the application in cloud computing."
+      },
+      {
+        "no": 4,
+        "text": "Learn the key and enabling technologies that help in the development of cloud."
+      },
+      {
+        "no": 5,
+        "text": "Explain the core issues of cloud computing such as resource management and security."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Cloud Computing – Definition of Cloud – Evolution of Cloud Computing – Underlying Principles of Parallel and Distributed, History of Cloud Computing - Cloud Architecture - Types of Clouds - Business models around Clouds – Major Players in Cloud Computing-issues in Clouds - Eucalyptus - Nimbus - Open Nebula, CloudSim."
+      },
+      {
+        "no": 2,
+        "text": "Cloud Services: Types of Cloud services: Software as a Service-Platform as a Service –Infrastructure as a Service - Database as a Service - Monitoring as a Service –Communication as services. Service providers-Google, Amazon, Microsoft Azure, IBM, Sales force."
+      },
+      {
+        "no": 3,
+        "text": "Collaborating Using Cloud Services: Email Communication over the Cloud - CRM Management – Project Management- Event Management - Task Management – Calendar - Schedules - Word Processing – Presentation – Spreadsheet - Databases – Desktop - Social Networks and Groupware."
+      },
+      {
+        "no": 4,
+        "text": "Virtualization for Cloud: Need for Virtualization – Pros and cons of Virtualization – Types of Virtualization –System VM, Process VM, Virtual Machine monitor – Virtual machine properties - Interpretation and binary translation, HLL VM - supervisors – Xen, KVM, VMware, Virtual Box, Hyper-V."
+      },
+      {
+        "no": 5,
+        "text": "Security, Standards and Applications: Security in Clouds: Cloud security challenges – Software as a Service Security, Common Standards: The Open Cloud Consortium – The Distributed management Task Force – Standards for application Developers – Standards for Messaging – Standards for Security, End user access to cloud computing, Mobile Internet devices and the cloud. Hadoop – MapReduce – Virtual Box — Google App Engine – Programming Environment for Google App Engine"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "David E.Y. Sarna, “Implementing and Developing Cloud Application”, CRC press 2011."
+      },
+      {
+        "no": 2,
+        "book": "Lee Badger, Tim Grance, Robert Patt-Corner, Jeff Voas, NIST, Draft cloud computing synopsis and recommendation, May 2011."
+      },
+      {
+        "no": 3,
+        "book": "Anthony T Velte, Toby J Velte, Robert Elsenpeter, “Cloud Computing : A Practical Approach”, Tata McGraw-Hill 2010."
+      },
+      {
+        "no": 4,
+        "book": "Haley Beard, “Best Practices for Managing and Measuring Processes for On-demand Computing, Applications and Data Centers in the Cloud with SLAs”, Emereo Pty Limited, July 2008."
+      },
+      {
+        "no": 5,
+        "book": "G. J. Popek, R.P. Goldberg, “Formal requirements for virtualizable third generation Architectures, Communications of the ACM”, No.7 Vol.17, July 1974."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Cloud Computing)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): Elective-I pool subject (Sem-V); scheme values from printed 'Elective-I' scheme row (p.2). | RULES 1b course boundary: same-name subject(s) cloud-computing (BTech) in other course(s) kept separate; this row is BCA-only",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

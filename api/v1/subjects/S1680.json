@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S1680",
+    "subject_id": "introduction-to-data-science",
+    "subject": "Introduction to Data Science",
+    "subject_name_print": "Introduction to Data Science",
+    "primary_code": "BDS301",
+    "all_codes": [
+      "BDS301"
+    ],
+    "code_history_all": "BDS301 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental concepts of Data Science, its life cycle, data types, and applications in solving real-world problems."
+      },
+      {
+        "no": 2,
+        "text": "Apply statistical methods and exploratory data analysis techniques to summarize, analyze, and interpret datasets for informed decision-making."
+      },
+      {
+        "no": 3,
+        "text": "Develop Python programs using data science libraries to perform data analysis and implement the data science project development process."
+      },
+      {
+        "no": 4,
+        "text": "Analyze and preprocess datasets using data wrangling techniques and create effective visualizations for data interpretation."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the use of modern data science tools, ethical principles, AI agents, and their applications in real-world scenarios."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Data Science: Introduction to Data Science Definition, scope, and evolution of Data Science, Data Science Life Cycle, Data Analytics and Business Intelligence. Real-world applications, Overview of Big Data and its challenges. Structured vs. Unstructured Data, Data types, Overview of datasets, Data Collection, Preprocessing, Analysis, Visualization, and Model Building."
+      },
+      {
+        "no": 2,
+        "text": "Exploratory Data Analysis: Measures of Central Tendency, Measures of Dispersion. Scatter diagram, covariance, Correlation, Statistical Analysis, Hypothesis testing: t -Test, chi- square Test, F-Test, Z-Test, ANOVA"
+      },
+      {
+        "no": 3,
+        "text": "Programming in Data Science: Introduction to Python for Data Science Basic Syntax, Data Types, and Operators. Control Structure, Functions and Modules, Working with Data Science Libraries NumPy, Pandas, Scikit-Learn. Project Development Process, Problem Identification and Data Collection, Data Cleaning and Exploration, Model Selection and Implementation, Result Interpretation and Presentation."
+      },
+      {
+        "no": 4,
+        "text": "Data Wrangling, Prepossessing & Visualization (8) Data Cleaning & Preprocessing Handling missing values, removing duplicates, and outliers, Data transformation, Data Manipulation in Python, Working with NumPy and Pandas, Filtering, Sorting, Grouping, and Aggregation. Data Visualization Techniques Basics of Matplotlib and Seaborn, Types of Graphs: Bar Charts, Histograms, Box Plots, Scatter Plots, Line Graphs, Heatmaps, and Pair Plots."
+      },
+      {
+        "no": 5,
+        "text": "Data Science Tools, Ethics and Applications (8) Tools for Data Science: Introduction, Basics of Tableu, Basics of Power BI, Basics of R-Programming, Applications Ethics in Data Science, AI Agents, types and applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "“Python for Data Analysis: Data Wrangling with Pandas, NumPy, and IPython” by Wes McKinney (O'Reilly Media)"
+      },
+      {
+        "no": 2,
+        "book": "Data Science from Scratch: First Principles with Python\" by Joel Grus (O'Reilly Media)."
+      },
+      {
+        "no": 3,
+        "book": "Cathy O’Neil and Rachel Schutt. Doing Data Science, Straight Talk from The Frontline. O’Reilly. 2014."
+      },
+      {
+        "no": 4,
+        "book": "W. H. Inmon, \"Building the Data Warehouse\", 3rd edition."
+      },
+      {
+        "no": 5,
+        "book": "Anahory and Murray. Data warehousing in the real world, Pearson Education/Addison Wesley."
+      },
+      {
+        "no": 6,
+        "book": "Margaret Dunham, Data Mining: Introductory and Advanced Topics, Published by Prentice Hall."
+      },
+      {
+        "no": 7,
+        "book": "Jiawei Han, Micheline Kamber, \"Data Mining: Concepts and Techniques\","
+      },
+      {
+        "no": 8,
+        "book": "Morgan Kaufmann Publishers, 2002. (www.cs.sfu.ca/~han/DMbook.html). Alex Berson, Stephen J. Smith, \"Data Warehousing, Data Mining, & OLAP\", Tata Mcgraw- Hill, 2004."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted",
+    "source_scheme_line": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (Introduction to Data Science)",
+    "source_history": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ds_y2_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ds_y2_syllabus_2025-26.pdf): Readings list printed under label 'Suggested Readings:' (not 'Text books:'). | Unit-IV heading prints '(8)' inside the heading: 'Data Wrangling, Prepossessing & Visualization (8)'; typo 'Prepossessing' kept verbatim. Unit-V heading likewise ends '(8)'. | Reading 2 prints without opening quotation mark: 'Data Science from Scratch: First Principles with Python\" by Joel Grus'. | Readings 7-8 tangle: item 7 ends mid-citation; item 8 line contains the continuation 'Morgan Kaufmann Publishers, 2002. (www.cs.sfu.ca/~han/DMbook.html).' followed by unnumbered 'Alex Berson, Stephen J. Smith, \"Data Warehousing, Data Mining, & OLAP\", Tata Mcgraw- Hill, 2004.' | Print spellings kept: 'Tableu', 't -Test', 'chi- square Test'. | W9a2 probe: verified_complete @ textbooks_structured[6] at btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 p.24 (containment) — printed entry verified complete (verbatim print)",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010133",
+        "branch": "Data Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

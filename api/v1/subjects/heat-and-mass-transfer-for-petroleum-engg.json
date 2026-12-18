@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1452",
+    "subject_id": "heat-and-mass-transfer-for-petroleum-engg",
+    "subject": "Heat and Mass Transfer For Petroleum Engg.",
+    "subject_name_print": "RPE303: HEAT AND MASS TRANSFER FOR PETROLEM ENGG. (detail header; scheme row prints 'Heat and Mass Transfer For Petroleum Engg.')",
+    "primary_code": "RPE303",
+    "all_codes": [
+      "RPE303"
+    ],
+    "code_history_all": "RPE303 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic Concept: Introduction, mechanism of heat transfer. Conduction: Fourier's law of conduction; Conduction through plane and composite wall, Heat losses and insulation: critical thickness of insulation, selection of insulating materials. Convection: Natural and forced convection; heat transfer coefficients, convection in laminar and turbulent flows. Radiation: Radiant energy-distribution, Black body, Emissive power, Exchange of energy between two surfaces, View factor. Combined heat transfer by conduction, convection and radiation."
+      },
+      {
+        "no": 2,
+        "text": "Heat exchangers: Types of heat exchangers: Co-current and counter-current flows, design of double pipe heat exchanger and shell and tube heat exchanger. Boiling and condensation: Condensation: Filmwise and dropwise condensation, various type of condenser, Evaporators: Various types of evaporator, steam economy, single effect and multi effect evaporator."
+      },
+      {
+        "no": 3,
+        "text": "Diffusion and Theory of Mass transfer: Basic concept of diffusion, Fick‟s Law  of diffusion, Film theory and penetration theory, Convective mass transfer and Mass transfer coefficients. Distillation: Vapour-liquid equilibrium, Raoult‟s Law  and R elative volatility, Enthalpy concentration diagrams, Principles of distillation, Batch distillation with and without reflux, Steam distillation, Fractionating columns, Calculation of number of plates by McCabe-Thiele method, Optimum reflux, Principles of azeotropic and extractive distillations."
+      },
+      {
+        "no": 4,
+        "text": "Liquid–liquid extraction: Ternary liquid-liquid equilibrium, Batch and continuous liquid-liquid extraction, Stage calculation.Solid-liquid extraction: Single and multi stage extraction, Number of equilibrium stages. Gas Absorption and stripping: packing and packed tower design."
+      },
+      {
+        "no": 5,
+        "text": "Simultaneous Heat and Mass Transfer: Design of cooling towers and dehumidification systems, Drying - batch and continuous, mechanism of drying, design of batch and continuous dryers. Principal of crystallization."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Holman, J.P., “Heat Transfer”, 9th Ed., McGraw HillTreybal, R.E., “Mass Transfer Operation”, 3rd Ed., McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Kreith, F., Bohn M., Principles of Heat Transfer”, 6th Ed., Brooks Cole."
+      },
+      {
+        "no": 3,
+        "book": "Hewitt, G.F., Shires G.L., Bott T.R., “Process Heat Transfer”, Begell House."
+      },
+      {
+        "no": 4,
+        "book": "Incropera, F.P., Dewitt  D.P., “Fundamentals of  Heat and Mass Transfer”, 5th   Ed., John Wiley."
+      },
+      {
+        "no": 5,
+        "book": "Brown, G. G., “Unit Operations”, CBS Publishers."
+      },
+      {
+        "no": 6,
+        "book": "McCabe, W.L., Smith, J.C., Harriott, P., “Unit Operations of Chemical Engineering”,"
+      },
+      {
+        "no": 7,
+        "book": "Robert, E. Tryebal \"Mass transfer operations\" McGraw Hill"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_petroleum_y2_scheme-syllabus_2017-18.pdf#196c30b1f09eccf3 pp.as-drafted",
+    "source_scheme_line": "btech_petroleum_y2_scheme-syllabus_2017-18.pdf#196c30b1f09eccf3 pp.as-drafted (RPE303: HEAT AND MASS TRANSFER FOR PETROLEM ENGG. (detail header; scheme row prints 'Heat and Mass Transfer For Petroleu)",
+    "source_history": "btech_petroleum_y2_scheme-syllabus_2017-18.pdf#196c30b1f09eccf3 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_petroleum_y2_scheme-syllabus_2017-18.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_petroleum_y2_scheme-syllabus_2017-18.pdf): Scheme row (p.2): '5. RPE303 Heat and Mass Transfer For Petroleum Engg. 3-1-0 70 20 10 100 4'. | Detail header prints 'PETROLEM ENGG.' (for Petroleum) — kept verbatim; scheme row prints 'Petroleum Engg.'. | Unit III prints 'Fick‟s Law' and 'Raoult‟s Law' with the U+201F reversed-quote glyph (real print glyph, gap 0.0) and 'R elative volatility' with a stray space glyph inside 'Relative' (x≈383-385, gaps 0.0) — kept verbatim. | Unit IV prints glued 'Stage calculation.Solid-liquid extraction' (junction gap 0.00pt — genuinely glued in print); line-end hyphen 'liquid-/liquid' joined as 'liquid-liquid'. | Unit V prints 'Principal of crystallization' (for Principle) — kept verbatim. | Book list heading prints 'BOOKS' (no colon). | Book 1 prints two books in one numbered entry, glued as 'McGraw HillTreybal' (no space glyph, junction gap 0.00pt) — kept verbatim. | Book 2 prints 'Kreith, F., Bohn M., Principles of Heat Transfer”,' with no opening quote — kept verbatim. | Book 4 prints doubled spaces ('Dewitt  D.P.', 'Fundamentals of  Heat') — kept verbatim. | Book 6 ends with a trailing comma and no publisher/edition — printed incomplete, kept verbatim. | Book 7 prints 'Robert, E. Tryebal \"Mass transfer operations\"' (Tryebal for Treybal; name inverted) — kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": []
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

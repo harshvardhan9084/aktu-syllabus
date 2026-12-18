@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S0302",
+    "subject_id": "basic-signals-systems",
+    "subject": "Basic Signals & Systems",
+    "subject_name_print": "BASIC SIGNAL & SYSTEMS",
+    "primary_code": "KEE303",
+    "all_codes": [
+      "KEE303",
+      "REE303"
+    ],
+    "code_history_all": "KEE303 (2019-20, sem-3) -> REE303 (2017-18) - codes printed with detailed syllabus in btech_ee_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Engineering Mathematics",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Represent the various types of signals & systems and can perform mathematical operations on them."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the response of LTI system to Fourier series and Fourier transform and to evaluate their applications to network analysis."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the properties of continuous time signals and system using Laplace transform and determine the response of linear system to known inputs."
+      },
+      {
+        "no": 4,
+        "text": "Implement the concepts of Z transform to solve complex engineering problems using difference equations."
+      },
+      {
+        "no": 5,
+        "text": "Develop and analyze the concept of state-space models for SISO & MIMO system."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K2\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Pre- Requisites: Differential Equations. Introduction to Continuous Time Signals and Systems: Introduction to continuous time and discrete time signals, Classification of signals with their mathematical representation and characteristics. Transformation of independent variable, Introduction to various type of system, basic system properties. Analogous System: Linear& Rotational mechanical elements, force-voltage and force-current analogy, modeling of mechanical and electro-mechanical systems: Analysis of first and second order linear systems by classical method."
+      },
+      {
+        "no": 2,
+        "text": "Pre- Requisites: Fourier Series & Fourier Transform Fourier Transform Analysis: Exponential form and Compact trigonometric form of Fourier series, Fourier symmetry, Fourier transform: Properties, application to network analysis. Definition of DTFS, and DTFT, Sampling Theorem."
+      },
+      {
+        "no": 3,
+        "text": "Pre- Requisites: Laplace Transform Laplace Transform Analysis: Review of Laplace Transform, Properties of Laplace Transform, Initial & Final value Theorems, Inverse Laplace Transform, Convolution Theorem, Impulse response, Application of Laplace Transform to analysis of networks, waveform synthesis and Laplace Transform to complex waveforms"
+      },
+      {
+        "no": 4,
+        "text": "Pre- Requisites:Matrix Calculations. State – Variable analysis: Introduction, State Space representation of linear systems, Transfer function and state Variables, State Transition Matrix, Solution of state equations for homogeneous and non-homogeneous systems, Applications of State – Variable technique to the analysis of linear systems."
+      },
+      {
+        "no": 5,
+        "text": "Pre- Requisite: Z-Transforms. Z – Transform Analysis: Concept of Z – Transform& ROC, Z – Transform of common functions, Inverse Z – Transform, Initial & Final value Theorems, Applications to solution of difference equations, Properties of Z-transform."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Oppenhiem, Wilsky, Nawab, “Signals & Systems”, PHI"
+      },
+      {
+        "no": 2,
+        "book": "Anand Kumar, “Signals & Systems”, PHI"
+      },
+      {
+        "no": 3,
+        "book": "Choudhary D. Roy, “Network & Systems”, Wiley Eastern Ltd."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "David K. Cheng; “Analysis of Linear System”, Narosa Publishing Co"
+      },
+      {
+        "no": 2,
+        "book": "Donald E. Scott, “Introduction to circuit Analysis” Mc. Graw Hill"
+      },
+      {
+        "no": 3,
+        "book": "BP Lathi, “Linear Systems & Signals” Oxford University Press, 2008."
+      },
+      {
+        "no": 4,
+        "book": "IJ Nagrath, S.N. Saran, R. Ranjan and S. Kumar, “Signals and Systems”, TataMc.Graw Hill, 2001."
+      },
+      {
+        "no": 5,
+        "book": "ME Van-Valkenberg; “ Network Analysis”, Prentice Hall of India"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (BASIC SIGNAL & SYSTEMS)",
+    "source_history": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (first ingestion 2019-20); btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted (detailed syllabus ingested 2017-18); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_ee_y2_scheme-syllabus_2017-18.pdf (codes+REE303); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): Name mismatch between print forms: scheme table (p.2) prints 'Basic Signals & Systems', detail header (p.5) prints 'BASIC SIGNAL & SYSTEMS' — both kept (name=scheme form, name_print=detail header). | Each unit prints its own 'Pre- Requisites:'/'Pre- Requisite:' line as part of the printed unit text; kept verbatim inside the unit text. | Unit V text spans pp.6-7 (line-wrap joined). | Pre-requisite line printed: 'Pre-requisites of course: Basic Electrical Engineering, Engineering Mathematics'. | Printed typos kept verbatim: 'Oppenhiem, Wilsky', 'TataMc.Graw Hill', '“ Network Analysis”' (leading space), 'David K. Cheng;', 'Mc. Graw Hill', 'Linear& Rotational', 'various type of system'. | Subject code not printed in the detail section; code KEE303 taken from the p.2 scheme table. | Print quirks (btech_ee_y2_scheme-syllabus_2017-18.pdf): Unit headings printed inconsistently on p.7: 'UNIT I', 'UNIT II', 'UNIT-III', 'UNIT IV', 'UNIT-V'. | Printed typos kept verbatim: 'Oppenhiem', 'Wilsky', 'Mc.Graw Hill', 'Mc. Graw Hill'. | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): Scheme-table name prints 'Basic Signals & Systems' (p.2) while the detail header prints 'BASIC SIGNAL & SYSTEMS' (p.5); both printed forms kept (name=scheme form, name_print=detail header). | Each unit prints an embedded 'Pre- Requisites:' line before the unit body; kept verbatim inside the unit text. | Printed typos kept verbatim: 'Oppenhiem, Wilsky', 'Linear& Rotational', 'Pre- Requisites:Matrix Calculations.', 'Z – Transform& ROC', 'TataMc.Graw Hill', 'Van-Valkenberg', '“ Network Analysis”' (leading space inside quote), 'Mc. Graw Hill'. | Unit V (p.6) ends without a full stop after 'complex waveforms'; kept verbatim. | Pre-requisite printed as 'Pre-requisites of course: Basic Electrical Engineering, Engineering Mathematics' (p.5). | Subject code not printed in the detail section; code KEE303 taken from the p.2 scheme table. | W9a2 probe: print_garbled @ reference_books_structured[0] at btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d p.7 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

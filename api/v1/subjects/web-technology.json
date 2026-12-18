@@ -1,0 +1,160 @@
+{
+  "data": {
+    "rr_id": "S3035",
+    "subject_id": "web-technology",
+    "subject": "Web Technology",
+    "subject_name_print": "WEB TECHNOLOGY | detailed-doc print: Web Technology | detailed-doc print: WEB TECHNOLOGY | detailed-doc print: Web Technology | detailed-doc print: Web Technology (BCS502) | detailed-doc print: Web Technology (BCS502) | detailed-doc print: WEB TECHNO",
+    "primary_code": "KCS602",
+    "all_codes": [
+      "KCS602",
+      "BCS502",
+      "NCS504",
+      "BCS502H",
+      "RCS-052",
+      "KIT501",
+      "BEEZ061",
+      "KECZ-063",
+      "EIT-401",
+      "ECS-604"
+    ],
+    "code_history_all": "KCS602 'Web Technology' (2022-23 CSE-AI, sem-6, 3-1-0, 4 cr) - first print in registry -> BCS502 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> NCS504 (2015-16) - codes printed with detailed syllabus in btech_cse_syllabus_2015-16.pdf -> BCS502H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-052 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KIT501 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf -> BEEZ061 (2024-25) - codes printed with detailed syllabus in btech_electrical-computer_y3_syllabus_2024-25.pdf -> KECZ-063 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> EIT-401 (2009-10) - codes printed with detailed syllabus in btech_it_y2_scheme-syllabus_2009-10.pdf -> ECS-604 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2022-23 scheme: sessional CT 30 + TA 20 (=50), ESE 100, total 150. Scheme line prints 3-1-0 with 4 credits; the detailed-syllabus header prints 3-0-0 (internal misprint). Scheme line adopted: the 4-credit/150-mark arithmetic requires L+T=4.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamental concepts of web development, including the history, protocols, and tools. Apply HTML and XML in the development of web projects."
+      },
+      {
+        "no": 2,
+        "text": "Apply CSS for designing and styling web pages, including the use of CSS properties, styling elements, and advanced techniques for creating responsive web sites."
+      },
+      {
+        "no": 3,
+        "text": "Develop interactive web applications using JavaScript and AJAX, with a focus on scripting documents, forms, and networking concepts such as internet addressing and TCP/IP sockets."
+      },
+      {
+        "no": 4,
+        "text": "Design and implement server-side applications using Enterprise Java Beans (EJB) and Node.js, including the creation of JavaBeans, RESTful APIs, and database operations with MongoDB."
+      },
+      {
+        "no": 5,
+        "text": "Implement web server functionality using Servlets and Java Server Pages (JSP), focusing on handling HTTP requests, session tracking, and utilizing custom tag libraries for dynamic web content."
+      },
+      {
+        "no": 6,
+        "text": "Design interactive web applications using Servlets and JSP"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Introduction and Web Development Strategies, History of Web and Internet, Protocols Governing Web, Writing Web Projects, Connecting to Internet, Introduction to Internet services and tools, Introduction to client-server computing. Web Page Designing: HTML: List, Table, Images, Frames, forms, XML: Document type definition (DTD), XML schemes, Object Models, presenting and using XML, Using XML Processors: DOM and SAX."
+      },
+      {
+        "no": 2,
+        "text": "CSS: Creating Style Sheet, CSS Properties, CSS Styling (Background, Text Format, Controlling Fonts), Working with block elements and objects, Working with Lists and Tables, CSS Id and Class, Box Model (Introduction, Border properties, Padding Properties, Margin properties) CSS Advanced (Grouping, Dimension, Display, Positioning, Floating, Align, Pseudo class, Navigation Bar, Image Sprites, Attribute sector), CSS Color, Creating page Layout and Site Designs."
+      },
+      {
+        "no": 3,
+        "text": "Scripting: Java script: Introduction, documents, forms, statements, functions, objects, introduction to AJAX. Networking: Internet Addressing, InetAddress, Factory Methods, Instance Methods, TCP/IP Client Sockets, URL, URL Connection, TCP/IP Server Sockets, Datagram."
+      },
+      {
+        "no": 4,
+        "text": "Enterprise Java Bean: Creating a JavaBeans, JavaBeans Properties, Types of beans, Stateful Session bean, Stateless Session bean, Entity bean. Node.js: Introduction, Environment Setup, REPL Terminal, NPM (Node Package Manager) Callbacks Concept, Events, Packaging, Express Framework, Restful API. Node.js with MongoDB: MongoDB Create Database, Create Collection, Insert, delete, update, join, sort, query."
+      },
+      {
+        "no": 5,
+        "text": "Servlets: Servlet Overview and Architecture, Interface Servlet and the Servlet Life Cycle, Handling HTTP get Requests, Handling HTTP post Requests, Redirecting Requests to Other Resources, Session Tracking, Cookies, Session Tracking with Http Session Java Server Pages (JSP): Introduction, Java Server Pages Overview, A First Java Server Page Example, Implicit Objects, Scripting, Standard Actions, Directives, Custom Tag Libraries"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Burdman, Jessica, “Collaborative Web Development” Addison Wesley"
+      },
+      {
+        "no": 2,
+        "book": "Xavier, C, “Web Technology and Design”, New Age International"
+      },
+      {
+        "no": 2,
+        "book": "Ivan Bayross,” HTML, DHTML, Java Script, Perl & CGI”, BPB Publication"
+      },
+      {
+        "no": 3,
+        "book": "Hans Bergsten, “Java Server Pages”, SPD O’Reilly"
+      },
+      {
+        "no": 4,
+        "book": "Margaret Levine Young, “The Complete Reference Internet”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Greg Lim, “Beginning Node.js, Express & MongoDB Development”, 1 September 2020, Greg Lim"
+      },
+      {
+        "no": 6,
+        "book": "Shannon Bradshaw, Eoin Brazil, Kristina Chodorow, “MongoDB: The Definitive Guide, 3rd Edition”, December 2019, O'Reilly Media, Inc."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.23; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-2 (3-1-0 / CT 30 + TA 20 / TE 100 / 150 / 4 cr)",
+    "source_history": "B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (detailed syllabus ingested 2015-16); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new subject row built from the scheme line + full detailed syllabus (6 COs, 5 units, 9 textbooks).; 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (T, lpu, textbooks, kls); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (unit1, unit3, unit4, unit5, T, name_print); 2026-10-28 repair (RULES §1b, owner directive): BCA 2024-25/2025-26 draft content merged into this BTech row by the 18:30 run was REVERTED to the last clean verified state (commit 613ad63) - course boundaries are real; the BCA subjects are (re-)ingested as separate BCA rows.; course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2022-23: detailed syllabus ingested/verified from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (unit1, unit3, unit4, unit5, T, name_print); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (T, textbooks, name_print); 2022-23: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2022-23: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2015-16: detailed syllabus ingested/verified from btech_cse_syllabus_2015-16.pdf (codes+NCS504); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co4, textbooks, name_print, codes+BCS502H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-052); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (T, name_print); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT501); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (credit, textbooks, name_print, codes+BEEZ061); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-063); 2015-16: scheme-line corroboration from btech_it_syllabus_2015-16.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2009-10.pdf (codes+EIT-401); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-604); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "SIX course outcomes printed (CO1-CO6) - row carries co6_text (schema extended co1-co5 -> co1-co6 for this print). Detailed-syllabus header prints '3-0-0' vs scheme 3-1-0/4 cr (scheme adopted). 'HandlingHTTP' (missing space), 'Java script:', 'Schieldt', 'Custom Tag Libraries..' and the trailing comma of CO4's KL are printed quirks kept as-is (verified on the page image). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Detailed-syllabus header prints '3-0-0' while the Semester-VI curriculum table row prints 3-1-0 with credit 4; both kept verbatim (ltp from header, credit/marks from table). | This subject prints SIX course outcomes (CO 1..CO 6). | CO-4 KL prints a trailing comma 'K1, K2,' as printed; kept verbatim. | Printed typos kept verbatim: 'HandlingHTTP get Requests' (Unit-V), 'Custom Tag Libraries..' (double period), 'Herbert Schieldt' (book 5), 'Schildt' (book 8). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): CONFLICT: scheme row (p.3) prints L-T-P 3-1-0 (credit 4) while the subject's own DETAILED SYLLABUS prints '3-0-0' (p.27); scheme-row value recorded in ltp, both printed values preserved. | Six COs printed (CO 1..CO 5, then 'CO6' without space); CO-4 KL printed with trailing comma 'K1, K2,' - verbatim (p.27). | Typos verbatim: 'Herbert Schieldt' (book 5), 'XML schemes' (Unit-II), 'Custom Tag Libraries..' (Unit-V). | Scheme row name prints 'Web Technology ' with trailing space (p.3). | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): L-T-P print conflict inside document: DETAILED SYLLABUS header prints '3-0-0' (page 5, image-verified) while SEMESTER- V curriculum table prints L-T-P 3-1-0 with credit 4 (page 2, image-verified); both prints recorded, ltp field holds the scheme-table row. | Text book 3 prints 'Java Script' (JavaScript) - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): DETAILED SYLLABUS prints '3-0-0' but the Semester-V scheme table row (p.2) prints L3 T1 P0 with Credit 4 — discrepancy kept; ltp recorded from the subject's own printed '3-0-0'. | Unit-III proposed-lecture line printed with leading spaces before '08' (text-layer artifact). | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Detailed page header prints L-T-P '3-0-0' while Semester-VI scheme row (p.3) prints L=3 T=1 P=0 for KCS602 | This subject prints six course outcomes (CO 1..CO6); CO4 K-levels print with a trailing comma 'K1, K2,' and CO6 serial prints 'CO6' without space (kept verbatim) | Unit V prints 'HandlingHTTP get Requests' (missing space after Handling, kept verbatim) and 'Custom Tag Libraries..' with doubled period | Text book 5 prints 'Schieldt' (for Schildt) and 'Complete Reference:Java' without space; books 8-9 are printed at the top of page 23, separated from items 1-7 on page 22 | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): CO4 text ends '...database operations with MongoDB' with no closing period (as printed). | Unit-V: 'Session Tracking with Http Session Java Server Pages (JSP):' — the two topic paragraphs run together in the cell (no separator printed between 'Http Session' and 'Java Server Pages (JSP):'). | Text book 7 prints '”,   December 2019,' with extra spaces before 'December' (as printed). | Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): L-T-P mismatch inside document: Semester-VI scheme table prints 3-1-0 while the detailed syllabus page prints '3-0-0'; scheme table value recorded in ltp | Six course outcomes printed (CO1-CO6, unlike other subjects' five); sixth outcome label printed 'CO6' without space | CO 4 K-level cell prints trailing comma 'K1, K2,' (verified in word coordinates) | Unit-V ends 'Custom Tag Libraries..' with double period | Text book 5 prints 'Schieldt' (for Schildt) | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Detail heading prints code with a space: 'WEB TECHNOLOGY (BCS 502)' — scheme table prints 'BCS502' | CO table prints a SIXTH row after CO 5 repeating 'CO 1' with identical text an | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

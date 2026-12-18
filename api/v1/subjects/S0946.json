@@ -1,0 +1,158 @@
+{
+  "data": {
+    "rr_id": "S0946",
+    "subject_id": "electric-drives",
+    "subject": "Electric Drives",
+    "subject_name_print": "ELECTRIC DRIVES",
+    "primary_code": "BEE074",
+    "all_codes": [
+      "BEE074",
+      "EEE-702",
+      "REE701",
+      "KEE075",
+      "NEE701",
+      "NEN701",
+      "NEE-701"
+    ],
+    "code_history_all": "BEE074 (2025-26, sem-7) -> EEE-702 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> REE701 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf -> KEE075 (2021-22) - codes printed with detailed syllabus in btech_ee_y4_syllabus_2021-22.pdf; EEE033 printed on this 2009-10 scheme for this subject — code stays owned by neural-networks-and-fuzzy-system (the 2009-10 scheme's EEE-033 elective slot; that row was established with EEE-033 as primary from the same-session 2009-10 print family, while the Electric-Drives detail page prints EEE-702 — recorded doc01 print-quirk 'EEE-702/EEE-033'; equal-or-older print never takes a code from its published owner, RULES §3) per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner) -> NEE701 + NEN701 + NEE-701 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power Electronics, Electrical Machines-I & II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the operation of electric drives and its classification."
+      },
+      {
+        "no": 2,
+        "text": "Explain the electric drive stability and selection of motor power rating."
+      },
+      {
+        "no": 3,
+        "text": "Illustrate electric braking and its dynamics."
+      },
+      {
+        "no": 4,
+        "text": "Describe the types of DC drives and its control."
+      },
+      {
+        "no": 5,
+        "text": "Describe the types of AC drives and its control."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Electric Drive: Electric Drives and its parts, advantages of electric drives, Classification of electric drives, Speed-torque conventions and multi-quadrant operations, Constant torque and constant power operation, Types of load, Load torque: components, nature and classification."
+      },
+      {
+        "no": 2,
+        "text": "Dynamics of Electric Drive: Dynamics of motor-load combination, Steady state stability of Electric Drive, Transient stability of electric Drive. Selection of Motor Power rating: Thermal model of motor for heating and cooling, classes of motor duty, determination of motor power rating for continuous duty, short time duty and intermittent duty. Load equalization."
+      },
+      {
+        "no": 3,
+        "text": "Electric Braking: Purpose and types of electric braking, braking of dc, three phase induction and synchronous motors Dynamics During Starting and Braking: Calculation of acceleration time and energy loss during starting of dc shunt and three phase induction motors, methods of reducing energy loss during starting. Energy relations during braking, dynamics during braking."
+      },
+      {
+        "no": 4,
+        "text": "Power Electronic Control of DC Drives: Single phase and three phase controlled converter fed separately excited dc motor drives (continuous conduction only), dual converter fed separately excited dc motor drive, rectifier control of dc series motor. Supply harmonics, power factor and ripples in motor current Chopper control of separately excited dc motor and dc series motor."
+      },
+      {
+        "no": 5,
+        "text": "Power Electronic Control of AC Drives: Three Phase induction Motor Drive: Static Voltage control scheme, static frequency control scheme (VSI, CSI, and cyclo – converter based) static rotor resistance and slip power recovery control schemes. Three Phase Synchronous motor: Self-controlled scheme Special Drives: Switched Reluctance motor, Brushless dc motor. Selection of motor for particular applications"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "G.K. Dubey, “Fundamentals of Electric Drives”, Narosa publishing House."
+      },
+      {
+        "no": 2,
+        "book": "S.K.Pillai, “A First Course on Electric Drives”, New Age International."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M.Chilkin, “Electric Drives”,Mir Publishers, Moscow."
+      },
+      {
+        "no": 2,
+        "book": "Mohammed A. El-Sharkawi, “Fundamentals of Electric Drives”, Thomson Asia, Pvt. Ltd. Singapore."
+      },
+      {
+        "no": 3,
+        "book": "N.K. De and Prashant K.Sen, “Electric Drives”, Prentice Hall of India Ltd."
+      },
+      {
+        "no": 4,
+        "book": "V.Subrahmanyam, “Electric Drives: Concepts and Applications”, Tata McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (ELECTRIC DRIVES)",
+    "source_history": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (first ingestion 2025-26); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (detailed syllabus ingested 2021-22); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ee-en_y4_syllabus_2025-26.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-702); 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (codes+REE701); 2021-22: detailed syllabus ingested/verified from btech_ee_y4_syllabus_2021-22.pdf (codes+KEE075); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_en_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); EEE033 2009-10 scheme print recorded as narrative; ownership stays with neural-networks-and-fuzzy-system (the 2009-10 scheme's EEE-033 elective slot; that row was established with EEE-033 as primary from the same-session 2009-10 print family, while the Electric-Drives detail page prints EEE-702 — recorded doc01 print-quirk 'EEE-702/EEE-033'; equal-or-older print never takes a code from its published owner, RULES §3); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE701,NEN701,NEE-701); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); NEN701 ownership recorded per the  print (code-reassigned NEN701: owned by health-safety-and-environment; name identity -> electric-drives); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee-en_y4_syllabus_2025-26.pdf): Departmental Elective-IV list (p.2) prints 'BEE074: Electric Drives'; syllabus page header (p.12) prints 'BEE074: ELECTRIC DRIVES' (all caps). | Unit-2 print 'intermittent duty., Load equalization' double punctuation kept verbatim (p.12). | Run-in subheadings without separators kept verbatim: 'motors Dynamics During Starting and Braking:' (Unit-3), 'current Chopper control' (Unit-4), 'Self-controlled scheme Special Drives:' (Unit-5) (pp.12). | Textbook 1 print 'Narosa publishing House' (lowercase 'publishing') kept verbatim (p.12). | Reference Books list (p.13) prints item numbers as '1 2 3 4' without dots; kept verbatim. | Scheme-row marks/mode taken from pool row 2 'BEE07* Departmental Elective-IV' of VII-semester scheme (p.2); syllabus page itself prints no marks. | Print quirks (btech_ee_syllabus_2009-10.pdf): Unit-II prints 'intermittent duty.Load equalization' (missing space) — kept verbatim. | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): scheme row p.2 prints name 'ELECTRICAL DRIVES'; detail page p.4 prints 'ELECTRIC DRIVES' | print typo 'intermittent duty.,' double punctuation in Unit-II; sub-heading 'Selection of Motor Power rating:' runs on after previous line | marks/L-T-P/credit from scheme row p.2 (detail page prints only L T P: 3 1 0 and 4 Credit) | detail pages pp.4-5; no COs/objectives printed | Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - V' pool list (p.2, 'KEE075: Electric drives'); the detail page (pp.14-15) does not print its own code | Pool-list print 'Electric drives' (lowercase d) vs detail-page title 'ELECTRIC DRIVES' (both verbatim) | Unit-V spans pp.14-15 (continues on p.15 with 'Three Phase Synchronous motor: Self controlled scheme...') | Printed artifacts kept verbatim: 'intermittent duty., Load equalization', 'Transient stability of electric Drive Selection of Motor Power rating' (run-on), reference item 1 printed as '1 M.Chilkin, ...',Mir Publishers, Moscow.' | Print quirks (btech_en_syllabus_2009-10.pdf): Syllabus header prints code ‘EEE –702’ but the Elective-III pool row prints ‘EEE-033 4 Electric Drives’ — both printed codes recorded. | Sub-headings within units kept inline as printed. | Print typo kept: ‘Types of load,Load torque’ (missing space). | Reference book numbering restarts at 1, as printed. | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEE075 printed only in the Department Elective - V pool list (p.2), not on the subject page. Pool list prints name as 'Electric drives'. | Reference Books printed without dots after the item numbers ('1 M.Chilkin', '2 Mohammed A. El-Sharkawi', '3 N.K. De', '4 V.Subrahmanyam') — verbatim. | Unit II prints 'intermittent duty., Load equalization' (stray period before comma) — kept verbatim. | Printed spellings kept verbatim: 'Narosa publishing House', 'S.K.Pillai', 'K.Sen'. | Unit-II prints 'Selection of Motor Power rating:' (lowercase 'rating' in print) — kept verbatim. | Print quirks (btech_ee_y4_syllabus.pdf): Header code printed as 'NEE701/NEN 701' while scheme table uses 'NEE-701' | L T P values printed right-aligned on page 3 | Print quirks (btech_en_y4_syllabus.pdf): Code printed as 'NEE701/NEN 701' with space in 'NEN 701' on detail page; scheme table on page 1 lists code as 'NEN701'",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

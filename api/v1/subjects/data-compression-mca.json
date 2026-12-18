@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0735",
+    "subject_id": "data-compression-mca",
+    "subject": "DATA COMPRESSION",
+    "subject_name_print": "DATA COMPRESSION",
+    "primary_code": "MCA404/(3)",
+    "all_codes": [
+      "MCA404/(3)",
+      "NBC-8053"
+    ],
+    "code_history_all": "MCA404/(3) (2004-05) -> NBC-8053 (2016-17) - codes printed with detailed syllabus in mca-dd_y4-5_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Compression Techniques: Loss less compression, Lossy Compression, Measures of performance, Modeling and coding, \nMathematical Preliminaries for Lossless compression: A brief introduction to information theory, Models: Physical \nmodels, Probability models, Markov models, composite source model, Coding: uniquely decodable codes, Prefix codes."
+      },
+      {
+        "no": 2,
+        "text": "The Huffman coding algorithm: Minimum variance Huffman codes, Adaptive Huffman coding: Update procedure, \nEncoding procedure, Decoding procedure. Golomb codes, Rice codes, Tunstall codes, Applications of Hoffman coding: \nLoss less image compression, Text compression, Audio Compression."
+      },
+      {
+        "no": 3,
+        "text": "Coding a sequence, Generating a binary code, Comparison of Binary and Huffman coding, Applications: Bi-level image \ncompression-The JBIG standard, JBIG2, Image compression. Dictionary Techniques: Introduction, Static Dictionary: \nDiagram Coding, Adaptive Dictionary. The LZ77 Approach, The LZ78 Approach, Applications: File Compression-UNIX \ncompress, Image Compression: The Graphics Interchange Format (GIF), Compression over Modems: V.42 bits, \nPredictive Coding: Prediction with Partial match (ppm): The basic algorithm, The ESCAPE SYMBOL, length of context, \nThe Exclusion Principle, The Burrows-Wheeler Transform: Move-to-front coding, CALIC, JPEG-LS, Multi-resolution \nApproaches, Facsimile Encoding, Dynamic Markoy Compression."
+      },
+      {
+        "no": 4,
+        "text": "Distortion criteria, Models, Scalar Ouantization: The Quantization problem, Uniform Quantizer, Adaptive Quantization, \nNon uniform Quantization."
+      },
+      {
+        "no": 5,
+        "text": "..."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Khalid Sayood, Introduction to Data Compression, Morgan Kaufmann Publishers"
+      },
+      {
+        "no": 2,
+        "book": "Elements of Data Compression,Drozdek, Cengage Learning"
+      },
+      {
+        "no": 3,
+        "book": "Introduction to Data Compression, Second Edition,Khalid Sayood, The Morgan aufmann Series"
+      },
+      {
+        "no": 4,
+        "book": "Data Compression: The Complete Reference 4th Edition by David Salomon, Springer"
+      },
+      {
+        "no": 5,
+        "book": "T ext Compression1st Edition by Timothy C. Bell Prentice Hall."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (DATA COMPRESSION)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2016-17: detailed syllabus ingested/verified from mca-dd_y4-5_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): L T P 3 1 0 table row appears after Unit-III | Stray question mark after 'Coding?' in Unit-I | En dash with spaces in 'Bi –level' | subject_id 'data-compression' is owned by another course's row; id suffixed to 'data-compression-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:data-compression — kept separate; course boundaries are real. | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Typo: 'Hoffman' should be 'Huffman' in Unit II | Typo: 'Markoy' should be 'Markov' in Unit III | Typo: 'Ouantization' should be 'Quantization' in Unit IV | Missing space: 'VectorQuantizers' in Unit V | Missing space: 'T ext Compression' in textbook 5 | Typo: 'aufmann' should be 'Kaufmann' in textbook 3 | Textbook numbering includes leading digits in items 4 and 5 (e.g., '4.Data Compression' and '5.T ext Compression') | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

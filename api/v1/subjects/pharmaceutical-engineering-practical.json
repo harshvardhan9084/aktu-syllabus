@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S2203",
+    "subject_id": "pharmaceutical-engineering-practical",
+    "subject": "Pharmaceutical Engineering – Practical",
+    "subject_name_print": "BP308P - PHARMACEUTICAL ENGINEERING (Practical)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP308P (2017-18, sem-3) - BP308P slot print owned by pharmaceutical-engineering per the 2019-20 era scheme (primary-code claimant, newest session (B06-prep rule 2/3)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 0,
+    "T": 0,
+    "P": 4,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 5,
+      "sessional_ta": 10,
+      "sessional_total": 15,
+      "ese_te_pe": 35,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of radiation constant of brass, iron, unpainted and painted glass."
+      },
+      {
+        "no": 2,
+        "exp": "Steam distillation – To calculate the efficiency of steam distillation."
+      },
+      {
+        "no": 3,
+        "exp": "To determine the overall heat transfer coefficient by heat exchanger."
+      },
+      {
+        "no": 4,
+        "exp": "Construction of drying curves (for calcium carbonate and starch)."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of moisture content and loss on drying."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of humidity of air – i) From wet and dry bulb temperatures –use of Dew point method."
+      },
+      {
+        "no": 7,
+        "exp": "Description of Construction working and application of Pharmaceutical Machinery such as rotary tablet machine, fluidized bed coater, fluid energy mill, de humidifier."
+      },
+      {
+        "no": 8,
+        "exp": "Size analysis by sieving – To evaluate size distribution of tablet granulations – Construction of various size frequency curves including arithmetic andlogarithmic probability plots."
+      },
+      {
+        "no": 9,
+        "exp": "Size reduction: To verify the laws of size reduction using ball mill and determining Kicks, Rittinger’s, Bond’s coefficients, power requirement and critical speed of Ball Mill."
+      },
+      {
+        "no": 10,
+        "exp": "Demonstration of colloid mill, planetary mixer, fluidized bed dryer, freeze dryer and such othermajor equipment."
+      },
+      {
+        "no": 11,
+        "exp": "Factors affecting Rate of Filtration and Evaporation (Surface area, Concentration and Thickness/ viscosity"
+      },
+      {
+        "no": 12,
+        "exp": "To study the effect of time on the Rate of Crystallization."
+      },
+      {
+        "no": 13,
+        "exp": "To calculate the uniformity Index for given sample by using Double Cone Blender."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted",
+    "source_scheme_line": "bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted (BP 308P | Pharmaceutical Engineering – Practical | 4 | 5 | 10 | 4 Hr | 15 | 35 | 4 Hrs | 50 | - | 2)",
+    "source_history": "bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted (first ingestion 2017-18); bpharm_y2_scheme-syllabus_2017-18.pdf#328b747839564a48 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from bpharm_y2_scheme-syllabus_2017-18.pdf; 2017-18: detailed syllabus ingested/verified from bpharm_y2_scheme-syllabus_2017-18.pdf (L, T); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP308P dropped to narrative (owner: pharmaceutical-engineering)",
+    "notes": "Print quirks (bpharm_y2_scheme-syllabus_2017-18.pdf): Scheme table (p.1) prints the code as 'BP 308P' with embedded space; syllabus page (p.16) prints 'BP308P'. | Experiments printed with Roman numerals I-XIII (renumbered 1-13 here, texts verbatim). | Printed spellings kept verbatim: 'andlogarithmic' (exp 8), 'othermajor' (exp 10); exp 11 has no closing parenthesis in print (p.16). | No Recommended Books printed for this practical (printed blank). | code-reuse: printed code(s) BP308P also owner-row(s) pharmaceutical-engineering (PHARMACEUTICAL ENGINEERING) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

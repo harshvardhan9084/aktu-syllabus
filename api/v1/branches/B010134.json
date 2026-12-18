@@ -8,28 +8,63 @@
       "rr_id": "C0101",
       "slug": "bachelor-of-technology"
     },
-    "institute_count": 3,
-    "institutes": [
+    "offering_institute_count": 3,
+    "subject_count": 3,
+    "subjects": [
       {
-        "rr_id": "I01016",
-        "institute_code": "032",
-        "institute_name": "ABES ENGG.COLLEGE,GHAZIABAD"
+        "rr_id": "S2296",
+        "subject_id": "physics-of-electrical-engineering-materials",
+        "subject": "Physics of Electrical Engineering Materials",
+        "primary_code": "AAS101D",
+        "semester_slots": "1",
+        "program_year": "1",
+        "subject_type": "core",
+        "credit": 3,
+        "L": 3,
+        "T": null,
+        "P": null,
+        "has_detailed_syllabus": true,
+        "detail": "/api/v1/subjects/physics-of-electrical-engineering-materials.json",
+        "detail_by_rr_id": "/api/v1/subjects/S2296.json"
       },
       {
-        "rr_id": "I01411",
-        "institute_code": "192",
-        "institute_name": "G.L. BAJAJ INSTITUTE OF TECHNOLOGY & MANAGEMENT,GAUTAM BUDDH NAGAR"
+        "rr_id": "S2370",
+        "subject_id": "power-system-faults-analysis-protection",
+        "subject": "Power System Faults: Analysis & Protection",
+        "primary_code": "BEEZ701",
+        "semester_slots": "7",
+        "program_year": "2",
+        "subject_type": "core",
+        "credit": 3,
+        "L": 3,
+        "T": null,
+        "P": null,
+        "has_detailed_syllabus": true,
+        "detail": "/api/v1/subjects/power-system-faults-analysis-protection.json",
+        "detail_by_rr_id": "/api/v1/subjects/S2370.json"
       },
       {
-        "rr_id": "I01428",
-        "institute_code": "222",
-        "institute_name": "I.T.S. ENGG.COLLEGE,GAUTAM BUDDH NAGAR"
+        "rr_id": "S2381",
+        "subject_id": "power-systems-faults-analysis-protection-lab",
+        "subject": "Power Systems Faults Analysis & Protection Lab",
+        "primary_code": "BEEZ751",
+        "semester_slots": "7",
+        "program_year": "2",
+        "subject_type": "lab",
+        "credit": 1,
+        "L": null,
+        "T": null,
+        "P": 2,
+        "has_detailed_syllabus": true,
+        "detail": "/api/v1/subjects/power-systems-faults-analysis-protection-lab.json",
+        "detail_by_rr_id": "/api/v1/subjects/S2381.json"
       }
-    ]
+    ],
+    "note": "Subjects from the trusted AKTU syllabus catalog (zero-guess, provenance-carrying). Institutes offering this pair are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
     "count": 3
   }
 }

@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S2811",
+    "subject_id": "tax-planning-and-management",
+    "subject": "TAX PLANNING AND MANAGEMENT",
+    "subject_name_print": "TAX PLANNING AND MANAGEMENT",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Nature and scope of tax planning: Nature, Objectives of   Tax management. Assessment of tax. Financial year.  Assessee - types Residential status Non-resident Indians."
+      },
+      {
+        "no": 2,
+        "text": "Tax on individual income:  Salaries. Standard deduction.  Valuation of Perquisites Calculation  of tax  etc.  Tax deductible at source."
+      },
+      {
+        "no": 3,
+        "text": "Corporate income tax:  Tax concession and incentives for corporate decision. Tax planning for depreciation; Treatment of losses & unabsorbed items; Carry forward and set off  losses.   Tax and business reorganization: merger and amalgamation. Tax appeals; Revision & Review"
+      },
+      {
+        "no": 4,
+        "text": "Wealth tax on closely held companies; Valuation of assets; Filing of returns; Assessment; Appeals; Review; Revision and Rectification"
+      },
+      {
+        "no": 5,
+        "text": "Central Excise Act 1994 and Excise planning; Customer Protection Act 1962 and Customers planning. (working knowledge is required for these )"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Bhatia H L- Public Finance (Vikas) 1999, 20th ed."
+      },
+      {
+        "no": 2,
+        "book": "Lakhotia R N- How to Save Wealth Tax (Vision Book) 2001, 9th ed."
+      },
+      {
+        "no": 3,
+        "book": "Palkhiwala- Income Tax (Tripathi Publication)"
+      },
+      {
+        "no": 4,
+        "book": "Prasad Bhagwati- Income Tax Law & Practice (Vishwa Prakashan) 1997, 23rd ed."
+      },
+      {
+        "no": 5,
+        "book": "Santaram R- Tax Planning by Reports (Taxman) 1978."
+      },
+      {
+        "no": 6,
+        "book": "Singhania V K- Direct Taxes, Law & Practice (Taxman) 2002."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted",
+    "source_scheme_line": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted (TAX PLANNING AND MANAGEMENT)",
+    "source_history": "mba_syllabus.pdf#69dc350828669675 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from mba_syllabus.pdf",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mba_syllabus.pdf): Code printed as 'MBA-FM 4' with space before 4 | 'Customer Protection Act 1962' appears to be a typo (possibly 'Customs'), printed verbatim | Unit I has irregular spacing: 'Objectives of   Tax management' and 'Assessee - types Residential status Non-resident Indians.' appear to lack proper punctuation/line breaks | Session counts per unit: 8, 10, 10, 6, 6 (total 40) | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Code MBAFM4 prints on this subject in the  scheme, but the code is owned by tax-panning-financial-reporting from its 2004-05 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.58 < 0.84 = different subject, not a print variant)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

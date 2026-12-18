@@ -1,0 +1,265 @@
+{
+  "data": {
+    "rr_id": "S2081",
+    "subject_id": "object-oriented-programming-with-java",
+    "subject": "Object Oriented Programming with Java",
+    "subject_name_print": "Object Oriented Programming with Java | detailed-doc print: BCS403 Object Oriented Programming with Java | detailed-doc print: BCS403 Object Oriented Programming with Java | detailed-doc print: Object Oriented Programming with Java | detailed-doc pri",
+    "primary_code": "BCS403",
+    "all_codes": [
+      "BCS403",
+      "BEEZ052"
+    ],
+    "code_history_all": "NEW 2023-24 (replaces the retired KCS403 Microprocessor slot, 3-1-0 / 4 cr) -> BEEZ052 (2024-25) - codes printed with detailed syllabus in btech_electrical-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Develop the object-oriented programming concepts using Java"
+      },
+      {
+        "no": 2,
+        "text": "Implement exception handling, file handling, and multi-threading in Java"
+      },
+      {
+        "no": 3,
+        "text": "Apply new java features to build java programs."
+      },
+      {
+        "no": 4,
+        "text": "Analyse java programs with Collection Framework"
+      },
+      {
+        "no": 5,
+        "text": "Test web and RESTful Web Services with Spring Boot using Spring Framework concepts"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Why Java, History of Java, JVM, JRE, Java Environment, Java Source File Structure, and Compilation. Fundamental, Programming Structures in Java: Defining Classes in Java, Constructors, Methods, Access Specifies, Static Members, Final Members, Comments, Data types, Variables, Operators, Control Flow, Arrays & String. Object Oriented Programming: Class, Object, Inheritance Super Class, Sub Class, Overriding, Overloading, Encapsulation, Polymorphism, Abstraction, Interfaces, and Abstract Class. Packages: Defining Package, CLASSPATH Setting for Packages, Making JAR Files for Library Packages, Import and Static Import Naming Convention For Packages"
+      },
+      {
+        "no": 2,
+        "text": "Exception Handling: The Idea behind Exception, Exceptions & Errors, Types of Exception, Control Flow in Exceptions, JVM Reaction to Exceptions, Use of try, catch, finally, throw, throws in Exception Handling, In-built and User Defined Exceptions, Checked and Un-Checked Exceptions. Input /Output Basics: Byte Streams and Character Streams, Reading and Writing File in Java. Multithreading: Thread, Thread Life Cycle, Creating Threads, Thread Priorities, Synchronizing Threads, Inter-thread Communication."
+      },
+      {
+        "no": 3,
+        "text": "Java New Features: Functional Interfaces, Lambda Expression, Method References, Stream API, Default Methods, Static Method, Base64 Encode and Decode, ForEach Method, Try-with-resources, Type Annotations, Repeating Annotations, Java Module System, Diamond Syntax with Inner Anonymous Class, Local Variable Type Inference, Switch Expressions, Yield Keyword, Text Blocks, Records, Sealed Classes"
+      },
+      {
+        "no": 4,
+        "text": "Java Collections Framework: Collection in Java, Collection Framework in Java, Hierarchy of Collection Framework, Iterator Interface, Collection Interface, List Interface, ArrayList, LinkedList, Vector, Stack, Queue Interface, Set Interface, HashSet, LinkedHashSet, SortedSet Interface, TreeSet, Map Interface, HashMap Class, LinkedHashMap Class, TreeMap Class, Hashtable Class, Sorting, Comparable Interface, Comparator Interface, Properties Class in Java."
+      },
+      {
+        "no": 5,
+        "text": "Spring Framework: Spring Core Basics-Spring Dependency Injection concepts, Spring Inversion of Control, AOP, Bean Scopes- Singleton, Prototype, Request, Session, Application, Web Socket, Auto wiring, Annotations, Life Cycle Call backs, Bean Configuration styles Spring Boot: Spring Boot Build Systems, Spring Boot Code Structure, Spring Boot Runners, Logger, BUILDING RESTFUL WEB SERVICES, Rest Controller, Request Mapping, Request Body, Path Variable, Request Parameter, GET, POST, PUT, DELETE APIs, Build Web Applications"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Herbert Schildt, \"Java The complete reference\", McGraw Hill Education"
+      },
+      {
+        "no": 2,
+        "book": "Craig Walls, “Spring Boot in Action” Manning Publication"
+      },
+      {
+        "no": 1,
+        "book": "Steven Holzner, “Java Black Book”, Dreamtech."
+      },
+      {
+        "no": 2,
+        "book": "Balagurusamy E, “Programming in Java”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Java: A Beginner’s Guide by Herbert Schildt, Oracle Press"
+      },
+      {
+        "no": 4,
+        "book": "Greg L. Turnquist “Learning Spring Boot 2.0 - Second Edition”, Packt Publication"
+      },
+      {
+        "no": 1,
+        "book": "AJ Henley Jr (Author), Dave Wolf, “Introduction to Java Spring Boot: Learning by Coding”, Independently Published"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Steven Holzner, “Java Black Book”, Dreamtech."
+      },
+      {
+        "no": 2,
+        "book": "Balagurusamy E, “Programming in Java”, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Java: A Beginner’s Guide by Herbert Schildt, Oracle Press"
+      },
+      {
+        "no": 4,
+        "book": "Greg L. Turnquist “Learning Spring Boot 2.0 - Second Edition”, Packt Publication"
+      },
+      {
+        "no": 5,
+        "book": "AJ Henley Jr (Author), Dave Wolf, “Introduction to Java Spring Boot: Learning by Coding”, Independently Published"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 pp.15-16; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted; btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.3 SN-5 (2-1-0 / 3 cr)",
+    "source_history": "No K-era counterpart: 2021-22 slot SN-5 was KCS403 Microprocessor (retired).; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (detailed syllabus ingested 2025-26); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "NEW subject 2023-24. It replaces retired KCS403 Microprocessor (3-1-0, 4 cr, 150 marks). Microprocessor, its lab KCS452 and the whole 8085/8086 line are dropped from the CSE-family scheme and have NO rows in this registry.; 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (unit1, unit2, unit5, lpu, textbooks, refbooks, kls, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_cyber-security_y2_syllabus_2026-27.pdf (unit1, unit3, unit4, co4, textbooks, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_ds_y2_syllabus_2025-26.pdf (name_print); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit1, unit3, unit4, co4, L, T, textbooks, kls...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirk: the source prints 'Text Books' with 2 entries, then re-numbers 1-5 WITHOUT a 'Reference Books' heading; the 5 re-numbered entries are the reference books (understanding: heading omitted by the typist). | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Scheme row prints L=2 T=1 (Cr 3) but the syllabus 'DETAILED SYLLABUS' header prints '3-1-0' — both captured verbatim; discrepancy flagged. | Second book list (items 1-5) is printed WITHOUT a 'Reference Books' heading immediately after 'Text Books' items 1-2; numbering restarts at 1 — recorded as reference_books by position, flagged. | Unit I prints 'Fundamental,' dangling before 'Programming Structures in Java:' — as printed; book 1 uses straight quotes (\"Java The complete reference\") vs curly quotes elsewhere — as printed. | Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): p.19 detail header prints “3-1-0” while the Semester-IV scheme table (p.3) prints L2-T1-P0 Cr3 — scheme values recorded, detail print kept in ltp_print_detail | books printed under heading “Text Books” (7 items); tb 1 printed with straight quotes | typos kept verbatim: “Access Specifies” (Unit-I), “for each Method” (Unit-III), “Hash table Class” (Unit-IV), “Auto wiring” (Unit-V) | Print quirks (btech_ds_y2_syllabus_2025-26.pdf): Unit-I prints 'Fundamental. Programming Structures in Java' (mid-title full stop kept) and 'Access Specifies' (kept). | CO1/CO2/CO4/CO5 print without trailing full stop. | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Department Elective-II slot (p.2 S.No.5): scheme prints L-T-P 3 0 0, 3 credits; syllabus page (p.24) prints 'DETAILED SYLLABUS 3-0-0'. | Units printed in a table ('Unit | Topic | Proposed Lecture'); Units I-IV on p.24 and Unit V on p.25 each Proposed Lecture 08; lectures_per_unit=8 from print. | Text books list numbering is printed as 1, 2 then restarts 1, 2, 3, 4 then a final 1 — preserved verbatim in the no fields. | Unit 1 print: 'Access Specifies' (for Access Specifiers) — kept verbatim; 'Inheritance Super Class' runs together — kept verbatim. | Unit 2 CO KL print: 'K2,K4' without space after comma — kept verbatim. | Scheme elective list (p.2) prints '4. BEEZ052 Object Oriented Programming with Java'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 13
+  }
+}

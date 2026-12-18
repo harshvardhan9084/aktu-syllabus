@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S2888",
+    "subject_id": "theory-of-automata-formal-languages",
+    "subject": "Theory of Automata & Formal Languages",
+    "subject_name_print": "THEORY OF AUTOMATA & FORMAL LANGUAGES",
+    "primary_code": "KCA201",
+    "all_codes": [
+      "KCA201"
+    ],
+    "code_history_all": "KCA201 (2020-21, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define various types of automata for different classes of formal\nlanguages and explain their working."
+      },
+      {
+        "no": 2,
+        "text": "State and prove key properties of formal languages and automata."
+      },
+      {
+        "no": 3,
+        "text": "Construct appropriate formal notations (such as grammars, acceptors,\ntransducers and regular expressions) for given formal languages."
+      },
+      {
+        "no": 4,
+        "text": "Convert among equivalent notations for formal languages."
+      },
+      {
+        "no": 5,
+        "text": "Explain the significance of the Universal Turing machine, Church-\nTuring thesis and concept of Undecidability."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K3\", \"K3/K4\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic  Concepts  and  Automata  Theory:  Introduction  to  Theory  \nof  Computation- Automata, Computability and Complexity, Alphabet, \nSymbol, String, Formal Languages, Deterministic Finite Automaton \n(DFA)- Definition, Representation, Acceptability of a String and \nLanguage, Non Deterministic Finite Automaton (NFA), Equivalence of \nDFA and NFA, NFA with ε-Transition, Equivalence of NFA’s with \nand without ε-Transition, Finite Automata with output- Moore \nmachine, Mealy Machine, Equivalence of Moore and Mealy Machine, \nMinimization of Finite Automata, Myhill-Nerode Theorem, Simulation \nof DFA and NFA."
+      },
+      {
+        "no": 2,
+        "text": "RegularExpressionsandLanguages:RegularExpressions,Transition\nGraph,Kleen’sTheorem, Finite Automata and Regular Expression- \nArden’s theorem, Algebraic Method Using Arden’s Theorem, \nRegular and Non-Regular Languages- Closure properties of Regular \nLanguages, Pigeonhole Principle, Pumping Lemma, Application of \nPumping Lemma, Decidability- Decision properties,   Finite   \nAutomata   and   Regular   Languages,   Regular   Languages   and \nComputers, Simulation of Transition Graph and Regular language."
+      },
+      {
+        "no": 3,
+        "text": "Regular and  Non-Regular Grammars:  Context  Free  \nGrammar(CFG)-Definition, Derivations, Languages, Derivation \nTrees and Ambiguity, Regular Grammars-Right Linear and Left \nLinear grammars, Conversion of FA into CFG and Regular grammar \ninto FA, Simplification of CFG, Normal   Forms-   Chomsky   \nNormal   Form(CNF),   Greibach   Normal   Form   (GNF),Chomsky \nHierarchy, Programming problems based on the properties of CFGs."
+      },
+      {
+        "no": 4,
+        "text": "Push Down Automata and Properties of Context Free Languages: \nNondeterministic Pushdown Automata (NPDA)- Definition, Moves, \nA Language Accepted by NPDA, Deterministic Pushdown \nAutomata(DPDA) and Deterministic Context free Languages(DCFL),\nPushdown Automata for Context Free Languages, Context Free \ngrammars for Pushdown Automata, Two stack Pushdown Automata,  \nPumping Lemma  for  CFL,  Closure  properties  of  CFL, Decision \nProblems  of  CFL, Programming problems based on the properties of \nCFLs."
+      },
+      {
+        "no": 5,
+        "text": "Turing  Machines  and  Recursive  Function  Theory  :  Basic  \nTuring  Machine  Model, Representation of Turing Machines, \nLanguage Acceptability of Turing Machines, Techniques for Turing \nMachine Construction, Modifications of Turing Machine, Turing \nMachine as Computer of Integer Functions, Universal Turing \nmachine, Linear Bounded Automata, Church’s Thesis, Recursive and \nRecursively \nEnumerable \nlanguage, \nHalting \nProblem, \nPost \nCorrespondence Problem, Introduction to Recursive Function Theory."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J.E. Hopcroft, R. Motwani, and Ullman, \"Introduction to Automata theory, \nLanguages and Computation\", Pearson EducationAsia,2nd Edition."
+      },
+      {
+        "no": 2,
+        "book": "J. Martin, \"Introduction to languages and the theory of computation\", McGraw Hill, \n3rd Edition."
+      },
+      {
+        "no": 3,
+        "book": "C. Papadimitrou and C. L. Lewis, \"Elements and Theory of Computation\", PHI."
+      },
+      {
+        "no": 4,
+        "book": "K.L.P. Mishra and N. Chandrasekaran,\"Theory of Computer  Science Automata \nLanguages and Computation\", PHI."
+      },
+      {
+        "no": 5,
+        "book": "Y.N. Singh, \"Mathematical Foundation of Computer Science"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted",
+    "source_scheme_line": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (THEORY OF AUTOMATA & FORMAL LANGUAGES)",
+    "source_history": "mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mca_y1_syllabus_2020-21.pdf; W1(AUTH_TYPO_hopcraft): primary-field correction per RULES §6b — before-form preserved in corrections_json; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "§6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_AUTH_TYPO_hopcraft;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

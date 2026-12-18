@@ -1,0 +1,134 @@
+{
+  "data": {
+    "rr_id": "S2044",
+    "subject_id": "network-lab",
+    "subject": "Network Lab",
+    "subject_name_print": "NETWORK LABORATORY",
+    "primary_code": "NEE-452",
+    "all_codes": [
+      "NEE-452",
+      "EEE-452"
+    ],
+    "code_history_all": "NEE-452 (2014-15, sem-4) -> EEE-452 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Verification of principle of superposition with ac sources."
+      },
+      {
+        "no": 2,
+        "exp": "Verification of Thevenin, Norton and Maximum power transfer theorems in ac circuits."
+      },
+      {
+        "no": 3,
+        "exp": "Verification of Tellegin’s theorem for two networks of the same topology."
+      },
+      {
+        "no": 4,
+        "exp": "Determination of transient response of current in RL and RC circuits with step voltage input."
+      },
+      {
+        "no": 5,
+        "exp": "Determination of transient response of current in RLC circuit with step voltage input for underdamp, critically damp and overdamp cases."
+      },
+      {
+        "no": 6,
+        "exp": "Determination of frequency response of current in RLC circuit with sinusoidal ac input."
+      },
+      {
+        "no": 7,
+        "exp": "Determination of z and h parameters (dc only) for a network and computation of Y and ABCD Parameters."
+      },
+      {
+        "no": 8,
+        "exp": "Determination of driving point and transfer functions of a two port ladder network and verify with theoretical values."
+      },
+      {
+        "no": 9,
+        "exp": "Determination of image impedance and characteristic impedance of T and Π networks, using O.C. and S.C. tests."
+      },
+      {
+        "no": 10,
+        "exp": "Verification of parameter properties in inter-connected two port networks : series, parallel and cascade also study loading effect in cascade."
+      },
+      {
+        "no": 11,
+        "exp": "Determination of frequency response of a Twin – T notch filter."
+      },
+      {
+        "no": 12,
+        "exp": "To determine attenuation characteristics of a low pass / high pass active filters."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (NETWORK LABORATORY)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEE-452); EEE452 ownership recorded per the 2009-10 print (code-reassigned EEE452: owned by network-laboratory; name identity -> network-lab)",
+    "notes": "Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): scheme row names the subject 'Network  Lab' (double space in scheme print) while the detail page prints 'NETWORK LABORATORY' — both kept | 'Tellegin’s' printed as-is (typo) — kept verbatim | Print quirks (btech_en_syllabus_2009-10.pdf): Scheme name cell prints ‘Network Lab’ vs syllabus header ‘NETWORK LABORATORY’. | Item 9 ends with an unrelated printed fragment ‘Write Demo for the following (in Ms-Power point)’ — kept verbatim. | Item 13 printed as ‘13. to 15  College may add any three experiments in the above list.’ — kept verbatim. | Print typos kept: ‘Tellegin’s theorem’, ‘underdamp’, ‘critically damp’.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

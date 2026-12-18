@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S1286",
+    "subject_id": "fluid-mechanics-open-channel-hydraulics-lab",
+    "subject": "Fluid Mechanics & Open Channel Hydraulics Lab",
+    "subject_name_print": "[KAG453] FLUID MECHANICS & OPEN CHANNEL HYDRAULICS LAB",
+    "primary_code": "KAG453",
+    "all_codes": [
+      "KAG453",
+      "RCE356"
+    ],
+    "code_history_all": "KAG453 (2019-20, sem-4) -> RCE356 (2017-18) - codes printed with detailed syllabus in btech_ag_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct experiments find the pressure in fluid in different conditions"
+      },
+      {
+        "no": 2,
+        "text": "Examine the friction and energy losses in pipe."
+      },
+      {
+        "no": 3,
+        "text": "Perform experiment discharge through different cross-sections."
+      },
+      {
+        "no": 4,
+        "text": "Able to calculate the surface tension."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of manometers and pressure gauges"
+      },
+      {
+        "no": 2,
+        "exp": "Verification of Bernoulli’s theorem"
+      },
+      {
+        "no": 3,
+        "exp": "Determination of coefficient of discharge of venture-meter and orifice meter"
+      },
+      {
+        "no": 4,
+        "exp": "Determination of coefficient in pipeline"
+      },
+      {
+        "no": 5,
+        "exp": "Determination of coefficient of discharge for rectangular and triangular notch"
+      },
+      {
+        "no": 6,
+        "exp": "Determination of coefficient of discharge for mouth piece"
+      },
+      {
+        "no": 7,
+        "exp": "Measurement of force exerted by water jets on flat and hemispherical vanes"
+      },
+      {
+        "no": 8,
+        "exp": "Determination of meta-centric height"
+      },
+      {
+        "no": 9,
+        "exp": "Determination of efficiency of hydraulic ram"
+      },
+      {
+        "no": 10,
+        "exp": "Determination of surface tension of a given liquid."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted; btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted ([KAG453] FLUID MECHANICS & OPEN CHANNEL HYDRAULICS LAB)",
+    "source_history": "btech_ag_y2_model-curriculum_2019-20.pdf#ef348f31546b304f pp.as-drafted (first ingestion 2019-20); btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ag_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_ag_y2_scheme-syllabus_2017-18.pdf (codes+RCE356)",
+    "notes": "Print quirks (btech_ag_y2_model-curriculum_2019-20.pdf): Detailed as the final section (p.14) under the heading '[KAG453] FLUID MECHANICS & OPEN CHANNEL HYDRAULICS LAB'. | Outcomes printed as 'LAB OUTCOMES:' bullets without CO numbers or K-levels; recorded in cos without kl; outcome 1 and 4 print without trailing periods. | Books printed under 'Suggested Reading:'; typo 'venture-meter' kept verbatim. | Scheme row (p.2 Sem-IV Sl.8) prints L-T-P 0-0-2, CT 25, TA 25, Total 50, Credit 1; no End-Semester marks printed (blank cells). | No objectives or prerequisites printed for the lab. | Print quirks (btech_ag_y2_scheme-syllabus_2017-18.pdf): Lab subject: detail page (p.9) prints an experiment list only; no units, COs, objectives or books printed. | Typo kept verbatim: 'venture-meter' (experiment 3). | W3: no K-levels in any cited doc's text layer (deterministic scan + mercury-3 REX zero-null verdict, 2026-11-09) — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "KLS_MISSING;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S1690",
+    "subject_id": "introduction-to-modeling-simulation",
+    "subject": "Introduction to Modeling & Simulation",
+    "subject_name_print": "ECH 608 INTRODUCTION TO MODELLING & SIMULATION",
+    "primary_code": "ECH608",
+    "all_codes": [
+      "ECH608"
+    ],
+    "code_history_all": "ECH608 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I Introduction to mathematical modelling, Classification of models –Simple vs. dynamic, Transport phenomena based vs. statistical;  fundamental laws of modelling, model building, modelling difficulties."
+      },
+      {
+        "no": 2,
+        "text": "Unit - II Simple examples of process models i.e. reactors (Plug Flow, CSTR, Batch etc.), mass. Transfer equipments (distillation column, humidifiers, dehumidifiers, absorbers etc.), heat transfer equipments (evaporators, condensers, heat exchangers etc.)"
+      },
+      {
+        "no": 3,
+        "text": "Unit - III Introduction to flow sheet simulation; Sequential modular approach; Equation oriented approach; Partitioning and tearing; Recycle convergence methods,"
+      },
+      {
+        "no": 4,
+        "text": "Unit - IV Review of thermodynamic correlations for estimates of physical properties like phase equilibria, bubble and dew points etc. Software for material and energy balance."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Luyben W.L., “Process Modelling, Simulation, and Control for Chemical Engineering”, Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Hussain Asghar, “Chemical Process Simulation”, Wiley Eastern Ltd., New Delhi,(1986)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M.M. Denn, “Process Modelling”, Wiley, New York, (1990)"
+      },
+      {
+        "no": 2,
+        "book": "C.D. Holland and A.L. Liapis, “ Computer Methods for solving Dynamic Separation Problems”, McGraw Hill, (1983)"
+      },
+      {
+        "no": 3,
+        "book": "C.D. Holland, “Fundamentals of Modelling Separation Processes “, Prentice Hall, (1975)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted",
+    "source_scheme_line": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (ECH 608 INTRODUCTION TO MODELLING & SIMULATION)",
+    "source_history": "btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ft_syllabus-rev_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Only Unit-I to Unit-IV are printed; Unit-V is absent (print proceeds to ECH-609). | No per-unit lecture numbers printed. | Spelling conflict: scheme (p.5) prints 'Introduction to  Modeling & Simulation' (double space, 'Modeling') where detail heading prints 'MODELLING'; name field carries scheme print normalized to single space, detail heading kept verbatim in name_print. | Printed typos kept verbatim: 'mass. Transfer equipments', trailing comma at Unit-III end. | Scheme row (p.5): '5 ECH 608 Introduction to  Modeling & Simulation 2 1 0 15 10 25 50 75 2'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0272",
+    "subject_id": "avionics-ii",
+    "subject": "Avionics-II",
+    "subject_name_print": "AVIONCS-II",
+    "primary_code": "RAE083",
+    "all_codes": [
+      "RAE083",
+      "NAE-053"
+    ],
+    "code_history_all": "RAE083 (2019-20, sem-8) -> NAE-053 () - codes printed with detailed syllabus in btech_ae_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Radar Engineering: Radar definition, Radar range equation, pulsed, CW and Doppler Radars, MTI, Noise Figure Consideration, various types of radar displays, Detection of radar signals in Noise.\nMicrowave Engineering: Various types of radar transmission Lines, Rectangular and circular waveguides, coaxial lines, field patterns, modes (high order and evanescent), passive components."
+      },
+      {
+        "no": 2,
+        "text": "Guided Transmission: Rectangular and Circular waveguides, coaxial lines, field patterns, high order and evanescent modes, passive components (e.g. directional couplers, filters, isolators, circulators).\nDevices and Generators: Characteristics of magnetron, klystron, back ward wave oscillator, solid –state sources, Amplifiers, characteristics of traveling wave tubes and parametric amplifiers, Diode detectors and mixers. Diode detectors and mixers. Aerials and Propagation: Antenna theory, various types of antenna for medium wave, short wave, VHF and UHF frequencies, propagation at microwave frequencies, atmospheric at temptation."
+      },
+      {
+        "no": 3,
+        "text": "Aerials & Propagation: Antenna theory, Medium wave, short wave, VHF and UHF antennas Microwave antennas, Waveguide techniques, Properties of open-ended wave guides, horns reflectors and slotted arrays, Propagation at microwave frequencies, atmospheric attenuation, effects of precipitation, effects of diffraction by hills – and buildings, clutter signals."
+      },
+      {
+        "no": 4,
+        "text": "Systems: Description and relevant theory for point –to –point and satellite links, pulse, Doppler and frequency modulated radars, block diagrams of transmitters and receivers.\nSpecial Systems (Principles): Analog and Digital Computers for aeronautical application, Head –up displays."
+      },
+      {
+        "no": 5,
+        "text": "Electronic Navigation: Maps and charts, classification of navigation systems, pilot age, viz dead rocking celestial and radio navigation, Radio direction finding at medium, high and very high frequencies, The radio compass and automatic direction finders, Radio ranges-medium frequency and VHF Omni directional ranges, Hyperbolic navigation systems, Loran and Decca, TACAN, Aids to approach and landing, The standard ILS and Ground Control Approach Systems, Dead reckoning navigation systems, Doppler navigational and inertial navigation, The technology of navigational instruments."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M.I. SkoInik: Introduction to Radar Systems, (McGrawHill)."
+      },
+      {
+        "no": 2,
+        "book": "G.J. Sonnenberg: Radar and Electronic Navigation."
+      },
+      {
+        "no": 3,
+        "book": "B.S. Walker: Introduction to Computer Engineering."
+      },
+      {
+        "no": 4,
+        "book": "M. Kayton and W, Fried: Avionic Navigation Systems (Wiley, New York)."
+      },
+      {
+        "no": 5,
+        "book": "PovessilRayen and Waterman: Airborne Radar (Van Nostrand 1961)."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted; btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (AVIONCS-II)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20); btech_ae_y4_syllabus_2016-17.pdf#a52c57aa91f6deba pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from btech_ae_y4_syllabus_2016-17.pdf (codes+NAE-053)",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Syllabus heading prints 'AVIONCS-II' (sic) while scheme pool prints 'Avionics-II'; verified on page image (p.26) - kept verbatim. | Unit-II repeats 'Diode detectors and mixers.' twice and repeats the 'Aerials and Propagation' topic that also opens Unit-III; prints 'atmospheric at temptation' - verbatim, verified on page image. | Book 1 prints 'SkoInik' (sic) and book 5 prints 'PovessilRayen' (sic) - verbatim, verified on page image (pp.26-27). | Unit headings print 'UNIT- IV' and 'UNIT- V' with a space after the dash. | Book 5 sits alone at top of p.27; book list headed 'Books and References:' (single combined list). | Print quirks (btech_ae_y4_syllabus_2016-17.pdf): Subject name printed as 'AVIONCS II' (typo for Avionics II) | Unit II contains duplicate phrase 'Diode detectors and mixers.' | Unit V 'pilot age' likely intended 'pilotage' | Unit V 'dead rocking' likely intended 'dead reckoning' | Unit II 'attemptation' likely intended 'attenuation' | Header 'References:' used instead of 'Text and Reference Books'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

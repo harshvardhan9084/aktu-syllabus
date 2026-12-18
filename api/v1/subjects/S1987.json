@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S1987",
+    "subject_id": "mobile-application-development-for-iot",
+    "subject": "Mobile Application Development for IoT",
+    "subject_name_print": "Mobile Application Development for IoT (BCIT051)",
+    "primary_code": "BCIT051",
+    "all_codes": [
+      "BCIT051"
+    ],
+    "code_history_all": "BCIT051 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Able to understand the application areas of IOT"
+      },
+      {
+        "no": 2,
+        "text": "Able to realize the revolution of Internet in Mobile Devices, Cloud & Sensor Networks"
+      },
+      {
+        "no": 3,
+        "text": "Able to understand building blocks of Internet of Things and characteristics"
+      },
+      {
+        "no": 4,
+        "text": "Understand the concepts of mobile apps used in internet of things"
+      },
+      {
+        "no": 5,
+        "text": "Learn about android application development"
+      },
+      {
+        "no": 6,
+        "text": "Implement mobile application using Android things"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I OVERVIEW  IoT-An Architectural Overview Building an architecture, Main design principles and needed capabilities, An IoT architecture outline, standards considerations. M2M and IoT Technology Fundamentals- Devices and gateways, Local and wide area networking, Data management, Business processes in IoT, Everything as a Service(XaaS), M2M and IoT Analytics, Knowledge Management;"
+      },
+      {
+        "no": 2,
+        "text": "UNIT II BASIC DESIGN  Introduction Basics of embedded systems design Embedded OS - Design constraints for mobile applications, both hardware and software related Architecting mobile applications user interfaces for mobile applications touch events and gestures Achieving quality constraints performance, usability, security, availability and modifiability."
+      },
+      {
+        "no": 3,
+        "text": "Unit III IoT MOBILE APPS  IoT Mobile App Development Trends In 2020 - Role of Mobile Apps in revolutionizing the world of IoT - UX / UI design for IoT Mobile apps - challenges of UX/UI design for IoT applications - practice tips on design for IoT mobile apps IoT App Design Solutions"
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV TECHNOLOGY I- ANDROID Introduction Establishing the development environment Android architecture Activities and views Interacting with UI Persisting data using SQLite Packaging and deployment Interaction with server side applications Using Google Maps, GPS and Wifi Integration with social media applications."
+      },
+      {
+        "no": 5,
+        "text": "UNIT V TECHNOLOGY II ANDROID THINGS  Android things Installation of Android things Verification of Android things installation API in Android IoT Setting up the Android things - Building your first IOT-Android application with Android Things"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Bernd Scholz- -3-642-19156-5 e-ISBN 978-3- 642-19157-2, Springer"
+      },
+      {
+        "no": 2,
+        "book": "Jeff McWherter and Scott Gowell, \"Professional Mobile Application Development\", Wrox, 2012"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (Mobile Application Development for IoT (BCIT051))",
+    "source_history": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-iot_y3_syllabus_2024-25.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Departmental Elective-I pool list (p.3) prints the name as 'Mobile App Development for IoT' while the detail heading (p.8) prints 'Mobile Application Development for IoT (BCIT051)' — both kept | CO 6 'Implement mobile application using Android things' prints with NO Bloom's Knowledge Level (KL cell blank) — omitted, not guessed | Unit texts print inline unit captions ('UNIT I OVERVIEW', 'UNIT II BASIC DESIGN', 'Unit III IoT MOBILE APPS', 'UNIT IV TECHNOLOGY I- ANDROID', 'UNIT V TECHNOLOGY II ANDROID THINGS') — kept verbatim | Text book 1 is garbled in print: 'Bernd Scholz- -3-642-19156-5 e-ISBN 978-3- 642-19157-2, Springer' — author fragment plus ISBNs only, no title printed | KL values in CO 1-4 print with spaces around the comma ('K1 , K2' etc.)",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

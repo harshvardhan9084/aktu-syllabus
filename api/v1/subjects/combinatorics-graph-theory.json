@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S0527",
+    "subject_id": "combinatorics-graph-theory",
+    "subject": "COMBINATORICS & GRAPH THEORY",
+    "subject_name_print": "COMBINATORICS & GRAPH THEORY",
+    "primary_code": "MCA-106",
+    "all_codes": [
+      "MCA-106"
+    ],
+    "code_history_all": "MCA-106 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Rules of sum and products, Permutation, Combination, Permutation groups and application, Probability, \nRamsey theory, Discrete numeric function and generating function, Combinatorial problems, Difference \nequation."
+      },
+      {
+        "no": 2,
+        "text": "Recurrence Relation-Introduction, Linear recurrence relation with constant   coefficient, \nHomogeneous solution, Particular solution, Total solution, Solution by the method of generating function."
+      },
+      {
+        "no": 3,
+        "text": "Graphs, sub-graphs, some basic properties, Walks, Path & circuits, Connected graphs, Disconnected graphs \nand component, Eular  and Hamiltonian graphs, Various operation on graphs, Tree and fundamental \ncircuits, Distance diameters, Radius and pendent vertices, Rooted and binary trees, Counting trees, \nSpanning trees, Finding all spanning trees of a graph and a weighted graph."
+      },
+      {
+        "no": 4,
+        "text": "Cut-sets and cut vertices, some properties, All cut sets in a graph, Fundamental circuit and cut sets, \nConnectivity and seperatability, Network flows, mincut theorem, Planar graphs, Combinatorial and \ngeometric dual, Kuratowski to graph detection of planarity, Geometric dual, Some more criterion of \nplanarity, Thickness and Crossings, Vector space of a graph and vectors, basis vectors, cut set vector, \ncircuit vector, circuit and cut set verses sub spaces, orthogonal vector and sub space. \nIncidence matrix of graphs, sub matrices of A(G), circuit matrix, cut set matrix, path matrix and \nrelationship among Af, Bf, Cf, fundamental circuit matrix and range of Bf  adjacency matrix, rank nullity \ntheorem."
+      },
+      {
+        "no": 5,
+        "text": "Coloring and covering partitioning of graph, Chromatic number, Chromatic partitioning, Chromatic \npolynomials, Matching, covering, Four color problem, Directed graph, Types of directed graphs, Directed \npaths and connectedness, Euler digraph, Trees with directed edges, Fundamental circuit in digraph, \nMatrices A, B, C of digraph adjacency matrix of digraph, Enumeration and its types, Counting of labeled \nand unlabeled trees, Polya’s theorem, Graph enumeration with polyas theorem, Graph theoretic algorithm."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Deo Narsing, “Graph Theory with applications to engineering & computer science”, PHI"
+      },
+      {
+        "no": 2,
+        "book": "Tremblay & Manohar, “ Discrete mathematical structures with applications to computer  \n          Science”, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Joshi K. D., “Fundamental of discrete mathematics”, New Age International"
+      },
+      {
+        "no": 4,
+        "book": "John Truss, “Discrete mathematics for computer scientist”"
+      },
+      {
+        "no": 5,
+        "book": "C. L. Liu, “Discrete mathematics”"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (COMBINATORICS & GRAPH THEORY)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): Unit numbering is inconsistent: 'Unit 1' in first unit, 'Unit II', 'Unit III', 'Unit IV', 'Unit V'. | Misspelling: 'Eular' should be 'Euler'. | Misspelling: 'seperatability' should be 'separability'. | Possible typo: 'Kuratowski to graph detection' likely means 'Kuratowski's theorem for graph detection'. | Possible typo: 'polyas' should be 'Polya's'. | Inconsistent spacing: 'constant   coefficient' has extra spaces. | Reference 2 has a line break inside the book title. | No LTP or marks information printed for this subject in the provided text. | W10c probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.5 | W10c2 probe: no_header_above at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.None | W10f probe: code_found_no_header at mba_electives_2004-05_2.pdf#ab5c068f2ca37915 p.5",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

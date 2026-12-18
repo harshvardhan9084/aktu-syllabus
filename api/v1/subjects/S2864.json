@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S2864",
+    "subject_id": "textile-design-colour",
+    "subject": "Textile Design & Colour",
+    "subject_name_print": "Textile Design & Colour",
+    "primary_code": "KTT052",
+    "all_codes": [
+      "KTT052"
+    ],
+    "code_history_all": "KTT052 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understanding of Light and colour phenomena and attributes of the primary & \nsecondary colours,"
+      },
+      {
+        "no": 2,
+        "text": "Explain Colour measurement, Primary, Secondary, Tertiary & compound colours,"
+      },
+      {
+        "no": 3,
+        "text": "Understanding about different stages of colouring of textile materials, Colour a\nnd weave effect and its classification"
+      },
+      {
+        "no": 4,
+        "text": "Unit repeating design, Geometric ornamentation, Construction of symmetrical \ndesigns, Stripe and check effect designs, etc"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Light and colour phenomena, physical basis of colour, Emission & absorption theory of \nlight, Colour vision and light theory of colours, Complementary colours, Chromatic circle, \nPigment theory of colours, Brewster circle, Attributes of the primary & secondary colours, \nTotal Lectures required = 7"
+      },
+      {
+        "no": 2,
+        "text": "Colour measurement, Primary, Secondary, Tertiary & compound colours, Biren’s \ntriangle, Modification of colours, Coloured greys, Colours in combination, Colour contrast, \ncontrast in hue, contrast of tone, colour harmony, Relative spaces occupied by colours, divisional \ncolours, Application of colours, Mixed colour effect,. \nTotal Lectures required =8"
+      },
+      {
+        "no": 3,
+        "text": "Composition of designs, Condition to be observed during ornamentation of fabrics, \nMode shade, Harmony of succession, gradation of hue, Different stages of colouring of textile \nmaterials, Colour and weave effect and its classification. Bases of Textile design, One third and \none fourth drop design, Half drop and drop reverse design. \nTotal Lecture required = 8"
+      },
+      {
+        "no": 4,
+        "text": "Unit repeating design, Geometric ornamentation, Construction of symmetrical designs, \nStripe and check effect designs, Sari border / vertical border design, Factor affecting the woven \ndesigns, reversing inclined figure, Diamond, Ogee, & diagonal waved line base, applications of \ncolours. \nTotal Lecture required = 7"
+      },
+      {
+        "no": 5,
+        "text": "Art sheet based question covering all above units \nTotal Lecture required = 6"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "W. Watson- Textile design and colour"
+      },
+      {
+        "no": 2,
+        "book": "Traditional Textile designs B K Behera"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#6ad16d983268fda9 pp.as-drafted",
+    "source_scheme_line": "#6ad16d983268fda9 pp.as-drafted (Textile Design & Colour)",
+    "source_history": "#6ad16d983268fda9 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: detail covers only Textile Design & Colour portion,unit_containment_low_print_quirk | Print quirks (): Detail page covers only the 'Textile Design & Colour' portion of the combined scheme-row subject 'Fabric Structure & Analysis/ Textile Design & Colour / Structure & Properties of Fibers'. | Broken word wrap: 'Colour a\nnd weave effect' (line break splits 'and'). | Trailing punctuation: 'Mixed colour effect,.' | Inconsistent wording: 'Total Lectures required' vs 'Total Lecture required'. | Curly apostrophe in 'Biren’s triangle'. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W10c probe: print_category -> departmental-elective at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2 | W10c2 reaudit: REVERT (was departmental-elective) table column-header starts between header and code (code,credit,ct,evaluation scheme,pe,period); semester break between header and code at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2 | W10f probe: code_found_no_header at btech_textile-tech_y3_model-curriculum_2020-21.pdf#6ad16d983268fda9 p.2",
+    "quality_flags": "kls_not_printed;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "data": {
+    "rr_id": "S0275",
+    "subject_id": "baisc-electrical-engineering-laboratory",
+    "subject": "BAISC ELECTRICAL ENGINEERING LABORATORY",
+    "subject_name_print": "BAISC ELECTRICAL ENGINEERING LABORATORY | detailed-doc print: BASIC ELECTRICAL ENGINEERING LABORATORY | detailed-doc print: ELECTRICAL ENGINEERING LAB | detailed-doc print: BASIC ELECTRICAL ENGINEERING LAB | detailed-doc print: BASIC ELECTRICAL ENGIN",
+    "primary_code": null,
+    "all_codes": [
+      "KEE-151P",
+      "KEE-251P",
+      "BEE151",
+      "BEE251"
+    ],
+    "code_history_all": "KEE-151P + KEE-251P (2020-21) - codes printed with detailed syllabus in btech_ag_y1_model-curriculum_2020-21.pdf -> BEE151 + BEE251 (2022-23) - codes printed with detailed syllabus in btech_ag_y1_syllabus_2022-23.pdf -> REE151 + REE251 (2016-17) - codes printed with detailed syllabus in btech_all-branch_y1_scheme_2016-17.pdf; REE151 re-assigned by AKTU to Electrical Engineering Laboratory per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); REE251 re-assigned by AKTU to Electrical Engineering Laboratory per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": "-",
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct experiments illustrating the application of KVL/KCL and network theorems to DC electrical circuits."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the behavior of AC circuits connected to single phase AC supply and measure power in single phase as well as three phase electrical circuits."
+      },
+      {
+        "no": 3,
+        "text": "Perform experiment illustrating BH curve of magnetic materials."
+      },
+      {
+        "no": 4,
+        "text": "Calculate efficiency of a single phase transformer and DC machine."
+      },
+      {
+        "no": 5,
+        "text": "Perform experiments on speed measurement and reversal of direction of three phase induction motor and Identify the type of DC and AC machines based on their construction."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "part": "A (Hardware based experiments)",
+        "exp": "Verification of Kirchhoff‟s laws."
+      },
+      {
+        "no": 2,
+        "part": "A (Hardware based experiments)",
+        "exp": "Verification of Superposition and Thevenin Theorem."
+      },
+      {
+        "no": 3,
+        "part": "A (Hardware based experiments)",
+        "exp": "Measurement of power and power factor in a single phase ac series inductive circuit and study improvement of power factor using capacitor"
+      },
+      {
+        "no": 4,
+        "part": "A (Hardware based experiments)",
+        "exp": "Study of phenomenon of resonance in RLC series circuit and obtain resonant frequency."
+      },
+      {
+        "no": 5,
+        "part": "A (Hardware based experiments)",
+        "exp": "Connection and measurement of power consumption of a fluorescent lamp (tube light)."
+      },
+      {
+        "no": 6,
+        "part": "A (Hardware based experiments)",
+        "exp": "Measurement of power in 3- phase circuit by two wattmeter method and determination of its power factor for star as well as delta connected load."
+      },
+      {
+        "no": 7,
+        "part": "A (Hardware based experiments)",
+        "exp": "Determination of parameters of ac single phase series RLC circuit."
+      },
+      {
+        "no": 8,
+        "part": "A (Hardware based experiments)",
+        "exp": "To observe the B-H loop of a ferromagnetic material in CRO."
+      },
+      {
+        "no": 9,
+        "part": "A (Hardware based experiments)",
+        "exp": "Determination of (i) Voltage ratio (ii) polarity and (iii) efficiency by load test of a single phase transformer."
+      },
+      {
+        "no": 10,
+        "part": "A (Hardware based experiments)",
+        "exp": "Determination of efficiency of a dc shunt motor by load test."
+      },
+      {
+        "no": 11,
+        "part": "A (Hardware based experiments)",
+        "exp": "To study running and speed reversal of a three phase induction motor and record speed in both directions."
+      },
+      {
+        "no": 12,
+        "part": "A (Hardware based experiments)",
+        "exp": "Demonstration of cut-out sections of machines: dc machine, three phase induction machine, single phase induction machine and synchronous machine."
+      },
+      {
+        "no": 1,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "Kirchhoff‟s laws. Virtual lab link:  http://vlab.amrita.edu/?sub=3&brch=75&sim=217&cnt=2"
+      },
+      {
+        "no": 2,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "Thevenin Theorem. Virtual lab link: https://vlab.amrita.edu/?sub=1&brch=75&sim=313&cnt=1"
+      },
+      {
+        "no": 3,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "RLC series resonance. Virtual lab link: https://vlab.amrita.edu/?sub=1&brch=75&sim=330&cnt=1"
+      },
+      {
+        "no": 4,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "Measurement of power in 3- phase circuit by two wattmeter method and determination of its power factor for star as well as delta connected load. Virtual lab link: http://vp-dei.vlabs.ac.in/Dreamweaver/measurement.html"
+      },
+      {
+        "no": 5,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "Determination of parameters of ac single phase series RLC circuit. Virtual lab link: https://vlab.amrita.edu/?sub=1&brch=75&sim=332&cnt=1"
+      },
+      {
+        "no": 6,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "To observe the B-H loop of a ferromagnetic material in CRO. Virtual lab link: https://vlab.amrita.edu/?sub=1&brch=282&sim=1507&cnt=2"
+      },
+      {
+        "no": 7,
+        "part": "B (Experiments available on virtual lab)",
+        "exp": "Determination of the efficiency of a dc motor by loss summation method(Swinburne's test). Virtual lab link: http://em-iitr.vlabs.ac.in/exp5/index.php?section=Theory"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": "B. Tech. First Year (All Branches except Agriculture Engineering and Biotechnology)",
+    "source_syllabus": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted; btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted; btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted; btech_all-branch_y1_scheme_2016-17.pdf#4f7ec6fc868ac99a pp.as-drafted; btech_bt_syllabus-aicte_2018-19.pdf#7ddb3baa8918a1d1 pp.as-drafted; btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted; btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted; btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted; btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (BAISC ELECTRICAL ENGINEERING LABORATORY)",
+    "source_history": "btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (first ingestion 2018-19); btech_ag_syllabus-aicte_2018-19.pdf#6cc2ad19ea57c8f7 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted (detailed syllabus ingested 2020-21); btech_ag_y1_syllabus_2022-23.pdf#84195404a1800d61 pp.as-drafted (detailed syllabus ingested 2022-23); btech_all-branch_y1_scheme_2016-17.pdf#4f7ec6fc868ac99a pp.as-drafted (detailed syllabus ingested 2016-17); btech_bt_syllabus-aicte_2018-19.pdf#7ddb3baa8918a1d1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted (detailed syllabus ingested 2020-21); btech_bt_y1_syllabus_2022-23.pdf#65ba77f6adefc408 pp.as-drafted (detailed syllabus ingested 2022-23); btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf#7b3d338328997e93 pp.as-drafted (detailed syllabus ingested 2022-23); btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ag_syllabus-aicte_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_ag_syllabus-aicte_2018-19.pdf (co4, experiments, name_print); 2020-21: detailed syllabus ingested/verified from btech_ag_y1_model-curriculum_2020-21.pdf (co4, L, T, P, credit, total_marks, experiments, name_print...); 2022-23: detailed syllabus ingested/verified from btech_ag_y1_syllabus_2022-23.pdf (P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, experiments, type...); 2016-17: detailed syllabus ingested/verified from btech_all-branch_y1_scheme_2016-17.pdf (codes+REE151,REE251); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus-aicte_2018-19.pdf (experiments, name_print); 2018-19: detailed syllabus ingested/verified from btech_bt_syllabus-aicte_2018-19.pdf (name_print); 2020-21: detailed syllabus ingested/verified from btech_bt_y1_model-curriculum_2020-21.pdf (P, sessional_ct, sessional_ta, experiments, name_print); 2022-23: detailed syllabus ingested/verified from btech_bt_y1_syllabus_2022-23.pdf (P, sessional_ta, experiments, name_print); REE151 ownership transferred to electrical-engineering-laboratory per newest printed scheme/syllabus evidence (recorded B3 remedy); REE251 ownership transferred to electrical-engineering-laboratory per newest printed scheme/syllabus evidence (recorded B3 remedy); 2022-23: detailed syllabus ingested/verified from btech_common-ex-ag-bt_y1_syllabus_2022-23.pdf (sessional_ct, experiments, eligibility, name_print); 2020-21: detailed syllabus ingested/verified from btech_common_y1_model-curriculum_2020-21.pdf (P, experiments, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: lab-no-code-printed | Print quirks (btech_ag_syllabus-aicte_2018-19.pdf): Lab subject: no code printed for it individually anywhere in the document (syllabus p.20 prints no code; scheme p.2 prints only the combined 'KEE101/ KCS101 Basic Electrical Engineering/Programming for Problem Solving' row covering both BEE & Programming practicals). Codes list left empty; zero guessing. | Heading typo printed verbatim: 'BAISC ELECTRICAL ENGINEERING LABORATORY' (for BASIC). | Printed preamble: 'Note: A minimum of ten experiments from the following should be performed.' | Experiment 9 printed with run-on line break: '...load test of a single phase / transformer'. | L-T-P/credit/marks not printed for the lab individually; the combined scheme row prints P=2, PS=25, PE=25 for both practicals together. | Print quirks (btech_ag_y1_model-curriculum_2020-21.pdf): Page header prints two codes 'KEE-151P KEE-251P'; AG scheme table lists KEE151P (Sem I) as 'Basic Electrical Engineering Lab' while page title prints 'ELECTRICAL ENGINEERING LAB' — all kept. | Experiment list printed in two parts: '(A) Hardware based experiments' (12) and '(B) Experiments available on virtual lab' (7, each with 'Virtual lab link:' inline) — labels kept in 'part' field. | Print quirks (btech_ag_y1_syllabus_2022-23.pdf): Experiments printed in two groups: '(A) Hardware based experiments' (printed items 1-10 = draft nos 1-10) and '(B) Experiments available on virtual lab' (printed items 1-7 with virtual lab links = draft nos 11-17). | Printed note: 'A minimum of ten experiments from the following should be performed.' | K-legend printed with en-dashes (p29): 'K1 – Remember,  K2 – Understand,  K3 – Apply,  K4 – Analyze,  K5 – Evaluate,  K6 – Create'. | Printed glyph 'Kirchhoff‟s laws' (U+201F) in virtual-lab experiment 11 (p28); experiment 1 uses Kirchhoff’s (U+2019). | No Text/Reference Books section printed. | Dual-semester subject: BEE151 offered in Sem-I, BEE251 in Sem-II (evaluation scheme pp.2-3); semester field reflects BEE151. | Print quirks (btech_all-branch_y1_scheme_2016-17.pdf): Course outcomes printed as bullet list (bullet char 'o') without K-levels; preamble printed: 'At the end of the course, the student should be able' | Note printed before experiments: 'A minimum of ten experiments from the following should be performed' | Typo preserved: 'Verfication of Thevenin’s Theorem' | No books printed for this subject | Dual-semester: Sem I code REE151 (scheme p.2), Sem II code REE251 (scheme p.3) | Print quirks (btech_bt_syllabus-aicte_2018-19.pdf): no separate lab code printed; code KEE101 inherited from the slashed scheme row 'KEE101/ KCS101' (p.2) whose P=2, PS=25, PE=25 cover the practical | no L-T-P, credit or marks printed for the lab section itself; keys omitted (printed-blank) | merge adjudication (B11): the scheme row folds this subject under a theory/inherited code cell, so the draft carries no code of its own — the printed parent code is stripped at merge per the recorded B09 02::06 strip precedent; the published AKTU scheme owns it for the theory subject (registry @579d476: basic-electrical-engineering=KEE101;KEE201); modern lab codes are distinct (KCS-151P/KEE-151P/KAS-252P families); verbatim print stays in the draft's scheme non_subject_rows. | Print quirks (btech_bt_syllabus-aicte_2018-19.pdf): Sem-II section repeats the Semester-I lab print verbatim (12 experiments, same COs) | no separate lab code printed; code KEE201 inherited from the slashed scheme row 'KEE201/ KCS201' (p.2) whose P=2, PS=25, PE=25 cover the practical | merge adjudication (B11): the scheme row folds this subject under a theory/inherited code cell, so the draft carries no code of its own — the printed parent code is stripped at merge per the recorded B09 02::06 strip precedent; the published AKTU scheme owns it for the theory subject (registry @579d476: basic-electrical-engineering=KEE101;KEE201); modern lab codes are distinct (KCS-151P/KEE-151P/KAS-252P families); verba",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

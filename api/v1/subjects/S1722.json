@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S1722",
+    "subject_id": "it-in-forensic-science",
+    "subject": "IT in Forensic Science",
+    "subject_name_print": "IT IN FORENSIC SCIENCE",
+    "primary_code": "NIT-071",
+    "all_codes": [
+      "NIT-071",
+      "EIT-074"
+    ],
+    "code_history_all": "NIT-071 (2016-17, sem-7) -> EIT-074 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "8 Overview of Biometrics, Biometric Identification, Biometric Verification, Biometric Enrollment, Biometric System Security. Authentication and Biometrics: Secure Authentication Protocols, Access Control Security Services, Matching Biometric Samples, Verification by humans. Common biometrics: Finger Print Recognition, Face Recognition, Speaker Recognition, Iris Recognition, Hand Geometry, Signature Verification"
+      },
+      {
+        "no": 2,
+        "text": "8 Introduction to Information Hiding: Technical Steganography, Linguistic Steganography, Copy Right Enforcement, Wisdom from Cryptography Principles of Steganography: Framework for Secret Communication, Security of Steganography System, Information Hiding in Noisy Data, Adaptive versus non-Adaptive Algorithms, Active and Malicious Attackers, Information hiding in Written Text."
+      },
+      {
+        "no": 3,
+        "text": "8 A Survey of Steganographic Techniques: Substitution systems and Bit Plane Tools, Transform Domain Techniques: - Spread Spectrum and Information hiding, Statistical Steganography, Distortion Techniques, Cover Generation Techniques. Steganalysis: Looking for Signatures: - Extracting hidden Information, Disabling Hidden Information."
+      },
+      {
+        "no": 4,
+        "text": "12 Watermarking and Copyright Protection: Basic Watermarking, Watermarking Applications, Requirements and Algorithmic Design Issues, Evaluation and Benchmarking of Watermarking system. Transform Methods: Fourier Transformation, Fast Fourier Transformation, Discrete Cosine Transformation, Mellin-Fourier Transformation, Wavelets, Split Images in Perceptual Bands. Applications of Transformation in Steganography."
+      },
+      {
+        "no": 5,
+        "text": "8 Computer Forensics, Rules of evidence, Evidence dynamics, Evidence collection, Data recovery, Preservation of digital evidence, surveillance tools for future warfare,"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Katzendbisser, Petitcolas, \" Information Hiding Techniques for Steganography and Digital Watermarking\", Artech House."
+      },
+      {
+        "no": 2,
+        "book": "Peter Wayner, \"Disappearing Cryptography: Information Hiding, Steganography and Watermarking 2/e\", Elsevier"
+      },
+      {
+        "no": 3,
+        "book": "Bolle, Connell et. al., \"Guide to Biometrics\", Springer"
+      },
+      {
+        "no": 4,
+        "book": "John Vecca, “Computer Forensics: Crime scene Investigation”, Firewall Media"
+      },
+      {
+        "no": 5,
+        "book": "Christopher L.T. Brown, “Computer Evidence: Collection and Preservation”, Firewall Media"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (IT IN FORENSIC SCIENCE)",
+    "source_history": "btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (first ingestion 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_it_syllabus_2016-17.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT-074); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL LECTURE: 44'. | Hour counts: I=8, II=8, III=8, IV=12, V=8. | Books 4 and 5 print on one line with the '5.' marker inline (title of book 4 ends 'Firewall Media 5. Christopher L.T. Brown ...') — split here, artifact noted. | Typo verbatim: 'Katzendbisser'. | Marks/credit from Sem-VII scheme slot row 'Departmental Elective III' (p.1). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Code printed as 'EIT -074' with spaces. | Reference book author name typo: 'Katzendbisser' (likely Katzenbeisser). | Unit V ends with a trailing comma and space: 'warfare, '. | Extra blank lines and indentation appear between paragraphs and units. | Unit headings use Roman numerals: 'UNIT I', 'UNIT II', etc.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

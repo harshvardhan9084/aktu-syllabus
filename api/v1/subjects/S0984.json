@@ -1,0 +1,108 @@
+{
+  "data": {
+    "rr_id": "S0984",
+    "subject_id": "electronic-circuits",
+    "subject": "ELECTRONIC CIRCUITS",
+    "subject_name_print": "EEC 401 ELECTRONIC CIRCUITS | detailed-doc print: ELECTRONIC CIRCUITS",
+    "primary_code": "EEC-401",
+    "all_codes": [
+      "EEC-401",
+      "NEC-402"
+    ],
+    "code_history_all": "EEC-401 (2011-12, sem-4) -> NEC-402 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Operational Amplifier: Inverting and non-inverting configurations, difference amplifier, Effect of finite open loop gain and bandwidth on circuit performance, Large signal operation of op-amp."
+      },
+      {
+        "no": 2,
+        "text": "MOSFET: Review of device structure operation and V-I characteristics. Circuits at DC, MOSFET as Amplifier and switch, Biasing in MOS amplifier circuits, small-signal operation and models, single stage MOS amplifier, MOSFET internal capacitances and high frequency model, frequency response of CS amplifier"
+      },
+      {
+        "no": 3,
+        "text": "BJT: Review of device structure operation and V-I characteristics, BJT circuits at DC, BJT as amplifier and switch, biasing in BJT amplifier circuit, small-signal operation and models, single stage BJT amplifier, BJT internal capacitances and high frequency model, frequency response of CE amplifier."
+      },
+      {
+        "no": 4,
+        "text": "Differential Amplifier: MOS differential pair, small signal operation of the MOS differential pair, BJT differential pair, other non-ideal characteristic of the Differential amplifier (DA), DA with active load."
+      },
+      {
+        "no": 5,
+        "text": "Feedback: The general feedback structure, properties of negative feed back, the four basic feedback topologies, the series-shunt feedback amplifier, the series-series feedback amplifier, the shunt-shunt and shunt-series feedback amplifier. Oscillators: Basic principles of sinusoidal oscillators, op-amp RC oscillator circuits, LC oscillator."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A. S. Sedra and K. C. Smith, “Microelectronic Circuits”, Oxford University Press, 5th Ed."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Jacob Millman and Arvin Grabel, “Microelectronics”, 2nd Ed TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 401 ELECTRONIC CIRCUITS)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Unit V 'Proposed number of Lectures' printed as '4+3' (two sub-topics) - kept verbatim. | 'feed back' (two words) printed repeatedly in Unit V - kept verbatim. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Reference books line prints a single unnumbered entry ('Reference Books: Jacob Millman and Arvin Grabel ...'); numbered positionally here. | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.3) prints 'Electronic circuits' (lowercase c). | Unit-V 'Proposed number of Lectures' prints '4+3'. | No course outcomes/K-levels printed (2009-10 format). | Print quirks (): No credit value printed; only LTP 3 1 0 shown | Unit V lecture count printed as '4+3' instead of a single number | Chapter/section references printed in separate column (e.g., '2.2 to 2.6', '4.3 to 4.9 and 4.11') | Text uses 'feed back' (two words) in unit V | Subject listed under 'THEORY SUBJECTS' heading",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

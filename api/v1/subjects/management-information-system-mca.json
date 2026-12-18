@@ -1,0 +1,125 @@
+{
+  "data": {
+    "rr_id": "S1791",
+    "subject_id": "management-information-system-mca",
+    "subject": "MANAGEMENT INFORMATION SYSTEM",
+    "subject_name_print": "MANAGEMENT INFORMATION SYSTEM",
+    "primary_code": "MCA401",
+    "all_codes": [
+      "MCA401"
+    ],
+    "code_history_all": "MCA401 (2004-05)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2004-05",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Foundation of Information Systems: Introduction to information system in business, \nfundamentals of information systems, Solving business problems with information systems, Types of \ninformation systems, Effectiveness and efficiency criteria in information system."
+      },
+      {
+        "no": 2,
+        "text": "An overview of Management Information Systems: Definition of a management information \nsystem, MIS versus Data processing, MIS & Decision Support Systems, MIS & Information Resources \nManagement, End user computing, Concept of an MIS, Structure of a Management information system."
+      },
+      {
+        "no": 3,
+        "text": "Concepts of planning & control: Concept of organizational planning, The Planning Process, \nComputational support for planning, Characteristics of control process, The nature of control in an \norganization."
+      },
+      {
+        "no": 4,
+        "text": "Business applications of information technology: Internet & electronic commerce, Intranet, \nExtranet & Enterprise Solutions, Information System for Business Operations, Information System for \nManagerial Decision Support, Information System for Strategic Advantage."
+      },
+      {
+        "no": 5,
+        "text": "Managing Information Technology: Enterprise & global management, Security & Ethical \nchallenges, Planning & Implementing changes. \nAdvanced Concepts in Information Systems: Enterprise Resource Planning, Supply Chain Management, \nCustomer Relationship Management, and Procurement Management."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "O Brian, “Management Information System”, TMH"
+      },
+      {
+        "no": 2,
+        "book": "Gordon B. Davis & Margrethe H. Olson, “Management Information System”,  TMH."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "O Brian, “Introduction to Information System”, MCGRAW HILL."
+      },
+      {
+        "no": 2,
+        "book": "Murdick, “Information System for Modern Management”, PHI."
+      },
+      {
+        "no": 3,
+        "book": "Jawadekar, “ Management Information System”, TMH."
+      },
+      {
+        "no": 4,
+        "book": "Jain Sarika, “Information System”, PPM"
+      },
+      {
+        "no": 5,
+        "book": "Davis, “Information System”, Palgrave Macmillan"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (MANAGEMENT INFORMATION SYSTEM)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf",
+    "notes": "Print quirks (mba_electives_2004-05_2.pdf): LTP appears twice: 'L T / 3 1' and 'L T P / 3 1 0' | 'Advanced Concepts in Information Systems' appears after Unit 5 without separate unit numbering | Reference book entries have line breaks between number and book title | subject_id 'management-information-system' is owned by another course's row; id suffixed to 'management-information-system-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:management-information-system — kept separate; course boundaries are real.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

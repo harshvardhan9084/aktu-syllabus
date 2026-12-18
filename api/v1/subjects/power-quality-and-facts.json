@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S2365",
+    "subject_id": "power-quality-and-facts",
+    "subject": "Power Quality and FACTS",
+    "subject_name_print": "POWER QUALITY AND FACTS",
+    "primary_code": "BEE073",
+    "all_codes": [
+      "BEE073",
+      "KEE074"
+    ],
+    "code_history_all": "BEE073 (2025-26, sem-7) -> KEE074 (2021-22) - codes printed with detailed syllabus in btech_ee_y4_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I & II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify the power quality issues in the electrical distribution network"
+      },
+      {
+        "no": 2,
+        "text": "Describe the sources of voltage sag and protective devices, including voltage regulators, active series compensators, and UPS."
+      },
+      {
+        "no": 3,
+        "text": "Describe the different phenomena causing electrical transients and devices for over-voltage protection."
+      },
+      {
+        "no": 4,
+        "text": "Explain the working and application of different types of FACT devices like SSC, SVC, TSC, SSS, TCSC, UPFC."
+      },
+      {
+        "no": 5,
+        "text": "Explain the causes of harmonics, its effect on motor, capacitor, cables, and mitigation techniques."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Power Quality: Terms and definitions of transients, Long duration Voltage Variations: under Voltage, Under Voltage and Sustained Interruptions; Short Duration Voltage Variations: interruption, Sag, Swell; Voltage Imbalance; Notching D C offset, waveform distortion; voltage fluctuation; power frequency variations."
+      },
+      {
+        "no": 2,
+        "text": "Voltage Sag: Sources of voltage sag: motor starting, arc furnace, fault clearing etc; estimating voltage sag performance and principle of its protection; solutions at end user level- Isolation Transformer, Voltage Regulator, Static UPS, Rotary UPS, and Active Series Compensator."
+      },
+      {
+        "no": 3,
+        "text": "Electrical Transients: Sources of Transient Over voltages- Atmospheric and switching transients- motor starting transients, pf correction capacitor switching transients, ups switching transients, neutral voltage swing etc; devices for over voltage protection."
+      },
+      {
+        "no": 4,
+        "text": "FACT Systems: Introduction – Terms & Definition, Fact Controllers, Type of FACT devices i.e. SSC, SVC, TSC, SSSC, TCSC, UPFC Basic relationship for power flow control."
+      },
+      {
+        "no": 5,
+        "text": "Harmonics: Causes of harmonics; current and voltage harmonics: measurement of harmonics; effects of harmonics on – Transformers, AC Motors, Capacitor Banks, Cables, and Communication Lines etc., Harmonic Mitigation Techniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Roger C Dugan, McGrahan, Santoso&Beaty, “Electrical Power System Quality” McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Arindam Ghosh & Gerard Ledwich, “Power Quality Enhancement Using Custom Power Devices” Kluwer Academic Publishers"
+      },
+      {
+        "no": 3,
+        "book": "C. Sankaran, “Power Quality” CRC Press."
+      },
+      {
+        "no": 4,
+        "book": "S. Sivanagaraju& S. Satyanarayana, “Electric Power Transmission and Distribution” Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Narain G. Hingorani& Laszlo Gyugyi “Understanding FACTS: Concepts and Technology of Flexible AC Transmission Systems” Wiley"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted; btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted",
+    "source_scheme_line": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (POWER QUALITY AND FACTS)",
+    "source_history": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (first ingestion 2025-26); btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (detailed syllabus ingested 2021-22); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ee-en_y4_syllabus_2025-26.pdf; 2021-22: detailed syllabus ingested/verified from btech_ee_y4_syllabus_2021-22.pdf (codes+KEE074); 2021-22: scheme-line corroboration from btech_en_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee-en_y4_syllabus_2025-26.pdf): Departmental Elective-IV list (p.2) prints 'BEE073: Power Quality and FACTS'; syllabus page header (p.11) prints 'BEE073: POWER QUALITY AND FACTS' (all caps). | CO4 prints 'SSC, SVC, TSC, SSS, TCSC, UPFC' while Unit-IV prints 'SSC, SVC, TSC, SSSC, TCSC, UPFC' — 'SSS'/'SSSC' mismatch kept verbatim (p.11). | Unit-1 print 'under Voltage, Under Voltage and Sustained Interruptions' kept verbatim; 'Notching D C offset' spacing kept verbatim (p.11). | Unit-5 heading prints 'Unit- V: Harmonics:' (space before V); kept verbatim. | Textbook prints 'Santoso&Beaty', 'Sivanagaraju& S. Satyanarayana', 'Hingorani& Laszlo Gyugyi' — missing spaces kept verbatim (p.11). | No Reference Books section printed for this subject. | Scheme-row marks/mode taken from pool row 2 'BEE07* Departmental Elective-IV' of VII-semester scheme (p.2); syllabus page itself prints no marks. | Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - IV' pool list (p.2); the detail page (p.12) does not print its own code | No 'Reference Books' section printed for this subject (only 'Text Books:' with 5 items) | CO4 prints 'SSS' where Unit-IV prints 'SSSC' (kept verbatim) | Printed typos/spacing kept verbatim: 'McGrahan', 'Santoso&Beaty', 'Sivanagaraju& S. Satyanarayana', 'Hingorani& Laszlo Gyugyi', 'motor ,capacitor', 'Notching D C offset', 'under Voltage, Under Voltage' | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEE074 printed only in the Department Elective - IV pool list (p.2), not on the subject page. Pool list prints name as 'Power Quality and FACT' vs page heading 'POWER QUALITY AND FACTS'. | CO4 prints 'SSS, TCSC' where Unit-IV text prints 'SSSC, TCSC'; text layer shows 'SSS' in CO4 (possible printed typo or dropped glyph; page image unavailable) — kept verbatim. | CO1 printed without a trailing period. | Unit-5 header printed 'Unit- V:' (space before V) — verbatim. | Printed spellings kept verbatim: 'under Voltage, Under Voltage and Sustained Interruptions' (Unit-I, likely 'Over voltage' misprint), 'motor ,capacitor' (CO5), 'Santoso&Beaty', 'Sivanagaraju&', 'Hingorani&'. | No 'Reference Books' section printed; only 'Text Books:' (5 items).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

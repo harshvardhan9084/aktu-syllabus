@@ -1,0 +1,189 @@
+{
+  "data": {
+    "rr_id": "S0185",
+    "subject_id": "antenna-and-wave-propagation-lab",
+    "subject": "ANTENNA AND WAVE PROPAGATION LAB",
+    "subject_name_print": "ANTENNA AND WAVE PROPAGATION LAB",
+    "primary_code": "BEC653",
+    "all_codes": [
+      "BEC653"
+    ],
+    "code_history_all": "BEC653 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the radiation through antenna and identify different types of antennas."
+      },
+      {
+        "no": 2,
+        "text": "Identify and measure the basic antenna parameters"
+      },
+      {
+        "no": 3,
+        "text": "Design and analyze wire and aperture antennas"
+      },
+      {
+        "no": 4,
+        "text": "Design and analyze matching and feeding networks for antennas"
+      },
+      {
+        "no": 5,
+        "text": "Design and analyze antenna arrays."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "part": "Part A",
+        "no": 1,
+        "exp": "To study the variation of radiated field with distance from transmitting antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 2,
+        "exp": "To demonstrate the reciprocity theorem for transmitting and receiving radiation patterns of an antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 3,
+        "exp": "To plot the radiation pattern of an Omni directional antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 4,
+        "exp": "To plot radiation pattern of directional antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 5,
+        "exp": "To study Phenomena of Circular, Linear and Elliptical Polarization of antennas."
+      },
+      {
+        "part": "Part A",
+        "no": 6,
+        "exp": "To study and plot the radiation pattern of the dipole/Folded dipole antennas in Azimuth & Elevation planes."
+      },
+      {
+        "part": "Part A",
+        "no": 7,
+        "exp": "To study and plot the radiation pattern of the helical antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 8,
+        "exp": "To study and plot the radiation pattern of the parabolic reflector."
+      },
+      {
+        "part": "Part A",
+        "no": 9,
+        "exp": "To study and plot the radiation pattern of the Log-Periodic antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 10,
+        "exp": "To study and plot the radiation pattern of the Broadside antennas and Measure its Gain, Bandwidth and Beam width."
+      },
+      {
+        "part": "Part A",
+        "no": 11,
+        "exp": "To plot radiation pattern of 3λ/2 dipole antenna and compare with λ/2 dipole antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 12,
+        "exp": "To plot the radiation pattern of a Slot antenna."
+      },
+      {
+        "part": "Part A",
+        "no": 13,
+        "exp": "Design and simulate micro strip patch antenna in HFSS simulator."
+      },
+      {
+        "part": "Part B",
+        "no": 1,
+        "exp": "Design an optimum log-periodic antenna to operate at frequencies from 100 to 500 MHz with 11 elements. Give a) length of longest element, b) length of shortest element, and c) gain"
+      },
+      {
+        "part": "Part B",
+        "no": 2,
+        "exp": "Design a right circularly polarized axial mode helical antenna with 15 dBi gain for operation at 1600 MHz with turn spacing λ/π. Find a) the number of turns, b) turn diameter and c) axial ratio."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (ANTENNA AND WAVE PROPAGATION LAB)",
+    "source_history": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ece_y3_syllabus_2024-25.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Experiments list is split into 'Part A' (13 items) and 'Part B' (2 items) — as printed; part labels recorded per experiment. | Part B item 2 prints the fraction 'λ over π' as stacked glyphs in the text layer (numerator λ, denominator π); transcribed as 'λ/π'. | COs 2, 3, 4 end without a full stop — as printed. | Page footer of this last page (PDF p.29) prints 'Page 31' — internal footer numbering inconsistent. | No Virtual Lab link printed for this lab (unlike the other labs). | Scheme row (p.3): CT/TA/CT+TA printed blank; Sessional (SW)(TS/PS)=50, ESE TE/PE=50, Total=100 (column mapping per table arithmetic; see document quirk). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

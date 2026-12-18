@@ -6,89 +6,23 @@
     "slug": "master-of-business-administration-integrated",
     "branch_rows": 11,
     "institute_count": 11,
-    "institutes": [
+    "branch_pair_count": 1,
+    "subject_count": 131,
+    "branches": [
       {
-        "institute_code": "005",
-        "institute_rr_id": "I01003",
-        "institute_name": "RAJA BALWANT SINGH MANAGEMENT TECHNICAL CAMPUS,AGRA",
+        "branch_rr_id": "B011201",
         "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "011",
-        "institute_rr_id": "I01007",
-        "institute_name": "UNITED INSTITUTE OF MANAGEMENT,ALLAHABAD",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "074",
-        "institute_rr_id": "I01043",
-        "institute_name": "DEWAN INSTITUTE OF MANAGEMENT STUDIES,MEERUT",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "151",
-        "institute_rr_id": "I01385",
-        "institute_name": "GLOBAL INSTITUTE OF INFORMATION TECHNOLOGY,GAUTAM BUDDH NAGAR",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "153",
-        "institute_rr_id": "I01387",
-        "institute_name": "LLOYD INSTITUTE OF ENGINEERING AND TECHNOLOGY",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "173",
-        "institute_rr_id": "I01402",
-        "institute_name": "RAJEEV ACADEMY FOR TECHNOLOGY & MANAGEMENT,MATHURA",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "272",
-        "institute_rr_id": "I01450",
-        "institute_name": "GREATER NOIDA INSTITUTE OF TECHNOLOGY(MBA INSTITUTE),GAUTAM BUDDH NAGAR",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "479",
-        "institute_rr_id": "I01524",
-        "institute_name": "RAJSHREE INSTITUTE OF MANAGEMENT & TECHNOLOGY,BAREILLY",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "607",
-        "institute_rr_id": "I01579",
-        "institute_name": "DR VIRENDRA SWAROOP INSTITUTE OF PROFESSIONAL STUDIES,KANPUR",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "666",
-        "institute_rr_id": "I01594",
-        "institute_name": "SRM BUSINESS SCHOOL,LUCKNOW",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
-      },
-      {
-        "institute_code": "703",
-        "institute_rr_id": "I01607",
-        "institute_name": "SHRI SIDDHI VINAYAK INSTITUTE OF MANAGEMENT,BAREILLY",
-        "branch": "Master of Business Administration (Integrated)",
-        "branch_rr_id": "B011201"
+        "offering_institute_count": 11,
+        "subject_count": 131,
+        "detail": "/api/v1/branches/B011201.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
-    "count": 11
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
   }
 }

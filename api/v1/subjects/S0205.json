@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0205",
+    "subject_id": "applied-chemistry-for-smart-systems",
+    "subject": "Applied Chemistry for Smart Systems",
+    "subject_name_print": "Applied Chemistry for Smart Systems",
+    "primary_code": "AAS102D",
+    "all_codes": [
+      "AAS102D",
+      "AAS202D"
+    ],
+    "code_history_all": "AAS102D (2026-27, sem-[1, 2]) / AAS202D (2026-27, sem-[1, 2])",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Course Category not printed on detail page; scheme rows print BSC (Basic Science Course)",
+    "program_year": "2",
+    "semester_slots": "[1, 2]",
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the chemistry of electronic and computing materials underpinning modern hardware\", \"To apply electrochemical principles to analyze energy storage and power systems for smart devices\", \"To study the chemistry of sensors, biosensors, and chemical detection systems used in smart technologies\", \"To analyze the chemistry of nanomaterials and functional coatings relevant to smart systems and IoT\", \"To introduce green chemistry principles and sustainable practices in electronics manufacturing and e-waste management\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the chemistry of semiconductor and computing hardware materials"
+      },
+      {
+        "no": 2,
+        "text": "Apply electrochemical principles to analyze energy storage and power systems for smart devices"
+      },
+      {
+        "no": 3,
+        "text": "Apply chemical sensing principles and apply them to smart system and IoT applications"
+      },
+      {
+        "no": 4,
+        "text": "Understand the chemistry of nanomaterials and functional materials used in smart technologies"
+      },
+      {
+        "no": 5,
+        "text": "Apply green chemistry principles to sustainable electronics design and e-waste management"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Chemistry of Hardware Materials for Computing and Electronic Devices: Introduction to materials used in computers and electronic devices; semiconductors and conductors; silicon and its properties; basic concepts of doping; printed circuit board (PCB) materials; soldering materials; insulating and dielectric materials; reliability and corrosion of electronic components."
+      },
+      {
+        "no": 2,
+        "text": "Energy Storage and Power Chemistry: Fundamentals of electrochemistry; primary and secondary batteries; lithium-ion batteries and their applications in laptops, mobiles and EVs; battery safety and charging principles; supercapacitors; fuel cells; introduction to energy harvesting materials and wireless charging technologies."
+      },
+      {
+        "no": 3,
+        "text": "Sensors and Chemical Detection: Principles of chemical sensing, electrochemical sensors (amperometric, potentiometric), gas sensors (metal oxide, optical, MEMS-based), biosensors (enzyme, immunosensor, DNA sensor), RFID tag chemistry, chemical detection in environmental monitoring, electronic nose (e-nose) technology"
+      },
+      {
+        "no": 4,
+        "text": "Nanomaterials and Functional Materials for Smart Systems: Introduction to nanotechnology; carbon nanotubes (CNTs); graphene; quantum dots; smart coatings; self-cleaning and hydrophobic surfaces; photochromic and thermochromic materials; shape-memory polymers; applications in flexible electronics and smart devices."
+      },
+      {
+        "no": 5,
+        "text": "Green Chemistry and E-waste Management: Principles of green chemistry; environmentally friendly electronic materials; biodegradable electronics; e-waste generation and hazards; recycling of electronic waste; recovery of valuable metals; RoHS and WEEE directives; sustainable manufacturing and circular economy in electronics."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Green Chemistry: Theory and Practice – Anastas and Warner"
+      },
+      {
+        "no": 3,
+        "book": "Nanomaterials: An Introduction to Synthesis, Properties and Applications – Vollath"
+      },
+      {
+        "no": 4,
+        "book": "Electronic Sensor Technology – Sinclair"
+      },
+      {
+        "no": 5,
+        "book": "Chemistry of Advanced Materials – C.N.R. Rao"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted",
+    "source_scheme_line": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (Applied Chemistry for Smart Systems)",
+    "source_history": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cse_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_course-structure_2026-27.pdf): Dual-coded subject: Sem-I scheme uses AAS102D, Sem-II scheme uses AAS202D; both printed on the detail page. | W9a2 probe: print_garbled @ textbooks_structured[1] at btech_che_course-structure_2026-27.pdf#f256be81a97e517b p.13 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "[1, 2]",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

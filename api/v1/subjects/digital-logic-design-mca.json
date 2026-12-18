@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S0869",
+    "subject_id": "digital-logic-design-mca",
+    "subject": "Digital Logic Design",
+    "subject_name_print": "Digital Logic Design",
+    "primary_code": "NMCA-115",
+    "all_codes": [
+      "NMCA-115"
+    ],
+    "code_history_all": "NMCA-115 (2013-14, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2013-14",
+    "first_introduced_session": "2013-14",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Digital system and binary numbers: : Signed binary numbers, binary codes, cyclic codes, \nerror detecting and correcting codes, hamming codes. \n\nFloating point representation \n\nGate-level minimization: The map method up to five variable, don’t care conditions, POS \nsimplification, NAND and NOR implementation, Quine Mc- \n\nClusky method (Tabular method)."
+      },
+      {
+        "no": 2,
+        "text": "Combinational Logic: Combinational circuits, analysis procedure, design procedure, binary adder-\nsubtractor, decimal adder, binary multiplier, magnitude comparator, decoders, encoders, \nmultiplexers"
+      },
+      {
+        "no": 3,
+        "text": "Synchronous Sequential logic: Sequential circuits, storage elements: latches, flip flops, analysis of \nclocked sequential circuits, state reduction and assignments, design procedure. \n\nRegisters and counters: Shift registers, ripple counter, synchronous counter, other \ncounters."
+      },
+      {
+        "no": 4,
+        "text": "Memory and programmable logic: RAM, ROM, PLA, PAL. \n\nDesign at the register transfer level: ASMs, design example, design with \nmultiplexers."
+      },
+      {
+        "no": 5,
+        "text": "Asynchronous sequential logic: Analysis procedure, circuit with latches, design procedure, \nreduction of state and flow table, race free state assignment, hazards."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Morris Mano and M. D. Ciletti, “DigitalDesign”, 4th Edition, Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Hill & Peterson, “Switching Circuit & Logic Design”, Wiley."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted",
+    "source_scheme_line": "mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (Digital Logic Design)",
+    "source_history": "mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (first ingestion 2013-14)",
+    "change_note_vs_previous": "First ingestion (2013-14): verbatim from mca_syllabus_2013-14.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mca_syllabus_2013-14.pdf): Heading printed as “Suggested Readings:” rather than “Text Books”/“Reference Books” | Unit-I contains double colon “: :” after “binary numbers” | “Quine Mc-” is split across lines with “Clusky” continuing on the next line | Textbook title printed as “DigitalDesign” without a space | Curly apostrophe used in “don’t care conditions” | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'digital-logic-design' is owned by another course's row; id suffixed to 'digital-logic-design-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:digital-logic-design — kept separate; course boundaries are real.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

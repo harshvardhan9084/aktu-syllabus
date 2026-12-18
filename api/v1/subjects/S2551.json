@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2551",
+    "subject_id": "quantum-physics-and-applications",
+    "subject": "Quantum Physics and Applications",
+    "subject_name_print": "Quantum Physics and Applications",
+    "primary_code": "AAS101E",
+    "all_codes": [
+      "AAS101E",
+      "AAS201E"
+    ],
+    "code_history_all": "AAS101E (2026-27, sem-[1, 2]) / AAS201E (2026-27, sem-[1, 2])",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Course Category not printed on detail page; scheme rows print BSC (Basic Science Course)",
+    "program_year": "2",
+    "semester_slots": "[1, 2]",
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the foundational concepts and principles of quantum mechanics.\", \"To understand the quantum mechanical principles governing the electronic properties of solids.\", \"To comprehend the fundamental principles of quantum computation and communication in various quantum information processing systems.\", \"To comprehend the principles and applications of photonics.\", \"To explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the foundational concepts and principles of quantum mechanics."
+      },
+      {
+        "no": 2,
+        "text": "Understand the quantum mechanical principles governing the electronic properties of solids."
+      },
+      {
+        "no": 3,
+        "text": "Comprehend the fundamental principles of quantum computation and communication in various quantum information processing systems."
+      },
+      {
+        "no": 4,
+        "text": "Comprehend the principles and applications of photonics."
+      },
+      {
+        "no": 5,
+        "text": "Explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Quantum Mechanics: Inadequacy of classical mechanics, de-Broglie concept of matter waves, Davisson and Germer experiment, wave packet, phase velocity, group velocity, Heisenberg's uncertainty principle and its applications, time-dependent and time-independent Schrodinger wave equations, particle confined in one dimensional box, wave function and its physical interpretation."
+      },
+      {
+        "no": 2,
+        "text": "Quantum Theory of Solids: Free electron theory, Fermi-Dirac distribution, energy bands in solids, band gap, conductors, semiconductors and insulators, effective mass, density of states, intrinsic and extrinsic semiconductors, conductivity of semiconductors, Fermi level."
+      },
+      {
+        "no": 3,
+        "text": "Quantum Computing and Communication: Quantum computation, quantum states, quantum superposition, quantum entanglement, decoherence, quantum bits (qubits), physical realization of qubits (solid state qubits, photonics qubits), basics of quantum gates, single-qubit gate, multi-qubit gate, quantum cryptography, quantum key distribution (QKD)."
+      },
+      {
+        "no": 4,
+        "text": "Photonics Fiber optics: Fundamental idea about optical fiber, acceptance angle, acceptance cone, numerical aperture, principle of light propagation in optical fiber, attenuation and attenuation coefficient in fibre. Laser: Interaction of radiation with matter (absorption, spontaneous and stimulated emission), principle of laser operation, Einstein’s coefficients, Ruby laser, He-Ne laser, laser applications."
+      },
+      {
+        "no": 5,
+        "text": "Superconductors: Temperature dependence of resistivity and critical field in superconducting materials, Meissner effect, Type I and Type II superconductors, persistent current, high temperature superconductors, properties, applications of superconductors. Nano-materials: Introduction and properties of nano-materials, basic concept of quantum dots, quantum wires and quantum well, applications of nano-materials."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Physics: Theory and Practical- Katiyar and Pandey (Wiley India)"
+      },
+      {
+        "no": 2,
+        "book": "Introduction to Quantum Mechanics – David J. Griffiths (Prentice Hall)"
+      },
+      {
+        "no": 3,
+        "book": "Semiconductor Physics and Devices – Donald A. Neamen (Mc Graw Hill)"
+      },
+      {
+        "no": 4,
+        "book": "Superconductivity – Charles Poole Jr. (Elsevier)"
+      },
+      {
+        "no": 5,
+        "book": "Engineering Physics Theory and Experiments-Srivastava and Yadav (New Age International)"
+      },
+      {
+        "no": 6,
+        "book": "Concepts of Modern Physics - Aurthur Beiser (Mc-Graw Hill)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted",
+    "source_scheme_line": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (Quantum Physics and Applications)",
+    "source_history": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cse_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_course-structure_2026-27.pdf): Dual-coded subject: Sem-I scheme uses AAS101E, Sem-II scheme uses AAS201E; both printed on the detail page.",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "[1, 2]",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

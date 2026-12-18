@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S1138",
+    "subject_id": "environmental-system-and-analysis",
+    "subject": "Environmental System and Analysis",
+    "subject_name_print": "Environmental System and Analysis",
+    "primary_code": "NEN602",
+    "all_codes": [
+      "NEN602",
+      "REV701"
+    ],
+    "code_history_all": "NEN602 (2015-16, sem-6) -> REV701 (2019-20) - codes printed with detailed syllabus in btech_env_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit 1 Introduction: System and system analysis, Static and dynamic system, Models and modeling, Types of models, Stochastic and deterministic models, Dynamic simulation modeling, Necessity of models in management of environmental system, Steps followed in modeling, Model conceptualization, Model development, Solution methodologiesnumerical, analytical and monte carlo methods of simulation, Computer coding, Data acquisition and processing, Model calibration, Model calidation and verification, Sensitivity analysis."
+      },
+      {
+        "no": 2,
+        "text": "Unit 2 Air pollution dispersion modeling: Meteorological factors affecting air quality, Lapse rate, Dry adiabatic, moist Adiabatic and ambient lapse rates, Stable, unstable and neutral atmospheric condition, Maximum mixing height, Temperature inversions, Effect of lapse rate on plume behavior- conning, looping, lofting, fanning, fumigation. Point source Gaussian Plume Model- Effective stack height, Pasquil-gifforth stability criteria, Horizontal and vertical dispersion, Wind speed correction, Numerical examples and Some case studies on air pollution dispersion modeling."
+      },
+      {
+        "no": 3,
+        "text": "Unit 3 Surface water quality modeling: Control mass and volume, Material balance equation, Dissolved oxygen depletion, Biochemical oxygen demand (BOD) measurement, Modeling BOD as a first-order reaction, Ultimate BOD, BOD: Temperature dependence, nitrogenous oxygen demand, Theoretical oxygen demand, Chemical oxygen demand, Dissolved oxygen sag curve, Steps in developing the DO sag curve, Numerical examples and some case studies on surface water quality modeling."
+      },
+      {
+        "no": 4,
+        "text": "Unit 4 Storm Water Management Models: Component of urban drainage system, Elements of EPA Storm water management model, Visual and non visual objects, Computational methods of runoff, Infiltration, Evapotranspiration and Peak flow component in EPA SWMM, Rainfall-runoff modeling, Unit hydrograph methods, Hydrologic and hydraulic routing methods, Typical application of SWMM with examples."
+      },
+      {
+        "no": 5,
+        "text": "Unit 5 Application of operation research in environmental engineering: Introduction, Linear programming model, Examples of linear programming problems, Developing linear programming models, Graphical solution to LP problems, Simplex method, Simplex tableau for maximization problem, Marginal values of additional resources, Sensitivity analysis, Complications in applying the simplex method, Application in resource allocation and, Water quality and wastewater treatment, Application of transportation problems and dynamic programming in water supply engineering."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Sivakumar, R. “Introduction to Environmental Science & Engineering’’, Mc-Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Gordon, G. “System Simulation”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Peavy, H.S., Rowe, D.R. and Tchobanoglous, G. “Environmental Engineering”, Tata Mc-Graw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Arya, S.P. “Air Pollution Meteorology and Dispersion”, Oxford University Press."
+      },
+      {
+        "no": 5,
+        "book": "Barrat, R. “Atmospheric Dispersion Modelling”, Earthscan Publications."
+      },
+      {
+        "no": 6,
+        "book": "Warren, V.Jr. and Lewis, G.L. “Introduction to Hydrology”, Pearson education."
+      },
+      {
+        "no": 7,
+        "book": "Gupta, P.K. & Heera, D.S. “Operation Research”, S. Chand."
+      },
+      {
+        "no": 8,
+        "book": "Davis, M. & Masten, S. “Principles of Environmental Engineering and Science’’, McGraw Hill."
+      },
+      {
+        "no": 9,
+        "book": "Rao, M. & Rao, H.V.N. “Air Pollution’’, Mc-Graw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted; btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted (Environmental System and Analysis)",
+    "source_history": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted (first ingestion 2015-16); btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_env_syllabus_2015-16.pdf; 2019-20: detailed syllabus ingested/verified from btech_env_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...)",
+    "notes": "Print quirks (btech_env_syllabus_2015-16.pdf): Unit 1 prints ‘Model calidation and verification’ (sic) — kept verbatim. | Unit 2 prints ‘Pasquil-gifforth stability criteria’ (sic) — kept verbatim. | Print quirks (btech_env_y4_syllabus-cbcs_2019-20.pdf): Printed code 'REV-701' on syllabus page (p.12); scheme table (p.2) prints 'REV701' (Core Deptt., 3---1---0, 70/20/10/100, credit 4). | Subject name mismatch between scheme table ('Environmental System Modelling') and detailed page ('Environmental System and Analysis') — both printed, kept verbatim. | Printed typos kept verbatim: 'Solution methodologiesnumerical', 'Model calidation and verification', 'Pasquil-gifforth', 'moist Adiabatic', 'resource allocation and,' (Unit 5). | Book list printed as a single combined list headed 'Books' (items 1-5 on p.12, items 6-9 on p.13); no separate References heading — recorded under textbooks. | No COs/K-levels printed in this document.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "data": {
+    "rr_id": "S1519",
+    "subject_id": "human-values-professional-ethics-mca",
+    "subject": "Human Values & Professional Ethics",
+    "subject_name_print": "Human Values & Professional Ethics",
+    "primary_code": "RHU001",
+    "all_codes": [
+      "RHU001"
+    ],
+    "code_history_all": "RHU001 (2016-17)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted",
+    "source_scheme_line": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (Human Values & Professional Ethics)",
+    "source_history": "mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca_y1_scheme_2016-17.pdf; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mca_y1_scheme_2016-17.pdf): they want to record odd prints. So maybe we can note that the name is split across lines. But the field | echo-junk scheme-batch row replaced with the print-anchored scheme row 'RHU001 Human Values & Professional Ethics' (B46 echo-junk class) | subject_id 'human-values-professional-ethics' is owned by another course's row; id suffixed to 'human-values-professional-ethics-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:human-values-professional-ethics, MBA:cyber-security-mba — kept separate; course boundaries are real.",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

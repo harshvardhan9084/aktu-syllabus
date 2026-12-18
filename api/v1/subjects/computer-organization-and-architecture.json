@@ -1,0 +1,246 @@
+{
+  "data": {
+    "rr_id": "S0633",
+    "subject_id": "computer-organization-and-architecture",
+    "subject": "Computer Organization and Architecture",
+    "subject_name_print": "Computer Organization and Architecture | detailed-doc print: BCS302 COMPUTER ORGANIZATION AND ARCHITECTURE | detailed-doc print: BCS302 COMPUTER ORGANIZATION AND ARCHITECTURE | detailed-doc print: COMPUTER ORGANIZATION AND ARCHITECTURE | detailed-doc",
+    "primary_code": "BCS302",
+    "all_codes": [
+      "BCS302",
+      "KCS302",
+      "KCS302H",
+      "RCS302",
+      "EEC-402",
+      "EEC 402",
+      "BEEZ071"
+    ],
+    "code_history_all": "KCS302 (2021-22, sem-3) -> BCS302 (2023-24, sem-3) -> NEC-012 (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> REC052 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf -> KCS302H (2022-23) - codes printed with detailed syllabus in btech_cse_y2_syllabus-hindi-rev_2022-23.pdf -> RCS302 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf -> EEC-402 + EEC 402 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf; NEC012 re-assigned by AKTU to Computer Architecture and Organization per the 2016-17 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); REC052 re-assigned by AKTU to Computer Architecture and Organization per the 2018-19 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model) -> BEEZ071 (2025-26) - codes printed with detailed syllabus in btech_elce_y4_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2021-22",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: sessional CT 20 + TA 10 (=30), ESE 70, total 100 (SW+ESE).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Study of the basic structure and operation of a digital computer system."
+      },
+      {
+        "no": 2,
+        "text": "Analysis of the design of arithmetic & logic unit and understanding of the fixed point and floating-point arithmetic operations."
+      },
+      {
+        "no": 3,
+        "text": "Implementation of control unit techniques and the concept of Pipelining"
+      },
+      {
+        "no": 4,
+        "text": "Understanding the hierarchical memory system, cache memories and virtual memory"
+      },
+      {
+        "no": 5,
+        "text": "Understanding the different ways of communicating with I/O devices and standard I/O interfaces"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-1: Introduction: Functional units of digital system and their interconnections, buses, bus architecture, types of buses and bus arbitration. Register, bus and memory transfer. Processor organization, general registers organization, stack organization and addressing modes."
+      },
+      {
+        "no": 2,
+        "text": "Unit-2: Arithmetic and logic unit: Look ahead carries adders. Multiplication: Signed operand multiplication, Booths algorithm and array multiplier. Division and logic operations. Floating point arithmetic operation, Arithmetic & logic unit design. IEEE Standard for Floating Point Numbers"
+      },
+      {
+        "no": 3,
+        "text": "Unit-3: Control Unit: Instruction types, formats, instruction cycles and sub cycles (fetch and execute etc), micro operations, execution of a complete instruction. Program Control, Reduced Instruction Set Computer, Pipelining. Hardwire and micro programmed control: micro programme sequencing, concept of horizontal and vertical microprogramming."
+      },
+      {
+        "no": 4,
+        "text": "Unit-4: Memory: Basic concept and hierarchy, semiconductor RAM memories, 2D & 2 1/2D memory organization. ROM memories. Cache memories: concept and design issues & performance, address mapping and replacement Auxiliary memories: magnetic disk, magnetic tape and optical disks Virtual memory: concept implementation."
+      },
+      {
+        "no": 5,
+        "text": "Unit-5: Input / Output: Peripheral devices, I/O interface, I/O ports, Interrupts: interrupt hardware, types of interrupts and exceptions. Modes of Data Transfer: Programmed I/O, interrupt initiated I/O and Direct Memory Access. I/O channels and processors. Serial Communication: Synchronous & asynchronous communication, standard communication interfaces."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Computer System Architecture - M. Mano"
+      },
+      {
+        "no": 2,
+        "book": "Carl Hamacher, Zvonko Vranesic, Safwat Zaky Computer Organization, McGraw-Hill, Fifth Edition, Reprint 2012"
+      },
+      {
+        "no": 3,
+        "book": "John P. Hayes, Computer Architecture and Organization, Tata McGraw-Hill, Third Edition, 1998."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 4,
+        "book": "William Stallings, Computer Organization and Architecture-Designing for Performance, Pearson Education, Seventh edition, 2006."
+      },
+      {
+        "no": 5,
+        "book": "Behrooz Parhami, “Computer Architecture”, Oxford University Press, Eighth Impression, 2011."
+      },
+      {
+        "no": 6,
+        "book": "David A. Patterson and John L. Hennessy, “Computer Architecture-A Quantitative Approach”, Elsevier, a division of reed India Private Limited, Fifth edition, 2012 Structured Computer Organization, Tanenbaum(PHI)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.6; B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted; btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted; btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted; btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.2 SN-4 (3-1-0 / 4 cr)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#e502b74f4c4b p.6 (detailed syllabus), p.2 SN-4 (scheme line); B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (detailed syllabus ingested 2021-22); B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18); btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_elce_y4_syllabus_2025-26.pdf#3c421a56106cea2b pp.as-drafted (detailed syllabus ingested 2025-26); btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "Override 2021-22 -> 2023-24: units, COs, book list and L-T-P (3-1-0, 4 cr) unchanged; evaluation scheme changed (K: 150-mark pattern -> B: 100-mark pattern). Lab unchanged in content: KCS352 -> BCS352 (same 10 experiments).; 2021-22: scheme-line corroboration from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf (no field changes; provenance/history extended); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (unit1, unit4, unit5, lpu, textbooks, refbooks, kls, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2022-23: scheme-line corroboration from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NEC-012); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (codes+REC052); 2022-23: detailed syllabus ingested/verified from btech_cse_y2_syllabus-hindi-rev_2022-23.pdf (codes+KCS302H); 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (codes+RCS302); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2026-27: detailed syllabus ingested/verified from btech_cyber-security_y2_syllabus_2026-27.pdf (unit2, unit3, unit4, unit5, co1, co2, co3, co4...); 2025-26: detailed syllabus ingested/verified from btech_ds_y2_syllabus_2025-26.pdf (unit1, unit5, name_print); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC-402,EEC 402); NEC012 ownership transferred to computer-architecture-and-organization per newest printed scheme/syllabus evidence (recorded B3 remedy); REC052 ownership transferred to computer-architecture-and-organization per newest printed scheme/syllabus evidence (recorded B3 remedy); 2025-26: detailed syllabus ingested/verified from btech_elce_y4_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: scheme-line corroboration from btech_it_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from btech_it_y2_scheme-syllabus_2017-18.pdf (no field changes; provenance/history extended); W1(AUTH_TYPO_parahami): primary-field correction per RULES §6b — before-form preserved in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Printed book list carries the label 'Reference books' glued to entry 3 and no separate reference section; encoded as one 7-book list. 'Parahami'/'Tannenbaum' printed spellings kept. | Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): The heading 'Reference books' is NOT on its own line: the words 'Reference books' are printed inline at the end of text-book item 3's line ('...Third Edition, 1998. Reference books') on p.6; items 4-7 are therefore recorded as reference_books and the verbatim inline print is documented here. | Reference-book print typos kept verbatim: 'Behrooz Parahami' (probable Parhami), 'a division of reed India Private Limited' (probable Reed). | Item 3 lacks a title quotation mark pair ('Carl Hamacher, Zvonko Vranesic, Safwat Zaky Computer Organization') and item 7 prints 'Tannenbaum(PHI)' glued — verbatim. | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Book list prints '3. John P. Hayes, ... 1998. Reference books' — the 'Reference books' label is printed inline at the end of item 3's line; items 4-7 follow as the reference list (numbering continues 4-7, not restarted). Kept verbatim. | Item 6 prints 'reed India Private Limited' and item 7 is title-only 'Structured Computer Organization, Tannenbaum(PHI)' — as printed. | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): The section label 'Reference books' is printed INLINE at the end of textbook item 3's line ('...Third Edition, 1998. Reference books'); items 4-7 are the reference books (label kept out of item 3 text, explained here). | Typos kept verbatim: 'Hardwire and micro programmed control', 'Booths algorithm', 'Direct Memory Access., I/O', 'Behrooz Parahami', 'Tannenbaum(PHI)', 'reed India Private Limited'. | Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Unit rows numbered '1.'-'5.' with trailing periods in print (p.18). | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Unit-IV prints 'multiplier control unit' as printed. | Print quirks (btech_cse_y2_syllabus-hindi-rev_2022-23.pdf): Detailed syllabus page prints code with a space: \"KCS 302H\" (scheme row prints \"KCS302H\"). | Detailed page prints L-T-P \"3-1-0\" (matches scheme row 3-1-0 credit 4). | The heading \"Reference books\" is printed INLINE at the end of text-book item 3's line (\"...Third Edition, 1998. Reference books\"); items 4-7 are the reference list. | Typo kept verbatim: \"Behrooz Parahami\". | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): UNIT III text layer renders '2D & 2 1 2 𝐷𝐷 memory organization' — stacked-fraction/math-font decode artifact of the printed '2½D' memory organization; artifact preserved verbatim (page image not renderable in this run). | Printed typos kept verbatim: UNIT II 'Hardwire and micro-programmed control' and 'micro-programme sequencing'; UNIT IV 'Direct Memory Access.,' (double punctuation); ref 4 'Organisation: An Integrated Approch'; ref 5 'Advance Computer Architecture'; ref 6 'Vravice'. | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Books list prints the 'Reference books' label inline at the end of item 3 ('...Third Edition, 1998. Reference books'); items 1-3 are text books and items 4-7 reference books — transcribed as printed, numbers kept as printed (4-7). | Book 5 'Behrooz Parahami' (sic) and book 6 'a division of reed India Private Limited' (sic) — kept verbatim. | Unit III prints 'Hardwire and micro programmed control: micro programme sequencing' — spellings kept verbatim. | Unit IV prints '2D & 2 1/2D memory organization' and 'address mapping and replacement Auxiliary memories' (missing punctuation) — kept verbatim. | Unit V prints 'Direct Memory Access., I/O channels' — punctuation kept verbatim. | Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): p.7: “Reference books” label printed inline at end of textbook item 3 (“…1998. Reference books”); items 4-7 a | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_AUTH_TYPO_parahami;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 13
+  }
+}

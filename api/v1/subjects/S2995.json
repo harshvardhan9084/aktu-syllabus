@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S2995",
+    "subject_id": "vlsi-design",
+    "subject": "VLSI Design",
+    "subject_name_print": "VLSI Design",
+    "primary_code": "BEC701",
+    "all_codes": [
+      "BEC701",
+      "KEC-072",
+      "KEC072",
+      "REC702",
+      "EEC 703",
+      "NEC 703",
+      "KECZ-072",
+      "EEC-027"
+    ],
+    "code_history_all": "BEC701 (2026-27, sem-7) -> KEC-072 + KEC072 (2021-22) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rcode_2021-22.pdf -> REC702 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 703 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 703 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> KECZ-072 (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf -> EEC-027 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Express the concept of VLSI design and CMOS circuits and delay study."
+      },
+      {
+        "no": 2,
+        "text": "Analyze mathematical methods and circuit analysis models in analysis of CMOS digital electronics circuits."
+      },
+      {
+        "no": 3,
+        "text": "Design and analyze various combinational & sequential circuits based on CMOS technology."
+      },
+      {
+        "no": 4,
+        "text": "Examine power logic circuits and different semiconductor memories used in present day technology."
+      },
+      {
+        "no": 5,
+        "text": "Interpret faults in digital circuits, Fault Models and various Testing Methodologies."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: VLSI Design flow, general design methodologies; critical path and worst-case timing analysis, overview of design hierarchy, layers of abstraction, integration density and Moore's law, VLSI design styles, packaging, CMOS Logic, Propagation Delay definitions, sheet resistance."
+      },
+      {
+        "no": 2,
+        "text": "Interconnect Parameters: Resistance, Inductance, and Capacitance, skin effect and its influence, lumped RC Model, the distributed RC Model, transient Response, RC delay model, Linear Delay Model, Logical Effort of Paths, Scaling."
+      },
+      {
+        "no": 3,
+        "text": "Dynamic CMOS design: steady-state behavior of dynamic gate circuits, noise considerations in dynamic design, charge sharing, cascading dynamic gates, domino logic, np-CMOS logic, problems in single-phase clocking, two- phase non-overlapping clocking scheme, Sequential CMOS Logic Circuits, Layout design."
+      },
+      {
+        "no": 4,
+        "text": "Semiconductor Memories: Dynamic Random Access Memories (DRAM), Static RAM, non-volatile memories, flash memories, Pipeline Architecture. Low – Power CMOS Logic Circuits: Introduction, Overview of Power Consumption, Low – Power Design through voltage scaling,"
+      },
+      {
+        "no": 5,
+        "text": "Introduction to Testing: Faults in digital circuits. Modeling of faults, Functional Modeling at the Logic Level, Functional Modeling at the Register, Structural Model and Level of Modeling. Design for Testability, Ad Hoc Design for Testability Techniques, Controllability and Observability, Introduction to Built-in-self-test (BIST) Concept."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Sung-Mo Kang & Yosuf Leblebici, “CMOS Digital Integrated Circuits: Analysis & Design”,Mcgraw Hill, 4th Edition."
+      },
+      {
+        "no": 2,
+        "book": "Neil H.E.Weste, David Money Harris, “CMOS VLSI Design – A circuits and Systems Perspective” Pearson, 4th Edition."
+      },
+      {
+        "no": 3,
+        "book": "D. A. Pucknell and K. Eshraghian, “Basic VLSI Design: Systems and Circuits”, PHI, 3rd Ed.,1994."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "R. J. Baker, H. W. Li, and D. E. Boyce, \" CMOS circuit design, layout, and simulation\", Wiley-IEEE Press,2007."
+      },
+      {
+        "no": 2,
+        "book": "M. Abramovici, M.A. Breuer and A.D. Friedman, \"Digital Systems and Testable Design\", Jaico Publishing House."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted; btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted; btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; #e06e654542e476ed pp.as-drafted",
+    "source_scheme_line": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (VLSI Design)",
+    "source_history": "btech_act_y4_syllabus_2026-27.pdf#0a8b02391358f76d pp.as-drafted (first ingestion 2026-27); btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (detailed syllabus ingested 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted (detailed syllabus ingested 2025-26); btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (detailed syllabus ingested 2021-22); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); #e06e654542e476ed pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_act_y4_syllabus_2026-27.pdf; 2021-22: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rcode_2021-22.pdf (codes+KEC-072,KEC072); 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC702); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 703); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 703); 2025-26: scheme-line corroboration from btech_ece_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_ei_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (codes+KECZ-072); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-027); : scheme-line corroboration from  (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_act_y4_syllabus_2026-27.pdf): p.4 heading prints 'Text Book:' (singular). | Textbook 1 prints 'Yosuf Leblebici' and ',Mcgraw Hill,' (kept verbatim). | Unit III prints 'two- phase non-overlapping clocking' (space after hyphen, kept verbatim). | Unit IV ends at 'Low – Power Design through voltage scaling,' with trailing comma as printed; Unit IV covers two sub-topics (Semiconductor Memories and Low – Power CMOS Logic Circuits). | Reference book 1 prints extra space inside quote: '\" CMOS circuit design, layout, and simulation\"' (kept verbatim). | Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): marks from VII-sem scheme row 2 'KEC-071-074 Department Elective –IV' (CT 30, TA 20, Total 50, TE 100, End Sem Total 150, Credits 3) | Unit-4 text ends with a trailing comma after 'voltage scaling,' — printed as such (sentence appears truncated in print) | textbook 1 prints 'Yosuf Leblebici' (sic) and ',Mcgraw Hill' without space after comma — kept verbatim | no K-levels printed for COs in this document | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): textbook 1 prints 'Yosuf Leblebici' (sic) and '”,Mcgraw Hill' (sic); textbook 2 prints 'SystemsPerspective' (sic) | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester/credit/marks not printed on the syllabus page (printed scheme table on p.2 covers SEMESTER-VIII rows only) | subject_type not printed; recorded 'core' (no elective label printed) | per-unit LECTURES column prints 8 for every unit | reference-book list numbering printed as 2,3 (starts at 2) — kept verbatim | printed author name 'Yosuf Leblebici' kept verbatim; 'MOSFET  - Current /Voltage' double space collapsed | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Unit-II row breaks across pages 5→6: text-layer interleaves the Lectures-column value '8' mid-line ('Linear Delay 8'); visible print shows 8 in the Lectures column and the row text continues on p.6. | Printed typos kept verbatim: 'Yosuf Leblebici'. | Marks/credit from its own scheme row p.1: 3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4. | Print quirks (btech_ece_y4_syllabus_2025-26.pdf): Scheme row prints code as 'BEC701'; syllabus page prints 'BEC-701' (text layer uses Unicode hyphen U+2010 'BEC‐701'); both forms kept. | Unit-IV printed text ends with a trailing comma after 'through voltage scaling,' (print as-is). | CO K-levels not printed in this document; kl omitted (zero-guessing). | Textbook 1 print: 'Design”,Mcgraw Hill' — no space after comma and 'Mcgraw' lowercase 'g' as printed. | Print quirks (btech_ei_syllabus_2021-22.pdf): Unit-table column header prints 'Lectures' line-wrapped as 'Lecture s' in the text layer — recorded as printed. | Book 1 prints 'Yosuf Leblebici' and run-on 'Design”,Mcgraw Hill' — verbatim. | Reference Books items print straight quotes (\") while Text Books print curly quotes — verbatim. | Unit-II prints space before comma ('its influence , lumped') and unit-III prints 'two- phase' hyphen-space — verbatim. | Unit-IV ends with a trailing comma ('…voltage scaling,') — as printed. | Print quirks (btech_electronics-computer_y4_syllabus-rev_2022-23.pdf): Department Elective-IV (EC Domain) per p.2 scheme; detailed syllabus header p.5 prints 'KECZ-072 / VLSI Design / 3L:0T:0P / 3 Credits'. | Unit II prints 'its influence , lumped' (space before comma) — verbatim. | Unit IV ends with trailing comma '...voltage scaling,' as printed (no closing phrase). | Textbook list header prints 'Text Book:' (singular) though 2 books listed; books continue onto p.6. | Textbook 1 prints 'Design”,Mcgraw Hill' (no space after comma, 'Mcgraw' casing) and 'Yosuf Leblebici' — verbatim. | Reference book 2 prints straight double quotes with stray spaces: 'Boyce , \" CMOS circuit design, layout, and simulation\",  Wiley-IEEE Press,2007' — spacing collapsed to single in transcription. | CO K-levels not printed i | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;kls_not_printed;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

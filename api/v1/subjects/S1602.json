@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1602",
+    "subject_id": "information-security-and-cyber-laws-mca",
+    "subject": "Information Security and Cyber Laws",
+    "subject_name_print": "Information Security and Cyber Laws",
+    "primary_code": "MCAE25",
+    "all_codes": [
+      "MCAE25"
+    ],
+    "code_history_all": "MCAE25 (2010-11, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "History of Information Systems and  its Importance, basics, Changing Nature of Information\nSystems, Need of Distributed Information Systems, Role of Internet and Web Services,  \nInformation System Threats and attacks, Classification of Threats and Assessing Damages \nSecurity in Mobile and Wireless Computing- Security Challenges in Mobile Devices, \nauthentication Service Security, Security Implication for organizations, Laptops Security \nConcepts in Internet and World Wide Web: Brief review of Internet Protocols-TCP/IP, IPV4, IPV6. \nFunctions of various networking components-routers, bridges, switches, hub, gateway and Modulation\nTechniques"
+      },
+      {
+        "no": 2,
+        "text": "Basic Principles of Information Security, Confidentiality, Integrity Availability and other terms\nin Information Security, Information Classification and their Roles. \nSecurity Threats to E Commerce, Virtual Organization, Business Transactions on Web, E\nGovernance and EDI, Concepts in Electronics payment systems, E Cash, Credit/Debit Cards."
+      },
+      {
+        "no": 3,
+        "text": "Physical Security- Needs, Disaster and Controls, Basic Tenets of Physical Security and Physical\nEntry Controls,  \nAccess Control- Biometrics, Factors in Biometrics Systems, Benefits, Criteria for selection of\nbiometrics, Design Issues in Biometric Systems, Interoperability Issues, Economic and Social\nAspects, Legal Challenges \nFramework for Information Security, ISO 27001, SEE-CMM,  Security Metrics, Information Security Vs\nPrivacy"
+      },
+      {
+        "no": 4,
+        "text": "Model of Cryptographic Systems, Issues in Documents Security, System of Keys, Public Key\nCryptography, Digital Signature, Requirement of Digital Signature System, Finger Prints, \nFirewalls, Design and Implementation Issues, Policies \nNetwork Security- Basic Concepts, Dimensions, Perimeter for Network Protection, Network\nAttacks, Need of Intrusion Monitoring and Detection, Intrusion Detection \nVirtual Private Networks- Need, Use of Tunneling with VPN, Authentication Mechanisms, \nTypes of VPNs and their Usage, Security Concerns in VPN"
+      },
+      {
+        "no": 5,
+        "text": "Laws, Investigation and Ethics: Cyber Crime, Information Security and Law, Types & overview of Cyber\nCrimes, Cyber Law Issues in E-Business Management \nOverview of Indian IT Act, Ethical Issues in Intellectual property rights, Copy Right, Patents, Data\nprivacy and protection, Domain Name, Software piracy, Plagiarism, Issues in ethical hacking."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Godbole,\" Information Systems Security\", Wiley"
+      },
+      {
+        "no": 2,
+        "book": "Merkov, Breithaupt,\" Information Security\", Pearson Education"
+      },
+      {
+        "no": 3,
+        "book": "Yadav, \"Foundations of Information Technology\", New Age, Delhi"
+      },
+      {
+        "no": 4,
+        "book": "Schou, Shoemaker, \" Information Assurance for the Enterprise\", Tata McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Sood,\"Cyber Laws Simplified\", Mc Graw Hill"
+      },
+      {
+        "no": 6,
+        "book": "Furnell, \"Computer Insecurity\", Springer"
+      },
+      {
+        "no": 7,
+        "book": "IT Act 2000"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (Information Security and Cyber Laws)",
+    "source_history": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from mca_y3_syllabus_2010-11.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y3_syllabus_2010-11.pdf): Double spaces in unit text (e.g., 'and  its Importance', 'Security Metrics, Information Security Vs') | 'SEE-CMM' possibly a typo for 'SEI-CMM' | Unit headings use inconsistent format: UNIT-I, UNIT-II, UNIT-III, UNIT-IV, UNIT-V | subject_id 'information-security-and-cyber-laws' is owned by another course's row; id suffixed to 'information-security-and-cyber-laws-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:information-security-and-cyber-laws — kept separate; course boundaries are real. | W9a2 probe: print_garbled @ reference_books_structured[0] at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.18 — source print itself ends abruptly (print-faithful storage) | W12a (owner directive D2 2026-11-13): noted typo(s) willey FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

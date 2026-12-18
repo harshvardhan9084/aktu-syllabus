@@ -1,0 +1,98 @@
+{
+  "data": {
+    "rr_id": "S0569",
+    "subject_id": "computational-methods-in-drug-design",
+    "subject": "Computational Methods in Drug Design",
+    "subject_name_print": "COMPUTATIONAL METHODS IN DRUG DESIGN",
+    "primary_code": "RPH-843(A)",
+    "all_codes": [
+      "RPH-843(A)",
+      "BOP485A"
+    ],
+    "code_history_all": "RPH-843(A) (2019-20, sem-8) -> BOP485A () - codes printed with detailed syllabus in bpharm_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to drug design concept, rational approaches of drug design, role of computational chemistry in drug design. The concept of drug likeness and druggability. Chemometrics: Introduction to multivariate analysis, linear (PCA, MLR, PLS) and non-linear methods, validation tools. Introduction to some statistical softwares (such as; SPSS, Graph Pad Prism etc.)."
+      },
+      {
+        "no": 2,
+        "text": "Molecular Modeling: Introduction to the principles of molecular mechanics, quantum mechanics, molecular dynamics and their applications in drug design."
+      },
+      {
+        "no": 3,
+        "text": "Quantitative structure activity relationship (QSAR): Basic concepts of QSAR, molecular descriptors (2D and 3D parameters),  biological  parameters, tools and techniques, quantitative models, validation of models, introduction to 2D and 3D QSAR methodologies."
+      },
+      {
+        "no": 4,
+        "text": "Virtual screening: Introduction to some molecule databases. Ligand based and structure based virtual screening. Similarity searching, various methods of similarity searching and their applications in virtual screening: QSAR modeling, pharmacophore modeling, shape based screening, fingerprint based screening etc."
+      },
+      {
+        "no": 5,
+        "text": "Structure based drug design: Protein Data Bank, molecular graphics, design of enzyme inhibitors, receptor based drug design, molecular docking and protein homology modeling. Introduction to bioinformatics and some drug design softwares (free and commercially available)."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted; bpharm_y4_syllabus.pdf#fecc10d085e3f1fd pp.as-drafted",
+    "source_scheme_line": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted (RPH-843 (A)/(B)/(C)/(D)/(E) | Elective: (A) Computational Methods in Drug Design (B) Good Manufacturing Practices (C) Cl)",
+    "source_history": "bpharm_y4_syllabus-cbcs_2019-20.pdf#c90bef5baa9d901c pp.as-drafted (first ingestion 2019-20); bpharm_y4_syllabus.pdf#fecc10d085e3f1fd pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from bpharm_y4_syllabus-cbcs_2019-20.pdf; : detailed syllabus ingested/verified from bpharm_y4_syllabus.pdf (codes+BOP485A)",
+    "notes": "flags: elective-pool RPH-843 member (A) | Print quirks (bpharm_y4_syllabus-cbcs_2019-20.pdf): Elective pool member (A) of RPH-843: scheme S8 row 5 prints one code with stacked letters (A)-(E) and stacked names; each member extracted as its own subject (B04 R2 appendix precedent). | Unit I prints '(such as; SPSS' — kept verbatim; Unit III double spaces 'parameters),  biological  parameters,' kept. | No BOOKS RECOMMENDED in this theory subject's own section; books print under RPH-843(A)P (p.27). | Print quirks (bpharm_y4_syllabus.pdf): name restored verbatim from the document's own scheme/detail print (b48 print-anchored class) | re-extracted from detail-page slice p.26 after a blank first pass (b48 REX class)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

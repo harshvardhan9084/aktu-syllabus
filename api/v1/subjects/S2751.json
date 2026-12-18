@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S2751",
+    "subject_id": "stream-processing-and-analytics",
+    "subject": "Stream Processing and Analytics",
+    "subject_name_print": "STREAM PROCESSING AND ANALYTICS",
+    "primary_code": "BCAM062",
+    "all_codes": [
+      "BCAM062",
+      "KML062",
+      "KDS053"
+    ],
+    "code_history_all": "KML062 'Stream Processing and Analytics' (2022-23 CSE-AI, sem-6 Dept. Elective-III member, 3-0-0 slot, 3 cr); the detailed-syllabus heading prints the DUAL code 'KML 062 / KDS 053' - the Dept. Elective-III list prints only KML062; BCAM062 (2024-25 AIML, sem-6 DE-III slot, 3-0-0, 3 cr) - latest print",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme (elective slot): sessional CT 20 + TA 10 (=30), ESE 70, total 100.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the need for stream processing"
+      },
+      {
+        "no": 2,
+        "text": "Comprehend the architectures of stream processing."
+      },
+      {
+        "no": 3,
+        "text": "Explain and run Distributed Processing and Resilience Model"
+      },
+      {
+        "no": 4,
+        "text": "Design effective streaming solutions using Structured Streaming"
+      },
+      {
+        "no": 5,
+        "text": "Design effective streaming solutions using Spark Streaming"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K1/K2\", \"K5/K6\", \"K5/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Stream Processing: What Is Stream Processing? Examples of Stream Processing- Scaling Up Data Processing- Distributed Stream Processing- Introducing Apache Spark. Stream-Processing Model: Sources and Sinks- Immutable Streams Defined from One Another- Transformations and Aggregations- Window Aggregations – Stateless and Stateful Processing- The Effect of Time. Practical Component: a. Installing and configuring Apache Spark b. Installing and configuring the Scala IDE c. Installing and configuring JDK"
+      },
+      {
+        "no": 2,
+        "text": "Components of a Data Platform- Architectural Models- The Use of a Batch-Processing Component in a Streaming Application- Referential Streaming Architectures- Streaming Versus Batch Algorithms. Apache Spark as a Stream-Processing Engine: Spark’s Memory Usage- Understanding Latency- Throughput- Oriented Processing- Fast Implementation of Data Analysis. Practical Component: a. Write your own Spark Streaming program, to count the number of words in text data received from data server listening on a TCP socket b. Write a simple Spark Streaming program that prints a sample of the tweets it receives from Twitter every second."
+      },
+      {
+        "no": 3,
+        "text": "Spark’s Distributed Processing Model: Running Apache Spark with a Cluster Manager- Spark’s Own Cluster Manager – Resilience and Fault Tolerance in a Distributed System- Data Delivery Semantics- Micro batching and One-Element-at-a-Time – Bringing Micro batch and One- Record-at a- Time Closer Together- Dynamic Batch Interval- Structured Streaming Processing Model. Spark’s Resilience Model: Resilient Distributed Datasets in Spark – Spark Components – Spark’s Fault-Tolerance Guarantees. Practical Component: a. Create Spark RDD using parallelize with sparkContext.parallelize() method and using Spark shell b. Write a script in Spark to Read all text files from a directory into a single RDD c. Write a spark program to load a CSV file into Spark RDD using a Scala d. Write a Spark Streaming program for adding 1 to the stream of integers in a reliable, fault tolerant manner, and then visualize them."
+      },
+      {
+        "no": 4,
+        "text": "Introducing Structured Streaming- The Structured Streaming Programming Model – Structured Streaming in Action – Structured Streaming Sources – Structured Streaming Sinks – Event Time– Based Stream Processing. Practical Component: a. Develop a streaming application by- Connecting to a Stream, Preparing the Data in the Stream, Performing Operations on Streaming Dataset, creating a Query, Starting the Stream Processing and Exploring the data. b. Create a Structured streaming job by Initializing Spark, acquiring streaming data from sources, declaring the operations we want to apply to the streaming data and outputting the resulting data using Sinks. c. Create a small but complete Internet of Things (IoT)-inspired streaming program. d. Define the schema in Structured Streaming to handle the data at different levels. e. Create custom sinks to write data to systems not supported by the default implementations"
+      },
+      {
+        "no": 5,
+        "text": "Introducing Spark Streaming – The Spark Streaming Programming Model – The Spark Streaming Execution Model – Spark Streaming Sources – Spark Streaming Sinks – Time-Based Stream Processing- Working with Spark SQL – Checkpointing – Monitoring Spark Streaming- Performance Tuning. Practical Component: Develop any Spark Streaming application and do the following: a) Create a Spark Streaming Context, b) Define one or several Dstreams from data sources or other Dstreams c) Define one or more output operations to materialize the results of these"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Gerard Maas and Francois Garillot, “Stream Processing with Apache Spark: Mastering Structured Streaming and Spark Streaming”, O’Reilly, 2019."
+      },
+      {
+        "no": 2,
+        "book": "Henrique C. M. Andrade, Buǧra Gedik and Deepak S. Turaga, “Fundamentals of Stream Processing: Application Design, Systems, and Analytics”, Cambridge University Press, 2014."
+      },
+      {
+        "no": 3,
+        "book": "Bryon Ellis, “Real-Time Analytics: Techniques to Analyze and Visualize Streaming Data”, Wiley, 1st edition, 2014."
+      },
+      {
+        "no": 4,
+        "book": "Anindita Basak, Krishna Venkataraman, Ryan Murphy, Manpreet Singh, “Stream Analytics with Microsoft Azure”, Packt Publishing, December 2017."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE3-CSEAI-3Y;CG-DE3-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-III (Sem-VI): the five printed members (KAI061, KDS061, KML061, KML062, KDS063) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document. || [CG-DE3-AIML-3Y] Departmental Elective-III (Sem-VI, AIML 2024-25): the four printed members (BCAI061, BCDS061, BCAM061, BCAM062) form the basket; the scheme slot counts ONE of them (3-0-0, CT 20 + TA 10, TE 70, total 100, 3 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.35-36; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.3 SN-4 (Dept. Elective-III slot, 3-0-0 / 100 / 3 cr) + p.3 (Departmental Elective-III list, member 4)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.29-30 (text superseded by the 2024-25 print (unit2, unit4 updated)); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.3 SN-4 (Dept. Elective-III slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-III list, member 4); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-III member) with full detailed syllabus (5 COs, 5 units incl. printed Practical Components, 4 textbooks).; v6 merge (2024-25 AIML doc): code KML062 -> BCAM062; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; elective basket += CG-DE3-AIML-3Y; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, lpu, textbooks, kls); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit3, unit5); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "DUAL-CODE print: the detailed-syllabus heading reads 'KML 062 / KDS 053'; both codes are carried in all_codes (KDS053 has no row of its own). The printed Practical Component lettering is inconsistent (c)/b./c. sequences) - kept as printed.; 2024-25 wording deltas: unit-II practical (a) drops 'a' before 'data server'; unit-IV practical intro re-lettered. Dual-code heading 'KML 062 / KDS 053' (2022-23) becomes single code 'BCAM062' - KDS053 remains in all_codes as historical. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): The subject's own header prints DUAL code 'KML 062 / KDS 053'; the Semester-VI Departmental Elective-III pool prints only '4. KML062 Stream Processing and Analytics'; KDS053 appears in no printed pool row. Both codes recorded. | Subject spans pp.29-30: Unit-III on p.29, Units IV-V on p.30. | Practical Component sub-item lettering prints inconsistently as 'c) ... b.' (Unit-2), 'a. b. c. d.' (Unit-3), 'c) ... b. c. d. e.' (Unit-4), '(i) ... a) b) c)' (Unit-5); kept verbatim. | Book 2 prints 'Buǵra Gedik' (breve-g glyph) transcribed verbatim. | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Detailed-syllabus header prints dual code 'KML 062/KDS 053' (p.18); KML062 is not printed in any scheme/list row of this document - recorded verbatim from the subject header. | Unit-IV text is split across the page break pp.18→19, with its lecture count '08' printed at the bottom of p.18; Unit-V 'Practical Component (i)' list ends mid-sentence ('...materialize the results of these') - verbatim. | Typos verbatim: 'fault tolerantmanner' (Unit-III), 'Write a scripts' (Unit-III). | L-T-P/credit/marks recorded from the printed Dept. Elective-II slot scheme row (p.2); subject's own DETAILED SYLLABUS prints 3-0-0 (p.18). | Departmental Elective-II membership: list printed on p.3 (4. KDS053). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.37-38 each unit prints a 'Practical Component:' lettered list inside the unit - included verbatim in unit text. | p.38 Unit-V practical (i)(c) ends abruptly '...to materialize the results of these' (sentence truncated in print, kept verbatim). | p.38 Unit-III prints 'One-Record-at a- Time' spacing as printed. | Listed as Departmental Elective-III (pool list p.3). | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Detailed page header prints dual code 'KML 062 / KDS 053' while the Departmental Elective-III list (p.3) prints only '4. KML062 Stream Processing and Analytics'; code KDS053 appears nowhere else in the document | Each unit embeds a 'Practical Component:' block inside the topic text (kept verbatim within units, not split out) | Unit II prints 'Latency-Throughput-Oriented Processing' split across lines without spaces; Unit III prints 'One-Record-at a- Time' (spacing kept verbatim); text book 2 prints 'BuǧraGedik' without space; text book 4 prints 'AninditaBasak' without space (kept verbatim) | Unit V practical ends mid-sentence 'to materialize the results of these' (kept verbatim) | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Each unit cell carries an inline 'Practical Component:' lettered list printed inside the unit (transcribed within the unit text). | Unit-III prints 'Micro batching and One-Element-at-a-Time – Bringing Micro batch and One- Record-at a- Time Closer Together' with irregular hyphen/space compounds — kept verbatim. | Unit-V practical item c ends '...to materialize the results of these' with no closing period (sentence truncated as printed). | Book 1 prints 'Francois Garillot ,' with a space before the comma — kept verbatim. | Unit-IV practical a prints 'Develop a streaming application by- Connecting to a Stream' (hyphen attached to 'by-') — kept verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

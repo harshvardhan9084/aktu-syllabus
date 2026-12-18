@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S1891",
+    "subject_id": "mechatronics",
+    "subject": "Mechatronics",
+    "subject_name_print": "MECHATRONICS | detailed-doc print: Mechatronics",
+    "primary_code": "EEN-021",
+    "all_codes": [
+      "EEN-021",
+      "EMT-051"
+    ],
+    "code_history_all": "EEN-021 (2009-10, sem-6) -> EMT-051 (2010-11) - codes printed with detailed syllabus in btech_mfg-tech_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION\n Introduction to mechatronics, systems, measurement systems, control systems, microprocessor-based controllers, The mechatronics approach, Problems.      03 Hrs\nREVIEW OF TRANSDUCERS\nSensors and transducers, performance terminology, Displacement position and proximity, velocity & motion, Force, Fluid pressure, Liquid flow, liquid level, Temperature, Light sensors, Selection of sensors, Inputting data by switches, Problems.           05 Hrs"
+      },
+      {
+        "no": 2,
+        "text": "SIGNAL CONDITIONING\nSignal conditioning, The operational amplifier, Protection, Filtering, Wheatstone bridge, Digital signals, Multiplexers, Data acquisition, Digital signal processing, Pulse - moulation, Problems.                 \n\n                      05 Hrs\nDATA PRESENTATION SYSTEMS\nDisplays, Data presentation elements, Magnetic recording, Displays, Data acquisition systems, Measurement systems, Measurement systems, Testing and calibration, Problems.\n\n \n\n\n\n            06 Hrs"
+      },
+      {
+        "no": 3,
+        "text": "PNEUMATIC AND HYDRAULIC SYSTEMS\nActuation systems, Pneumatic and hydraulic systems, Directional control valves, Pressure control valves, Cylinders, Process control valves, rotary actuators, Problems.         \n05 Hrs\nMECHANICAL ACTUATION SYSTEMS\nMechanical systems, Types of motion, Kinematics chains, Cams, Gear trains,  Ratchet and pawl, Belt and chain drives, Bearings, Mechanical aspects of motor selection, Problems.\n\n\n\n\n\n04 Hrs"
+      },
+      {
+        "no": 4,
+        "text": "ELECTRICAL ACTUATION SYSTEMS\nElectrical systems,  Mechanical Switches, Solid-state switches, Solenoids, DC motors, AC motors, Stepper motors, Problems.           \n\n\n          07Hrs"
+      },
+      {
+        "no": 5,
+        "text": "BASIC SYSTEM MODELS\nMathematical models, mechanical system building blocks, Electrical system building blocks, Thermal system building blocks, Problems.  \n\n             \n07 Hrs"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Mechatronics - W. Bolton, 2 Ed. Addison Wesley Longman, Pub, 1999 (Delhi)"
+      },
+      {
+        "no": 2,
+        "book": "Mechatronics by HMT, TMH."
+      },
+      {
+        "no": 5,
+        "book": "Introduction to Robotics Mechanics and Control, Third Edition, John J. Craig ISBN 0201-54361-3; Prentice Hall"
+      },
+      {
+        "no": 6,
+        "book": "Analytical Robotics and Mechatronics, Wolfram Stadler, ISBN 0-07-060608-0, McGraw-Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (MECHATRONICS)",
+    "source_history": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (first ingestion 2009-10); btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_en_syllabus_2009-10.pdf; 2010-11: detailed syllabus ingested/verified from btech_mfg-tech_syllabus_2010-11.pdf (unit1, unit2, unit3, unit4, unit5, L, P, sessional_ct...); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_en_syllabus_2009-10.pdf): Topics printed as a numbered list 1-5 without UNIT headings; recorded as units 1-5 verbatim. | Only ‘References:’ printed (no text books section); 3 entries kept in reference_books. | Print typos kept: ‘Isennann’, ‘Bolten’, ‘“Mechatronics:,’ (punctuation), ‘closedloop’, ‘geartrains’. | Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): p.25-26 reference list numbered 1, 2, 5, 6 in print (3, 4 skipped); item numbered 6 carries an internal '4.' prefix ('4.Analytical Robotics and Mechatronics...') — verbatim | p.5 Sem-VIII scheme table prints no Credits column values; credit omitted (printed blank); L-T-P 3-1-0 and marks 30/20/50/100/150 from p.5 'Department Elective-V' scheme row | p.25 printed-typos kept verbatim: 'Pulse - moulation' (for modulation), 'Measurement systems, Measurement systems' (duplicated phrase in print) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54, btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca) — no printed scheme row recoverable",
+    "quality_flags": "corrected_BOOK_NUMART;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

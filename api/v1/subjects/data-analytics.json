@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0725",
+    "subject_id": "data-analytics",
+    "subject": "Data Analytics",
+    "subject_name_print": "DATA ANALYTICS | detailed-doc print: Data Analytics (BCS052) | detailed-doc print: BCS052 Data Analytics | detailed-doc print: DATA ANALYTICS | detailed-doc print: DATA ANALYTICS | detailed-doc print: Data Analytics ( BCS052) | detailed-doc print: Da",
+    "primary_code": "BCS052",
+    "all_codes": [
+      "BCS052",
+      "BADS601",
+      "BCS052H",
+      "BCS-052H",
+      "KCS-051",
+      "BIT601",
+      "KIT601",
+      "KECZ-055"
+    ],
+    "code_history_all": "BCS052 'Data Analytics' (2024-25 AIML, sem-5 Dept. Elective-I member, 3-1-0 slot, 4 cr) - first print in registry -> BADS601 (2024-25) - codes printed with detailed syllabus in btech_ai-ds_y3_syllabus_2024-25.pdf -> BCS052H + BCS-052H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KCS-051 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf -> BIT601 (2024-25) - codes printed with detailed syllabus in btech_csit-ce-it_y3_syllabus_2024-25.pdf -> KIT601 (2020-21) - codes printed with detailed syllabus in btech_csit-it_y3_syllabus_2020-21.pdf -> KECZ-055 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the life cycle phases of Data Analytics through discovery, planning and building."
+      },
+      {
+        "no": 2,
+        "text": "Understand and apply Data Analysis Techniques."
+      },
+      {
+        "no": 3,
+        "text": "Implement various Data streams."
+      },
+      {
+        "no": 4,
+        "text": "Understand item sets, Clustering, frame works & Visualizations."
+      },
+      {
+        "no": 5,
+        "text": "Apply R tool for developing and evaluating real time applications."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K3\", \"K2\", \"K3/K5/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Data Analytics: Sources and nature of data, classification of data (structured, semi-structured, unstructured), characteristics of data, introduction to Big Data platform, need of data analytics, evolution of analytic scalability, analytic process and tools, analysis vs reporting, modern data analytic tools, applications of data analytics. Data Analytics Lifecycle: Need, key roles for successful analytic projects, various phases of data analytics lifecycle – discovery, data preparation, model planning, model building, communicating results, operationalization."
+      },
+      {
+        "no": 2,
+        "text": "Data Analysis: Regression modeling, multivariate analysis, Bayesian modeling, inference and Bayesian networks, support vector and kernel methods, analysis of time series: linear systems analysis & nonlinear dynamics, rule induction, neural networks: learning and generalisation, competitive learning, principal component analysis and neural networks, fuzzy logic: extracting fuzzy models from data, fuzzy decision trees, stochastic search methods."
+      },
+      {
+        "no": 3,
+        "text": "Mining Data Streams: Introduction to streams concepts, stream data model and architecture, stream computing, sampling data in a stream, filtering streams, counting distinct elements in a stream, estimating moments, counting oneness in a window, decaying window, Real-time Analytics Platform ( RTAP) applications, Case studies – real time sentiment analysis, stock market predictions."
+      },
+      {
+        "no": 4,
+        "text": "Frequent Itemsets and Clustering: Mining frequent itemsets, market based modelling, Apriori algorithm, handling large data sets in main memory, limited pass algorithm, counting frequent itemsets in a stream, clustering techniques: hierarchical, K-means, clustering high dimensional data, CLIQUE and ProCLUS, frequent pattern based clustering methods, clustering in non-euclidean space, clustering for streams and parallelism."
+      },
+      {
+        "no": 5,
+        "text": "Frame Works and Visualization: MapReduce, Hadoop, Pig, Hive, HBase, MapR, Sharding, NoSQL Databases, S3, Hadoop Distributed File Systems, Visualization: visual data analysis techniques, interaction techniques, systems and applications. Introduction to R - R graphical user interfaces, data import and export, attribute and data types, descriptive statistics, exploratory data analysis, visualization before analysis, analytics for unstructured data."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Michael Berthold, David J. Hand, Intelligent Data Analysis, Springer"
+      },
+      {
+        "no": 2,
+        "book": "Anand Rajaraman and Jeffrey David Ullman, Mining of Massive Datasets, Cambridge University Press."
+      },
+      {
+        "no": 3,
+        "book": "Bill Franks, Taming the Big Data Tidal wave: Finding Opportunities in Huge Data Streams with Advanced Analytics, John Wiley & Sons."
+      },
+      {
+        "no": 4,
+        "book": "John Garrett, Data Analytics for IT Networks : Developing Innovative Use Cases, Pearson Education"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE1-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-I (Sem-V, AIML 2024-25): the four printed members (BCAI051, BCS058, BCS052, BCS054) form the basket; the scheme slot counts ONE of them (3-1-0, CT 20 + TA 10, TE 70, total 100, 4 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.11-12; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-4 (Dept. Elective-I slot) + p.3 (Departmental Elective-I list, member 3)",
+    "source_history": "btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25 AIML doc): new elective subject row. NOT the same subject as the 2022-23 KCS052 'Web Designing' row despite the shared 052 number family (unit-set containment 0%) - the B-era 052 slot is reused by AKTU for a different subject; web-designing keeps its own row.; course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit3, unit4, unit5, co1, co2, co3, co4...); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit3, unit4, unit5, co1, co2, co3, co4, co5...); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (unit3, unit4, unit5, textbooks, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit3, unit4, co1, co2, co3, co4, co5, T...); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit4, unit5, co1, co2, co3, co4, co5, textbooks...); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (unit3, unit4, unit5, T, credit, textbooks, kls, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit3, unit4, unit5, textbooks, kls, name_print, codes+BCS052H,BCS-052H); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KCS-051); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (unit3, unit4, unit5, co1, co2, co3, co4, co5...); 2020-21: detailed syllabus ingested/verified from btech_csit-it_y3_syllabus_2020-21.pdf (codes+KIT601); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-055); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit3, co1, co2, co3, co4, co5, credit, textbooks...)",
+    "notes": "Detailed header prints 3-0-0 vs the 3-1-0/4 cr elective slot - slot adopted. The book list prints ONE combined 'Text books and References:' heading (9 items incl. item 9 duplicating item 1) - encoded under textbooks_structured per the combined-list convention. Unit lecture counts print as bare '8'. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.28 detailed syllabus prints L-T-P '3-0-0' while the Sem-VI scheme row (p.3) prints 3-1-0; scheme value retained in ltp. | p.28 CO numbering printed as 'CO1'..'CO5' (no space) unlike other subjects - verbatim. | p.29 books list: items 12 and 14 are identical ('Pete Warden, Big Data Glossary, O’Reilly') - printed duplicate kept verbatim. | p.28 Unit-V ends 'analytics for unstructured data..' (double dot, kept verbatim); Unit-III prints '( RTAP)' spacing as printed. | p.29 printed heading is 'Text books and References:'. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Book list printed under combined heading 'Text books and References:' (no separate reference list). | Book list overflows onto page 11 which is otherwise blank (items 10-17); continuation transcribed in full. | Book 14 prints trailing 'Sons1' (John Wiley & Sons1) - kept verbatim; items 13 and 15 duplicate the same Pete Warden entry - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Book list printed under combined heading 'Text books and References:' — recorded in full as one list. | Items 12 and 14 are the same book ('Pete Warden, Big Data Glossary, O’Reilly') printed twice — kept verbatim. | Semester-V scheme table (p.2) pools this code under 'Departmental Elective-I' (L3 T0 P0, CT20 TA10 Total30 TE70 Total100, Credit 3). | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Scheme row (p.3) prints T=1 ('3 1 0') but the detailed-syllabus header on p.29 prints '3-0-0'; both kept | Book section on p.30 headed 'Text books and References:' (single combined list of 16 items); items 12 and 14 are the same book printed twice ('Pete Warden, Big Data Glossary, O’Reilly'); item 15/16 numbering runs on mid-line ('CRC Press 16. Jiawei Han...'); recorded as printed with the split at the printed '16.' | CO numbers printed as 'CO1'..'CO5' (no space) on p.29; Unit-V heading 'Frame Works' (for Frameworks) kept verbatim | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Detail page prints 'DETAILED SYLLABUS 3-0-0' while its scheme row prints 3-1-0 — L-T-P recorded from the scheme row. | Book-list heading prints 'Text books and References:' (9 items, recorded as textbooks); items 1 and 9 duplicate the same book (Michael Berthold, David J. Hand, Intelligent Data Analysis) — as printed. | Unit-IV prints 'Frequent Item sets', 'counting frequent item sets' with a space inside the compound, and 'non- Euclidean' with a space after the hyphen — text-layer spacing kept verbatim. | Unit-V ends 'analytics for unstructured data' with no closing period (as printed). | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Book-list heading prints 'Text books and References:' (combined heading; all 5 books transcribed under textbooks). | Detail heading prints 'Data Analytics ( BCS052)' with a space before the parenthesis; title line in text layer shows 'Data  Analytics' with double space. | CO1 KL prints 'K1,K2' without space after comma; CO5 'K3,K5,K6' likewise (as printed). | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Books heading prints 'Text books and References:' | KL values print without spaces after commas in CO 1 ('K1,K2') and CO 5 ('K3,K5,K6') | Unit-III prints '( RTAP)' with a space inside the parenthesis | Unit-IV prints 'market based modelling' (not market-basket) verbatim | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Books printed under a single combined heading “Text books and References:” (17 items, not split); items 10-17 print on p.12 after a large blank region on the page. | Print typos kept verbatim: ref 14 “John Wiley & Sons1” (trailing 1); refs 13/15 duplic",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

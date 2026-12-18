@@ -1,13 +1,15 @@
 {
   "data": {
-    "generated_at": "2026-11-19T21:37:06+05:30",
+    "generated_at": "2026-12-18T13:34:40+05:30",
     "policy": "data/raw CSVs are published verbatim (no source value altered there). Since v1.2.0 the API layer emits canonical display names (owner-directed formal normalization); the explicit raw->canonical map is scripts/gen_name_map.py + the registry legacy_names audit. Issues are reported here, not fixed.",
     "record_counts": {
       "institutes_csv_rows": 784,
       "branches_csv_rows": 2571,
       "unique_institute_codes": 784,
       "unique_courses": 26,
-      "branch_pairs": 153
+      "branch_pairs": 153,
+      "subjects": 3080,
+      "subject_branch_edges": 3090
     },
     "checks": [
       {
@@ -71,10 +73,146 @@
         "id": "display_normalization",
         "status": "info",
         "branch_rows_renamed": 855,
-        "course_names_changed": 17,
-        "branch_pair_keys_changed": 69,
+        "course_names_changed": 0,
+        "branch_pair_keys_changed": 0,
         "note": "owner-directed formal normalization of degree/branch display names (typos fixed, ALL-CAPS de-shouted, consistent casing/spacing, official short forms added). data/raw stays verbatim; RR-IDs unchanged; old registry keys kept in registry.legacy_names.",
         "map": "scripts/gen_name_map.py"
+      },
+      {
+        "id": "syllabus_catalog_ingest",
+        "status": "info",
+        "source": "https://github.com/harshvardhan9084/asleep/tree/main/syllabus_catalog",
+        "pinned_commit": "ca91ded67330e20be790ad197f38c155eeef901e",
+        "local_copy": "/data/syllabus/syllabus_extreme_rich.csv",
+        "subjects_ingested": 3080,
+        "branch_level_edges": 3090,
+        "pairs_with_subjects": 51,
+        "course_level_subjects": 823,
+        "subjects_needs_review": 22,
+        "unmatched_branch_prints": 158,
+        "unmatched_examples": [
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Computer Engineering",
+            "n": 47
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Petroleum Engineering",
+            "n": 28
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Electronics & Instrumentation Engineering",
+            "n": 21
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Electronics and Instrumentation Engineering",
+            "n": 12
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Applied Electronics and Control Engineering",
+            "n": 12
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Applied Electronics & Control Engineering",
+            "n": 9
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Electronics & Telecomm Engg.",
+            "n": 6
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Industrial & Production Engineering",
+            "n": 4
+          },
+          {
+            "course": "Bachelor of Technology",
+            "branch_print": "Mechanical & Industrial Engineering",
+            "n": 4
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science & Engineering",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Engineering",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Engineering (Cyber Security)",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Information Technology",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Information Technology",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Engineering (Artificial Intelligence)",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Engineering (Data Science)",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science and Engineering (Internet of Things)",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Artificial Intelligence & Data Science",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Artificial Intelligence & Machine Learning",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science & Design",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Computer Science & Business Systems",
+            "n": 1
+          },
+          {
+            "course": "Master of Computer Applications (Integrated)",
+            "branch_print": "Electronics and Computer Engineering",
+            "n": 1
+          }
+        ],
+        "note": "zero-guess ingest: printed blanks stay blank (never 'unknown'); branch prints that are not in the institute registry (legacy sessions, e.g. Petroleum Engineering) are reported here instead of being invented or fuzzy-matched"
       },
       {
         "id": "rr_id_assignment",
@@ -96,7 +234,7 @@
     ]
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30"
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30"
   }
 }

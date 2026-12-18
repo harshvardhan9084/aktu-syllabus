@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S1011",
+    "subject_id": "elementary-mathematics-iii",
+    "subject": "Elementary Mathematics-III",
+    "subject_name_print": "Elementary Mathematics-III",
+    "primary_code": "RAS303",
+    "all_codes": [
+      "RAS303",
+      "RAS403",
+      "NBT-301",
+      "NOE-031-039",
+      "NBT-401",
+      "NOE-041-049"
+    ],
+    "code_history_all": "RAS303 (2017-18, sem-3) / RAS403 (2017-18, sem-3) -> NBT-301 + NOE-031-039 (2014-15) - codes printed with detailed syllabus in btech_bt_y2_syllabus_2014-15.pdf -> NBT-401 + NOE-041-049 (2014-15) - codes printed with detailed syllabus in btech_bt_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Data and classification: Data type, Classification and summarization of data. Diagrams and graphs, Measures of central tendency, Measures of dispersion, Moments, Skewness, Kurtosis"
+      },
+      {
+        "no": 2,
+        "text": "Probability and Distributions: Definitions of probability, Additive law of probability, Conditional probability, Multiplicative law of probability, Binomial distribution, Poisson distribution, Normal distribution."
+      },
+      {
+        "no": 3,
+        "text": "Correlation, Regression and Tests: Correlation, Karl Prearson’s coefficient of correlation, Rank Correlation, Lines of regression, Non –Parametric tests Sign Test, Mann Whitene Wilcoxon test."
+      },
+      {
+        "no": 4,
+        "text": "Tests of Hypothesis and ANOVA: Hypothesis tests, Student’s t-test, Chi-square test, F-test, One way and two way analysis of variance."
+      },
+      {
+        "no": 5,
+        "text": "Design and Quality control: Principles of experimental design and analysis, completely randomized design, Randomized block design, Latin square design, Statistical quality control, Types of quality control, Control chart for variables, Control chart for attributes."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S.P Gupta, Statistical Methods, Sultan Chand and Sons Publishers."
+      },
+      {
+        "no": 2,
+        "book": "Georgr W. and William G., Statistical Methods, IBH Publication."
+      },
+      {
+        "no": 3,
+        "book": "Ipsen J et al., Introduction to Biostatistics, Harper and Row Publication."
+      },
+      {
+        "no": 4,
+        "book": "BS Grewal, Higher Engineering Mathematics, Khanna Publisher, 2005."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "N.TJ Baily, Statistical methods in Biology, English University Press."
+      },
+      {
+        "no": 2,
+        "book": "R. Rangaswami, A text book of Agricultural Statistics, New Age Int. Publication."
+      },
+      {
+        "no": 3,
+        "book": "PSS Sundar Rao, An Introduction to Biostatistics, Prentice Hall."
+      },
+      {
+        "no": 4,
+        "book": "Zar J, Biostatistics, Prentice Hall, London."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted; btech_bt_y2_syllabus_2014-15.pdf#cf99d60169de6571 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (Elementary Mathematics-III)",
+    "source_history": "btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 pp.as-drafted (first ingestion 2017-18); btech_bt_y2_syllabus_2014-15.pdf#cf99d60169de6571 pp.as-drafted (detailed syllabus ingested 2014-15)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_bt_y2_scheme-syllabus_2017-18.pdf; 2014-15: detailed syllabus ingested/verified from btech_bt_y2_syllabus_2014-15.pdf (codes+NBT-301,NOE-031-039); 2014-15: detailed syllabus ingested/verified from btech_bt_y2_syllabus_2014-15.pdf (codes+NBT-401,NOE-041-049); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_y2_scheme-syllabus_2017-18.pdf): Unit syllabus page heading prints 'RAS303/RAS403: ELEMENTARY MATHEMATICS-III' (p.4); Sem III scheme row 1 couples it with the open-elective pool as 'ROE030 to 039/ RAS303 — Science Based Open Elective/ Elementary Mathematics-III' (p.2). | Also listed in IV-SEMESTER scheme row 1 as 'RAS403/ ROE040 to 049 — Elementary Mathematics-III/ Science Based Open Elective' with same L-T-P/marks/credit (p.3). | Unit-III print typos kept verbatim: 'Karl Prearson’s coefficient of correlation', 'Non –Parametric tests Sign Test, Mann Whitene Wilcoxon test.' (p.4). | Book-list typos kept verbatim: 'Georgr W. and William G.' (Text Books 2), 'N.TJ Baily' (Reference Books 1) (p.4). | Unit-I ends 'Skewness, Kurtosis' with no full stop, as printed (p.4). | Print quirks (btech_bt_y2_syllabus_2014-15.pdf): Printed typos kept verbatim: ‘Baye’s theorem’, ‘Poison distribution’, ‘Mathew correlation’, ‘Mann-Whitene Wilcoxon test’, ‘Chi squire test’, ‘analysis of variants’ (p.5); ‘Georgr W.’, ‘Baily’, ‘Biostatics’, ‘Londan’ in books (p.5). | Scheme row (p.2) is a shared slot: ‘NBT-301/NOE-031-039 | Elementary Mathematics-III/Science based Elective’; NOE-031-039 is a printed pool range (Science Based Open Elective list, p.2). | Print quirks (btech_bt_y2_syllabus_2014-15.pdf): Scheme row (p.3) prints the shared slot reversed vs sem-III: ‘NOE-041-049/NBT-401 | Science based Elective/Elementary Mathematics-III’; NOE-041-049 is a printed pool range (list, p.3). | Unit text identical to NBT-301 (p.5) — document prints the same syllabus twice (pp.5,14). | Printed typos kept verbatim: ‘Baye’s theorem’, ‘Poison distribution’, ‘Mathew correlation’, ‘Mann-Whitene Wilcoxon test’, ‘Chi squire test’, ‘analysis of variants’, ‘Georgr W.’, ‘Baily’, ‘Biostatics’, ‘Londan’ (p.14). | W10c probe: no_header_above at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.2 | W10c2 probe: no_header_above at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.None | W10f probe: code_found_no_header at btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.2; btech_bt_y2_scheme-syllabus_2017-18.pdf#30cfa6b02bc4d971 p.4",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

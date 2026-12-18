@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S1072",
+    "subject_id": "engineering-managerial-economics",
+    "subject": "Engineering & Managerial Economics",
+    "subject_name_print": "Engineering & Managerial Economics",
+    "primary_code": null,
+    "all_codes": [
+      "EHU-501"
+    ],
+    "code_history_all": "EHU-501 () - codes printed with detailed syllabus in btech_compulsory-subjects.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction : Meaning, Nature and Scope of Economics, Meaning of Science, \nEngineering and Technology. Managerial Economics and its scope in engineering \nperspective."
+      },
+      {
+        "no": 2,
+        "text": "Basic Concepts \n\nDemand Analysis, Law of Demand, Determinates of Demand, Elasticity of Demand-Price, \nIncome and cross Elasticity.  Uses of concept of elasticity of demand in managerial \ndecision."
+      },
+      {
+        "no": 3,
+        "text": "Demand forecasting  \n\nMeaning, significance and methods of demand forecasting, production function, Laws of \nreturns to scale & Law of Diminishing returns scale. An  overview of Short and Long run \ncost curves – fixed cost, variable cost, average cost, marginal cost, Opportunity cost."
+      },
+      {
+        "no": 4,
+        "text": "Market Structure \nPerfect Competition, Imperfect competition – Monopolistic, Oligopoly, duopoly sorbent \nfeatures of price determination and various market conditions."
+      },
+      {
+        "no": 5,
+        "text": "National Income, Inflation and Business Cycles \nConcept of N.I. and Measurement. Meaning of Inflation, Type causes & prevention \nmethods, Phases of business cycle."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted; btech_compulsory-subjects.pdf#0ef2f1f47302f9a2 pp.as-drafted",
+    "source_scheme_line": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (Engineering & Managerial Economics)",
+    "source_history": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (first ingestion 2010-11); btech_compulsory-subjects.pdf#0ef2f1f47302f9a2 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_y3-4_syllabus_2010-11.pdf; : detailed syllabus ingested/verified from btech_compulsory-subjects.pdf (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, backfill-unit5, codes+EHU-501, units_count=5, has_det=TRUE); EHU501 ownership recorded per the  print (code-reassigned EHU501: owned by engineering-and-managerial-economics; name identity -> engineering-managerial)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Code E prints on this subject in the 2010-11 scheme, but the code is owned by verbatim from its  establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.21 < 0.84 = different subject, not a print variant) | Print quirks (btech_compulsory-subjects.pdf): Typo 'Determinates' instead of 'Determinants' in Unit-II | Typo 'sorbent' instead of 'salient' in Unit-IV | Missing 'and' in 'Type causes & prevention' in Unit-V | Reference book list has inconsistent spacing and line breaks | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (full text layer probed) | W10f probe: no_primary_code",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "data": {
+    "rr_id": "S0144",
+    "subject_id": "analog-and-digital-communication-lab",
+    "subject": "ANALOG AND DIGITAL COMMUNICATION LAB",
+    "subject_name_print": "ANALOG AND DIGITAL COMMUNICATION LAB | detailed-doc print: ANALOG AND  DIGITAL  COMMUNICATION LAB",
+    "primary_code": "NEC752B",
+    "all_codes": [
+      "NEC752B"
+    ],
+    "code_history_all": "NEC752B (, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To study amplitude modulation using a transistor and determine depth of modulation."
+      },
+      {
+        "no": 2,
+        "exp": "To study generation of DSB-SC signal using balanced modulator."
+      },
+      {
+        "no": 3,
+        "exp": "To study generation of SSB signal"
+      },
+      {
+        "no": 4,
+        "exp": "To study envelope detector for demodulation of AM signal and observe diagonal peak clipping effect."
+      },
+      {
+        "no": 5,
+        "exp": "To study super heterodyne AM receiver and measurement of sensitivity, selectivity and fidelity."
+      },
+      {
+        "no": 6,
+        "exp": "To study frequency modulation using voltage controlled oscillator."
+      },
+      {
+        "no": 7,
+        "exp": "To detect FM signal using Phase Locked Loop."
+      },
+      {
+        "no": 8,
+        "exp": "To measure noise figure using a noise generator."
+      },
+      {
+        "no": 9,
+        "exp": "To study PAM, PWM and PPM."
+      },
+      {
+        "no": 10,
+        "exp": "10. To realize PCM signal using ADC and reconstruction using DAC and 4 bit/8bit system. Observe\nquantization noise in each case."
+      },
+      {
+        "no": 11,
+        "exp": "To study Delta Modulation and Adaptive Delta Modulation."
+      },
+      {
+        "no": 12,
+        "exp": "To study PSK-modulation system."
+      },
+      {
+        "no": 13,
+        "exp": "To study FSK-modulation system."
+      },
+      {
+        "no": 14,
+        "exp": "To study sampling through a Sample-Hold circuit and reconstruction of the sampled signal and observe the effect of sampling rate & the width of the sampling pulses."
+      },
+      {
+        "no": 15,
+        "exp": "To study functioning of colour television"
+      },
+      {
+        "no": 16,
+        "exp": "Fabricate and test a PRBS generator"
+      },
+      {
+        "no": 17,
+        "exp": "Realization of data in different forms, such as MRZ-L,NRZ - M&N,NRZ-S."
+      },
+      {
+        "no": 18,
+        "exp": "Manchester coding & decoding (Biphase L) of NRZ-L data."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (ANALOG AND DIGITAL COMMUNICATION LAB)",
+    "source_history": "btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (first ingestion ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ee_y4_syllabus.pdf; : detailed syllabus ingested/verified from btech_en_y4_syllabus.pdf (L, T, experiments, name_print); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_y4_syllabus.pdf): Scheme table lists P=3 but detail page prints '0 0 2' | Experiment 11 and 12 appear on the same printed line | Note says minimum 10 experiments but 18 are listed | Print quirks (btech_en_y4_syllabus.pdf): Detail page shows L T P 0 0 2 while scheme table shows 0 0 3 | Experiment 11 and 12 appear on the same line in the PDF text | Heading contains double spaces: 'ANALOG AND  DIGITAL  COMMUNICATION LAB' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "reviewed_book_block;corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S2429",
+    "subject_id": "problem-solving-using-c-mca",
+    "subject": "PROBLEM SOLVING USING C",
+    "subject_name_print": "PROBLEM SOLVING USING C",
+    "primary_code": "BMI103",
+    "all_codes": [
+      "BMI103",
+      "KCA102",
+      "BMC102"
+    ],
+    "code_history_all": "BMI103 (2024-25, sem-1) -> KCA102 (2020-21) - codes printed with detailed syllabus in mca_y1_syllabus_2020-21.pdf -> BMC102 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the functional components and fundamental concepts of a \ndigital computer system including number systems."
+      },
+      {
+        "no": 2,
+        "text": "Construct flowchart and write algorithms for solving basic problems."
+      },
+      {
+        "no": 3,
+        "text": "Write ‘C’ programs that incorporate use of variables, operators and \nexpressions along with data types."
+      },
+      {
+        "no": 4,
+        "text": "Write simple programs using the basic elements like control statements, \nfunctions, arrays and strings."
+      },
+      {
+        "no": 5,
+        "text": "Write advanced programs using the concepts of pointers, structures, \nunions and enumerated data types."
+      },
+      {
+        "no": 6,
+        "text": "Apply pre-processor directives and basic file handling and graphics \noperations in advanced programming."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basics of programming: Approaches to problem solving, Use of high-\nlevel programming language for systematic development of programs, \nConcept of algorithm and flowchart, Concept and role of structured \nprogramming. \nBasics of C: History of C, Salient features of C, Structure of C Program, \nCompiling C Program, Link and Run C Program, Character set, Tokens, \nKeywords, Identifiers, Constants, Variables, Instructions, Data types, \nStandard Input/Output, Operators and expressions."
+      },
+      {
+        "no": 2,
+        "text": "Conditional Program Execution: if, if-else, and nested if-else statements, \nSwitch statements, Restrictions on switch values, Use of break and default \nwith switch, Comparison of switch and if-else. \nLoops and Iteration: for, while and do-while loops, Multiple loop \nvariables, Nested loops, Assignment operators, break and continue \nstatement. \nFunctions: Introduction, Types, Declaration of a Function, Function calls, \nDefining functions, Function Prototypes, Passing arguments to a function \nReturn values and their types, Writing multifunction program, \nCalling function by value, Recursive functions."
+      },
+      {
+        "no": 3,
+        "text": "Arrays: Array notation and representation, Declaring one-dimensional \narray, Initializing arrays, Accessing array elements, Manipulating array \nelements, Arrays of unknown or varying size, Two-dimensional arrays, \nMultidimensional arrays. \nPointers: Introduction, Characteristics, * and & operators, Pointer type \ndeclaration and assignment, Pointer arithmetic, Call by reference, Passing \npointers to functions, array of pointers, Pointers to functions, Pointer to \npointer, Array of pointers. \nStrings: Introduction, Initializing strings, Accessing string elements, \nArray of strings, Passing strings to functions, String functions."
+      },
+      {
+        "no": 4,
+        "text": "Structure: Introduction, Initializing, defining and declaring structure, \nAccessing members, Operations on individual members, Operations on \nstructures, Structure within structure, Array of structure, Pointers to \nstructure. \nUnion: Introduction, Declaring union, Usage of unions, Operations on \nunion. Enumerated data types \nStorage classes: Introduction, Types- automatic, register, static and \nexternal."
+      },
+      {
+        "no": 5,
+        "text": "Dynamic Memory Allocation: Introduction, Library functions – malloc, \ncalloc, realloc and free. \nFile Handling: Basics, File types, File operations, File pointer, File \nopening modes, File handling functions, File handling through command \nline argument, Record I/O in files. \nGraphics: Introduction, Constant, Data types and global variables used in \ngraphics, Library functions used in drawing, Drawing and filling \nimages, GUI interaction within the program."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Kanetkar Y., “Let Us C”, BPB Publications."
+      },
+      {
+        "no": 2,
+        "book": "Hanly J. R. and Koffman E. B., “Problem Solving and Program Design in C”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Schildt H., “C- The Complete Reference”, Tata McGraw-Hill."
+      },
+      {
+        "no": 4,
+        "book": "Goyal K. K. and Pandey H.M., “Trouble Free C”, University Science Press"
+      },
+      {
+        "no": 5,
+        "book": "Gottfried B., “Schaum’s Outlines- Programming in C”, Tata McGraw-Hill Publications."
+      },
+      {
+        "no": 6,
+        "book": "Kochan S.G., “Programming in C”, Addison-Wesley."
+      },
+      {
+        "no": 7,
+        "book": "Dey P. and Ghosh M., “Computer Fundamentals and Programming in C”, Oxford University Press."
+      },
+      {
+        "no": 8,
+        "book": "Goyal K. K., Sharma M. K. and Thapliyal M. P. “Concept of Computer and C Programming”, \n       University Science Press."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted; mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (PROBLEM SOLVING USING C)",
+    "source_history": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (first ingestion 2024-25); mca_y1_syllabus_2020-21.pdf#cba0170836c31577 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mca-integrated_y1_syllabus_2024-25.pdf; 2020-21: detailed syllabus ingested/verified from mca_y1_syllabus_2020-21.pdf (codes+KCA102); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co3, co4...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca-integrated_y1_syllabus_2024-25.pdf): Missing closing quote in textbook 4: 'Programming with C Language, Schaum Series, Tata McGraw Hill.' | Missing opening quote in textbook 5: 'Trouble Free C”, University Science Press.' | Missing closing quote in textbook 7: 'A Structured Programming Approach Using C, Cengage Learning.' | Typo in unit III: 'arrayof pointers' should be 'array of pointers' | Unit III text has line breaks within 'Arrays of unknown or varying size,' and 'Two-dimensional arrays,' as printed. | subject_id 'problem-solving-using-c' is owned by another course's row; id suffixed to 'problem-solving-using-c-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:problem-solving-using-c — kept separate; course boundaries are real. | Print quirks (mca_y1_syllabus_2020-21.pdf): Name printed as 'KCA102 :PROBLEM SOLVING USING C' with colon and no space | Unit III has 'arrayof pointers' missing space | Suggested reading 4 missing opening quote | Suggested reading 8 has '8.Goyal' without space | CO text has extra spaces | Print quirks (mca_y1_syllabus_2024-25.pdf): Suggested reading item 4 lacks a trailing period | Suggested reading item 8 has unusual spacing before 'University Science Press.' | CO numbering uses 'CO 1' through 'CO 6' format | Unit topics wrap across lines in the PDF text layer",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "data": {
+    "rr_id": "S1160",
+    "subject_id": "erp",
+    "subject": "ERP",
+    "subject_name_print": "EIT-602: ERP",
+    "primary_code": "EIT602",
+    "all_codes": [
+      "EIT602"
+    ],
+    "code_history_all": "EIT602 (2010-11)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 3,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "ERP Introduction, Benefits, Origin, Evolution and Structure: Conceptual Model of ERP, The Evolution of ERP, The Structure of ERP."
+      },
+      {
+        "no": 2,
+        "text": "Business Process Reengineering, Data ware Housing, Data Mining, Online Analytic Processing(OLAP), Product Life Cycle Management(PLM),LAP, Supply chain Management."
+      },
+      {
+        "no": 3,
+        "text": "ERP Marketplace and Marketplace Dynamics: Market Overview, Marketplace Dynamics, The Changing ERP Market.\n\nERP- Functional Modules: Introduction, Functional Modules of ERP Software, Integration of ERP, Supply chain and Customer Relationship Applications."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (EIT-602: ERP)",
+    "source_history": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_y3-4_syllabus_2010-11.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Unit headings printed as 'UNIT - I', 'UNIT - II', 'UNIT - III' with spaces around dash. | In UNIT-II, 'LAP' appears after PLM, possibly a typo for 'OLAP'. | UNIT-III contains two paragraphs separated by a blank line, with second paragraph starting 'ERP- Functional Modules:'. | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: cross_page_section -> elective at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.8 (section continues from p.6) | W10c2 probe: no_header_above at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.None | W10f probe: code_found_no_header at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.8; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.23",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

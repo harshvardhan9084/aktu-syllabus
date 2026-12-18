@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0659",
+    "subject_id": "concurrent-systems",
+    "subject": "Concurrent Systems",
+    "subject_name_print": "NCS-065 Concurrent Systems",
+    "primary_code": "NCS065",
+    "all_codes": [
+      "NCS065"
+    ],
+    "code_history_all": "NCS065 (2015-16, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to concurrent systems and Formal Methods: Reactive systems, Formal methods for reactive systems, Labelled transition systems, Operational semantics for concurrent processes."
+      },
+      {
+        "no": 2,
+        "text": "Process Algebras: Operators for process modelling, CCS, CSP, Pi- calculus"
+      },
+      {
+        "no": 3,
+        "text": "Asynchronous Pi Calculus"
+      },
+      {
+        "no": 4,
+        "text": "Distributed Pi Calculus, Introduction to type systems"
+      },
+      {
+        "no": 5,
+        "text": "Tools and Techniques: Experimental practice on mobility workbench (MBW), concurrency workbench (CWB-NC), CTMC."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Robin Milner: Communicating and mobile systems: The π-Calculus,Cambridge University Press, 1999"
+      },
+      {
+        "no": 2,
+        "book": "Matthew Hennessy: A distributed Pi-Calculus, Cambridge University Press, 2007"
+      },
+      {
+        "no": 3,
+        "book": "Davide Sangiorgi and David Walker: The π -Calculus: A theory of Mobile Processes, Cambridge, University Press, 2001"
+      },
+      {
+        "no": 4,
+        "book": "Manuals of MBW, CWB-NC,CTMC."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (4 |  | Departmental Elective-I | 3 | 1 | 0 | 30 | 20 | 50 | 100 | 150 | 4)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Elective pool (p.3) prints 'Concurrent System' (singular) while the page header prints 'Concurrent Systems'. | No 'Text books' section is printed — only 'References:'. | References use the π glyph ('The π-Calculus', 'The π -Calculus') and 'Cambridge , University Press' spacing — as printed. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

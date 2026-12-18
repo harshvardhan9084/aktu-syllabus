@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S0256",
+    "subject_id": "automation-robotics-lab",
+    "subject": "Automation & Robotics Lab",
+    "subject_name_print": "AUTOMATION & ROBOTICS LAB",
+    "primary_code": "RPI751",
+    "all_codes": [
+      "RPI751"
+    ],
+    "code_history_all": "RPI751 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Artificial Muscles: After a general overview of artificial muscle technologies used in robotics, the students fabricate dielectric elastomer actuators (DEAs) by hand and test the mechanical and electrical properties of their devices, comparing their results with theoretical predictions."
+      },
+      {
+        "no": 2,
+        "text": "Outdoor Flying Robots: This is a practical exercise on the design of a combined altitude and speed controller for a miniature autonomous airplane. Mobile robot position estimation and navigation: The goal of this practical is to implement position estimation and navigation on a real mobile robot."
+      },
+      {
+        "no": 3,
+        "text": "Teaching Robots to Accomplish a Manipulation Task: In this robotic practical, the student will be teaching a robot to build a tower by stacking several objects on top of each other. Industrial Robot Control: The goal is to control a robot specifically designed for tasks such as assembly, manipulation or packaging where there is need of fast and precise actions."
+      },
+      {
+        "no": 4,
+        "text": "Haptics: After a brief overview of the state of the art of haptic devices, the students need to generate useful sensations in respect to a give problem, study the type of sensations that can be produced, as well as how they can be programmed. Assembly, programming and characterization of a modular fish robot: This practical is aimed at realizing a swimming fish robot using the same modules used for the Salamandra robotica II and AmphiBot III robots."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": null,
+        "exp": "UNIT-I: Artificial Muscles: After a general overview of artificial muscle technologies used in robotics, thestudents fabricate dielectric elastomer actuators (DEAs) by hand and test the mechanical and electrical properties of their devices, comparing their results with theoretical predictions."
+      },
+      {
+        "no": null,
+        "exp": "UNIT-II: Outdoor Flying Robots: This is a practical exercise on the design of a combined altitude and speed controller for a miniature autonomous airplane. / Mobile robot position estimation and navigation: The goal of this practical is to implement position estimation and navigation on a real mobile robot."
+      },
+      {
+        "no": null,
+        "exp": "UNIT-III: Teaching Robots to Accomplish a Manipulation Task: In this robotic practical, the student will be teaching a robot to build a tower by stacking several objects on top of each other. / Industrial Robot Control: The goal is to control a robot specifically designed for tasks such as assembly, manipulation or packaging where there is need of fast and precise actions."
+      },
+      {
+        "no": null,
+        "exp": "UNIT-IV: Haptics: After a brief overview of the state of the art of haptic devices, the students need to generate useful sensations in respect to a give problem, study the type of sensations that can be produced, as well as how they can be programmed. / Assembly, programming and characterization of a modular fish robot: This practical is aimed at realizing a swimming fish robot using the same modules used for the Salamandra robotica II and AmphiBot III robots."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted; btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted (AUTOMATION & ROBOTICS LAB)",
+    "source_history": "btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf#ae8c8559100c3cbf pp.as-drafted (first ingestion 2019-20); btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf#2b3dc38be733f99e pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, L, T, sessional_total, units_count=4...)",
+    "notes": "Print quirks (btech_mfg-tech_y4_syllabus-cbcs_2019-20.pdf): Experiment list printed under 'List of Experiments:The practical can include the following topics:' (missing space after colon, as printed). | Experiment list structured under headings UNIT-I..UNIT-IV (unusual for a lab); recorded verbatim in experiments. | Printed typos kept: 'thestudents', 'in respect to a give problem'. | No unit texts, COs or books printed beyond the experiment list. | Marks from its own Sem-VII scheme row (p.2): ESE 50, CT (blank), TA 50, total 100, credit 1. | Print quirks (btech_pe-ipe_y4_syllabus-cbcs_2019-20.pdf): Code RPI751 mapped from VII-semester scheme table row 7 (p.2); detailed-syllabus page (p.8) prints only the heading and L-T-P 0-0-2, no code. | Scheme row (p.2) prints 50, [one blank cell], 50, 100 — read as ESE (Th/Lab) 50, Sessional 50, Total 100 per TOTAL-row cross-check (VII ESE total 450 = 70x5 + 50 + 50). | Lab page (p.8) prints preamble 'List of Experiments:The practical can include the following topics:' (no space after the colon in the print) followed by practical topics structured as UNIT-I to UNIT-IV; recorded under units per the printed structure. | Only UNIT-I to UNIT-IV are printed for this lab; no UNIT-V is printed (checked p.8 full page). | Print typo 'in respect to a give problem' kept verbatim. | No numbered experiment list, COs or objectives printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

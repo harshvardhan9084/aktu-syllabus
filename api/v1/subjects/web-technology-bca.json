@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S3038",
+    "subject_id": "web-technology-bca",
+    "subject": "Web Technology",
+    "subject_name_print": "BBC302: WEB TECHNOLOGY | detailed-doc print: Web Technology",
+    "primary_code": "BBC302",
+    "all_codes": [
+      "BBC302"
+    ],
+    "code_history_all": "BBC302 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the knowledge of HTML and DHTML to develop web application."
+      },
+      {
+        "no": 2,
+        "text": "Understand and apply the elements of Creating Style Sheet (CSS), Bootstrap"
+      },
+      {
+        "no": 3,
+        "text": "Understand, analyze and apply the role of JavaScript in the workings of the web and web applications, Understand XML."
+      },
+      {
+        "no": 4,
+        "text": "Apply and build dynamic web applications using servlet and JSP."
+      },
+      {
+        "no": 5,
+        "text": "Develop Spring-based Java applications using Java configuration, annotation-based configuration, beans and their scopes, and properties, Develop web application using Spring Boot."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Web Page Designing: Introduction and Web Development Strategies, History of Web and Internet, Protocols Governing Web, HTML-Introduction, HTML Tags, HTML-Grouping Using Div & Span, HTML-Lists, HTML-Images, HTML- Hyperlink, HTML Table, HTML- Iframe, HTML-Form, Dynamic HTML, Document Object Model, Features of DHTML, DHTML Events"
+      },
+      {
+        "no": 2,
+        "text": "CSS: Creating Style Sheet, CSS Properties, CSS Styling, Working with block elements and objects, Working with Lists and Tables, CSS Id and Class, Box Model(Introduction, Border properties, Padding Properties, Margin properties), CSS Advanced(Grouping, Dimension, Display, Positioning, Floating, Align, Pseudo class, Navigation Bar, Image Sprites, Attribute sector), Introduction to Bootstrap"
+      },
+      {
+        "no": 3,
+        "text": "Java Script and XML: Introduction to JavaScript, Creating Variables in JavaScript, Creating Functions in JavaScript, UI Events, Returning Data from Functions, Working with Conditions, looping in JavaScript, Block Scope Variables, Working with Objects, Creating Object using Object Literals, Manipulating DOM Elements with JavaScript, Introduction to XML, Defining XML tags"
+      },
+      {
+        "no": 4,
+        "text": "Web Application development using JSP & Servlets: Servlet Overview and Architecture, Interface Servlet and the Servlet Life Cycle, Handling HTTP get Requests, Handling HTTP post Requests, Redirecting Requests to Other Resources, Session Tracking, Cookies, Session Tracking with Http Session. Java Server Pages (JSP), Implicit Objects, Scripting, Standard Actions, Directives, Custom Tag Libraries"
+      },
+      {
+        "no": 5,
+        "text": "Spring & Spring Boot: Spring Core Basics-Spring Dependency Injection concepts, Introduction to Design patterns, Factory Design Pattern, Strategy Design pattern, Spring Inversion of Control, AOP, Bean Scopes Singleton, Prototype, Request, Session, Application, Spring Boot Configuration, Spring Boot Annotations, Spring Boot Actuator, Spring Boot Build Systems, Spring Boot Code Structures"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Burdman J., “Collaborative Web Development – Strategies and Best practices for Web Teams”, Addison-Wesley."
+      },
+      {
+        "no": 2,
+        "book": "Xavier C, “Web Technology & Design”, New Age International Publishers."
+      },
+      {
+        "no": 3,
+        "book": "Bayross I., “Web Technologies”, BPB Publications."
+      },
+      {
+        "no": 4,
+        "book": "Schieldth H., “The Complete Reference – HTML & CSS”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Bergsten H., “Java Server Pages”, SPD O’ Reilly."
+      },
+      {
+        "no": 6,
+        "book": "Walls C., “Spring Boot in Action”, Manning Publications."
+      },
+      {
+        "no": 7,
+        "book": "Bakliwal S., “Hands-on Application Development using Spring Boot”, BPB Publications"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN2 | BBC302 | Web Technology | L:3 T:1 P:0 | CT:20 TA:10 CT+TA:30 | ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (P, lpu, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Book 4 prints 'Schieldth H.' (probable Schildt) — kept verbatim; book 7 prints without trailing period; book 2 prints 'Xavier C' without period after initial — as printed. | Irregular spaces before commas kept verbatim ('CSS Properties ,', 'HTML- Hyperlink', 'HTML- Iframe', '(JSP) ,'). | Unit I and II texts print without trailing period — as printed. | subject_id 'web-technology' is owned by another course's row; id suffixed to 'web-technology-bca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:web-technology — kept separate; course boundaries are real. | Print quirks (bca_y2_syllabus_2025-26.pdf): Unit 3 heading prints 'Java Script and XML' (two words) — as printed. | Unit 2 prints 'Attribute sector' (likely 'Attribute selector') — kept verbatim. | Unit 4 prints 'Handling HTTP get Requests' / 'Handling HTTP post Requests' capitalization — as printed. | CO2 ends without a period ('...Creating Style Sheet (CSS) , Bootstrap') with space before comma — as printed. | Book 4 prints 'Schieldth H.' (likely 'Schildt'); book 7 ends without a period — as printed. | W10c probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2 | W10c2 probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.None | W10f probe: code_found_no_header at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2; bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.5",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

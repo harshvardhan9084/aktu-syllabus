@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S0099",
+    "subject_id": "agricultural-marketing-management",
+    "subject": "Agricultural Marketing Management",
+    "subject_name_print": "Agricultural Marketing Management",
+    "primary_code": "BAG074",
+    "all_codes": [
+      "BAG074"
+    ],
+    "code_history_all": "BAG074 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic knowledge of marketing and entrepreneurship development concepts..",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of agricultural marketing, its role in economic development, market structures, and the formulation of effective marketing strategies."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the agribusiness marketing environment, develop marketing mixes, segment and target markets, and comprehend consumer behavior and product management decisions."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate the process of new product development, demand estimation, product life cycle, and pricing strategies specific to agribusiness."
+      },
+      {
+        "no": 4,
+        "text": "Explain logistics concepts, objectives, and activities, and assess factors influencing logistics management in the agricultural sector."
+      },
+      {
+        "no": 5,
+        "text": "Apply principles of promotional management, advertising, sales promotion, grading, standardization, and distribution management, including the roles of marketing agencies in agribusiness."
+      }
+    ],
+    "co_kls": "[null, null, \"K4\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Agricultural marketing, agricultural marketing and economic development, Agricultural market structure, components and dynamics of market structure, Marketing strategy, formulation of marketing strategy."
+      },
+      {
+        "no": 2,
+        "text": "Agribusiness marketing environment, design of marketing mix, market segmentation and targeting, Determinants of consumer’s behavior, Product management, product management process and decisions"
+      },
+      {
+        "no": 3,
+        "text": "New product development- significance and classification of new product, Stages and estimation of demand of new product, product life cycle, Pricing policies and practices for agribusiness - determinants of price, objectives of pricing policies and pricing methods"
+      },
+      {
+        "no": 4,
+        "text": "Logistics- concepts, factors affecting logistics, objectives of logistics management, activities of logistics function order, processing, packaging, transport management inventory, warehousing etc."
+      },
+      {
+        "no": 5,
+        "text": "Promotional management, advertising, planning and execution, Sales promotion, grading and standardization, Distribution management- storage & warehousing, transportation, Management for agricultural products, Marketing agencies/intermediaries, roles and functions of marketing agencies"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Acharya, S. S. and Agarwal, N.L.. 2004. Agricultural Marketing in India. 4th Ed. Oxford & IBH."
+      },
+      {
+        "no": 2,
+        "book": "Kohls, R. L & Uhl, J. N. 2005. Marketing of Agricultural Products. 9th Ed. Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Kotler, P. 2002. Marketing Management – Analysis, Planning, Implementation and Control. Pearson Edu."
+      },
+      {
+        "no": 4,
+        "book": "Krishnamacharyulu, C & Ramakrishan, L. 2002. Rural Marketing. Pearson Edu."
+      },
+      {
+        "no": 5,
+        "book": "Ramaswamy, V. S & Nanakumari, S. 2002. Marketing Management. 2nd Ed. Mac Millan India."
+      },
+      {
+        "no": 6,
+        "book": "Beri, G.C. Marketing Management, Tata McGraw Hill Publishing Company Ltd, New Delhi."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y4_syllabus_2025-26.pdf#75359220655d0243 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y4_syllabus_2025-26.pdf#75359220655d0243 pp.as-drafted (Agricultural Marketing Management)",
+    "source_history": "btech_ag_y4_syllabus_2025-26.pdf#75359220655d0243 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ag_y4_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_y4_syllabus_2025-26.pdf): Prerequisite line ends with a printed double period ('concepts..') — verbatim. | Reading list header prints 'Suggested Readings' (plural) here vs 'Suggested Reading:' on other subject pages; item 1 prints 'N.L..' double period; item 4 prints 'Ramakrishan' — verbatim. | CO 5 cell prints with wide inter-word spacing ('Apply principles of promotional management, ...') — joined on single spaces, wording verbatim.",
+    "quality_flags": "kls_partially_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

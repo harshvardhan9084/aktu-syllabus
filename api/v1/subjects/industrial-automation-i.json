@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S1554",
+    "subject_id": "industrial-automation-i",
+    "subject": "INDUSTRIAL AUTOMATION –I",
+    "subject_name_print": "INDUSTRIAL AUTOMATION –I | detailed-doc print: NME-054: INDUSTRIAL AUTOMATION –I",
+    "primary_code": "NME-054",
+    "all_codes": [
+      "NME-054"
+    ],
+    "code_history_all": "NME-054 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Historical perspective of Industrial Automation ‐ Origin, Evolution and Need / Demand of automation in industries, Current and future Trends ‐ Components of Industrial Automation System and their functionalities, Layers and Types of Automation"
+      },
+      {
+        "no": 2,
+        "text": "Automation Controllers ‐ Introduction of Industrial Controllers ‐ Programmable Logic Controller: Constructions, Types, Programming Units, Memory, I/O Modules. ‐ Programming methodology ‐ Ladder Logic programming for Industrial Applications, Timers and Counters ‐ Selection criteria of PLC ‐ Examples of PLC application"
+      },
+      {
+        "no": 3,
+        "text": "Industrial Switching Elements ‐ Electronic Logic gates ‐ Relays, Solenoids ‐ Pneumatic Valves and Actuators ‐ Hydraulic valves and Actuators ‐ Interfacing:  Control of Hydraulics and Pneumatics with Electric Signals ‐ Comparison between different switching elements"
+      },
+      {
+        "no": 4,
+        "text": "Visualization: Human Machine Interface (HMI), Supervisory Control and Data Acquisition (SCADA) Systems: ‐ Need for HMI ‐ Hardware based HMI panels ‐ PC based HMI Systems – SCADA ‐ Different Functionalities ‐ Benefits of implementing SCADA systems ‐ Case Studies of SCADA implementation."
+      },
+      {
+        "no": 5,
+        "text": "Case Study ‐ Hydraulic / Pneumatic Press ‐ Material handling System ‐ Machine Tool: NC/CNC Machine"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Programmable Logic Controllers with Control Logix, by Jon Stenerson,  Delmar Publishers, 2009."
+      },
+      {
+        "no": 2,
+        "book": "Hand book of industrial Automation,  byRichard L Shell and Ernest L Hall,  Marcel Dekker Inc., 2000."
+      },
+      {
+        "no": 3,
+        "book": "Practical SCADA for Industry, by David Bailey and Edwin Wright, Newness Publishers, 2003."
+      },
+      {
+        "no": 4,
+        "book": "Automation network Selection, by Dick Caro, ISA – The Instrumentation Systems and Automation Society, 2004."
+      },
+      {
+        "no": 5,
+        "book": "Getting Factory Automation Right (the first time), by Edwin H Zimmerman,  Manufacturing Engineers, 2001."
+      },
+      {
+        "no": 6,
+        "book": "Automation, Production Systems and Computer Integrated Manufacturing, by Groover, Pearson India."
+      },
+      {
+        "no": 7,
+        "book": "Industrial Instrumentation and Control, by Singh, McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted",
+    "source_scheme_line": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (INDUSTRIAL AUTOMATION –I)",
+    "source_history": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (first ingestion 2016-17); btech_mfg-tech_y4_syllabus_2016-17.pdf#16b336aad90afc2b pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_mfg-tech_y4_syllabus_2016-17.pdf (P, textbooks, name_print)",
+    "notes": "Print quirks (btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf): Departmental Elective-V member (scheme pp.2-3); scheme list prints 'Industrial Automation' (without the '–I' suffix printed in the detail heading) | unit text prints U+2010 hyphen bullets as line-leading markers; kept inline verbatim in transcription | textbook 3 prints 'Newness Publishers' (Newnes intended; as printed) | no COs/K-levels printed for this subject | Print quirks (btech_mfg-tech_y4_syllabus_2016-17.pdf): Bullet dashes print as standalone '‐' (U+2010) lines in the text layer (pp.20-21); kept inline before each bullet item in unit text. | Pool list (p.2) prints 'Industrial Automation' without the '–I' suffix; detail header prints 'INDUSTRIAL AUTOMATION –I'. | Unit headers print as 'Unit-I:', 'Unit -II:', 'Unit-III:', 'Unit-IV:', 'Unit V:' (inconsistent spacing/dash). | Printed typo kept verbatim: 'byRichard L Shell'. | Single combined 'Books and References' list printed; stored under textbooks. | No course outcomes/K-levels, objectives, eligibility or prerequisites printed for this subject.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

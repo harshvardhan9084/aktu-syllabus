@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S2616",
+    "subject_id": "rock-mechanics-lab",
+    "subject": "Rock Mechanics Lab",
+    "subject_name_print": "ROCK MECHANICS LAB",
+    "primary_code": "BMN-553",
+    "all_codes": [
+      "BMN-553"
+    ],
+    "code_history_all": "BMN-553 (2025-26, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Characterize Physical Properties of Rocks: Accurately determine fundamental physical properties of rock samples, including moisture content, porosity, and density, using standardized laboratory procedures (e.g. ISRM methods)."
+      },
+      {
+        "no": 2,
+        "text": "Assess Rock Durability and Weathering Resistance: Evaluate the slake durability index of rock samples to predict their resistance to weathering and degradation in various environmental conditions."
+      },
+      {
+        "no": 3,
+        "text": "Quantify Rock Strength Parameters: Determine various strength indices of rock samples, including point load strength and Proto-Dyakonov strength, and interpret their significance."
+      },
+      {
+        "no": 4,
+        "text": "Measure Fundamental Mechanical Strengths: Conduct laboratory tests to accurately measure the uniaxial compressive strength, tensile strength (via the Brazilian method), and shear strength of rock samples."
+      },
+      {
+        "no": 5,
+        "text": "Analyze Rock Behavior Under Confining Stress: Perform triaxial compressive strength tests on rock samples to understand their mechanical behavior under simulated in-situ stress conditions."
+      },
+      {
+        "no": 6,
+        "text": "Apply ISRM Standards: Demonstrate proficiency in applying International Society for Rock Mechanics (ISRM) standard methods for rock property and strength determination."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of moisture content of rock sample by ISRM standard method"
+      },
+      {
+        "no": 2,
+        "exp": "Determination of porosity of rock sample by ISRM standard method"
+      },
+      {
+        "no": 3,
+        "exp": "Determination of Density of rock sample by ISRM standard method"
+      },
+      {
+        "no": 4,
+        "exp": "Determination of slake durability strength index of rock sample by ISRM standard method"
+      },
+      {
+        "no": 5,
+        "exp": "Determination of point load strength index of rock sample"
+      },
+      {
+        "no": 6,
+        "exp": "Determination of Proto-dyakonov strength index of rock sample"
+      },
+      {
+        "no": 7,
+        "exp": "Determination of Uni-axial Compressive strength of rock sample by ISRM standard method"
+      },
+      {
+        "no": 8,
+        "exp": "Determination of Tensile strength of rock sample by Brazilian method"
+      },
+      {
+        "no": 9,
+        "exp": "Determination of Shear strength of rock sample"
+      },
+      {
+        "no": 10,
+        "exp": "Determination of Tri-axial Compressive strength of rock sample by ISRM standard method"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (ROCK MECHANICS LAB)",
+    "source_history": "btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_mining_y3_syllabus_2025-26.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Lab subject: no units printed. Heading on p.25, 'List of Experiments:' on p.26; COs follow with preamble 'Course outcomes: Upon successful completion of this laboratory course, students will be able to:'. | Experiment 6 prints 'Proto-dyakonov' while CO 3 prints 'Proto-Dyakonov' - both kept verbatim. | L-T-P, credit and marks from the Vth-semester course-structure row (p.2): P 0-0-2, TS/PS 50, ESE 50, Total 100, CR 1. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

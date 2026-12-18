@@ -1,0 +1,179 @@
+{
+  "data": {
+    "rr_id": "S1628",
+    "subject_id": "integrated-civil-engineering-lab",
+    "subject": "Integrated Civil Engineering Lab",
+    "subject_name_print": "BCE751: Integrated Civil Engineering Lab",
+    "primary_code": "BCE751",
+    "all_codes": [
+      "BCE751"
+    ],
+    "code_history_all": "BCE751 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To provide practical, hands-on exposure across key civil engineering domains.\", \"To apply IS codes, basic simulations, and digital tools in solving civil engineering problems.\", \"To develop multidisciplinary problem-solving skills using modern tools like ML, GIS, FEM, and BIM.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Conduct tests and interpret results from structural, geotechnical, and environmental experiments."
+      },
+      {
+        "no": 2,
+        "text": "Apply IS codes and numerical models to solve practical design problems."
+      },
+      {
+        "no": 3,
+        "text": "Use ML and GIS tools for civil engineering problem-solving."
+      },
+      {
+        "no": 4,
+        "text": "Analyze simulation outputs and derive engineering inferences."
+      },
+      {
+        "no": 5,
+        "text": "Create integrated engineering reports using software and technical tools."
+      }
+    ],
+    "co_kls": "[\"K1/K2/K3\", \"K2/K3\", \"K3/K4\", \"K4/K5\", \"K5/K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "IS 10262:2019, IS 456:2000, IS 1893:2016, IS 3370, IS 6403, IRC:37, IRC:58"
+      },
+      {
+        "no": 2,
+        "book": "CPHEEO Manual for Water Quality Assessment"
+      },
+      {
+        "no": 3,
+        "book": "Bhavikatti, S.S. — Structural Design and Detailing"
+      },
+      {
+        "no": 4,
+        "book": "Rajan & Jain — AI in Civil Engineering (McGraw Hill)"
+      },
+      {
+        "no": 5,
+        "book": "Open-source Platforms: FOSSEE, Kaggle, MIT OCW, NDMA Guidelines"
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Structural Health Monitoring through Rebound Hammer, UPV Meter, Cover Meter, Potentiometer, Strain Gauges, Acoustic Sensors, etc.",
+        "domain": "Structural, NDT"
+      },
+      {
+        "no": 2,
+        "exp": "Analysis of simple Soil classification through Index Properties using Python, Excel, or ML-Based Tools",
+        "domain": "Geotechnical, ML"
+      },
+      {
+        "no": 3,
+        "exp": "Key Design of Shallow Footings using Terzaghi and Meyerhof Approaches",
+        "domain": "Foundation Design"
+      },
+      {
+        "no": 4,
+        "exp": "Efficient Mix Design for M40 Grade Concrete as per IS 10262:2019 with Excel Optimizer",
+        "domain": "Concrete Technology"
+      },
+      {
+        "no": 5,
+        "exp": "Testing and Estimation of Water Quality Index (WQI) using Laboratory Data (BOD, COD, pH etc)",
+        "domain": "Environmental Engineering"
+      },
+      {
+        "no": 6,
+        "exp": "Road Pavement Design Calculation using IRC 37 & IRC 58 Guidelines based on Traffic Data",
+        "domain": "Transportation Engineering"
+      },
+      {
+        "no": 7,
+        "exp": "Urban Rainwater Harvesting Design and Peak Runoff Estimation via Manual/Software Methods",
+        "domain": "Hydrology, Smart Infra"
+      },
+      {
+        "no": 8,
+        "exp": "Simulation of Cantilever Beam under Load using Finite Element Method (ABAQUS/ANSYS, etc.)",
+        "domain": "Structural, FEM"
+      },
+      {
+        "no": 9,
+        "exp": "Investigating earthquake-resistant behavior through shake table simulation and lateral load testing on a beam-column joint using loading frame/actuator (physical or virtual)",
+        "domain": "Earthquake Engineering"
+      },
+      {
+        "no": 10,
+        "exp": "Applied Mini ML Project: Predicting Concrete Strength through Regression Techniques (Excel/Python)",
+        "domain": "ML, Concrete Technology"
+      },
+      {
+        "no": 11,
+        "exp": "Acquiring topographic layout and surveying data using Total Station or DGPS equipment or Aerial Survey",
+        "domain": "Surveying, Geoinformatics"
+      },
+      {
+        "no": 12,
+        "exp": "Project Scheduling using MS Project/Primavera for 3-storey RCC Building",
+        "domain": "Construction Management"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus-rev_2025-26.pdf#7cdbdbce0c98abe2 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus-rev_2025-26.pdf#7cdbdbce0c98abe2 pp.as-drafted (BCE751: Integrated Civil Engineering Lab)",
+    "source_history": "btech_ce_y4_syllabus-rev_2025-26.pdf#7cdbdbce0c98abe2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ce_y4_syllabus-rev_2025-26.pdf",
+    "notes": "flags: unit_ocr_recovered_no_text_layer | Print quirks (btech_ce_y4_syllabus-rev_2025-26.pdf): Lab subject: prints List of Practical (12 experiments, any 8 of 12 recommended), software/tools and references — no unit theory printed. | Experiment 3 title prints 'Key Design of Shallow Footings ...' (as printed). | patch-b15 OCR evidence: units/COs transcribed from page images (raster doc; parsed text layer EMPTY on pages 1,2,4-12; 300-450dpi renders + tesseract OCR + VLM cross-check per RULES §6 — visible print authoritative) | W3: no K-levels in any cited doc's text layer — cited doc has image-only pages; page-image read needed",
+    "quality_flags": "kls_raster_candidate;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

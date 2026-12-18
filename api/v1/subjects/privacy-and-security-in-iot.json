@@ -1,0 +1,128 @@
+{
+  "data": {
+    "rr_id": "S2423",
+    "subject_id": "privacy-and-security-in-iot",
+    "subject": "Privacy and Security in IoT",
+    "subject_name_print": "KOT 054               PRIVACY AND SECURITY IN IOT | detailed-doc print: PRIVACY AND SECURITY IN IOT(BCIT056)",
+    "primary_code": "KOT054",
+    "all_codes": [
+      "KOT054",
+      "BCIT056"
+    ],
+    "code_history_all": "KOT054 (2022-23, sem-5) -> BCIT056 (2024-25) - codes printed with detailed syllabus in btech_cse-iot_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Ability to understand the Security requirements in IoT."
+      },
+      {
+        "no": 2,
+        "text": "Understand the cryptographic fundamentals for IoT"
+      },
+      {
+        "no": 3,
+        "text": "Ability to understand the authentication credentials and access Control"
+      },
+      {
+        "no": 4,
+        "text": "Understand the various types Trust models and Cloud Security."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K1/K2\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: SECURING THE INTERNET OF THINGS: Security Requirements in IoT Architecture - Security in Enabling Technologies -Security Concerns in IoT Applications. Security Architecture in the Internet of Things -Security Requirements in IoT - Insufficient Authentication/Authorization – Insecure Access Control - Threats to Access Control, Privacy, and Availability - Attacks Specific to IoT. Vulnerabilities – Secrecy and Secret-Key Capacity - Authentication/Authorization for Smart Devices - Transport Encryption – Attack & Fault trees"
+      },
+      {
+        "no": 2,
+        "text": "CRYPTOGRAPHIC FUNDAMENTALS FOR IOT: Cryptographic primitives and its role in IoT – Encryption and Decryption – Hashes –Digital Signatures – Random number generation – Cipher suites – key management fundamentals – cryptographic controls built into IoT messaging and communication protocols – IoT Node Authentication"
+      },
+      {
+        "no": 3,
+        "text": "IDENTITY & ACCESS MANAGEMENT SOLUTIONS FOR IOT: Identity lifecycle – authentication credentials – IoT IAM infrastructure – Authorization with Publish / Subscribe schemes – access control"
+      },
+      {
+        "no": 4,
+        "text": "PRIVACY PRESERVATION AND TRUST MODELS FOR IOT: Concerns in data dissemination – Lightweight and robust schemes for Privacy protection – Trust and Trust models for IoT – self-organizing Things - Preventing unauthorized access"
+      },
+      {
+        "no": 5,
+        "text": "CLOUD SECURITY FOR IOT: Cloud services and IoT – offerings related to IoT from cloud service providers – Cloud IoT security controls – An enterprise IoT cloud security architecture – New directions in cloud enabled IoT computing"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Practical Internet of Things Security (Kindle Edition) by Brian Russell, Drew Van Duren"
+      },
+      {
+        "no": 2,
+        "book": "Securing the Internet of Things Elsevier"
+      },
+      {
+        "no": 3,
+        "book": "Security and Privacy in Internet of Things (IoTs): Models, Algorithms, and Implementations"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (KOT 054               PRIVACY AND SECURITY IN IOT)",
+    "source_history": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (first ingestion 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from btech_cse-iot_y3_syllabus-rev_2022-23.pdf; 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (co3, T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): Only 4 course outcomes printed (CO 5 absent from CO table) | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Detail heading prints 'PRIVACY AND SECURITY IN IOT(BCIT056)' with no space before the parenthesis | Only FOUR course outcomes (CO 1-4) are printed for this subject — no CO 5 row | Unit-IV caption prints with wide letter spacing ('PRIVACY PRESERVATION AND TRUST MODELS FOR IOT:') — spacing normalized on line join, words verbatim",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

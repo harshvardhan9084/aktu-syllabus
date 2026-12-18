@@ -1,0 +1,172 @@
+{
+  "data": {
+    "rr_id": "S0552",
+    "subject_id": "compiler-design-mca",
+    "subject": "COMPILER DESIGN",
+    "subject_name_print": "COMPILER DESIGN | detailed-doc print: Compiler Design | detailed-doc print: COMPILER DESIGN | detailed-doc print: Compiler Design | detailed-doc print: Compiler Design",
+    "primary_code": "MCA404/(1)",
+    "all_codes": [
+      "MCA404/(1)",
+      "NBC-9041",
+      "RCAI-E13",
+      "RCA-404",
+      "NMCAE11",
+      "KCA015",
+      "BMC015"
+    ],
+    "code_history_all": "MCA404/(1) (2004-05) -> NBC-9041 (2016-17) - codes printed with detailed syllabus in mca-dd_y4-5_syllabus_2016-17.pdf -> RCAI-E13 (2020-21) - codes printed with detailed syllabus in mca-integrated_y4_syllabus_2020-21.pdf -> RCA-404 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCAE11 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf -> KCA015 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC015 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"At the end of course , the student will be able to:\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Acquire knowledge of different phases and passes of the compiler and also able to use the compiler tools like LEX, YACC, etc. Students will also be able to design different types of compiler tools to meet the requirements of the realistic constraints of compilers."
+      },
+      {
+        "no": 2,
+        "text": "Understand the parser and its types i.e. Top-Down and Bottom-up parsers and construction of LL, SLR, CLR, and LALR parsing table."
+      },
+      {
+        "no": 3,
+        "text": "Implement the compiler using syntax-directed translation method and get knowledge about the synthesized and inherited attributes."
+      },
+      {
+        "no": 4,
+        "text": "Acquire knowledge about run time data structure like symbol table organization and different techniques used in that."
+      },
+      {
+        "no": 5,
+        "text": "Understand the target machine’s run time environment, its instruction set for code generation and techniques used for code optimization."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Compiler: Phases and passes, Bootstrapping, Finite state machines and regular expressions and their applications to lexical analysis, Optimization of DFA-Based Pattern Matchers implementation of lexical analyzers, lexical-analyzer generator, LEX compiler, Formal grammars and their application to syntax analysis, BNF notation, ambiguity, YACC. The syntactic specification of programming languages: Context free grammars, derivation and parse trees, capabilities of CFG."
+      },
+      {
+        "no": 2,
+        "text": "Basic Parsing Techniques: Parsers, Shift reduce parsing, operator precedence parsing, top down parsing, predictive parsers Automatic Construction of efficient Parsers: LR parsers, the canonical Collection of LR(0) items, constructing SLR parsing tables, constructing Canonical LR parsing tables, Constructing LALR parsing tables, using ambiguous grammars, an automatic parser generator, implementation of LR parsing tables."
+      },
+      {
+        "no": 3,
+        "text": "Syntax-directed Translation: Syntax-directed Translation schemes, Implementation of Syntax-directed Translators, Intermediate code, postfix notation, Parse trees & syntax trees, three address code, quadruple & triples, translation of assignment statements, Boolean expressions, statements that alter the flow of control, postfix translation, translation with a top down parser. More about translation: Array references in arithmetic expressions, procedures call, declarations and case statements."
+      },
+      {
+        "no": 4,
+        "text": "Symbol Tables: Data structure for symbols tables, representing scope information. Run-Time Administration: Implementation of simple stack allocation scheme, storage allocation in block structured language. Error Detection & Recovery: Lexical Phase errors, syntactic phase errors semantic errors."
+      },
+      {
+        "no": 5,
+        "text": "Code Generation: Design Issues, the Target Language. Addresses in the Target Code, Basic Blocks and Flow Graphs, Optimization of Basic Blocks, Code Generator. Code optimization: Machine-Independent Optimizations, Loop optimization, DAG representation of basic blocks, value numbers and algebraic laws, Global Data-Flow analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "K. Muneeswaran,Compiler Design,First Edition,Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "J.P. Bennet, “Introduction to Compiler Techniques”, Second Edition, Tata McGraw-Hill,2003."
+      },
+      {
+        "no": 3,
+        "book": "Henk Alblas and Albert Nymeyer, “Practice and Principles of Compiler Building with C”, PHI, 2001."
+      },
+      {
+        "no": 4,
+        "book": "Aho, Sethi & Ullman, \"Compilers: Principles, Techniques and Tools”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "V Raghvan, “ Principles of Compiler Design”, TMH"
+      },
+      {
+        "no": 6,
+        "book": "Kenneth Louden,” Compiler Construction”, Cengage Learning."
+      },
+      {
+        "no": 7,
+        "book": "Charles Fischer and Ricard LeBlanc,” Crafting a Compiler with C”, Pearson Education"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "AhoA. V., Ullman J.D. and Sethi R., “ Compilers, Principles techniques and tools”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Raghavan V., “Principles of Compiler Design”, Tata McGraw Hill Education Pvt. Ltd."
+      },
+      {
+        "no": 3,
+        "book": "Galles D., “Modern Compiler Design”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Ramaiah. K. D., “Introduction to Automata and Compiler Design”, PHI."
+      },
+      {
+        "no": 5,
+        "book": "Mishra K. L. P. and Chandrasekaran, N. “Theory of Computer Science Automata, Languages and \nComputation” PHI."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (COMPILER DESIGN)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (detailed syllabus ingested 2016-17); mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (detailed syllabus ingested 2020-21); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2016-17: detailed syllabus ingested/verified from mca-dd_y4-5_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); 2020-21: detailed syllabus ingested/verified from mca-integrated_y4_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-404); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCAE11); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): L T P / 3 1 0 rows appear after the next subject (CRYPTOGRAPHY) rather than immediately after this subject; assumed shared LTP values | Duplicate L T P / 3 1 0 rows printed | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'compiler-design' is owned by another course's row; id suffixed to 'compiler-design-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:compiler-design — kept separate; course boundaries are real. | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Scheme row prints subject name as 'COMPILER DESIGN' in caps; detail page uses 'Compiler Design'. | Reference books section header misspelled as 'Refrences:'. | In Unit I, 'LEXcompiler' appears without space (likely 'LEX compiler'). | In Unit II, 'predictive parsers Automatic Construction' lacks punctuation between sentences. | Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Reference 1 contains a space before comma: '“ Compilers , Principles' | Reference 5 is split across two lines in the source | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Code printed as 'RCA-404' on detail page but 'RCA404' in scheme table | Print quirks (mca_y2_syllabus_2014-15.pdf): Reference 3 has double period: 'Delhi India..' | Print quirks (mca_y2_syllabus_2021-22.pdf): Header 'Propose\\nd' is broken across lines in the detailed syllabus table. | Unit V text begins with a leading space before 'Code Generation'. | Textbook item 4 has a leading space before the number. | Double space in 'Finite  state machines'. | Print quirks (mca_y2_syllabus_2025-26.pdf): Column header printed as 'Propose d' (wrapped across two lines in PDF) | Textbook section titled 'Text books:' contains 7 unnumbered entries | CO preamble has extra space before comma: 'course , the student' | Unit IV ends with 'syntactic phase errors semantic errors' (missing conjunction/punctuation between 'errors' and 'semantic') | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10d probe: 1/1 spans verified (unit2_text@4c4757568f431526 pp.11) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard)",
+    "quality_flags": "TOKEN_N_LOWER;PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED;w10d_token_n_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

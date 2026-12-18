@@ -1,0 +1,167 @@
+{
+  "data": {
+    "rr_id": "S2041",
+    "subject_id": "network-analysis-and-synthesis",
+    "subject": "Network Analysis and Synthesis",
+    "subject_name_print": "Network Analysis and Synthesis | detailed-doc print: NETWORK ANALYSIS AND SYNTHESIS | detailed-doc print: Network Analysis and Synthesis | detailed-doc print: NETWORK ANALYSIS & SYNTHESIS | detailed-doc print: NETWORK ANALYSIS & SYNTHESIS",
+    "primary_code": "KEC303",
+    "all_codes": [
+      "KEC303",
+      "BEC303",
+      "NEC-301",
+      "REE305",
+      "NEE-402",
+      "EEE-402",
+      "KEE403",
+      "REE405"
+    ],
+    "code_history_all": "KEC303 (2019-20, sem-3) -> BEC303 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf -> NEC-301 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf -> REE305 (2017-18) - codes printed with detailed syllabus in btech_ece_y2_syllabus_2017-18.pdf -> NEE-402 (2014-15) - codes printed with detailed syllabus in btech_ee-group_y2_syllabus-rev_2014-15.pdf -> EEE-402 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> KEE403 (2019-20) - codes printed with detailed syllabus in btech_ee_y2_model-curriculum_2019-20.pdf -> REE405 (2017-18) - codes printed with detailed syllabus in btech_ee_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Basic signal & systems.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the knowledge of basic circuital law, nodal and mesh methods of circuit analysis and simplify the network using Graph Theory approach."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the AC and DC circuits using Kirchhoff’s law and Network simplification theorems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze steady-state responses and transient response of DC and AC circuits using classical and Laplace transform methods."
+      },
+      {
+        "no": 4,
+        "text": "Demonstrate the concept of complex frequency and analyze the structure and function of one and two port network. Also evaluate and analysis two-port network parameters."
+      },
+      {
+        "no": 5,
+        "text": "Synthesize one port network and analyze different filters."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K2\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Graph Theory: Pre- Requisites: Basic circuital law, Mesh & Nodal analysis. Importance of Graph Theory in Network Analysis, Graph of a network, Definitions, planar &Non-Planar Graphs, Isomorphism, Tree, Co Tree, Link, basic loop and basic cutset, Incidence matrix, Cut set matrix, Tie set matrix, Duality, Loop and Nodal methods of analysis."
+      },
+      {
+        "no": 2,
+        "text": "AC Network Theorems (Applications to dependent & independent sources): Pre- Requisites: Concepts of DC Network Theorems, Electrical Sources&Basic circuital law. Superposition theorem, Thevenin’s theorem, Norton’s theorem, Maximum power transfer theorem, Reciprocity theorem. Millman’s theorem, Compensation theorem, Tellegen’s Theorem."
+      },
+      {
+        "no": 3,
+        "text": "Transient Circuit Analysis: Pre- Requisites: Laplace Transform& Concept of Initial conditions. Natural response and forced response, Transient response andsteady state response for arbitrary inputs (DC and AC), Evaluation of time response both through classical and Laplace methods."
+      },
+      {
+        "no": 4,
+        "text": "Network Functions: Pre- Requisites: Concept of basic circuital law, parallel, series circuits. Concept of complex frequency, Transform impedances network functions of one port and two port networks, Concept of poles and zeros, Properties of driving point and transfer functions. Two Port Networks- Characterization of LTI two port networks; Z, Y,ABCD, A’B’C’D’, g and h parameters, Reciprocity and symmetry, Inter-relationships between the parameters, Inter-connections of two port networks, Ladder and Lattice networks: T & Π representation, terminated two Port networks, Image Impedance."
+      },
+      {
+        "no": 5,
+        "text": "(a)Network Synthesis: Pre- Requisites: Laplace Transform, Concept of immittance functions. Positive real function; definition and properties, Properties of LC, RC and RL driving point functions, Synthesis of LC, RC and RL driving point immittance functions using Foster and Cauer first and second forms. (b) Filters Pre- Requisites: Concept of Passive & active elements. Image parameters and characteristics impedance, Passive and active filter fundamentals, Low pass filters, High pass (constant K type) filters, Introduction to active filters."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "ME Van Valkenburg, “Network Analysis”, Prentice Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "Alexander, Sadiku, “Fundamentals of Electric Circuits”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "D. Roy Choudhary, “Networks and Systems”, Wiley Eastern Ltd."
+      },
+      {
+        "no": 4,
+        "book": "CL Wadhwa, “Network Analysis and Synthesis”, New Age International Publishers."
+      },
+      {
+        "no": 5,
+        "book": "A. Chakrabarti, “Circuit Theory”, Dhanpat Rai & Co."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Hayt, Kimmerly, Durbin, “Engineering Circuit Analysis”, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Donald E. Scott, “An Introduction to Circuit analysis: A System Approach”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "ME Van Valkenburg, “An Introduction to Modern Network Synthesis”, Wiley Eastern Ltd."
+      },
+      {
+        "no": 4,
+        "book": "T.S.K.V. Iyer, “Circuit Theory”, Tata McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Samarjit Ghosh, “ Network Theory: Analysis & Synthesis” Prentice Hall India."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted; btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (Network Analysis and Synthesis)",
+    "source_history": "btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (first ingestion 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (detailed syllabus ingested 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted (detailed syllabus ingested 2017-18); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bme_y2_model-curriculum_2019-20.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. SECOND YEAR BIOMEDICAL ENGINEERING AS PER AICTE MODEL CURRICULUM' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (unit3, unit4, unit5, co2, co3, co4, co5, T...); 2019-20: detailed syllabus ingested/verified from btech_ece-ei_y2_model-curriculum_2019-20.pdf (unit3, unit4, unit5, co2, co3, co4, co5, sessional_ct...); 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (codes+NEC-301); 2017-18: detailed syllabus ingested/verified from btech_ece_y2_syllabus_2017-18.pdf (codes+REE305); 2014-15: detailed syllabus ingested/verified from btech_ee-group_y2_syllabus-rev_2014-15.pdf (codes+NEE-402); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-402); 2019-20: detailed syllabus ingested/verified from btech_ee_y2_model-curriculum_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2017-18: detailed syllabus ingested/verified from btech_ee_y2_scheme-syllabus_2017-18.pdf (codes+REE405); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (name_print); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Single combined 'Text/Reference Books' list (5 items, heading printed without colon) printed; not split, so all items recorded under textbooks and reference_books omitted. | Print typo kept verbatim: 'Tallegen's theorem' in Unit-II (also in KEC353 experiment 4). | Course outcomes printed without K-levels; kl omitted. | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): Subject page header prints code as 'BEC-303' (hyphenated); scheme table prints 'BEC303' (p.6 vs p.2). | LTP/credit mismatch: scheme row prints '2 1 0 ... Cr 3' vs subject page '3L:0T:0P / 3 Credits' (p.2 vs p.6); page print recorded in ltp/credit. | Unit-II prints 'Tallegen's theorem' (sic; usually Tellegen's) — kept verbatim. | CO-1 prints 'Understand basics electrical circuits with nodal and mesh analysis.' — kept verbatim. | Book 2 prints 'Van, Valkenburg, “Network analysis,”' and book 4 'A William Hayt' — kept verbatim. | Single combined 'Text/Reference Books:' list (p.6). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): Books printed as one combined 'Text/Reference Books' list (no colon printed); recorded under textbooks. | Unit II prints 'Tallegen's theorem' (as printed, cf. 'Thevenin's' with curly apostrophe). | Unit V prints 'two four port network' (as printed). | Book 2 prints 'Van, Valkenburg' (comma after Van); book 4 prints 'A William Hayt' (no period after A). | No K-levels printed against COs in this document. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Detail page (p.4) prints code NEC-301 with L-T-P as '3 1 0'; marks/credit from scheme table p.2. | Unit-V topic cell prints the topic twice: 'Introduction to active network synthesis' / 'Active Network Synthesis'; its Chapter/Section cell prints 'Material available on UPTU website & 8.7 (Text Book 2)'. | Reference books print unnumbered in source; numbered positionally here. | Scheme table name prints 'Network Analysis & Synthesis' (p.2). | Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Detail heading prints 'NETWORK ANALYSIS & SYNTHESIS' while the scheme table prints 'Network Analysis and Synthesis' (& vs and). | Unit IV prints 'TwoPorts ,' (joined word, space before comma) and 'Dirichlet`s' with a backtick — transcribed verbatim. | Unit V prints 'Relizability Theory' (sic) — transcribed verbatim. | Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): header prints 'NEE- 402 NETWORK ANALYSIS AND SYNTHESIS' (space in code, no colon) — kept verbatim | Reference Books list restarts numbering at 1 (printed 1-5) — kept as printed | 'Kimmerly' and 'Edminister' printed as-is (typos) — kept verbatim | Unit-V prints '(a)' and '(b)' sub-parts with lecture-hour counts (5)(4) — kept verbatim | Print quirks (btech_ee_syllabus_2009-10.pdf): Per-unit lecture-hour figures printed at unit ends ((7),(8),(8),(8),(9)) — kept verbatim. | Reference book 7 prints 'Newwork Analysis' (typo) — kept verbatim; Unit-IV prints 'T & ∏ Representation' (∏ symbol as printed). | Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): Name mismatch between print forms: scheme table (p.2) prints 'Networks Analysis & Synthesis', detail header (p.12) prints 'NETWORK ANALYSIS & SYNTHESIS' — both kept. | Each unit prints its own 'Pre- Requisites:' line inside the printed unit text (Unit V has two sub-parts '(a)Network Synthesis:' and '(b) Filters' each with a Pre- Requisites line); kept verbatim. | Printed typos kept verbatim: 'andsteady', 'planar &Non-Planar', 'Electrical Sources&Basic circuital law', 'Laplace Transform& Concept', 'Z, Y,ABCD', '“ Network Theory: Analysis & Synthesis” Prentice Hall India' (missing comma), 'Hayt, Kimmerly, Durbin'. | Pre-requisite line printed: 'Pre-requisites of course: Basic Electrical Engineering, Basic signal & systems.' | Subject code not printed in the detail section; code KEE403 taken from the p.2 scheme table. | Print quirks (btech_ee_y2_scheme-syllabus_2017-18.pdf): Unit headings printed in titl",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

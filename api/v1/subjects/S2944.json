@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S2944",
+    "subject_id": "transducer-lab",
+    "subject": "Transducer Lab",
+    "subject_name_print": "NIC-552 TRANSDUCER LAB | detailed-doc print: Transducer Lab",
+    "primary_code": "NIC-552",
+    "all_codes": [
+      "NIC-552",
+      "EIC451"
+    ],
+    "code_history_all": "NIC-552 (2016-17, sem-5) -> EIC451 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Characteristics of resistance transducer (i) Potentiometer (ii) Strain Gauge"
+      },
+      {
+        "no": 2,
+        "exp": "Characteristics of LVDT."
+      },
+      {
+        "no": 3,
+        "exp": "Characteristics of capacitive transducer (i) Variable area (ii) Variable distance."
+      },
+      {
+        "no": 4,
+        "exp": "Characteristics of Thermistors"
+      },
+      {
+        "no": 5,
+        "exp": "Characteristics of RTD."
+      },
+      {
+        "no": 6,
+        "exp": "Characteristics of Thermocouples"
+      },
+      {
+        "no": 7,
+        "exp": "Characteristics of LDR, Photo Diode, and Phototransistor: (i) Variable Illumination. (ii) Linear Displacement."
+      },
+      {
+        "no": 8,
+        "exp": "Measurement of resistance by Wheatstone bridge and measurement of bridge sensitivity."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of Capacitance by De'Sautys and Schering Bridge."
+      },
+      {
+        "no": 10,
+        "exp": "Measure of low resistance by Kelvin's double bridge."
+      },
+      {
+        "no": 11,
+        "exp": "Characteristics of diaphragm type pressure transducer."
+      },
+      {
+        "no": 12,
+        "exp": "Characteristics of one Solid State sensor/ Fiber optic sensor."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NIC-552 TRANSDUCER LAB)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (L, T, name_print); : detailed syllabus ingested/verified from  (codes+EIC451)",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Experiments print inline sub-items (i)/(ii) for experiments 1, 3 and 7. | Experiment 9 prints \"De'Sautys\" (visible print; for De Sauty's bridge). | Print quirks (): Page header prints 'LABOROTARY' (typo for LABORATORY) | Subject code printed as 'EIC 451' with space | Sub-item numbering inconsistent: '(i.)' in experiment 1 vs '(i)' in experiments 3 and 7 | Experiment 12 ends with a trailing comma | Blank lines between experiment entries",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

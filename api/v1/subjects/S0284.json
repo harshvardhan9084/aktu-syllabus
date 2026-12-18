@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S0284",
+    "subject_id": "basic-electrical-and-electronics-engineering",
+    "subject": "Basic Electrical and Electronics Engineering",
+    "subject_name_print": "Basic Electrical and Electronics Engineering",
+    "primary_code": "EBT-103",
+    "all_codes": [
+      "EBT-103",
+      "EBT-203"
+    ],
+    "code_history_all": "EBT-103 (2009-10, sem-1) / EBT-203 (2009-10, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I 6 D C Circuit Analysis and Network Theorems: Circuit Concepts: Concepts of network, Active and passive elements, voltage and current sources, concept of linearity and linear network, unilateraland bilateral elements, R, L and C as linear element transformation. Kirchhoff’s laws; loop and nodal methods of analysis Network Theorems: Superposition Theorem, Thevenin’s Theorem, Norton’s Theorem, Maximum Power Transfer Theorem"
+      },
+      {
+        "no": 2,
+        "text": "Unit-2 6 Electrical machines: Principles of electro mechanical energy conversion, DC machines: types, e. m. f. equation of generator and torque equation of motor, characteristics and applications of dc motors Single phase induction motor : Principle of operation and introduction to methods of starting applications."
+      },
+      {
+        "no": 3,
+        "text": "Unit-3 14 Semiconductor Diodes and Applications: p-n junction, depletion layer, diode ratings (average current, repetitive peak current, peak-inverse voltage) p-n junction as rectifiers (half wave and full wave) filter (Shunt capacitor filter), clippling circuits, clamping circuits, Zener Diode. Bipolar Junction Transistor (BJT): basic construction, transistor action, CB, CE and CC configurations, input/ output characteristics, Different types of transistor biasing JFET: Basic construction, principle of working, concept of pinch-off    maximum drain saturation current, input and transfer characteristics characteristic equation, CG, CS and CD configurations, fixed and self biasing of JFET amplifier"
+      },
+      {
+        "no": 4,
+        "text": "Unit-4 10 Switching Theory and logic design: number system, conversion of bases (decimal, binary, octal and hexadecimal numbers) addition and subtraction, BCD numbers, Boolean algebra, logic gates, concept of universal gates canonical forms, minimization using K-map"
+      },
+      {
+        "no": 5,
+        "text": "Unit-5 4 Electrical Instruments: Types of instruments, construction and working principles of PMMC and moving iron type voltmeters & ammeters, single phase dynamometer wattmeter and induction type energy meter. Electronics Instruments: working principle of digital voltmeter, digital multimeter (block diagram approach)  CRO (its working with block diagram) measurement of voltage, current, phase and frequency using CRO"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Robert L. Boylestad/ Louis Nashelsky “Electronic Devices and Circuit Theory”, 9th Edition, Pearson Education"
+      },
+      {
+        "no": 2,
+        "book": "Devid A. Bell “Electronic Devices and Circuits”, 5th Edition, OXFORD University Press 2008"
+      },
+      {
+        "no": 3,
+        "book": "Morris Mano “Digital Computer Design”, PHI 2003"
+      },
+      {
+        "no": 4,
+        "book": "H.S. Kalsi “Electronic Instrumentation”, 2nd Edition, TMH 2007"
+      },
+      {
+        "no": 5,
+        "book": "D.E. Fitzgerald & A. Grabel Higginbotham, “ Basic Electrical     Engineering “"
+      },
+      {
+        "no": 6,
+        "book": "I.J. Nagarath, “ Basic Electrical Engineering” Tata McGraw Hill"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Basic Electrical and Electronics Engineering)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'EBT -103/ EBT-203 : Basic Electrical and Electronics Engineering'. Unit headings mixed: 'Unit-I', 'Unit-2', 'Unit-3', 'Unit-4', 'Unit-5'. Per-unit hour numbers printed (6,6,14,10,4), transcribed trailing verbatim. Sem-I scheme row 4 prints 'EBT-103/ECS-101 Basic Electrical & Electronics Engg. / Computer Concepts & programming in C'; Sem-II row 4 prints 'ECS-201/EBT-203 Computer Concepts & Programming/ Basic Electrical & Electronics Engg.' (either-or alternates). Books list printed under single heading 'Text Books and Reference Books:' (6 items). Typos kept: 'unilateraland', 'clippling'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "data": {
+    "rr_id": "S2447",
+    "subject_id": "process-house-planning",
+    "subject": "Process House Planning",
+    "subject_name_print": "Process House Planning",
+    "primary_code": "EC701",
+    "all_codes": [
+      "EC701"
+    ],
+    "code_history_all": "EC701 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT 1: 1. Plan layout, concept of Plan layout, types of Layout (process, product and \ncombination type), factors affecting plan layout.  \n2. Production, types of production-Mass production, job production and batch production \n   Materials planning and allocation, Process planning and allocation, Record keeping \nregarding men, materials and machine. \nInventory control: need of inventory control, levels in inventory control, Duty & \nresponsibility of shift in charge"
+      },
+      {
+        "no": 2,
+        "text": "UNIT 2: Maintenance, Objective and importance of maintenance, Types of maintenance-\nprocedures and advantages,  \n2. Materials Handling, Importance of materials handling in a process house,Handling of \ndyes & chemicals –methods & precautions, Benefited systems of handling of processed \ngoods."
+      },
+      {
+        "no": 3,
+        "text": "UNIT 3: Accidents and safety measures, Types of accidents-fire, mechanical & \nchemical accidents, Common sources of different types of accidents and their prevention \n-Methods of minimizing the accidents in a process house,  \n2. Cost Estimation, Introduction and function of cost estimation, Estimate of procedure, \nElements of cost"
+      },
+      {
+        "no": 4,
+        "text": "Unit 4: Environment Protection, Importance effulgent characteristics – their effect in \nenvironment, Tolerance limit enforced by state pollution Boards & its purpose."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Process House Planning)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "Print quirks (): Unit numbering inconsistent: 'UNIT 1', 'UNIT 2', 'UNIT 3' vs 'Unit 4' | No LTP/credit/marks/semester info printed for this subject in the extracted text | Printed name includes section prefix '3.' in source: '3. Process House Planning (EC701)' | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.37 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'department') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.37 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.37; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.57",
+    "quality_flags": "reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

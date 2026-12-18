@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S0384",
+    "subject_id": "bridge-engineering",
+    "subject": "Bridge Engineering",
+    "subject_name_print": "Bridge Engineering | detailed-doc print: NCE 031 Bridge Engineering",
+    "primary_code": "ECE031",
+    "all_codes": [
+      "ECE031",
+      "NCE031"
+    ],
+    "code_history_all": "ECE031 (2010-11, sem-7) -> NCE031 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3;4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Site selection, various types of bridges and their suitability, loads, forces and IRC bridge loading and permissible stresses, Design of RC bridges under concentrated loads using effective width and Pigeauds Method,"
+      },
+      {
+        "no": 2,
+        "text": "Courbon's method of load distribution. Detail design of Reinforced Concrete slab culvert"
+      },
+      {
+        "no": 3,
+        "text": "T-beam bridge, box culverts,"
+      },
+      {
+        "no": 4,
+        "text": "Design elements of plate girder, economical section and design."
+      },
+      {
+        "no": 5,
+        "text": "Design of piers, pier caps and Abutments, different types of bearings & its design"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Essentials of Bridge Engineering by D J Victor"
+      },
+      {
+        "no": 2,
+        "book": "Limit State Design of Steel Structures by S K Duggal"
+      },
+      {
+        "no": 3,
+        "book": "Design of steel Structures by Ramchandra"
+      },
+      {
+        "no": 4,
+        "book": "Bridge Engineering by S.Ponnusway"
+      },
+      {
+        "no": 5,
+        "book": "Principles & Practices of Bridge Engineering by S.P. Bindra"
+      },
+      {
+        "no": 6,
+        "book": "Bridge Engineering (An integrated Treatise) by V.V. Sastry"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted",
+    "source_scheme_line": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (Bridge Engineering)",
+    "source_history": "btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (first ingestion 2010-11); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_ce_syllabus_2010-11.pdf; 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (unit2, unit4, unit5, P, lpu, textbooks, name_print, codes+NCE031)",
+    "notes": "Print quirks (btech_ce_syllabus_2010-11.pdf): subject page prints no L-T-P and no marks; values from VII Sem scheme Dept Elective-III row (p4 prints 'Department Elective‐III') | unit 1 ends with trailing comma before page break (kept verbatim) | book list under label 'Text Books :' (3 items) | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): Unit texts are terse single-sentence listings as printed; no reference-books list printed (Text Books only). | Printed typos kept verbatim: 'Pigeauds Method', 'S.Ponnusway', 'Ramchandra'. | Scheme row prints slot as 'Department Elective‐III' with alternative code NCE035; pool heading prints 'Departmental Elective-3 (Full Unit Course with Credit: 4)'. | No COs/K-levels, objectives, eligibility or prerequisites printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "3;4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

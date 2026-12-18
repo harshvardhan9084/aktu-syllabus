@@ -1,0 +1,163 @@
+{
+  "data": {
+    "rr_id": "S1700",
+    "subject_id": "introduction-to-soft-computing",
+    "subject": "Introduction to Soft Computing",
+    "subject_name_print": "Introduction to Soft Computing",
+    "primary_code": "KOE036",
+    "all_codes": [
+      "KOE036",
+      "KOE046",
+      "KOE036H",
+      "KOE046H",
+      "ROE031",
+      "ROE041",
+      "KOE036/046"
+    ],
+    "code_history_all": "KOE036 (2019-20, sem-III/IV) / KOE046 (2019-20, sem-III/IV) / KOE036H (2019-20, sem-III/IV) / KOE046H (2019-20, sem-III/IV) -> EOE031 + EOE041 (2009-10) - codes printed with detailed syllabus in btech_ft_syllabus-rev_2009-10.pdf -> ROE031 + ROE041 (2017-18) - codes printed with detailed syllabus in btech_ft_y2_scheme-syllabus_2017-18.pdf; EOE031 re-assigned by AKTU to Introduction to Soft Computing (Neural Networks, Fuzzy Logic and Genetic Algorithm) per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); EOE041 re-assigned by AKTU to Introduction to Soft Computing (Neural Networks, Fuzzy Logic and Genetic Algorithm) per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model) -> KOE036/046 (2019-20) - codes printed with detailed syllabus in btech_y2_engg-science-course_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "III/IV",
+    "semesters": null,
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Comprehend the fuzzy logic and the concept of fuzziness involved in various systems and fuzzy set theory."
+      },
+      {
+        "no": 2,
+        "text": "Understand the concepts of fuzzy sets, knowledge representation using fuzzy rules, approximate reasoning, fuzzy inference systems, and fuzzy logic"
+      },
+      {
+        "no": 3,
+        "text": "Describe with genetic algorithms and other random search procedures useful while seeking global optimum in self-learning situations."
+      },
+      {
+        "no": 4,
+        "text": "Understand appropriate learning rules for each of the architectures and learn several neural network paradigms and its applications."
+      },
+      {
+        "no": 5,
+        "text": "Develop some familiarity with current research problems and research methods in Soft Computing Techniques."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Soft Computing,\nARTIFICIAL NEURAL NETWORKS \nBasic concepts - Single layer perception - Multilayer Perception - Supervised and Unsupervised \nlearning – Back propagation networks - Kohnen's self-organizing networks - Hopfield network."
+      },
+      {
+        "no": 2,
+        "text": "FUZZY SYSTEMS  \nFuzzy sets, Fuzzy Relations and Fuzzy reasoning, Fuzzy functions - Decomposition - Fuzzy \nautomata and languages - Fuzzy control methods - Fuzzy decision making."
+      },
+      {
+        "no": 3,
+        "text": "NEURO - FUZZY MODELING  \nAdaptive networks based Fuzzy interface systems - Classification and Regression Trees - Data  \nclustering algorithms - Rule based structure identification - Neuro-Fuzzy controls - Simulated \nannealing – Evolutionary computation"
+      },
+      {
+        "no": 4,
+        "text": "GENETIC ALGORITHMS  \nSurvival of the Fittest - Fitness Computations - Cross over - Mutation - Reproduction - Rank method \n- Rank space method."
+      },
+      {
+        "no": 5,
+        "text": "APPLICATION OF SOFT COMPUTING  \nOptimiation of traveling salesman problem using Genetic Algorithm, Genetic algorithm based \nInternet Search Techniques, Soft computing based hybrid fuzzy controller, Introduction to MATLAB \nEnvironment for Soft computing Techniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "An Introduction to Genetic Algorithm  Melanic Mitchell (MIT Press)"
+      },
+      {
+        "no": 2,
+        "book": "Evolutionary Algorithm for Solving Multi-objective, Optimization Problems (2nd Edition), Collelo, Lament, Veldhnizer ( Springer)"
+      },
+      {
+        "no": 3,
+        "book": "Fuzzy Logic with Engineering Applications Timothy J. Ross (Wiley)"
+      },
+      {
+        "no": 4,
+        "book": "Neural Networks and Learning Machines Simon Haykin (PHI)"
+      },
+      {
+        "no": 5,
+        "book": "Sivanandam, Deepa, “ Principles of Soft Computing”, Wiley"
+      },
+      {
+        "no": 6,
+        "book": "Jang J.S.R, Sun C.T. and Mizutani E, \"Neuro-Fuzzy and Soft computing\", Prentice Hall"
+      },
+      {
+        "no": 7,
+        "book": "Timothy J. Ross, \"Fuzzy Logic with Engineering Applications\", McGraw Hill"
+      },
+      {
+        "no": 8,
+        "book": "Laurene Fausett, \"Fundamentals of Neural Networks\", Prentice Hall"
+      },
+      {
+        "no": 9,
+        "book": "D.E. Goldberg, \"Genetic Algorithms: Search, Optimization and Machine Learning\", Addison Wesley"
+      },
+      {
+        "no": 10,
+        "book": "Wang, “Fuzzy Logic”, Springer"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": "To be offered to any Engg. Branch except CSE and allied branches",
+    "source_syllabus": "btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted; btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted; btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted; btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted; btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted; btech_s3-4_roe030-roe040-open-electives-science.pdf#701580683420ef6e pp.as-drafted",
+    "source_scheme_line": "btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (Introduction to Soft Computing)",
+    "source_history": "btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (first ingestion 2019-20); btech_ft_syllabus-rev_2009-10.pdf#834e84015a481092 pp.as-drafted (detailed syllabus ingested 2009-10); btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted (detailed syllabus ingested 2017-18); btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted (detailed syllabus ingested 2021-22); btech_s3-4_roe030-roe040-open-electives-science.pdf#701580683420ef6e pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_cse_y2_engg-science-course.pdf; 2009-10: detailed syllabus ingested/verified from btech_ft_syllabus-rev_2009-10.pdf (codes+EOE031,EOE041); 2017-18: detailed syllabus ingested/verified from btech_ft_y2_scheme-syllabus_2017-18.pdf (codes+ROE031,ROE041); EOE031 ownership recorded per the 2009-10 print (code-reassigned EOE031,EOE041: owned by introduction-to-soft-computing-neural-networks-fuzzy-logic-a; name ide); EOE041 ownership recorded per the 2009-10 print (code-reassigned EOE031,EOE041: owned by introduction-to-soft-computing-neural-networks-fuzzy-logic-a; name ide); ROE031 ownership recorded per the 2017-18 print (code-reassigned ROE031,ROE041: owned by science-based-open-elective; name identity -> introduction-to-soft-com); ROE041 ownership recorded per the 2017-18 print (code-reassigned ROE031,ROE041: owned by science-based-open-elective; name identity -> introduction-to-soft-com); EOE031 ownership transferred to introduction-to-soft-computing-neural-networks-fuzzy-logic-a per newest printed scheme/syllabus evidence (recorded B3 remedy); EOE041 ownership transferred to introduction-to-soft-computing-neural-networks-fuzzy-logic-a per newest printed scheme/syllabus evidence (recorded B3 remedy); 2019-20: detailed syllabus ingested/verified from btech_y2_engg-science-course_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, kls...); 2021-22: detailed syllabus ingested/verified from btech_y2_engg-science-course_2021-22.pdf (co1, co2, co3, kls); : scheme-line corroboration from btech_s3-4_roe030-roe040-open-electives-science.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (btech_cse_y2_engg-science-course.pdf): 'Proposed Lecture' column prints 08 per unit. | CO-table caption prints 'At the end of course , the student will be able to understand'. | Textbook item 1 prints '1.An Introduction to Genetic Algorithm  Melanic Mitchell (MIT Press)' (no space after '1.'). | Printed typos kept verbatim: 'Single layer perception', 'Kohnen's self-organizing networks', 'Fuzzy interface systems', 'Optimiation', 'Melanic Mitchell', 'Collelo, Lament, Veldhnizer', '( Springer)'. | Print quirks (btech_ft_syllabus-rev_2009-10.pdf): Detailed syllabus NOT printed — the subject appears only as code+name in the p.2 Science Based Open Elective** pool note and in the Sem III/IV pool scheme rows. | p.2 elective-pool note (Science Based Open Elective**): 'EOE031/EOE041: Introduction to Soft Computing,          EOE035/EOE045: Polymer Science & Technology / EOE032/EOE042: Nano Sciences                                      EOE036/EOE046: Nuclear Science / EOE033/EOE043: Laser Systems and Applications          EOE037/EOE047: Material Science / EOE034/EOE044: Space Sciences                                     EOE038/EOE048: Discrete Mathematics' | Sem III scheme row (p.2): '2 EAS 301/ EOE 031-EOE 038 Mathematics III/ Science Based Open Elective** 3 1 0 30 20 50 100 150 4' | Sem IV scheme row (p.3): '2 EOE041-EOE048/ EAS 401 Science Based Open Elective** /  Mathematics III 3 1 0 30 20 50 100 150 4' | Print quirks (btech_ft_y2_scheme-syllabus_2017-18.pdf): Detailed syllabus NOT printed — the subject appears only as code+name in the 'Science Based Open Electives' pool list (printed identically on pp.2 and 3) and in the shared scheme rows. | Pool listing line (pp.2-3): 'b. ROE031/ROE041 Introduction to soft computing'. | Sem III shared scheme row (p.2): '1. ROE030 to 039/ RAS301 Science Based Open Elective/ Mathematics-III 3-1-0 70 20 10 100 4'. | Sem IV shared scheme row (p.3): '1. RAS401/ ROE040 to 049 Mathematics-III/ Science Based Open Elective 3-1-0 70 20 10 100 4'. | Spans Sem III (ROE03x code) and Sem IV (ROE04x code); semester left null (no semester-specific row for the individual elective). | L-T-P 3-1-0, ESE 70, CT 20, TA 10, Total 100, Credit 4 taken from the printed shared scheme rows (values apply to the elective slot). | Print quirks (btech_y2_engg-science-course_2019-20.pdf): unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_y2_engg-science-course_2021-22.pdf): \"Kohnen's\" appears to be a typo for \"Kohonen's\" | \"Optimiation\" appears to be a typo for \"Optimization\" | \"Melanic Mitchell\" appears to be a typo for \"Melanie Mitchell\" | \"Collelo, Lament, Veldhnizer\" may contain typos | \"Fuzzy interface systems\" may be a typo for \"Fuzzy inference systems\" | \"perception\" in \"Single layer perception\" may be a typo for \"perceptron\" | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_s3-4_roe030-roe040-open-electives-science.pdf): Printed typo: 'hetro-associative' (likely 'hetero-associative') | Printed typo: 'Back Propogation' (likely 'Back Propagation') | Printed: 'perception' in context of convergence rule (likely 'perceptron') | Printed: 'co-efficient' with hyphen | Printed: 'Fuzzyfications & Defuzzificataions' (unusual spellings) | Printed: 'Siman Haykin' (likely 'Simon Haykin') | Printed typo: 'Neural Netowrks' (likely 'Neural Networks') | Printed: 'SoftComputing' without space | Printed: 'interference' in fuzzy logic context (likely 'inference') | compound/en-dashed code print(s) 'ROE031/ROE041' split to atomic codes ['ROE031', 'ROE041'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class)",
+    "quality_flags": "TYPE_RAW;corrected_KLS_BACKFILL;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "III/IV",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

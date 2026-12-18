@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S2842",
+    "subject_id": "telemetry-data-transmission",
+    "subject": "TELEMETRY & DATA TRANSMISSION",
+    "subject_name_print": "TELEMETRY & DATA TRANSMISSION",
+    "primary_code": "REN075",
+    "all_codes": [
+      "REN075",
+      "EEC-046"
+    ],
+    "code_history_all": "REN075 (2019-20, sem-7) -> EEC-046 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I: Sampling Fundamentals: Introduction to sampling and reconstruction processes, Sampling theorem, Alising Error and its remedies, Minimum sampling rate computation and Convolution. Digital Modulation Techniques: PCM, DPCM, DM code converters, Methods of binary data transmission: PSK, QPSK, FSK, Data Formats, Receiver probability errors, Phase ambiguity resolution and Differential encoding, Error detection and Error correction codes."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II & III: Data Handling System: Block diagram of data handling systems and its components, Sensors, Signal conditioners, Multiplexing- high level and low level, ADC (SAR type, Dual slope type, Sigma Delta type, Ramp type and Flash type),Range and resolution computation, Serial and parallel data transmission protocols: Word Format, Frame format and Frame synchronizer codes. Serial interfaces: RS 232C RS 422, RS423, interfaces and node to node switching protocol (X25), Configuration of serial interface devices, Multiplier & Concentrator, Block diagram of Data Modems and its components. Data Reception Systems: Bit synchronizers, Frame synchronizers, Sub-frame synchronizers and PLL."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV: Remote Control: Communication based processing control systems: Pipelines (Operational security and control components), Power system control and Programmable controllers for factory automation. Command Systems: Tone command system, Tone digital command system and PCM instruction command systems."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V: Aerospace Telemetry: Block Diagram of aerospace telemetry system and its components, Principles of telecontrol systems, Multiplexing techniques in tele-control, Industrial Tele-control installations, Reliability in telecontrol installations."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Patranabis,” Telemetry Principles: Tata Mcgraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Schweber,” Data Communication “ Mcgraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Berder&Menjewlse,” Telemetry Systems”."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (TELEMETRY & DATA TRANSMISSION)",
+    "source_history": "btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (first ingestion 2019-20); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-046)",
+    "notes": "Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.17; elective pool COURSE-4 row 4 (p.2); scheme slot row 3: ESE 70, CT 20, TA 10, Total 100, Credit 4 | print combines Unit-II & Unit-III into a single headed block 'Unit-II & III: Data Handling System:' (recorded under units['2']; no separate Unit-III block printed) | printed spellings kept verbatim: 'Alising', 'Berder&Menjewlse', 'Patranabis,” Telemetry Principles: Tata Mcgraw Hill.', '),Range' | no COs/objectives printed | Print quirks (btech_en_syllabus_2009-10.pdf): Unit headers printed as ‘Unit-1.’, ‘Unit- 2 & 3’, ‘Unit-4’, ‘Unit-5’ (units 2 and 3 combined in print); unit keys kept as printed. | Per-part lecture counts kept in unit text: (2), (6), (8), (4), (6), (3), (9). | Only ‘Text Books:’ printed (no reference books section). | Print typos kept: ‘Alising Errors’, ‘Patranabis,” Telemetry Principles: Tata Mcgrew Hill’ (stray colon/quote), ‘Berder & Menjewlse’, ‘error,phase  ambiguity’.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

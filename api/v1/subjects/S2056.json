@@ -1,0 +1,85 @@
+{
+  "data": {
+    "rr_id": "S2056",
+    "subject_id": "non-destructive-testing-laboratory",
+    "subject": "Non Destructive Testing Laboratory",
+    "subject_name_print": "Non Destructive Testing Laboratory",
+    "primary_code": "RCE751",
+    "all_codes": [
+      "RCE751"
+    ],
+    "code_history_all": "RCE751 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Non Destructive Testing of reinforced cement concrete (a) Strength assessment using rebound hammer (b) Quality assessment using ultrasonic puls velocity test (c) Strength assessment using pull out method (d) Assessment of corrosion of reinforcing bars using half cell potentiometer (e) To determine thickness of concrete cover, diameter & spacing of reinforcing bars using rebar scanner."
+      },
+      {
+        "no": 2,
+        "exp": "Testing of structural steel (a) Testing for corrosion of structural steel (b) Assessment of thickness of pipes/tubes/structural steel (c) Test for welding performance with Di-penetration test, ultrasonic test & magnetic particle test"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (Non Destructive Testing Laboratory)",
+    "source_history": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ce_y4_syllabus-cbcs_2019-20.pdf",
+    "notes": "Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.2 row: RCE751 | Non Destructive Testing Laboratory | Core Deptt. | 0---0---2 | 50 | (CT blank) | 50 | 100 | 1 | lab subject: prints a NOTE and a 2-group experiment list ((a)-(e) concrete, (a)-(c) steel); no unit theory printed — experiments list is complete for this subject | print typos kept verbatim: 'ultrasonic puls velocity test' (pulse), 'Di-penetration test' (Dye), 'minimum 3 test'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

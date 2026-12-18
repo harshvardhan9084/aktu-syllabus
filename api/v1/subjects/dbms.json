@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0775",
+    "subject_id": "dbms",
+    "subject": "DBMS",
+    "subject_name_print": "DBMS | detailed-doc print: BBC402: DATABASE MANAGEMENT SYSTEMS | detailed-doc print: DBMS",
+    "primary_code": "BBC402",
+    "all_codes": [
+      "BBC402"
+    ],
+    "code_history_all": "BBC402 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "The features of a database system and its representation through data models."
+      },
+      {
+        "no": 2,
+        "text": "Understanding of ER Model and basis of database constraints."
+      },
+      {
+        "no": 3,
+        "text": "Formulate solution to a query problem using SQL Commands, relational algebra, tuple calculus and domain calculus."
+      },
+      {
+        "no": 4,
+        "text": "Understanding of normalization, a given relation to the desired normal form."
+      },
+      {
+        "no": 5,
+        "text": "Understanding of transaction processing and concurrency control process."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Overview, Database System vs File System, Database System Concept and Architecture, Data Model Schema and Instances, Data Independence and Database Language and Interfaces, Data Definitions Language, DML, Overall Database Structure. Data Modeling Using the Entity Relationship Model: ER Model Concepts, Notation for ER Diagram, Mapping Constraints, Keys, Concepts of Super Key, Candidate Key, Primary Key, Generalization, Aggregation, Reduction of an ER Diagrams to Tables, Extended ER Model, Relationship of Higher Degree."
+      },
+      {
+        "no": 2,
+        "text": "Relational data Model and Language: Relational Data Model Concepts, Integrity Constraints, Entity Integrity, Referential Integrity, Keys Constraints, Domain Constraints, Relational Algebra, Relational Calculus, Tuple and Domain Calculus. Introduction to SQL: Characteristics of SQL, Advantage of SQL. SQL Data Type and Literals. Types of SQL Commands. SQL Operators and their Procedure. Tables, Views and Indexes. Queries and Sub Queries. Aggregate Functions. Insert, Update and Delete Operations, Joins, Unions, Intersection, Minus, Cursors, Triggers, Procedures in SQL/PL SQL"
+      },
+      {
+        "no": 3,
+        "text": "Data Base Design & Normalization: Functional dependencies, normal forms, first, second, third normal forms, BCNF, inclusion dependence, loss less join decompositions, normalization using FD, MVD, and JDs, alternative approaches to database design."
+      },
+      {
+        "no": 4,
+        "text": "Transaction Processing Concept: Transaction System, Testing of Serializability, Serializability of Schedules, Conflict & View Serializable Schedule, Recoverability, Recovery from Transaction Failures, Log Based Recovery, Checkpoints, Deadlock Handling. Distributed Database: Distributed Data Storage, Concurrency Control, Directory System"
+      },
+      {
+        "no": 5,
+        "text": "Concurrency Control Techniques: Concurrency Control, Locking Techniques for Concurrency Control, Time Stamping Protocols for Concurrency Control, Validation Based Protocol, Multiple Granularity, Multi Version Schemes, Recovery with Concurrent Transaction, Case Study of Oracle."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silbertschatz A., Korth H. and Sudarshan S., “Database Concepts”, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Date C. J., “An Introduction to Database Systems”, Addison Wesley."
+      },
+      {
+        "no": 3,
+        "book": "Elmasri R. and Navathe S., “Fundamentals of Database Systems”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "O’Neil P., \"Databases\", Elsevier Publications."
+      },
+      {
+        "no": 5,
+        "book": "Ramakrishnan R.  and Gehrke J., \"Database Management Systems\", McGraw Hill."
+      },
+      {
+        "no": 6,
+        "book": "Leon A. and Leon M., “Database Management Systems”, Vikas Publishing House."
+      },
+      {
+        "no": 7,
+        "book": "Desai B.C., “An Introduction to Database Systems”, Galgotia Publications."
+      },
+      {
+        "no": 8,
+        "book": "Majumdar A. K. and Bhattacharya P., “Database Management System”, Tata McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted",
+    "source_scheme_line": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (SN2 | BBC402 | DBMS | 3 1 0 | CT:20 TA:10 CT+TA:30 ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (first ingestion 2025-26); bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from bca_y2_syllabus_2025-26.pdf; 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (P, textbooks, name_print); 2025-26: detailed syllabus ingested/verified from bca_y2_syllabus_2025-26.pdf (textbooks, name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y2_syllabus_2025-26.pdf): Scheme table prints subject name 'DBMS' while the syllabus page heading prints 'BBC402: DATABASE MANAGEMENT SYSTEMS' — both recorded. | CO table header prints 'Course Outcome ( CO)' with a space inside the parenthesis — as printed. | CO table intro line prints 'At the end of course, the student will be able to understand:' (extra 'understand:') — as printed. | CO texts print as noun phrases (no leading verb) — as printed. | CO3/CO4 print two K-levels ('K5, K6', 'K2, K3') — as printed. | Book 1 prints 'Silbertschatz A.' (likely 'Silberschatz'); book 2 prints 'Addision Wesley' — as printed. | Unit 2 ends 'Procedures in SQL/PL SQL' without a final period — as printed. | Unit 4 ends 'Directory System' without a final period — as printed. | Book 4/5 print straight quotes while others print curly quotes — as printed. | W10c probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2 | W10c2 probe: no_header_above at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.None | W10f probe: code_found_no_header at bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.2; bca_y2_syllabus_2025-26.pdf#f470979b001ac7f0 p.28 | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

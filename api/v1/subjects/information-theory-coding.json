@@ -1,0 +1,161 @@
+{
+  "data": {
+    "rr_id": "S1608",
+    "subject_id": "information-theory-coding",
+    "subject": "Information Theory & Coding",
+    "subject_name_print": "INFORMATION THEORY & CODING | detailed-doc print: Information Theory & Coding",
+    "primary_code": "BAC062",
+    "all_codes": [
+      "BAC062",
+      "BAC-062",
+      "KEC-075",
+      "KEC075",
+      "REC071",
+      "NEC 031",
+      "BEC072",
+      "BEC-072",
+      "KECZ-071",
+      "REC406"
+    ],
+    "code_history_all": "BAC062 (2025-26, sem-6) / BAC-062 (2025-26, sem-6) -> KEC-075 + KEC075 (2021-22) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rcode_2021-22.pdf -> REC071 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> NEC 031 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> BEC072 + BEC-072 (2025-26) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2025-26.pdf -> KECZ-071 (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf -> REC406 (2017-18) - codes printed with detailed syllabus in btech_it_y2_scheme-syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain each block involved in digital communication thoroughly with applications."
+      },
+      {
+        "no": 2,
+        "text": "Apply the knowledge of basic concepts of probability and entropies to analyze the behavior of a communication system."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the use of source coding and evaluating all the techniques of source coding."
+      },
+      {
+        "no": 4,
+        "text": "Examine the significance of channel coding and evaluating all available techniques of channel coding and decoding with challenges."
+      },
+      {
+        "no": 5,
+        "text": "Examine various error control coding techniques."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Entropy: Entropy, Joint Entropy and Conditional Entropy, Relative Entropy and Mutual Information, Relationship Between Entropy and Mutual Information, Chain Rules for Entropy, Relative Entropy and Mutual Information, Jensen’s Inequality and Its Consequences, Log Sum Inequality and Its Applications, Data-Processing Inequality, Fano’s Inequality."
+      },
+      {
+        "no": 2,
+        "text": "Asymptotic Equipartition Property: Asymptotic Equipartition Property Theorem. Consequences of the AEP: Data Compression, High-Probability Sets and the Typical Set Data Compression: Examples of Codes, Kraft Inequality, Optimal Codes, Bounds on the Optimal Code Length, Kraft Inequality for Uniquely Decodable Codes, Huffman Codes, Optimality of Huffman Codes, Shannon– Fano–Elias Coding."
+      },
+      {
+        "no": 3,
+        "text": "Channel Capacity: Channel Capacity for Various Binary Channels, Symmetric Channels, Properties of Channel Capacity, Preview of Channel Coding Theorem, Jointly Typical Sequences, Channel Coding Theorem, Channel capacity Theorem."
+      },
+      {
+        "no": 4,
+        "text": "Block Codes: Introduction to block codes, Single-parity check codes, Product codes, Repetition codes, Hamming codes, Minimum distance of block codes, Soft- decision decoding, Automatic-repeat-request schemes. Linear Block codes: Definition of linear Block Codes, Generator matrices, Standard array, Parity-check matrices, Error detection and correction."
+      },
+      {
+        "no": 5,
+        "text": "Convolution codes: Encoding convolutional codes, Generator matrices for convolutional codes, Generator polynomials for convolutional codes, Graphical representation of convolutional codes, Viterbi Algorithm, Binary Cycle Codes, BCH codes. RS codes, Golay codes."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Bose, Information Theory, Coding and Cryptography, McGraw-Hill Education, 3rd Edition, (2016)."
+      },
+      {
+        "no": 2,
+        "book": "Joy A. Thomas, Thomas M. Cover, “Elements of information theory”, Wiley-Interscience; 2nd edition (July 18, 2006)."
+      },
+      {
+        "no": 3,
+        "book": "S. Gravano, “Introduction to Error Control Codes” OUP Oxford (24 May 2001)."
+      },
+      {
+        "no": 4,
+        "book": "Robert B. Ash, “Information Theory”, Dover Publications (November 1, 1990)."
+      },
+      {
+        "no": 5,
+        "book": "Todd k Moon, “Error Correction Coding: Mathematical Methods and Algorithms ” Wiley, 2005."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Simon Haykin, “Digital communication”, John Wiley."
+      },
+      {
+        "no": 2,
+        "book": "Ranjan Bose, “ITC and Cryptography”, Tata McGraw-Hill."
+      },
+      {
+        "no": 3,
+        "book": "Roberto Togneri, Christopher J.S deSilva, “Fundamentals of Information Theory and Coding Design”, CRC Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (INFORMATION THEORY & CODING)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (detailed syllabus ingested 2021-22); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted (detailed syllabus ingested 2025-26); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2021-22: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rcode_2021-22.pdf (codes+KEC-075,KEC075); 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC071); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 031); 2025-26: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2025-26.pdf (unit2, unit4, T, P, name_print, codes+BEC072,BEC-072); 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (codes+KECZ-071); 2017-18: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2017-18.pdf (codes+REC406); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Reference list entry 3 prints as '“Fundamentals of Information Theory and 4. Coding Design”, CRC Press.' — stray '4.' list-number inside the entry (as printed); only 3 reference entries exist — verified against PDF p.26 page render; joined title stored, stray '4.' documented here per RULES §6.) | Unit-V prints 'Binary Cycle Codes' (cyclic) — as printed. | Unit-II runs '...the Typical Set Data Compression: Examples of Codes...' — as printed. | Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): scheme row 3 prints code range 'KEC-075-076' for 'Department Elective –V' but the p.2 elective mapping table lists KEC-075..078 all under 'Department Elective-V' — range discrepancy recorded, not corrected | textbook 5 prints 'Todd k Moon' (lowercase k) — kept verbatim | no K-levels printed for COs in this document | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): textbook 1 prints 'Inforrmation Theory' (sic); textbook 2 prints '2edition' (sic); textbook 5 prints 'Todd k Moon' (sic) | unit IV ends mid-sentence at 'Error' as printed (page-break cut pp.9-10) | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Departmental Elective-III option 1 (elective list p.3: '1. NEC 031 Information Theory & Coding'). | Marks/credit from pool scheme row 'NEC 03* Departmental Elective-III' p.1 (3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4); per-elective marks row not printed. | No Reference Books section printed (only 'Text Books:' with 4 entries). | Printed artifacts kept verbatim: '7.2 Symmetric Channels' (stray textbook section number), 'Todd k Moon' (lowercase k), 'Convolution codes' heading vs 'convolutional codes' in body. | Print quirks (btech_ece_y4_syllabus_2025-26.pdf): Elective list (p.2) prints 'Information Theory & Coding' under header 'Department Elective-I'; scheme row prints pool range 'BEC071-074 Departmental Elective-IV'; syllabus-page code text layer uses U+2010 'BEC‐072'. | Textbook 5 print kept verbatim: 'Todd k Moon' (lowercase k). | Unit-II print 'Shannon– Fano–Elias Coding' en-dash spacing kept verbatim. | Unit-III print 'Channel capacity Theorem' (lowercase 'capacity') kept verbatim. | Unit-IV print 'Soft- decision decoding' kept verbatim. | Scheme-row marks taken from row 2 of VII-semester evaluation scheme (p.2). | CO K-levels not printed in this document; kl omitted (zero-guessing). | patch-b22: the combined-cell range print 'BEC071-074' (scheme-row DE-IV cell) removed from this subject's codes — the subject's own printed codes are kept; the range print is preserved verbatim in non_subject_rows (BEC071-074 pool scheme row) | Print quirks (btech_electronics-computer_y4_syllabus-rev_2022-23.pdf): Department Elective-IV (EC Domain) per p.2 scheme; detailed syllabus header p.4 prints 'KECZ-071 / Information Theory & Coding / 3L:0T:0P / 3 Credits'. | Textbook 5 prints 'Todd k Moon' (lowercase k) and 'Algorithms ” Wiley' (space before closing quote) — verbatim. | Unit III 'Channel capacity Theorem' lowercase c mid-title as printed; Unit 2 embeds 'the Typical Set Data Compression:' run-on as printed. | CO K-levels not printed in this document (applies to all subjects herein). | Print quirks (btech_it_y2_scheme-syllabus_2017-18.pdf): Detailed syllabus heading prints 'REC406: INFORMATION THEORY AND CODING' (all caps) vs scheme-table name 'Information Theory and Coding'. | Unit-V prints 'Binary Cycle Codes' (cf. 'cyclic codes' later in the same unit) - kept verbatim. | Unit-II prints 'Kraft-Mcmillan Equality' - kept verbatim. | Only a 'References:' list (7 items) is printed; no separate Textbooks section, no COs with K-levels, no objectives, no prerequisites, no lectures-per-unit allocation printed for this subject. | References item 7 prints without a trailing period ('...Pearson Education') and item 5 prints wide spacing after 'deSilva,' in the text layer - joined with single space, no words altered. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

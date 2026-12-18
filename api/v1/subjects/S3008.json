@@ -1,0 +1,130 @@
+{
+  "data": {
+    "rr_id": "S3008",
+    "subject_id": "wastewater-engineering",
+    "subject": "Wastewater Engineering",
+    "subject_name_print": "EEV-601: Wastewater Engineering",
+    "primary_code": "EEV-601",
+    "all_codes": [
+      "EEV-601"
+    ],
+    "code_history_all": "EEV-601 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Wastewater flows, and characteristics, Wastewater collection systems, Estimation and variation of wastewater flows. Treated wastewater reclaimation and reuse, wastewater preliminary, primary, secondary and tertiary treatment processes. Screens, grit chambers & their design, sedimentation, coagulation, flocculation,"
+      },
+      {
+        "no": 2,
+        "text": "Theory of activated sludge process, extended aeration systems, trickling filters, aerated lagoons, stabilization ponds, oxidation ditches etc. Introduction to Duckweed Pond, Vermiculture and root zone technology for wastewater treatment, concept of anaerobic contact process, anaerobic Filter, anaerobic fixed film reactor, fluidized bed and expanded bed reactors and up flow anaerobic sludge blanket (UASB) reactor."
+      },
+      {
+        "no": 3,
+        "text": "Disposal of treated wastewater on land and in water bodies, ocean discharge, agricultural irrigation, ground water recharge, problems of industrial wastewaters, sampling protocol, Indian standards for disposal of treated wastewaters in natural streams, equalization, neutralization, proportioning processes, volume and strength reduction."
+      },
+      {
+        "no": 4,
+        "text": "Physico-chemical and biological treatment strategies and their evaluation. Study on process flow sheets, wastewater characteristics, waste generation points, treatment scheme suggested for distillery, paper/pulp industry."
+      },
+      {
+        "no": 5,
+        "text": "Study on process flow sheets, wastewater characteristics, waste generation points, treatment scheme suggested for the following industries 1. Tannery, 2. Sugar, 3. Textile, 4. Steel, and 5. Oil refinery."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Metcalf and Eddy Inc: “Waste water engineering”, Tata Mc. Graw Hill, New Delhi"
+      },
+      {
+        "no": 2,
+        "book": "Peavy, Rowe & Tchobanoglous “Environmental Engineering”, Mc. Graw Hill, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Qasim,S. “Water Works Engineering”,Prentce Hall Publication, New Delhi."
+      },
+      {
+        "no": 4,
+        "book": "Manuel on sewerage & sewage Treatment, C.P.H.E.E.O., Ministry of urban development, GOI,  New Delhi"
+      },
+      {
+        "no": 5,
+        "book": "Fair & Geyer “Water supply and waste water disposal”."
+      },
+      {
+        "no": 6,
+        "book": "Parker : Waste water system engineering"
+      },
+      {
+        "no": 7,
+        "book": "Wastewater Engineering by S.K.Garg, Khanna publication"
+      },
+      {
+        "no": 8,
+        "book": "Wastewater treatment by M.N.Rao & A.K.Dutta, PHI publication"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (EEV-601: Wastewater Engineering)",
+    "source_history": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_env_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_env_syllabus_2009-10.pdf): L-T-P not printed on syllabus page — taken from VI-Semester scheme row (3-1-0) on PDF p.5. | Unit headers styled 'Unit-1'..'Unit-4', 'Unit 5' — verbatim. Printed typos kept: 'reclaimation' (Unit-1), 'Prentce Hall' (ref 3), 'Manuel on sewerage' (ref 4).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010144",
+        "branch": "Environmental Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

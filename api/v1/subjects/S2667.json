@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2667",
+    "subject_id": "simulation-ii-lab",
+    "subject": "Simulation– II Lab",
+    "subject_name_print": "SIMULATION-II LAB",
+    "primary_code": "REE451",
+    "all_codes": [
+      "REE451"
+    ],
+    "code_history_all": "REE451 (2017-18, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Design of three phase inverter using R and RL Load"
+      },
+      {
+        "no": 2,
+        "exp": "Design of DC to DC converter using R and RL Load"
+      },
+      {
+        "no": 3,
+        "exp": "Simulate the response of DC machine using three phase rectifier"
+      },
+      {
+        "no": 4,
+        "exp": "Simulate the response of DC machine using PID controller"
+      },
+      {
+        "no": 5,
+        "exp": "Simulate the response of Induction machine using three phase inverter"
+      },
+      {
+        "no": 6,
+        "exp": "Simulate the response of synchronous machine using three phase inverter"
+      },
+      {
+        "no": 7,
+        "exp": "Introduction to fuzzy system toolbox"
+      },
+      {
+        "no": 8,
+        "exp": "Speed control of DC machine using fuzzy system"
+      },
+      {
+        "no": 9,
+        "exp": "Introduction to neural network toolbox"
+      },
+      {
+        "no": 10,
+        "exp": "Load forecasting of power system using neural network"
+      },
+      {
+        "no": 11,
+        "exp": "Introduction to Genetic Algorithm"
+      },
+      {
+        "no": 12,
+        "exp": "Least square curve fitting using Genetic Algorithm"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted (SIMULATION-II LAB)",
+    "source_history": "btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ee_y2_scheme-syllabus_2017-18.pdf",
+    "notes": "Print quirks (btech_ee_y2_scheme-syllabus_2017-18.pdf): Printed note: 'Note: Minimum ten experiments are to be performed from the following list' (no trailing colon in print). | Printed addendum: 'Institute may add any two software based experiments [Develop Computer Program in ‘C’ language or use MATLAB or Electrical Domain Simulation Software: “Virtual HIL Device” (Free, Unlimited Users, Full Version) from Typhoon HIL GmbH or  Equivalent software] in the above list.' | Scheme row (p.3) prints 'Simulation– II Lab' (en dash attached to 'Simulation'); detail heading (p.14) prints 'SIMULATION-II LAB'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

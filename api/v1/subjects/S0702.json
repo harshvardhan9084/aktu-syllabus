@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S0702",
+    "subject_id": "cryptography-and-network-security",
+    "subject": "CRYPTOGRAPHY AND NETWORK SECURITY",
+    "subject_name_print": "CRYPTOGRAPHY AND NETWORK SECURITY | detailed-doc print: Cryptography & Network Security",
+    "primary_code": "MCA404/(2)",
+    "all_codes": [
+      "MCA404/(2)",
+      "BMI011",
+      "KCA011",
+      "BMC011",
+      "NMCAE21",
+      "RCA-E21",
+      "RCAI021"
+    ],
+    "code_history_all": "MCA404/(2) (2004-05) -> BMI011 (2026-27) - codes printed with detailed syllabus in mca-integrated_y3_syllabus_2026-27.pdf -> KCA011 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC011 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> NMCAE21 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCA-E21 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf -> RCAI021 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2004-05",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand various security attacks and their protection mechanism."
+      },
+      {
+        "no": 2,
+        "text": "Apply and analyze various encryption algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Understand functions and algorithms to authenticate messages and study and apply different digital signature techniques."
+      },
+      {
+        "no": 4,
+        "text": "Analyze different types of key distributions."
+      },
+      {
+        "no": 5,
+        "text": "Study and appraise different IP and system security mechanism."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to security attacks, Services and mechanism, Classical encryption techniques substitution ciphers and transposition ciphers, Cryptanalysis, Steganography, Stream and block ciphers.\nModern Block Ciphers: Block ciphers principles, Shannon’s theory of confusion and diffusion, Feistel structure, Data encryption standard(DES), Strength of DES, Idea of differential cryptanalysis, Block cipher modes of operations, Triple DES"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to group, field, finite field of the form GF(p), Modular arithmetic, Prime and relative prime numbers, Extended Euclidean Algorithm, Advanced Encryption Standard (AES).\nFermat’s and Euler’s theorem, Primality testing, Chinese Remainder theorem, Discrete Logarithmic Problem, Principals of public key crypto systems, RSA algorithm, Security of RSA"
+      },
+      {
+        "no": 3,
+        "text": "Message Authentication Codes: Authentication requirements, Authentication functions, Message authentication code, Hash functions, Birthday attacks, Security of hash functions, Secure hash algorithm (SHA).\nDigital Signatures: Digital Signatures, Elgamal Digital Signature Techniques, Digital signature standards (DSS), Proof of digital signature algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Key Management and distribution: Symmetric key distribution, Diffie-Hellman Key Exchange, Public key distribution, X.509 Certificates, Public key Infrastructure.\nAuthentication Applications: Kerberos Electronic mail security: pretty good privacy (PGP), S/MIME."
+      },
+      {
+        "no": 5,
+        "text": "IP Security: Architecture, Authentication header, Encapsulating security payloads, Combining security associations, Key management.\nIntroduction to Secure Socket Layer, Secure electronic transaction (SET). System Security: Introductory idea of Intrusion, Intrusion detection, Viruses and related threats, firewalls and Network Security Tools."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stallings W., “Cryptography and Network Security: Principals and Practice”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "Frouzan B. A., “Cryptography and Network Security”, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Kahate A., “Cryptography and Network Security”, Tata McGraw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (CRYPTOGRAPHY AND NETWORK SECURITY)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (detailed syllabus ingested 2026-27); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2026-27: detailed syllabus ingested/verified from mca-integrated_y3_syllabus_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (codes+KCA011); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (codes+BMC011); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCAE21); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (codes+RCA-E21); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (codes+RCAI021); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mba_electives_2004-05_2.pdf): scheme table row only; detailed syllabus not printed in this document | LTP values printed twice | scheme table row only (p.16): detailed syllabus not printed in this document (recorded B23/B25/B27 zero-GAP class — flagged subject candidate for the ladder) | Print quirks (mca-integrated_y3_syllabus_2026-27.pdf): CO numbering printed as 'CO 1' with space (e.g., 'CO 1', 'CO 2') | Textbook 1 contains 'Principals' (printed typo for 'Principles') | CO 3 row has extra spacing before 'K2' in the KL column | Print quirks (mca_y2_syllabus_2025-26.pdf): CO 3 text wraps across lines: \"study and\\napply\" | Unit IV has hyphenated line break: \"Diffie-\\nHellman\" | Unit II contains typo \"Principals\" (printed as-is) | Print quirks (mca_y3_syllabus_2015-16.pdf): Code printed as 'NMCAE21' on detail page and 'NMCAE 21' in elective list on page 3 | Stray period after '(SET)' in Unit-V | Typo 'fiestal' (likely 'Feistel') preserved verbatim | Typo 'Principals' (likely 'Principles') preserved verbatim | No 'Text Books' section printed; only 'References' section appears on page 9 | Unit headings printed as 'Unit-I' through 'Unit-V' without colons | Print quirks (mca_y3_syllabus_2018-19.pdf): Reference list has duplicate numbering: two items numbered 6 | Heading printed as 'REFRENCES' (typo) | Printed typos preserved: 'stereography', 'fiestal', 'Diffle-Hellman', 'Elganel', 'principals', 'threads' | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y5_syllabus_2021-22.pdf): Printed name contains typo 'CRYPTOGRAPHY' (missing second P) | Code printed as 'RCAI021' in elective list and 'RCAI021:' in detail page header | Subject is listed under Elective-2 in semester IX scheme table",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

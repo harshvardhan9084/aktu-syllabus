@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S1950",
+    "subject_id": "mill-planning-organization",
+    "subject": "Mill Planning & Organization",
+    "subject_name_print": "Mill Planning & Organization",
+    "primary_code": "ETFE701",
+    "all_codes": [
+      "ETFE701",
+      "RTT086",
+      "KTT075"
+    ],
+    "code_history_all": "ETFE701 () -> RTT086 () - codes printed with detailed syllabus in  -> KTT075 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I: Preparation of project—\nSpinning/Weaving/Processing/Composite\n       I-  \nSelection of product \nJ- \nSite Selection ( site, location, land and cost ) \nK- \nBuilding ( single, double and multiple ) \nL- \nPlant and Machinery \nTotal lecture required 09"
+      },
+      {
+        "no": 2,
+        "text": "Unit-II \nIndustrial hazards: i. Fire hazards, ii. Mechanical hazards, iii. Electrical etc \nSafety rules for prevention of accidents \nHumidification of textile mill- humidifier and humidification \nVentilation, floor cleaning in textile mills, lightening \nAir conditioning and Refrigeration system \nTotal lecture required 08"
+      },
+      {
+        "no": 3,
+        "text": "UNIT III: \n \nBalancing of machine ( plant layout for machines-- balancing of machines, layout of different \nmachines, calculation for balancing of machines for different processes—spinning, weaving) \n \nTotal lecture required 07"
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV \n \nProduction Costing—various terms used in costing (cost volume, profit analysis, cost \nallocation on waste, effect on cost direct, indirect. \n \nVarious elements of costing- concept of estimation for costing, break-even analysis \nTotal lecture required 10"
+      },
+      {
+        "no": 5,
+        "text": "UNIT V \nEconomic Viability \n \nStaff organization in textile mills – daily wages, various systems \nRecruitment, allocation and skill development \nManagement and information system MIS \n \nTotal lecture required 08"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Industrial Engineering, Organization & management by Tarachand"
+      },
+      {
+        "no": 2,
+        "book": "Industrial Economics & Principle of Management by T.M. Chabra"
+      },
+      {
+        "no": 3,
+        "book": "Industrial Economics & Principle of Management by S. K Sharma"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted; #d76a1daccda463a1 pp.as-drafted; #83416c7f095fd9ed pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Mill Planning & Organization)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #d76a1daccda463a1 pp.as-drafted (detailed syllabus ingested ); #83416c7f095fd9ed pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, unit5, textbooks, codes+RTT086, units_count=5...); : detailed syllabus ingested/verified from  (codes+KTT075); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (): scheme-row extraction empty | Print quirks (): Unit headings have inconsistent capitalization: Unit-I, Unit-II, UNIT III, UNIT IV, UNIT V | Unit-I contains stray letters I-, J-, K-, L- with dashes | Textbook list has a blank line between item 2 and 3 | The subject name uses ampersand: Mill Planning & Organization | The code appears as RTT086, but later subjects have RTT087, RTT851, RTT852 | There is a line '       I-  ' with leading spaces and trailing spaces | Unit texts include 'Total lecture required' lines with varying counts | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'department') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

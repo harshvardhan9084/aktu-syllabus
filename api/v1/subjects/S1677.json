@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1677",
+    "subject_id": "introduction-to-computer-network",
+    "subject": "Introduction to Computer Network",
+    "subject_name_print": "Introduction to Computer Network",
+    "primary_code": "BCY301",
+    "all_codes": [
+      "BCY301"
+    ],
+    "code_history_all": "BCY301 (2026-27, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain basic concepts, OSI reference model, services and role of each layer of OSI model and TCP/IP, networks devices and transmission media, Analog and digital data transmission."
+      },
+      {
+        "no": 2,
+        "text": "Apply data link layer protocols, error detection and correction techniques, medium access control methods, and routing algorithms for reliable data communication."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the functions and protocols of the Network and Transport layers, including IP addressing, routing, connection management, and Internet transport protocols."
+      },
+      {
+        "no": 4,
+        "text": "Analyze the roles and functionalities of the Session, Presentation, and Application layers."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate network security mechanisms and authentication techniques for securing modern computer networks."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction Overview of Computer Networks, Applications, Line Configuration, Topology, Transmission Modes, Categories of Network: LAN, MAN, WAN, Reference Models OSI and TCP/I Models, Physical Layer: Data Communication, Physical Topologies, Transmission Modes, Hardware & Physical Media."
+      },
+      {
+        "no": 2,
+        "text": "Data Link layer: Error Detection, Error Correction, Elementary Data Link Protocols, Sliding Window Protocols. Data Link Layer in the Internet Medium Access Layer, Channel Allocation Problem, Multiple Access Protocols"
+      },
+      {
+        "no": 3,
+        "text": "NETWORK AND TRANSPORT LAYER Network Layer: Network Layer, IP Protocol, IP Address, Internet Control Protocol, Network Layer, Routing Algorithms, Congestion Control Algorithms. Transport Layer: Design Issues, Connection Management, Addressing, Establishing and releasing Connection, Simple Transport Protocol, Internet Transport Protocol."
+      },
+      {
+        "no": 4,
+        "text": "SESSION, PRESENTATION AND APPLICATION LAYER Session Layer: Session Establishment & Termination, Dialog Control, Synchronization & Checkpoints, Key Protocols Presentation Layer: Data Translation, Encryption & Decryption, Data Compression, Key Protocols Application Layer: Network Virtual Terminal, File Transfer & Management, Mail Services, Key Protocols"
+      },
+      {
+        "no": 5,
+        "text": "NETWORK SECURITY AND PRACTICES  Network Security Practices, Authentication, Applications, Electronic Mail Security, IP Security, Web Security, Firewall. AI tools for Network securities."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Behrouz Forouzan, “Data Communication and Networking”, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Andrew Tanenbaum “Computer Networks”, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "William Stallings, “Data and Computer Communication”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Kurose and Ross, “Computer Networking- A Top-Down Approach”, Pearson."
+      },
+      {
+        "no": 5,
+        "book": "Peterson and Davie, “Computer Networks: A Systems Approach”, Morgan Kaufmann"
+      },
+      {
+        "no": 6,
+        "book": "W. A. Shay, “Understanding Communications and Networks”, Cengage Learning. D. Comer, “Computer Networks and Internets”, Pearson."
+      },
+      {
+        "no": 7,
+        "book": "Behrouz Forouzan, “TCP/IP Protocol Suite”, McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted",
+    "source_scheme_line": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (Introduction to Computer Network)",
+    "source_history": "btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cyber-security_y2_syllabus_2026-27.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): p.9 books printed under heading “Suggested Readings:” (not “Text books”); reading 6 line runs on inline with a second “7.”-numbered item (“…Cengage Learning. 7. D. Comer, …”) so printed numbering shows 7 twice — 8 physical items | typo kept verbatim: “TCP/I Models” (Unit-I) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010111",
+        "branch": "Cyber Security",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

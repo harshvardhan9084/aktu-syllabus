@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S2160",
+    "subject_id": "petroleum-refining",
+    "subject": "Petroleum Refining",
+    "subject_name_print": "RCH086: Petroleum Refining (3:0:0)",
+    "primary_code": "RCH086",
+    "all_codes": [
+      "RCH086"
+    ],
+    "code_history_all": "RCH086 (2019-20, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Petroleum Exploration Production and Refining of Crude oils, Crude oils:Characteristics and constituents of crude oils, Classification of crude oils."
+      },
+      {
+        "no": 2,
+        "text": "Quality Control of Petroleum Products. Classification of laboratory tests, distillation, vapour pressure, flash and fire points, octane number, performance number, cetane number, aniline point, viscosity index, calorific value, smoke point, char value, viscosity, viscosity index, penetration tests, cloud and pour points, drop point of grease, melting and settling points of wax,softening point of Bitumen, induction period of gasoline, thermal stability of jet fuels, gumcontent, Total Sulphur, Acidity and Alkalinity, Copper Strip Corrosion Test, Silver – StripCorrosion Test for ATF, Ash, Carbon Residue (Conradson method, Ramsbottom method)Colour, Density and Specific gravity, Refractive index of hydrocarbon liquids, water separationindex (modified) (WSIM), ductility."
+      },
+      {
+        "no": 3,
+        "text": "Petroleum Products:Composition, Properties & Specification of LPG, Naphthas, motor spirit,Kerosine, Aviation Turbine Fuels, Diesel Fuels, Fuel Oils, Petroleum Hydrocarbon Solvents,Lubricating oils (automotive engine oils, industrial lubricating oils electrical insulating oils, JuteBatching oils, white oils, steam turbine oils, metal working oils, etc.) Petroleum WaxesBitumens, Petroleum coke. Crude Oil Distillation: Desalting of crude oils, Atmosphericdistillation of crude oil, Vacuum distillation ofatmospheric residue.Thermal Conversion Process:Thermal Cracking Reactions, Thermal Cracking, Visbreaking, (Conventional Visbreaking andSoaker Visbreaking) Coking (Delayed Coking, Fluid Coking, Flexicoking), Calcination of GreenCoke."
+      },
+      {
+        "no": 4,
+        "text": "Catalytic Converson Process: Fluid catalytic cracking; Catalytic reforming; Hydrocracking Catalytic Alkylation, Catalytic Isomerization; Catalytic Polymerization. Finishing Process: Hydrogen sulphide removal processes; Sulphur conversion processes; Sweetening processes (Caustic treatment, Solutizer process; Doctor treating process; Copper chloride sweetening,; Hypochlorite sweetening ;Air and inhibitor treating process; Merox processes;Sulphuric acid treatment; Clay treatment); Solvent extraction processes (Edeleanu process, Udex process, Sulfolane process), Hydrotreating processes."
+      },
+      {
+        "no": 5,
+        "text": "Lube Oil Manufacturing Process: Evaluation of crude oils for lube oil base stocks, Vacuum distillation, Solvent deasphalting Solvent extraction of lube oil fractions (Furfural, NMP and Phenol), Solvent dewaxing, Hydrofinshing, Manufacture of petroleum waxes (Wax sweating, Solvent deoiling) Manufacture of Bitumens: Selection of crude oil, Methods of manufacture of bitumens, (Distillation, Solvent precipitation, Air blowing)."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Ram Prasad, Petroleum Refining Technology, Khanna Publishers, Delhi (2000)"
+      },
+      {
+        "no": 2,
+        "book": "Nelson, W.L., Petroleum Refining Engineering, McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted",
+    "source_scheme_line": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (RCH086: Petroleum Refining (3:0:0))",
+    "source_history": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_che_y4_syllabus_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y4_syllabus_2019-20.pdf): Unit IV heading prints \"Catalytic Converson Process\" (\"Converson\" as printed). | Intra-word spacing/join artifacts preserved verbatim (e.g. \"Crude oils:Characteristics\", \"WaxesBitumens\", \"Atmosphericdistillation\", \"ofatmospheric residue\", \"Process:Thermal Cracking\", \"andSoaker Visbreaking\", \"GreenCoke\", \"JuteBatching oils\", \"Silver – StripCorrosion Test\", \"separationindex\", \"spirit,Kerosine\", \"Solvents,Lubricating oils\", \"Hydrofinshing\", \"waxes (Wax sweating, Solvent deoiling)\"). Unit V body breaks across pp.21-22. | Unit II contains doubled commas \"Acidity and Alkalinity,, Copper Strip Corrosion Test\" (as printed).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "8",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S2399",
+    "subject_id": "principles-and-design-of-spinning-machinery",
+    "subject": "Principles and Design of Spinning Machinery",
+    "subject_name_print": "Principles and Design of Spinning Machinery | detailed-doc print: Principles and Design of Weaving Machinery (EE801)",
+    "primary_code": "EE702",
+    "all_codes": [
+      "EE702",
+      "EE801"
+    ],
+    "code_history_all": "EE702 () -> EE801 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Designing concepts of drum winding, designing of winding drum, traverse in \ndifferent winding machines, Concepts of latest tensioners for winding, designing concept \nof slub catchers"
+      },
+      {
+        "no": 2,
+        "text": "Designing concepts of warping drums, sectional warping, Designing concepts of \nhigh efficiency creels, Transmission of motion in warping machines, concept of \ndesigning of stop motions in warping"
+      },
+      {
+        "no": 3,
+        "text": "Designing concept of  saw box for sizing machine, designing of drying cylinder, \nheating system for drying cylinder, Concept of cold sizing for worsted warp sizing, latest \nmachinery developments in sizing machines"
+      },
+      {
+        "no": 4,
+        "text": "Principles governing the design of looms. Mechanics of basic weaving \noperations, Kinetics of slay, slay eccentricity,  designing concepts of tappet for different \ntwill weaves, warp tension measurement and its control, Different picking system, weft \ninsertion system of sulzer, rapier, airjet and waterjet systems"
+      },
+      {
+        "no": 5,
+        "text": "Brief introduction of electronic Dobby and Jacquard, Designing concept of \nmultiphase weaving, mechanism of different stop motions on shuttleless looms."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Spun Yarn Technology by Eric Oxtoby"
+      },
+      {
+        "no": 2,
+        "book": "The technology of short-shape staple spinning – W. Klein"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Principles and Design of Spinning Machinery)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (unit1, unit2, unit3, unit4, unit5, name_print, codes+EE801); W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (): Subject heading printed as '4. Principles and Design of Spinning Machinery (EE702)' | Unit headings printed as 'Unit 1:', 'Unit 2:', etc. | Book entries have numbers on separate lines: '1.' then title, '2.' then title | Stray 'Total of lectures required=10' and 'Total of lectures required=41' lines appear before the subject (belong to previous subject) | Page number '90' appears after the books section | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): Reference books listed before this subject entry (Wvg tablets by ATIRA; Machine catalogues of various machines manufacture; Process control in weaving by ATIRA) may belong to a previous subject; not attributed to this subject. | Double spaces present in some unit texts (e.g., 'concept of  saw box', 'eccentricity,  designing'). | Subject appears only in detailed syllabus section; no corresponding scheme table row found in the provided text. | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.68 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'departmental') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.68 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.68; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.90",
+    "quality_flags": "reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

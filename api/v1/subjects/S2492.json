@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S2492",
+    "subject_id": "programming-in-c-and-c",
+    "subject": "Programming in C and C++",
+    "subject_name_print": "PROGRAMMING IN C&C++",
+    "primary_code": "BBI403",
+    "all_codes": [
+      "BBI403"
+    ],
+    "code_history_all": "BBI403 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Students recall syntax and basic concepts, understand flow control, and apply them to construct simple C programs."
+      },
+      {
+        "no": 2,
+        "text": "Students understand memory and array handling, apply function calls, and analyze program structure and modularity."
+      },
+      {
+        "no": 3,
+        "text": "Students apply object-oriented principles, analyze class hierarchies, and evaluate the design for encapsulation and inheritance."
+      },
+      {
+        "no": 4,
+        "text": "Students apply advanced C++ constructs, analyze execution flow, and evaluate performance and reusability"
+      },
+      {
+        "no": 5,
+        "text": "Students apply programming to biological data, analyze sequence patterns, and create tools for computational biology."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION TO C PROGRAMMING–I: Program structure, Algorithm/Pseudocode, Flowcharts, data types, variables, operators, keywords, data modifiers types, storage classes; Input/Output functions.Decision making statements: if/else, switch/case statements; Loop control statements -for, while, do/while."
+      },
+      {
+        "no": 2,
+        "text": "INTRODUCTION TO C PROGRAMMING–II: Single and multi-dimensional Array operations –matrix operation, push, pop etc. Function handling- scope of variables, call by value and call by reference, function over writing and overloading. Data Structures"
+      },
+      {
+        "no": 3,
+        "text": "OOP CONCEPTS AND C++-I: classes and objects, data hiding, constructor and destructor, Inheritance:  single,  multiple, multilevel.  Overloading-Function, overloading, Operator over loading. Polymorphism, Abstraction, Encapsulation, interfaces and multi threading"
+      },
+      {
+        "no": 4,
+        "text": "C++-II : Files and streams, Data structures. Exception handling, Dynamic memory, Namespaces, Templates, Preprocessor, signal handling, multithreading and web programming."
+      },
+      {
+        "no": 5,
+        "text": "APPLICATION IN BIOINFORMATICS : Program development for DNA/Protein sequence analysis. Dynamic programming. Sequence retrieval from databases, Motif finding in sequences. Phylogentic Tree traversal and other tool development applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Balagurusamy.“Object Oriented Programming With C Plus Plus”, Tata McGraw-Hill Education, 2008."
+      },
+      {
+        "no": 2,
+        "book": "Bjarne Stroustrup,”The C++ Programming Language”, Third Edition, Imprint of Addison Wesley Longman, Inc., 2003."
+      },
+      {
+        "no": 3,
+        "book": "Scott Meyers, “Effective C++”, Third edition, Addison Wesley Longman,2005."
+      },
+      {
+        "no": 4,
+        "book": "Brian W. Kernighan, Dennis M. Ritchie, “The C Programming Language”, second edition, Prentice hall, 1988."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (PROGRAMMING IN C&C++)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.12) prints the code with a space: 'BBI 403'; scheme table (p.3) prints 'BBI403'. | Subject name prints two ways: scheme table (p.3) 'Programming in C and C++' vs detailed page (p.12) 'PROGRAMMING IN C&C++' — both recorded. | L-T-P line prints '2‐1-0' with a U+2010 non-breaking hyphen as the first separator (mixed with ASCII hyphen) — decode artifact recorded, values 2-1-0. | CO K-level column prints multi-level lists with inconsistent spacing/trailing commas ('K1, K2 , K3', 'K2, K3, K4, ') — kept verbatim. | Unit I prints 'Input/Output functions.Decision making statements' run together — kept verbatim. | Unit II prints 'function over writing' (likely 'overriding') and ends abruptly with 'Data Structures' — kept verbatim. | Unit III prints 'Operator over loading' across the printed line wrap and double spaces after 'Inheritance:' — kept verbatim. | Unit V prints 'Phylogentic Tree traversal' (likely 'Phylogenetic') — kept verbatim. | Each unit prints 'Proposed Lecture 08'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

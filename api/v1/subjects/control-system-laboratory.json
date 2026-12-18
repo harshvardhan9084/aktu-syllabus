@@ -1,0 +1,172 @@
+{
+  "data": {
+    "rr_id": "S0680",
+    "subject_id": "control-system-laboratory",
+    "subject": "Control System Laboratory",
+    "subject_name_print": "CONTROL SYSTEM LABORATORY | detailed-doc print: BEE552: CONTROL SYSTEM LABORATORY | detailed-doc print: CONTROL SYSTEM LABORATORY | detailed-doc print: BEE552: CONTROL SYSTEM LABORATORY | detailed-doc print: BEE552: CONTROL SYSTEM LABORATORY",
+    "primary_code": "REE553",
+    "all_codes": [
+      "BEE552",
+      "REE553"
+    ],
+    "code_history_all": "EEE-552 (2009-10, sem-5) -> BEE552 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> REE553 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf; EEE552 re-assigned by AKTU to Control System Lab per the 2009-10 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 50,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic understanding of Scilab/MATLAB or any equivalent open source software",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Determine the characteristics of control system components like ac servo motor, synchro, potentiometer, servo voltage stabilizer and use them in error detector mode."
+      },
+      {
+        "no": 2,
+        "text": "Compare the performance of control systems by applying different controllers / compensators."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the behavior of dc motor in open loop and closed loop conditions at various loads & determine the response of 1st& 2nd order systems for various values of constant K."
+      },
+      {
+        "no": 4,
+        "text": "Apply different stability methods of time & frequency domain in control systems using software & examine their stability."
+      },
+      {
+        "no": 5,
+        "text": "Convert the transfer function into state space & vice versa & obtain the time domain response of a second order system for step input and their performance parameters using software."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "K.Ogata,“Modern Control Engineering” Prentice Hall of India."
+      },
+      {
+        "no": 2,
+        "book": "Norman S.Nise, “Control System Engineering”, John Wiley & Sons."
+      },
+      {
+        "no": 3,
+        "book": "M.Gopal, “Control Systems: Principles & Design” Tata McGraw Hill."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To determine speed-torque characteristics of an AC servomotor."
+      },
+      {
+        "no": 2,
+        "exp": "To study i) Synchro Transmitter characteristics. ii) Obtain Synchro Transmitter – Receiver output vs input characteristics."
+      },
+      {
+        "no": 3,
+        "exp": "To determine response of first order and second order systems for step input for various values of constant ’K’ using linear simulator unit and compare theoretical and practical results."
+      },
+      {
+        "no": 4,
+        "exp": "To study characteristics of positional error detector by angular displacement of two servo potentiometers."
+      },
+      {
+        "no": 5,
+        "exp": "To simulate and compare the response of 2nd order system with and without lead, lag, Lead- Lag compensator / simulate PID controller for transportation lag."
+      },
+      {
+        "no": 6,
+        "exp": "To study P, PI and PID temperature controller for an oven and compare their characteristics."
+      },
+      {
+        "no": 7,
+        "exp": "To study performance of servo voltage stabilizer at various loads using load bank."
+      },
+      {
+        "no": 8,
+        "exp": "To study behavior of separately excited dc motor in open loop and closed loop conditions at various loads."
+      },
+      {
+        "no": 9,
+        "exp": "To determine time domain response of a second order system for step input and obtain performance parameters."
+      },
+      {
+        "no": 10,
+        "exp": "To convert transfer function of a system into state space form and vice-versa."
+      },
+      {
+        "no": 11,
+        "exp": "To plot root locus diagram of an open loop transfer function and determine range of gain ‘k’ for stability."
+      },
+      {
+        "no": 12,
+        "exp": "To plot a Bode diagram of an open loop transfer function."
+      },
+      {
+        "no": 13,
+        "exp": "To draw a Nyquist plot of an open loop transfers functions and examine the stability of the closed loop system."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (CONTROL SYSTEM LABORATORY)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, L, T, sessional_ct...); 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (experiments, name_print, codes+REE553); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (sessional_total, experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (name_print); EEE552 ownership transferred to control-system-lab per newest printed scheme/syllabus evidence (recorded B3 remedy); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed note: 'Note: The minimum of 10 experiments are to be performed from the following, out of which at least three should be software based.' | Printed sub-note between experiments 10 and 11: 'Software based experiments (Use MATLAB, LABVIEW software etc.)'. | Experiment 10 prints 'simulation proves' (for process); experiment 13 prints 'fir stability' (for for) — kept verbatim. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Scheme row prints 'Control System Lab'; detail header prints 'BEE552: CONTROL SYSTEM LABORATORY'. | Lab note printed: 'Note: Minimum 10 experiments are to be performed from the following list:'. | Experiments 9-13 printed under heading 'Software based experiments (Scilab/MATLAB or any equivalent open source software)'. | Printed: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | No Text Books section printed; only Reference Books. | Print quirks (btech_eee-ece-ee_y3_syllabus_2018-19.pdf): Printed note: 'Note: The minimum of 10 experiments are to be performed from the following, out of which at least three should be software based.' | Printed sub-heading before experiment 11: 'Software based experiments (Use MATLAB, LABVIEW etc. or equivalent open source freeware software like Scilab using Spoken Tutorial MOOCs)' | Printed 'Spoken Tutorial (MOOCs):' line: Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/) | Printed typos kept verbatim: 'atvarious loads' (exp 9), 'fir stability' (exp 14), 'transfers functions' (exp 16), 'potentio-meters' (exp 10), 'K.Ogata,“Modern'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Scheme row prints TA 50, sessional Total 50, PE 50; CT and TE cells print blank; row Total 100, Credit 1 (adjudicated from table cell geometry). | Experiments 9-13 are printed under the sub-heading 'Software based experiments (Scilab/MATLAB or any equivalent open source software)' with continuous numbering 1-13. | Printed note: 'Note: Minimum 10 experiments are to be performed from the following list:'. | Printed MOOC note: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | No textbooks printed; only Reference Books (3). | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Printed lab note: 'Note: Minimum 10 experiments are to be performed from the following list:'. | Printed line after the experiment list (p.11): 'Software based experiments (Scilab/MATLAB or any equivalent open source software)'. | Printed MOOCs note (p.11): 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | CO3 print: 'response of 1st& 2nd order systems' — missing space before ampersand, kept verbatim. | Scheme row (p.2 S.No.7) prints 'Control System Lab' as title, L-T-P 0 0 2, credits 1, PS 50 PE 50 Total 100. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ sessional_total at btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 p.2 newest-print-wins printed[L=0.0 P=2.0 T=0.0 credit=1.0 ese_te_pe=50.0 sessional_ta=50.0 sessional_total=50.0 total_marks=100.0] row=SEMESTER V | Sl. No. Subject Codes Subject Periods Evaluation Scheme End Semester Total Credit | L T P CT TA T",
+    "quality_flags": "corrected_KLS_BACKFILL;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

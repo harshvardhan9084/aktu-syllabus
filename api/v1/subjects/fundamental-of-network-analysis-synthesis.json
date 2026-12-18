@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S1346",
+    "subject_id": "fundamental-of-network-analysis-synthesis",
+    "subject": "FUNDAMENTAL OF NETWORK ANALYSIS & SYNTHESIS",
+    "subject_name_print": "EEC 304 FUNDAMENTAL OF NETWORK ANALYSIS & SYNTHESIS",
+    "primary_code": "EEC-304",
+    "all_codes": [
+      "EEC-304"
+    ],
+    "code_history_all": "EEC-304 (2011-12, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Signal analysis, complex frequency, network analysis, network synthesis General characteristics and descriptions of signals, step function and associated wave forms, The unit impulse Introduction to network analysis, network elements, initial and final conditions, step and impulse response, solution of network equations, [Chapter/Section: 1.1 to 1.4; 2.1 to 2.3; 5.1 to 5.5] [Proposed number of Lectures: 10]"
+      },
+      {
+        "no": 2,
+        "text": "Review of Laplace transforms, poles and zeroes, initial and final value theorems, The transform circuit, Thevenin’s and Norton’s theorems, the system function, step and impulse responses, the convolution integral. Amplitude and phase responses. Network functions, relation between port parameters, transfer functions using two port parameters, interconnection of two ports. [Chapter/Section: 7.1 to 7.5; 8.1; 9.1 to 9.4] [Proposed number of Lectures: 8]"
+      },
+      {
+        "no": 3,
+        "text": "Hurwitz polynomials, positive real functions. Properties of real immittance functions, synthesis of LC driving point immittances, properties of RC driving point impedances, synthesis of RC impedances or RL admittances, properties of RL impedances and RC admittances. [Chapter/Section: 10.2,10.3; 11.1 to 11.5] [Proposed number of Lectures: 8]"
+      },
+      {
+        "no": 4,
+        "text": "Properties of transfer functions, zeroes of transmission, synthesis of Y21 and Z21 with 1Ωterminations. [Chapter/Section: 12.1 to 12.3] [Proposed number of Lectures: 6]"
+      },
+      {
+        "no": 5,
+        "text": "Introduction to active network synthesis Active Network Synthesis [Chapter/Section: Material available on UPTU website, 8.7 (Text Book 2)] [Proposed number of Lectures: 8]"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "[1] Franklin F. Kuo, “Network Analysis and synthesis”, 2nd  Edition, Wiley India Pvt Ltd."
+      },
+      {
+        "no": 2,
+        "book": "[2] Behrouz Peikari, “Fundamentals of Network Analysis & synthesis”, Jaico Publishing House, 2006."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M. E. Van Valkenberg, “Network Analysis”, 2nd  Edition, Prentice Hall of India Ltd."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 304 FUNDAMENTAL OF NETWORK ANALYSIS & SYNTHESIS)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Page title prints 'FUNDAMENTAL OF NETWORK ANALYSIS & SYNTHESIS' (singular) while the scheme row (p.2) prints 'Fundamentals of Network Analysis & Synthesis' - both kept verbatim. | Unit V is printed as two stacked topic fragments ('Introduction to active network synthesis' / 'Active Network Synthesis') with Chapter/Section cells 'Material available on UPTU website' and '8.7 (Text Book 2)'; the text layer shows a stray '&' glyph between the fragments. | Unit IV prints 'Y21', 'Z21' and '1Ωterminations' (omega joined to the word) - kept verbatim. | Text Book list is printed with [1]/[2] numbering - kept verbatim. | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.2) prints 'Fundamentals of Network Analysis & Synthesis'; detail header (p.9) prints singular 'FUNDAMENTAL OF NETWORK ANALYSIS & SYNTHESIS' — both recorded. | Unit-V topic cell ends 'Material available on UPTU website &' (printed as-is; the '&' precedes the chapter ref '8.7 (Text Book 2)'). | No course outcomes/K-levels printed (2009-10 format). | Print quirks (): Chapter/Section references are printed as separate lines within each unit block (e.g., '1.1 to 1.4', '2.1 to 2.3', '5.1 to 5.5' for Unit I), representing separate table columns. | Unit V contains garbled/broken table content: 'Active Network Synthesis', 'Material available on UPTU website', and '8.7 (Text Book 2)' appear as stray lines within the unit text. | Unit IV contains the special character 'Ω' (ohm sign) in '1Ω terminations'. | Lecture counts per unit vary (10, 8, 8, 6, 8), so no single lectures_per_unit value applies. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

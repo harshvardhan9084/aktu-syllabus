@@ -1,0 +1,157 @@
+{
+  "data": {
+    "rr_id": "S2613",
+    "subject_id": "robotics",
+    "subject": "Robotics",
+    "subject_name_print": "ROBOTICS | detailed-doc print: BEE051:   ROBOTICS | detailed-doc print: ROBOTICS | detailed-doc print: BEE051: ROBOTICS",
+    "primary_code": "KEE051",
+    "all_codes": [
+      "KEE051",
+      "BEE051"
+    ],
+    "code_history_all": "KEE051 (2020-21, sem-5) -> BEE051 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Mathematics.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Learn the basic terminology used in robotics."
+      },
+      {
+        "no": 2,
+        "text": "Conceptualize 3-D translation & orientation of robot arm kinematics."
+      },
+      {
+        "no": 3,
+        "text": "Understand different robotic actuators and power transmission systems."
+      },
+      {
+        "no": 4,
+        "text": "Classify the types of robotic grippers used in automation industries."
+      },
+      {
+        "no": 5,
+        "text": "Realization of robotic sensoric system and their interfacing with robot controller."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I: INTRODUCTION Classifications of robots, Flexible automation vs. Robotic technology, Robot components and degree of freedom, Robot joints, coordinates and reference frames, characteristics of robots, Robot workspace, role of robots in Industry 4.0; Robot safety and social robotics."
+      },
+      {
+        "no": 2,
+        "text": "UNIT II: KINEMATICS OF ROBOT Matrix representation of robot kinematics, Transformation of matrix, Forward and Inverse Kinematics of robots, D-H Representation of Six Degree of Freedom Robot Arm."
+      },
+      {
+        "no": 3,
+        "text": "UNIT III: ROBOT ACTUATORS AND POWER TRANSMISSION SYSTEMS Characteristics of actuating systems, comparison of hydraulic, pneumatic and electrical actuating system, Mechanical transmission method (concept only) - Gear transmission, Belt drives, cables, Roller chains, Link-Rod systems, Rotary-to-Rotary motion conversion, Rotary-to-Linear motion conversion, Rack and Pinion drives, Lead screws, Ball Bearing screws."
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV: ROBOT GRIPPERS Classification of End effectors, Drive system for grippers - Mechanical adhesive vacuum-magnetic-grippers. Hooks & scoops, Active and passive grippers."
+      },
+      {
+        "no": 5,
+        "text": "UNIT V: ROBOT SENSORS, CONTROL HARDWARE AND INTERFACING Sensor: Contact & Proximity, Position, Velocity, Force and Tactile, Introduction to Cameras, Vision applications in robotics; integration of robot controller with sensors, actuators & other supporting components."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John J.Craig, “Introduction to Robotics”, Pearson, 2009."
+      },
+      {
+        "no": 2,
+        "book": "Saeed B. Niku, “Introduction to Robotics”, Wiley & Sons, 2011."
+      },
+      {
+        "no": 3,
+        "book": "Deb S. R. and Deb S., “Robotics Technology and Flexible Automation”, Tata McGraw Hill Education Pvt. Ltd, 2010."
+      },
+      {
+        "no": 4,
+        "book": "Mikell P. Groover et. al., \"Industrial Robots - Technology, Programming and Applications\", McGraw Hill, New York, 2008."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Richard D Klafter, Thomas A Chmielewski, Michael Negin, \"Robotics Engineering – An Integrated Approach\", Eastern Economy Edition, Prentice Hall of India Pvt. Ltd. 2006."
+      },
+      {
+        "no": 2,
+        "book": "Fu K S, Gonzalez R C, Lee C.S.G, \"Robotics : Control, Sensing, Vision and Intelligence\", McGraw Hill, 1987"
+      },
+      {
+        "no": 3,
+        "book": "Spong & Vidyasagar, Robot Dynamics and Control, Mc Graw Hill"
+      },
+      {
+        "no": 4,
+        "book": "Subir K Saha, Robotics, Mc GrawHill"
+      },
+      {
+        "no": 5,
+        "book": "M. P. Groover, Ashish Dutta, Industrial Robotics, McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (ROBOTICS)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks, refbooks, name_print); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Section header 'DEPARTMENT ELECTIVE-I' printed above the title (p.28). | Pool list (p.2) prints 'KEE051    Robotics' (code + name; spacing is column alignment). | Printed forms kept verbatim: 'robotic sensoric system' (CO5), 'John J.Craig ,' (space before comma), 'Mc Graw Hill'/'Mc GrawHill' spacing, 'Fu K S, Gonzalez R C, Lee C.S.G'. | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Header prints 'BEE051:   ROBOTICS' with wide spacing; DE-I list on p.2 prints 'BEE051  Robotics'. | Books sections printed as 'TEXT BOOKS:' and 'REFERENCES:' (all caps). | Member subject of elective pool row 'BEE051- BEE054 Departmental Elective-I' (p.2). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): DE-I member; code from the p.2 'DEPARTMENT ELECTIVE - I' pool list ('KEE051    Robotics'); scheme slot row prints wildcard 'KE*051-KE*054'. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 4). | Printed typos kept verbatim: 'Wiely Sons', 'John J.Craig ,', 'sensoric'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Printed headings 'TEXT BOOKS:' and 'REFERENCES:' (capitalized style) - books recorded under textbooks/reference_books. | Unit-III line wrap joins 'Link-' + 'Rod systems' as 'Link-Rod systems' (hyphen at printed line end). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0241",
+    "subject_id": "artificial-intelligence-lab-mca",
+    "subject": "Artificial Intelligence Lab",
+    "subject_name_print": "Artificial Intelligence Lab",
+    "primary_code": "KCA351",
+    "all_codes": [
+      "KCA351"
+    ],
+    "code_history_all": "KCA351 (2021-22, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Study and understand AI tools such as Python / MATLAB."
+      },
+      {
+        "no": 2,
+        "text": "Apply AI tools to analyze and solve common AI problems."
+      },
+      {
+        "no": 3,
+        "text": "Implement and compare various AI searching algorithms."
+      },
+      {
+        "no": 4,
+        "text": "Implement various machine learning algorithms."
+      },
+      {
+        "no": 5,
+        "text": "Implement various classification and clustering techniques."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Installation and working on various AI tools such as Python / MATLAB."
+      },
+      {
+        "no": 2,
+        "exp": "Programs to solve basic AI problems."
+      },
+      {
+        "no": 3,
+        "exp": "Implementation of different AI searching techniques."
+      },
+      {
+        "no": 4,
+        "exp": "Implementation of different game playing techniques."
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of various knowledge representation techniques."
+      },
+      {
+        "no": 6,
+        "exp": "     Program to demonstrate the working of Bayesian network.  "
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of pattern recognition problems such as handwritten character/ digit  recognition, speech recognition, etc."
+      },
+      {
+        "no": 8,
+        "exp": "Implementation of different classification techniques."
+      },
+      {
+        "no": 9,
+        "exp": "Implementation of various clustering techniques."
+      },
+      {
+        "no": 10,
+        "exp": "Natural language processing tool development."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted",
+    "source_scheme_line": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (Artificial Intelligence Lab)",
+    "source_history": "mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mca_y2_syllabus_2021-22.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mca_y2_syllabus_2021-22.pdf): Note line has no spaces: 'TheInstructormayadd/delete/modify/tuneexperiments,whereverhe/shefeelsinajustifiedmanner.' | Detailed syllabus is a list of experiments, not divided into units. | Item 6 has extra leading spaces: '6.     Program to demonstrate the working of Bayesian network.' | Item 7 contains a line break within the text. | CO 3 and CO 5 have trailing spaces after the period. | subject_id 'artificial-intelligence-lab' is owned by another course's row; id suffixed to 'artificial-intelligence-lab-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:artificial-intelligence-lab — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

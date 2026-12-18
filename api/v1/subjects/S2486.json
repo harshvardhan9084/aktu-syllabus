@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S2486",
+    "subject_id": "professional-skills-practical",
+    "subject": "Professional Skills (Practical)",
+    "subject_name_print": "Professional Skills (Practical)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": "BP611P (2026-27, sem-6) - BP611P slot print owned by professional-skills-elective-pool per the 2026-27 era scheme (elective-pool row owns the printed slot code (B06-prep rule 1)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Develop effective verbal and interpersonal communication skills required for professional environments.\", \"2. Train students in workplace etiquette, interview preparation, and team collaboration.\", \"3. Enhance problem-solving, time management, and critical thinking abilities relevant to professional settings.\", \"4. Promote personal grooming, digital professionalism, and responsible social media etiquette.\", \"5. Prepare students to face professional challenges through experiential learning, role play, and interactive activities.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate professional communication skills in interviews, emails, presentations, and workplace meetings."
+      },
+      {
+        "no": 2,
+        "text": "Prepare and present an industry-standard résumé and professional online profile."
+      },
+      {
+        "no": 3,
+        "text": "Exhibit confidence and clarity during group discussions, presentations, and interviews."
+      },
+      {
+        "no": 4,
+        "text": "Apply time management, decision-making, and conflict resolution strategies in professional situations."
+      },
+      {
+        "no": 5,
+        "text": "Maintain workplace ethics, etiquette, and a professional demeanor in both physical and digital environments."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Soft Skills: Enhancing Employability by Meenakshi Raman & Sangeeta Sharma, Oxford University Press"
+      },
+      {
+        "no": 2,
+        "book": "The 7 Habits of Highly Effective People by Stephen R. Covey, Simon & Schuster"
+      },
+      {
+        "no": 3,
+        "book": "Personality Development and Soft Skills by Barun K. Mitra, Oxford University Press"
+      },
+      {
+        "no": 4,
+        "book": "Effective Technical Communication by M. Ashraf Rizvi, Tata McGraw-Hill Education"
+      },
+      {
+        "no": 5,
+        "book": "The Art of Public Speaking by Stephen E. Lucas, McGraw-Hill Education"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP611P | VAC* – Elective 5 (Practical) | 2 | 10 | 10 | 3 Hr | 20 | 30 | 3 Hr | 50 | 1)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended); 2026-10-29T07:06:17+00:00: baseline G2 repair — code BP611P dropped to narrative (owner: professional-skills-elective-pool)",
+    "notes": "flags: no experiments parsed,scheme-only: appendix elective list row (BP611P VAC pool, print p.220 lists title only — no detailed syllabus printed),elective-pool-code-slot (AKTU print: APPENDIX 'List of Recommended Electives (AEC/SEC/VAC)' assigns ONE code to SEVERAL candidate courses — p.220 + per-course appendix sections) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

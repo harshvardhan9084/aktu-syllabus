@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0531",
+    "subject_id": "communication-engineering",
+    "subject": "Communication Engineering",
+    "subject_name_print": "NEC-609 COMMUNICATION ENGINEERING | detailed-doc print: Communication Engineering | detailed-doc print: Communication Engineering | detailed-doc print: COMMUNICATION ENGINEERING | detailed-doc print: COMMUNICATION ENGINEERING | detailed-doc print: Co",
+    "primary_code": "NEC-609",
+    "all_codes": [
+      "NEC-609",
+      "EBM-801",
+      "KEC401",
+      "RBM085",
+      "BEC401",
+      "EEC-608",
+      "RIC-062",
+      "RIC-024"
+    ],
+    "code_history_all": "NEC-609 (2016-17, sem-6) -> EBM-801 (2011-12) - codes printed with detailed syllabus in btech_bme_syllabus_2011-12.pdf -> KEC401 (2019-20) - codes printed with detailed syllabus in btech_bme_y2_model-curriculum_2019-20.pdf -> RBM085 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf -> BEC401 (2024-25) - codes printed with detailed syllabus in btech_ece-act-vlsi_y2_syllabus_2024-25.pdf -> EEC-608 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> RIC-062 + RIC-024 (2018-19) - codes printed with detailed syllabus in btech_ei_y3_scheme-syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze and compare different analog modulation schemes for their efficiency and bandwidth."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the behavior of a communication system in presence of noise."
+      },
+      {
+        "no": 3,
+        "text": "Investigate pulsed modulation system and analyze their system performance."
+      },
+      {
+        "no": 4,
+        "text": "Investigate various multiplexing techniques."
+      },
+      {
+        "no": 5,
+        "text": "Analyze different digital modulation schemes and compute the bit error performance."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Amplitude modulation: The Communication Process, Modulation Process, The Layered Approach, Example of communication Amplitude Modulation: Introduction, Amplitude modulation, Double Sideband-Suppressed Carrier modulation, Quadrature-Carrier Multiplexing, Single-Sideband and Vestigial Sideband Methods of modulation, Introduction to Multiplexing, Frequency Translation, Frequency- Division Multiplexing"
+      },
+      {
+        "no": 2,
+        "text": "Phase and Frequency Modulation: Introduction, Basic Definitions, Frequency Modulation Phase Modulation, Phase Locked Loop, Foster Seeley Detector, Ratio Detector, Nonlinear Effects in FM Systems, The Super-heterodyne Receiver"
+      },
+      {
+        "no": 3,
+        "text": "Noise in analog modulation & digital representation of analog signals: Introduction, white noise,power spectral densities, Noise in DSB-SC Receivers, Noise in AM receivers, Noise in FM Receivers, Pre-emphasis and De-emphasis in FM Digital Representation of Analog Signals: Introduction, Digitization of Analog Sources, The Sampling Process, The Quantization Process, Pulse-Amplitude Modulation, Pulse-Position Modulation, Pulse-Code Modulation, Delta Modulation, Time-Division Multiplexing, Comparison of Frequency Division Multiplexing & Time-Division Multiplexing"
+      },
+      {
+        "no": 4,
+        "text": "Baseband Transmission of digital Signals: Introduction, Baseband Pulses and matched Filter Detection, Line Coding Techniques: NRZ, RZ and Manchester,Probability Of Error Due to Noise, Inter symbol Interference, Eye Pattern, NyquistCriterion for Distortion less Transmission, Baseband M-ary PAM Transmission, Tapped Delay Line Equalization."
+      },
+      {
+        "no": 5,
+        "text": "Band-pass transmission of digital signals & information and forward error correction: Introduction, band-Pass Transmission Model, Transmission Binary ASK,PSK and FSK, Orthogonal Frequency Division Multiplexing (OFDM), Information and Forward Error Correction: Introduction, Uncertainty, Information and Entropy, Information rate, Channel capacity, Source-Coding Theorem, Lossless Data Compression, Discrete memory less channel"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Simon Haykin& Michael Moher, “Communication Systems”, 5 thEdition, Wiley India."
+      },
+      {
+        "no": 2,
+        "book": "Herbert Taub and Donald L. Schilling, “Principles of Communication Systems”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Rishabh Anand, Communication Systems, Khanna Publishing House, Delhi."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "B.P. Lathi&ZhiDing, “Modern Digital and Analog Communication Systems”, International 4thEdition, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "R.P. Singh and Sapre, “Communication Systems:Analog and Digital”,3rd Edition,McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "H.P.HSU & D.Mitra,“Analog and Digital communication”,2nd Edition,Tata McGraw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted; btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted; btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted",
+    "source_scheme_line": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (NEC-609 COMMUNICATION ENGINEERING)",
+    "source_history": "btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (first ingestion 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y2_model-curriculum_2019-20.pdf#ba8f92863189a2b2 pp.as-drafted (detailed syllabus ingested 2019-20); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ece-ei_y2_model-curriculum_2019-20.pdf#304f365c491eb9dd pp.as-drafted (detailed syllabus ingested 2019-20); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (unit3, unit5, P, name_print); 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (codes+EBM-801); 2019-20: detailed syllabus ingested/verified from btech_bme_y2_model-curriculum_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, ese_te_pe...); 2024-25: detailed syllabus ingested/verified from btech_ece-act-vlsi_y2_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, sessional_total, textbooks, name_print...); 2019-20: detailed syllabus ingested/verified from btech_ece-ei_y2_model-curriculum_2019-20.pdf (sessional_ct, sessional_ta, sessional_total, total_marks, textbooks, name_print); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEC-608); 2018-19: detailed syllabus ingested/verified from btech_ei_y3_scheme-syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10G(W10G_SCHEME): scheme-number fix from header-mapped printed scheme row per RULES §6b(4) — before-form preserved in corrections_json",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Print typos/spacing: 'Noise inDSB-SC' (unit 3), 'white noise ,power spectral densities' (unit 3), 'Transmission Binary ASK ,PSK and FSK' (unit 5), 'OFDM) .' stray period (unit 5). | Print quirks (btech_bme_syllabus_2011-12.pdf): Dash spacing variants ('relation –Frequency', '–AM transmitter', '–FM receivers') kept verbatim. | Unit headers printed as 'UNIT-I'..'UNIT -V' (spacing variant in Unit V). | Print quirks (btech_bme_y2_model-curriculum_2019-20.pdf): Print decode/quote artifact kept verbatim in book 6: opens with “ and contains a stray ',' before ' 4th Edition' (“Digital Communications',' 4th Edition). | Single combined 'Text/Reference Books:' list (7 items); not split, so all items recorded under textbooks and reference_books omitted. | Page 9 carries the printed label 'Semester-IV' above this course heading (recorded in non_subject_rows). | Course outcomes printed without K-levels; kl omitted. | Book 3 prints a straight opening quote but a curly closing quote (“print: \"Principles of Communication Systems,””); mixed quote glyphs kept as printed. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): Unit headings printed hyphenated in varying styles: 'UNIT-I', 'UNIT-II', 'UNIT- III', 'UNIT- IV', 'UNIT -V'. | Reference item 2 runs two books together without a third number ('...McGraw Hill International / Gerd Keiser, ...') as printed; retained as one entry with line break. | Printed spacing run-ons kept verbatim ('relation –Frequency', 'PPM– Conversion', 'receiver –FM'). | Print quirks (btech_ece-act-vlsi_y2_syllabus_2024-25.pdf): LTP/credit mismatch: scheme row prints '3 1 0 ... Cr 4' vs subject page '3L:0T:0P / 3 Credits' (p.3 vs p.10); page print recorded in ltp/credit. | Book 6 prints 'Proakis J.G., “Digital Communications',' 4th Edition' — stray quote artifact ',' kept verbatim (coordinates confirm single token 'Communications',' at p.10). | Single combined 'Text/Reference Books:' list (p.10). | Print quirks (btech_ece-ei_y2_model-curriculum_2019-20.pdf): Books printed as one combined 'Text/Reference Books:' list; recorded under textbooks. | Book 3 prints a straight opening quote but curly closing quote ('Systems,”'); book 6 prints mismatched quotes: “Digital Communications',' (curly open, then ',' before 4th Edition). | Page 9 carries the printed heading 'Semester-IV' above this subject. | No K-levels printed against COs in this document. | Print quirks (btech_ee_syllabus_2009-10.pdf): Text layer places the '3  1  0' L-T-P line after the Unit-I label (order artifact); L-T-P is 3-1-0 as printed. | Detailed header prints 'EEC-608       COMMUNICATION  ENGINEERING' (double space). | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): Scheme table elective code cell (p.3) prints 'RIC-024' in Deptt. Elective Course 2, while the elective list on the same page prints 'RIC-062 - Communication Engineering' — printed mismatch, both codes recorded. | 'NyquistCriterion' printed (Unit IV); '5 thEdition', 'International 4thEdition', 'B.P. Lathi&ZhiDing', 'Haykin& Michael' spacing printed verbatim (p.28). | Per-unit lecture counts printed non-uniform: I=9, II=6, III=10, IV=6, V=9 (p.28 table). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (  COMMUNICATION ENGINEERING) (btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 p.3) | W10g probe: fixed @ sessional_total at btech_ece-act-vlsi_y2_syllabus_2024-25.pdf#7c192b2a4de7f149 p.3 (header-mapped print proves extraction error, §6b(4))",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;kls_not_printed;w5_scheme_mismatch;corrected_W10G_SCHEME",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

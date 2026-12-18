@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S0758",
+    "subject_id": "data-structures-using-c-mca",
+    "subject": "Data Structures using C",
+    "subject_name_print": "DATA STRICTURES USING C",
+    "primary_code": "RCAI-402",
+    "all_codes": [
+      "RCAI-402",
+      "MCA-213",
+      "NMCA-213"
+    ],
+    "code_history_all": "RCAI-402 (2018-19, sem-4) -> MCA-213 (2008-09) - codes printed with detailed syllabus in mca_syllabus_2008-09.pdf -> NMCA-213 (2013-14) - codes printed with detailed syllabus in mca_syllabus_2013-14.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I: \nIntroduction: Basic Terminology, Elementary Data Organization, Data Structure operations, \nAlgorithm Complexity and Time-Space trade-off Arrays: Array Definition, Representation and \nAnalysis, Single and Multidimensional Arrays, address calculation, application of arrays, Character \nString in C, Character string operation, Array as Parameters, Ordered List, Sparse Matrices, and \nVectors. Stacks: Array Representation and Implementation of stack, Operations on Stacks: Push & \nPop, Array Representation of Stack, Linked Representation of Stack, Operations Associated with \nStacks, Application of stack: Conversion of Infix to Prefix and Postfix Expressions, Evaluation of \npostfix expression using stack. Recursion: Recursive definition and processes, recursion in C, \nexample of recursion, Tower of Hanoi Problem, simulating recursion. Backtracking, recursive \nalgorithms, principles of recursion, tail recursion, removal of recursion."
+      },
+      {
+        "no": 2,
+        "text": "UNIT II: \nQueues: Array and linked representation and implementation of queues, Operations on Queue: \nCreate, Add, Delete, Full and Empty. Circular queue, Deque, and Priority Queue, Linked list: \nRepresentation and Implementation of Singly Linked Lists, Two-way Header List, Traversing and \nSearching of Linked List, Overflow and Underflow, Insertion and deletion to/from Linked Lists, \nInsertion and deletion Algorithms, doubly linked list, Linked List in Array, Polynomial representation \nand addition, Generalized linked list, Garbage Collection and Compaction."
+      },
+      {
+        "no": 3,
+        "text": "UNIT III: \nTrees: Basic terminology, Binary Trees, Binary tree representation, algebraic Expressions, Complete \nBinary Tree. Extended Binary Trees, Array and Linked Representation of Binary trees, Traversing \nBinary trees, Threaded Binary trees. Traversing Threaded Binary trees, Huffman algorithm. Searching \nand Hashing: Sequential search, binary search, comparison and analysis, Hash Table, Hash Functions, \nCollision Resolution Strategies, Hash Table Implementation."
+      },
+      {
+        "no": 4,
+        "text": "UNIT IV: \nSorting: Insertion Sort, Bubble Sorting, Quick Sort, Two Way Merge Sort, Heap Sort, Sorting on \nDifferent Keys, Practical consideration for Internal Sorting. Binary Search Trees: Binary Search Tree \n(BST), Insertion and Deletion in BST, Complexity of Search Algorithm, Path Length, AVL Trees, B-\ntrees."
+      },
+      {
+        "no": 5,
+        "text": "UNIT V: \nGraphs: Terminology & Representations, Graphs & Multi-graphs, Directed Graphs, Sequential \nRepresentations of Graphs, Adjacency Matrices, Traversal, Connected Component and Spanning \nTrees, Minimum Cost Spanning Trees. File Structures: Physical Storage Media File Organization, \nOrganization of records into Blocks, Sequential Files, Indexing and Hashing, Primary indices, \nSecondary indices, B+ Tree index Files, B Tree index Files, Indexing and Hashing Comparisons."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Y. Langsam, M. Augenstin and A. Tanenbaum, Data Structures using C and C++, Pearson \nEducation Asia, 2nd Edition, 2002."
+      },
+      {
+        "no": 2,
+        "book": "Ellis Horowitz, S. Sahni, D. Mehta Fundamentals of Data Structures in C++, Golgotha Book \nSource, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "S. Lipchitz, Data Structures Mc-Graw Hill International Editions, 1986."
+      },
+      {
+        "no": 4,
+        "book": "Jean-Paul Tremblay, Paul. G. Sores an, An introduction to data structures with Applications, Tata \nMc-Graw Hill International Editions, 2nd edition 1984."
+      },
+      {
+        "no": 5,
+        "book": "R. S. Salaria, Data Structures, Khanna Publishing House"
+      },
+      {
+        "no": 6,
+        "book": "A. Michael Berman, Data structures via C++, Oxford University Press, 2002."
+      },
+      {
+        "no": 7,
+        "book": "M. Weiss, Data Structures and Algorithm Analysis in C++, Pearson Education, 2002, 2nd edition."
+      },
+      {
+        "no": 8,
+        "book": "R. B. Patel, Expert Data Structures with C, Khanna Publishing House"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted; mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted; mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted; mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted (DATA STRICTURES USING C)",
+    "source_history": "mca-integrated_y2_syllabus_2018-19.pdf#840a8809cb85f1a5 pp.as-drafted (first ingestion 2018-19); mca_syllabus_2008-09.pdf#0d1f63d783b9e075 pp.as-drafted (detailed syllabus ingested 2008-09); mca_syllabus_2013-14.pdf#6def047eef60054e pp.as-drafted (detailed syllabus ingested 2013-14); mca_y1_scheme-syllabus_2008-09.pdf#d801a5222ca32643 pp.as-drafted (detailed syllabus ingested 2008-09)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from mca-integrated_y2_syllabus_2018-19.pdf; 2008-09: detailed syllabus ingested/verified from mca_syllabus_2008-09.pdf (codes+MCA-213); 2013-14: detailed syllabus ingested/verified from mca_syllabus_2013-14.pdf (codes+NMCA-213); 2008-09: scheme-line corroboration from mca_y1_scheme-syllabus_2008-09.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W8a §6b correction (W2/BOOK_NUMART entry-start numbering strip)",
+    "notes": "Print quirks (mca-integrated_y2_syllabus_2018-19.pdf): Printed subject name has typo 'STRICTURES' instead of 'STRUCTURES'. | Scheme table lists subject as 'Data Structures using C' but detail page uses 'DATA STRICTURES USING C'. | Online course line after references: 'MOOC on Algorithms and Data Structures (IIT Bombay)'. | subject_id 'data-structures-using-c' is owned by another course's row; id suffixed to 'data-structures-using-c-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:data-structures-using-c — kept separate; course boundaries are real. | Print quirks (mca_syllabus_2008-09.pdf): Unit IV heading uses non-breaking spaces and a different dash character (‐ U+2010) instead of the regular hyphen used in other unit headers | Subject name uses curly single quotes around C: ‘C’ | 'References' section header appears between Unit V content and Text Books list | Textbook 1 contains double spaces in 'using C  and C++' and 'Pearson  Education Asia' | Reference book 3 contains double space in 'Oxford University  Press' | Print quirks (mca_syllabus_2013-14.pdf): Subject name in scheme table is 'Data Structure Using 'C'' (singular) while detail page prints 'DATA STRUCTURES USING ‘C’' (plural). | Unit IV heading uses a non-standard dash: 'Unit ‐ IV'. | The 'References' heading appears before 'Text Books' and 'Reference Books' sections. | Print quirks (mca_y1_scheme-syllabus_2008-09.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "reviewed_book_block;corrected_BOOK_NUMART",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

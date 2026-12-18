@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1168",
+    "subject_id": "ethical-considerations-and-translational-applications-of-ai-",
+    "subject": "Ethical Considerations and Translational Applications of AI in Pharmacy (Theory)",
+    "subject_name_print": "Ethical Considerations and Translational Applications of AI in Pharmacy (Theory)",
+    "primary_code": "BP801T",
+    "all_codes": [
+      "BP801T"
+    ],
+    "code_history_all": "BP801T (2026-27, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Introduce the lifecycle of artificial intelligence systems used in pharmaceutical and healthcare applications, including data management, model development, validation, and deployment.\", \"2. Provide an understanding of model validation, auditing procedures, and documentation practices required for reliable and reproducible AI systems.\", \"3. Familiarize students with regulatory, governance, and ethical frameworks guiding the implementation of AI in pharmaceutical and healthcare environments.\", \"4. Explore applications of artificial intelligence in pharmacy automation, supply chain management, and public health data analytics.\", \"5. Develop practical understanding of AI implementation in pharmaceutical and healthcare domains through case studies and guided project work.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the lifecycle of AI systems in pharmaceutical settings."
+      },
+      {
+        "no": 2,
+        "text": "Evaluate model performance, bias, and validation requirements."
+      },
+      {
+        "no": 3,
+        "text": "Discuss regulatory and governance frameworks applicable to AI in pharmacy."
+      },
+      {
+        "no": 4,
+        "text": "Analyze AI applications in automation and public health analytics."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate ethical considerations in AI applications for pharmaceutical sciences and healthcare"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "6",
+    "units": [
+      {
+        "no": 1,
+        "text": "AI Lifecycle, Validation & Model Auditing Overview of AI system lifecycle: data collection, preprocessing, modeling, validation, deployment, and monitoring Importance of data quality in healthcare datasets Training vs testing vs validation datasets Cross-validation (conceptual understanding) Model drift and performance degradation, data leakage in modeling Documentation practices: Documentation and reproducibility Basics of model auditing"
+      },
+      {
+        "no": 2,
+        "text": "Regulatory Framework & Explainable AI Overview of AI in regulatory submissions Explainable AI (XAI) concept Transparency and interpretability Overview of regulatory guidance on AI (EU AI Act, FDA/ CDSCO frameworks) Accountability in automated decision systems Risk-based classification of AI systems"
+      },
+      {
+        "no": 3,
+        "text": "AI in in Pharmacy Automation & Supply Chain Overview of AI in automated dispensing systems Inventory prediction models Case studies on regression-based demand forecasting, different forecasting methods Medication adherence monitoring systems AI in supply chain risk prediction Predictive analytics in pharmaceutical logistics Advantages, limitations, legal & privacy considerations of AI in pharmacy automation."
+      },
+      {
+        "no": 4,
+        "text": "AI in in Public Health & Real-World Data Analytics Overview of real-world data sources (EHR, claims, surveillance systems) Conceptual knowledge of AI in outbreak prediction, Population-level risk modeling Regression models in epidemiology AI in vaccination forecasting Case studies: AI applications in epidemiological trend analysis (e.g. COVID-19 vaccination hesitancy, diabetes prevalence forecasting, antibiotic resistance trends etc.) 6"
+      },
+      {
+        "no": 5,
+        "text": "Guided Project - Translational AI in Pharmacy Students implement a supervised ML model (regression, logistic regression, or others) using real-world pharmacy data from domains like formulation, pharmacokinetics (PK), ADR detection, quality control (QC), automation, or public health. They validate the model, analyze regulatory implications, identify ethical risks (e.g. bias, privacy), and present a structured AI implementation plan for peer/faculty review. Suggested topics (not exhaustive): ADR prediction system, stability forecasting, demand prediction, QC failure model, disease risk prediction, medication adherence 6"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Germanakos, P. Human-Centered AI: An Illustrated Scientific Quest."
+      },
+      {
+        "no": 2,
+        "book": "Matheny, M., et al. Artificial Intelligence in Health Care: The Hope, the Hype, the Promise, the Peril. National Academy of Medicine."
+      },
+      {
+        "no": 3,
+        "book": "Mittal, M. and Bhushan, B. Generative AI in Healthcare: Concepts, Methodologies, Tools, and Applications."
+      },
+      {
+        "no": 4,
+        "book": "Steyerberg, E. W. Clinical Prediction Models: A Practical Approach to Development, Validation, and Updating. Springer."
+      },
+      {
+        "no": 5,
+        "book": "Steyerberg, E. W. Practical Predictive Analytics and Decisioning Systems for Medicine. Academic Pres"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted; bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted; bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted",
+    "source_scheme_line": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (BP801T | Ethical Considerations and Translational Applications of AI in Pharmacy (Theory) | 2 | 10 | 10 | 1 Hr | 20 | 30)",
+    "source_history": "bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (first ingestion 2026-27); bpharm_y1-4_syllabus_2019-20.pdf#28cd10357b812c41 pp.as-drafted (detailed syllabus ingested 2019-20); bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 pp.as-drafted (detailed syllabus ingested 2026-27); bpharm_y4_syllabus-rev_2020-21.pdf#826b5486096df387 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bpharm_scheme-syllabus_2026-27.pdf; 2019-20: scheme-line corroboration from bpharm_y1-4_syllabus_2019-20.pdf (no field changes; provenance/history extended); 2026-27: scheme-line corroboration from bpharm_scheme-syllabus_2026-27.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from bpharm_y4_syllabus-rev_2020-21.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (bpharm_y1-4_syllabus_2019-20.pdf): Heading prints 'BIOSTATISITCS' (typo for BIOSTATISTICS), kept verbatim; scheme row prints 'Biostatistics and Research Methodology'. | Unit-V prints '22, 23design' (superscripts 2^2, 2^3 flattened in text layer), kept verbatim. | Print quirks (bpharm_y4_syllabus-rev_2020-21.pdf): Heading (p.18) prints typo 'BIOSTATISITCS AND RESEARCH METHODOLOGY'; scheme table (p.3) prints 'Biostatistics and Research Methodology'. | Unit-V prints 'Factorial Design: Definition, 22, 23design.' — superscript 2²/2³ not representable in the text layer. | Scope prints 'statistical software's' with curly apostrophe; objectives print 'MINITAB®'. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9a2 probe: print_garbled @ reference_books_structured[4] at bpharm_scheme-syllabus_2026-27.pdf#97b5d901f34c75a4 p.203 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

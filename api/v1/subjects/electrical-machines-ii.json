@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S0968",
+    "subject_id": "electrical-machines-ii",
+    "subject": "Electrical Machines-II",
+    "subject_name_print": "ELECTRICAL MACHINE-II",
+    "primary_code": "KEE503",
+    "all_codes": [
+      "KEE503"
+    ],
+    "code_history_all": "KEE503 (2020-21, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Electrical Machine-I",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the constructional details and principle of operation of three phase Induction and Synchronous Machines."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the performance of the three phase Induction and Synchronous Machines using the phasor diagrams and equivalent circuits."
+      },
+      {
+        "no": 3,
+        "text": "Select appropriate three phase AC machine for any application and appraise its significance."
+      },
+      {
+        "no": 4,
+        "text": "Start and observe the various characteristics of three phase Induction & Synchronous Machines"
+      },
+      {
+        "no": 5,
+        "text": "Explain the principle of operation and performance of Single-Phase Induction Motor & Universal Motor."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit- I: Synchronous Machine-I Constructional features, Armature winding, EMF Equation, Winding coefficients, Equivalent circuit and phasor diagram, Armature reaction, O. C. & S. C. tests, Voltage regulation using Synchronous Impedance method, MMF method, Potier’s Triangle method, Voltage and frequency control (Governer system) of alternators, Parallel operation of synchronous generators, Operation on infinite bus, Synchronizing power and torque co-efficient."
+      },
+      {
+        "no": 2,
+        "text": "UNIT – II: Synchronous Machine II Two reaction theory, Transient and sub-transient reactance, Power flow equations of cylindrical and salient pole machines, Operating characteristics. Synchronous Motor - Starting methods, Effect of varying field current at different loads, V- curves, Hunting & damping, Synchronous condenser."
+      },
+      {
+        "no": 3,
+        "text": "UNIT – III: Three phase Induction Machine - I Constructional features, Rotating magnetic field, Principle of operation, Phasor diagram, Equivalent circuit, Torque and power equations, Torque- slip characteristics, No load & blocked rotor tests, Efficiency."
+      },
+      {
+        "no": 4,
+        "text": "UNIT – IV: Three phase Induction Machine- II Starting, Deep bar and double cage rotors, Cogging & Crawling, Speed control (with and without emf injection in rotor circuit)."
+      },
+      {
+        "no": 5,
+        "text": "UNIT – V: Single phase Induction Motor Double revolving field theory, Equivalent circuit, No load and blocked rotor tests, Starting methods, Repulsion motor, Universal motor."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "I J Nagrath & D.P. Kothari, \"Electrical Machines\", McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Rajendra Prasad, \"Electrical Machines\", PHI"
+      },
+      {
+        "no": 3,
+        "book": "PS Bimbhra, \"Electrical Machinery\", Khanna Publisher"
+      },
+      {
+        "no": 4,
+        "book": "AE Fitggerald, C. Kingsley Jr and Umans, \"Electric Machinery\", McGraw Hill, International Student Edition."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "H. Cotton, \"Electrical Technology\", CBS Publication."
+      },
+      {
+        "no": 2,
+        "book": "MG Say, \"The Performance and Design of AC machines\", Pit man& Sons."
+      },
+      {
+        "no": 3,
+        "book": "PS Bimbhra, Generalized Theory."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (ELECTRICAL MACHINE-II)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (P, refbooks); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table name 'Electrical Machines-II' vs detail header 'ELECTRICAL MACHINE-II' (singular MACHINE) - both printed forms kept. | Printed typos kept verbatim: 'Governer system' (Unit-I), 'AE Fitggerald' (textbook 4), 'Pit man& Sons' (ref 2), ref 3 unclosed quote '\"Generalized Theory.' | Subject code not printed in the detail section; code KEE503 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table name 'Electrical Machines-II' vs detail header 'ELECTRICAL MACHINE-II' (Machine/Machines) - both printed forms kept. | Unit headers printed inconsistently ('Unit- I:', 'UNIT – II:', 'UNIT – III:' ... en-dash spaced forms) as printed. | CO4 printed without trailing period. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table row (Sl. No. 3). | Subject code not printed in the detail section; code KEE503 taken from the p.2 scheme table. Printed typos kept verbatim: 'Governer system', 'AE Fitggerald', 'Pit man& Sons', reference 3 unclosed quote 'PS Bimbhra, Generalized Theory.' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

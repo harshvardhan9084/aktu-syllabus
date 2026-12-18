@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1884",
+    "subject_id": "mechanical-operations-lab",
+    "subject": "MECHANICAL OPERATIONS LAB",
+    "subject_name_print": "MECHANICAL OPERATIONS LAB | detailed-doc print: Mechanical Operations Lab",
+    "primary_code": "ECH351",
+    "all_codes": [
+      "ECH351",
+      "KCH451"
+    ],
+    "code_history_all": "ECH351 (2009-10, sem-3) -> KCH451 (2019-20) - codes printed with detailed syllabus in btech_che_y2_syllabus_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 30,
+      "total_marks": 80
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": "NIL",
+    "objectives_print": "[\"Generate familiarity with process equipment and develop engineeringjudgment.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Determination of average particle size of a mixture of particles by sieve analysis."
+      },
+      {
+        "no": 2,
+        "exp": "Study and operation of Jaw crusher and thereby verification of Ritinger’s constant."
+      },
+      {
+        "no": 3,
+        "exp": "Determination of reduction ratio, maximum feed size and theoretical capacity of crushing rolls."
+      },
+      {
+        "no": 4,
+        "exp": "Study of Ball mill and comparison of its critical speed with the operating speed."
+      },
+      {
+        "no": 5,
+        "exp": "Study and operation of a Hammer mill thereby finding its reduction ratio."
+      },
+      {
+        "no": 6,
+        "exp": "Study and operation of a cyclone separator and thereby finding its efficiency of separation."
+      },
+      {
+        "no": 7,
+        "exp": "Study and operation of a Magnetic separator and thereby finding its efficiency of separation."
+      },
+      {
+        "no": 8,
+        "exp": "Study and operation of a Gyratory Crusher and thereby finding its reduction ratio"
+      },
+      {
+        "no": 9,
+        "exp": "To find the cake and filter medium resistance of Plate and Frame Filter press."
+      },
+      {
+        "no": 10,
+        "exp": "To find the filter medium resistance of a Vacuum Leaf Filter."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (MECHANICAL OPERATIONS LAB)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10); btech_che_y2_syllabus_2019-20.pdf#440a08377e3a411c pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; 2019-20: detailed syllabus ingested/verified from btech_che_y2_syllabus_2019-20.pdf (L, T, P, sessional_ct, sessional_ta, sessional_total, experiments, objectives...)",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Printed typo kept verbatim: 'Leaf and sparkle filter' (likely Leaf and sparkle/leaf filter); experiment 11 printed without full stop | Print quirks (btech_che_y2_syllabus_2019-20.pdf): OBJECTIVE prints 'engineeringjudgment' without space (sic); LAB OUTCOME 2 prints 'type’s crushers' (sic); LAB OUTCOME 4 prints without trailing period; experiment 2 prints 'Ritinger’s constant' (sic, likely Rittinger's) | W9b2 probe: stored_matches_no_print — printed row found but its numbers support no invariant-consistent repair — stored form kept (zero-guess); printed row: pp.as-drafted (MECHANICAL OPERATIONS LAB) (btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 p.13) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "3",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

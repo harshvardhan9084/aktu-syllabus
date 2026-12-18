@@ -1,0 +1,132 @@
+{
+  "data": {
+    "rr_id": "S0901",
+    "subject_id": "distributed-database",
+    "subject": "Distributed Database",
+    "subject_name_print": "NCS-067 Distributed Database",
+    "primary_code": "NCS067",
+    "all_codes": [
+      "NCS067",
+      "ECS-076"
+    ],
+    "code_history_all": "NCS067 (2015-16, sem-6) -> ECS-076 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 2,
+    "T": 1,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Transaction and schedules, Concurrent Execution of transaction, Conflict and View Serializability, Testing for Serializability, Concepts in Recoverable and Cascadeless schedules."
+      },
+      {
+        "no": 2,
+        "text": "Lock based protocols, time stamp based protocols, Multiple Granularity and Multiversion Techniques, Enforcing serializability by Locks, Locking system with multiple lock modes, architecture for Locking scheduler."
+      },
+      {
+        "no": 3,
+        "text": "Distributed Transactions Management, Data Distribution, Fragmentation and Replication Techniques, Distributed Commit, Distributed Locking schemes, Long duration transactions, Moss Concurrency protocol."
+      },
+      {
+        "no": 4,
+        "text": "Issues of Recovery and atomicity in Distributed Databases, Traditional recovery techniques, Log based recovery, Recovery with Concurrent Transactions, Recovery in Message passing systems, Checkpoints, Algorithms for recovery line, Concepts in Orphan and Inconsistent Messages."
+      },
+      {
+        "no": 5,
+        "text": "Distributed Query Processing, Multiway Joins, Semi joins, Cost based query optimization for distributed database, Updating replicated data, protocols for Distributed Deadlock Detection, Eager and Lazy Replication Techniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Silberschatz, orth and Sudershan, Database System Concept’, Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna and Gehrke,’ Database Management System, Mc Graw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Garcia-Molina, Ullman,Widom,’ Database System Implementation’ Pearson Education ."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Silberschatz,korth and Sudershan, Database System Concept’, Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ramakrishna and Gehrke,’ Database Management System, Mc Graw Hill"
+      },
+      {
+        "no": 3,
+        "book": "Garcia-Molina, Ullman,Widom,’ Database System Implementation’ Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "Ceei and Pelagatti,’Distributed Database’, TMH"
+      },
+      {
+        "no": 5,
+        "book": "Singhal and Shivratri, ’Advance Concepts in Operating Systems’ MC Graw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted; btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (5 |  | Departmental Elective-II | 2 | 1 | 0 | 15 | 10 | 25 | 50 | 75 | 3)",
+    "source_history": "btech_cse_syllabus_2015-16.pdf#1afbf6359a6d0f7c pp.as-drafted (first ingestion 2015-16); btech_it_syllabus_2015-16.pdf#5c9b900ce01c01e2 pp.as-drafted (detailed syllabus ingested 2015-16); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_cse_syllabus_2015-16.pdf; 2015-16: detailed syllabus ingested/verified from btech_it_syllabus_2015-16.pdf (P, lpu, refbooks); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-076)",
+    "notes": "Print quirks (btech_cse_syllabus_2015-16.pdf): Text book 1 prints 'Silberschatz, orth and Sudershan' ('orth' as printed) and an unbalanced closing quote ('Database System Concept’'). | 'Ramakrishna' printed (sic); heading 'Refrences:' (typo); reference item 1 prints 'Ceei and Pelagatti' (sic). | The DE-II scheme row (p.3 row 5) prints no course code — marks/credit taken from that printed row. | Print quirks (btech_it_syllabus_2015-16.pdf): printed under header 'DEPARTMENTAL ELECTIVE-II' (p.22); p.3 elective pool lists 'NCS 067: Distributed Database' | p.22 prints ONLY a 'References' section (5 items) — no 'Textbooks' list printed for this subject | verbatim typos kept: 'Enforcing serializablity', 'Silberschatz,korth and Sudershan', 'Ramakrishna and Gehrke', 'Ceei and Pelagatti', mismatched quote marks in book entries | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Unit headers are inconsistent: UNIT-I, UNIT –II, UNIT  III, UNIT –IV, UNIT V | Reference 1: 'orth' likely typo for 'Korth' | Reference 4: 'Ceei' likely typo for 'Ceri' | Unit II: 'serializablity' typo, double space in 'by  Locks' | Unit III: 'Moss Concurrency protocol' as printed | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W12a (owner directive D2 2026-11-13): noted typo(s) serializablity FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

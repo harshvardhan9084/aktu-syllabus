@@ -1,0 +1,141 @@
+{
+  "data": {
+    "rr_id": "S2022",
+    "subject_id": "multimodal-logistics",
+    "subject": "MULTIMODAL LOGISTICS",
+    "subject_name_print": "MULTIMODAL LOGISTICS",
+    "primary_code": "BMLS307",
+    "all_codes": [
+      "BMLS307"
+    ],
+    "code_history_all": "BMLS307 (2025-26)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Understand the foundational concepts of multimodal logistics by integrating rail, road, air, and sea transport modes.\", \"Develop analytical insights into the impact of transport modes on supply chain efficiency and economics.\", \"Prepare students with detailed knowledge of air cargo systems, operations, and regulatory frameworks.\", \"Illustrate learners with the economics and practicalities of multimodal transport planning and management.\", \"Enable students to understand shipment handling procedures, documentation, and freight management in air logistics.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Recall the fundamental characteristics of different modes of transportation in logistics."
+      },
+      {
+        "no": 2,
+        "text": "Explain the key components and structure of air cargo management systems."
+      },
+      {
+        "no": 3,
+        "text": "Apply knowledge of air cargo operations to manage standard processes and documentation."
+      },
+      {
+        "no": 4,
+        "text": "Analyse shipment planning strategies in air cargo logistics for operational efficiency."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate handling methods for air freight and special cargo under international standards."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K6\", \"K4\", \"K5\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Modes of Transportations. Importance of Road and Rail Logistics, Characteristics of Different Modes of Logistics, Airline Marketing and Customer Service Standardization in Logistics, Air Freights for Exports and Imports. E-Way Bills. Economic Impacts of Rail and Road Networks. Case Studies with Latest Updates."
+      },
+      {
+        "no": 2,
+        "text": "Air Transport System and its Functions, Airside, Terminal Area, Landside Operations, Civil Aviation Structure, Safety and Security, Security v/s Facilitation, ICAO security manual, Training and Awareness, Rescue and Firefighting, Issues, Challenges and  Future of the Air Cargo Industry. Case Studies with Latest Updates."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Air Cargo: Aviation and airline terminology, IATA, Aircraft layout, Different Types of Aircraft, Aircraft Manufacturers, International Air Routes, National and International Airports, Various Codes at Airports & Consortium, Process Flow in Air Cargo. Latest Updates"
+      },
+      {
+        "no": 4,
+        "text": "Strategies and Planning, Audits, Segmentation, SWOT, Management Control, Consignee Controlled Cargo, Sales leads, Routing Instructions, Customer service, Future trends, Advices, Booking, SLI, Labeling,Volume/ Weight Ratio, Shipment Planning, TACT, Air Cargo Rates and Charges, Cargo operations, Customs clearance. Latest Updates."
+      },
+      {
+        "no": 5,
+        "text": "Air Freight Forwarding: Air freight Exports and Imports, Special Cargoes, Consolidation, Documentation, Air Way Bill (AWB), Communication in Air Cargo, Handling COD shipments, POD, Conditions of contract, Provisions for Dangerous or Hazardous Goods. Latest Updates"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "John J Liu, Supply Chain Management and Transport Logistics (Routledge)"
+      },
+      {
+        "no": 2,
+        "book": "Simon Taylor, Air transport logistics (Hampton)"
+      },
+      {
+        "no": 3,
+        "book": "Paul Jackson and William Brackenridge, Air cargo distributions: a management analysis of its economic and marketing benefits (Gower Press)"
+      },
+      {
+        "no": 4,
+        "book": "Peter S. Smith, Air freight: operations, marketing and economics ( Faber)"
+      },
+      {
+        "no": 5,
+        "book": "Sung Chi-Chu, 4th Party Cyber Logistics for Air Cargo by (Kluwer)"
+      },
+      {
+        "no": 6,
+        "book": "Mark Wang, Accelerated Logistics (Santa Monica CA)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e pp.as-drafted",
+    "source_scheme_line": "mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e pp.as-drafted (MULTIMODAL LOGISTICS)",
+    "source_history": "mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mba_logistics-scm_y2_syllabus_2025-26.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (mba_logistics-scm_y2_syllabus_2025-26.pdf): Unit 4 heading lacks space before parenthesis: 'Shipment Planning in Air Cargo(8 Hours)' | Unit 5 heading lacks colon after number: 'Unit 5 Air Freight and Shipment Handling (8 Hours)' | Double space in Unit 2 text: 'Challenges and  Future' | Extra spaces before commas in Unit 4: 'Labeling ,Volume/ Weight Ratio , Shipment Planning , TACT ,' | Unit 3 text ends without a period after 'Latest Updates' | Bloom's level column prints K-level in parentheses, e.g. 'Remembering (K1)' | Suggested Readings listed without explicit 'Reference Books' heading | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_header_above at mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e p.5 | W10c2 probe: no_header_above at mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e p.None | W10f probe: code_found_no_header at mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e p.5; mba_logistics-scm_y2_syllabus_2025-26.pdf#fdb078464e5fbe6e p.17",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

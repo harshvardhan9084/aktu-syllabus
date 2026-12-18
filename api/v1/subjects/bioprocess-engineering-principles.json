@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S0369",
+    "subject_id": "bioprocess-engineering-principles",
+    "subject": "Bioprocess Engineering Principles",
+    "subject_name_print": "NCH017: BIOPROCESS ENGINEERING PRINCIPLES | detailed-doc print: BIOPROCESS ENGINEERING PRINCIPLES",
+    "primary_code": "NCH017",
+    "all_codes": [
+      "NCH017"
+    ],
+    "code_history_all": "NCH017 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, engineering calculations, presentation and analysis of data, material balance, energy balance."
+      },
+      {
+        "no": 2,
+        "text": "Fluids in motion, viscosity, rheological properties of fermentation broth, mixing equipment, scale-up for mixing systems, heat transfer equipments in bioprocess, heat transfer coefficients for stirred vessel, cooling-coil length in fermenter design, molecular diffusion, O2 uptake in cell cultures, oxygen transfer in fermenters, measurement of dissolved oxygen concentrations."
+      },
+      {
+        "no": 3,
+        "text": "Filtration, Centrifugation, Cell disruption, Adsorption, Application of Chromatography in bioprocess."
+      },
+      {
+        "no": 4,
+        "text": "Basic reaction theory, reaction kinetics for biological systems, zero-order, first order and M-M kinetics, cell growth kinetics, kinetics of cell death, concentration gradients and reaction rates in solid catalysts, reaction rates for free and immobilized enzyme, internal O2 transfer to immobilized cells."
+      },
+      {
+        "no": 5,
+        "text": "Bioreactor configurations, practical considerations for bioreactor construction, monitoring and control of bioreactors, operations in bioreactor (Enzyme reaction and cell culture)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Doran P. M., “Bioprocess Engineering Principles” 2nd Ed., Elsevier (2013)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Doran P. M., “Bioprocess Engineering Principles” 2nd Ed., Elsevier (2013)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted; btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted",
+    "source_scheme_line": "btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted (NCH017: BIOPROCESS ENGINEERING PRINCIPLES)",
+    "source_history": "btech_ft_syllabus_2016-17.pdf#3b901f828959a8cd pp.as-drafted (first ingestion 2016-17); btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ft_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_che_y4_syllabus.pdf (textbooks, name_print); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ft_syllabus_2016-17.pdf): L-T-P printed in parentheses '(3:1:0)' without L/T/P labels; unit labels printed 'Unit 1'..'Unit 5' (Arabic). | Text layer prints 'O2' (subscript 2 not preserved in text layer). | Print quirks (btech_che_y4_syllabus.pdf): p.1 footnote 'Open Elective [at Sl. No. 2] in the 7th semester from Home Department:-' item 2 prints 'NCH-017 Bioprocess Engineering Principles'; detail heading on p.3 prints 'NCH-017: BIOPROCESS ENGINEERING PRINCIPLES (3:1:0)' | p.3 detail heading prints 'NCH-017: BIOPROCESS ENGINEERING PRINCIPLES (3:1:0)' | p.3 Unit 2 and Unit 4 print 'O2' with subscript 2 (transcribed as O2) | p.3 'Text Books' list contains a single item '1. Doran P. M., “Bioprocess Engineering Principles” 2nd Ed., Elsevier (2013)' ('nd' superscript; curly quotes as printed); list ends there | p.3 page number '3' at bottom | subject content transcribed from page-image render p.3 (CamScanner scan; text layer empty; RULES §6 visible print authoritative; 3-subagent page-image transcription with per-page evidence)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "data": {
+    "rr_id": "S2007",
+    "subject_id": "moocs-essential-for-hons-degree",
+    "subject": "MOOCs (Essential for Hons. Degree)",
+    "subject_name_print": "MOOCs (Essential for Hons. Degree)",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted; btech_ft_y2_model-curriculum_2019-20.pdf#d50ea38d1e2b1f8d pp.as-drafted",
+    "source_scheme_line": "btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted (MOOCs (Essential for Hons. Degree))",
+    "source_history": "btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted (first ingestion 2020-21); btech_bt_y3_syllabus_2020-21.pdf#abdc219693a0bf7f pp.as-drafted (detailed syllabus ingested 2020-21); btech_ft_y2_model-curriculum_2019-20.pdf#d50ea38d1e2b1f8d pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_bt_y3_syllabus_2020-21.pdf; 2020-21: scheme-line corroboration from btech_bt_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_ft_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme-only in this doc,no printed subject code | Print quirks (btech_bt_y3_syllabus_2020-21.pdf): scheme-only in this doc: printed only as row 11 of the Semester-V scheme table (page 2); no code, L-T-P, marks or credit printed for this row. | No detail/syllabus pages in this PDF. | Print quirks (btech_ft_y2_model-curriculum_2019-20.pdf): Scheme-only row with NO printed subject code, no L-T-P, no marks and no credit — every value cell is printed blank; only the name is printed. | Emitted for completeness per the scheme-row rule; no code exists to own.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

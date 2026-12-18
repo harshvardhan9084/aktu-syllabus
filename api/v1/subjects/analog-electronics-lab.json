@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0151",
+    "subject_id": "analog-electronics-lab",
+    "subject": "Analog Electronics Lab",
+    "subject_name_print": "ANALOG ELECTRONICS LAB",
+    "primary_code": "KEE351",
+    "all_codes": [
+      "KEE351"
+    ],
+    "code_history_all": "KEE351 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the characteristics and applications of the Semiconductor devices."
+      },
+      {
+        "no": 2,
+        "text": "Draw the characteristics of BJT, FET and MOSFET."
+      },
+      {
+        "no": 3,
+        "text": "Understand the parameters of Operational Amplifier and instrumentation Amplifier with their applications."
+      },
+      {
+        "no": 4,
+        "text": "Understand the V-I characteristics of Power devices like SCR, TRIAC."
+      }
+    ],
+    "co_kls": "[\"K2/K3\", \"K2/K4\", \"K2/K4\", \"K2/K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To Plot V-I characteristics of P-N junction diode and Zener diode."
+      },
+      {
+        "no": 2,
+        "exp": "To draw wave shape of the electrical signal at input and output points of the half wave, full wave and bridge rectifiers."
+      },
+      {
+        "no": 3,
+        "exp": "To Plot input / output characteristics for common base transistor."
+      },
+      {
+        "no": 4,
+        "exp": "To determine voltage gain, current gain, input impedance and output impedance and frequency response of R-C coupled common emitter amplifier."
+      },
+      {
+        "no": 5,
+        "exp": "To Plot input /output characteristics of FET and determine FET parameters at a given operating point."
+      },
+      {
+        "no": 6,
+        "exp": "To Plot input /output characteristics of MOSFET and determine MOSFET parameters at a given operating point."
+      },
+      {
+        "no": 7,
+        "exp": "To study transistor as a switch and determine load voltage and load current when the transistor is ON."
+      },
+      {
+        "no": 8,
+        "exp": "Measurement of Operational Amplifier Parameters: Common Mode Gain, Differential Mode Gain, CMRR, Slew Rate."
+      },
+      {
+        "no": 9,
+        "exp": "Applications of Op-amp: Op-amp as summing amplifier, Difference amplifier, Integrator and differentiator."
+      },
+      {
+        "no": 10,
+        "exp": "Study of Instrumentation Amplifier."
+      },
+      {
+        "no": 11,
+        "exp": "To plot V-I characteristics of SCR."
+      },
+      {
+        "no": 12,
+        "exp": "To plot V-I characteristics of TRIAC."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted; btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (ANALOG ELECTRONICS LAB)",
+    "source_history": "btech_ee_y2_model-curriculum_2019-20.pdf#eb4a3200ae2e913d pp.as-drafted (first ingestion 2019-20); btech_eee-ece_y2_model-curriculum_2019-20.pdf#39be9cd7bd3de4c2 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ee_y2_model-curriculum_2019-20.pdf; 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y2_model-curriculum_2019-20.pdf (L, T)",
+    "notes": "Print quirks (btech_ee_y2_model-curriculum_2019-20.pdf): No 'minimum experiments' note printed for this lab (unlike KEE352/KEE353/KEE452); 12 experiments printed. | CO K-levels printed as multi-levels ('K2, K3' etc.); recorded verbatim. | No pre-requisites printed for this lab; no unit-theory table, no textbooks/reference books printed. | Subject code not printed in the detail section; code KEE351 taken from the p.2 scheme table. | Print quirks (btech_eee-ece_y2_model-curriculum_2019-20.pdf): No 'minimum experiments' note printed for this lab (unlike KEE352/KEE353/KEE452); 12 experiments printed (pp.7-8). | CO K-levels printed as multi-levels ('K2, K3' etc.); recorded verbatim. | No pre-requisites, no textbooks/reference books, no unit-theory table printed for this lab. | Subject code not printed in the detail section; code KEE351 taken from the p.2 scheme table.",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

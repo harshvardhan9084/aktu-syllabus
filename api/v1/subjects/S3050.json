@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S3050",
+    "subject_id": "work-study-and-ergonomics",
+    "subject": "Work Study and Ergonomics",
+    "subject_name_print": "WORK STUDY & ERGONOMICS",
+    "primary_code": "RMI601",
+    "all_codes": [
+      "RMI601",
+      "EMT-502"
+    ],
+    "code_history_all": "RMI601 (2018-19, sem-6) -> EMT-502 (2010-11) - codes printed with detailed syllabus in btech_mfg-tech_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Productivity: Definition of productivity, individual enterprises, task of management Productivity of materials, and, building, machine and power. Measurement of productivity, factors affecting the productivity, productivity improvement programs. Work Study: Definition, objective and scope of work study. Human factor in work study Work study and management, work study and supervision, work study and worker."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Method Study : Definition, objective and scope of method study, activity recording and exam aids. Charts to record moments in shop operation – process charts, flow process charts, travel chart and multiple activity charts.( With simple problems) Micro and Memo Motion Study :Charts to record moment at work place – principles of motion economy, classification of movements, two handed process chart, SIMO chart, and micro motion study. Development, definition and installation of the improved method."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Work Measurement: Definition, objective and benefit of work measurement. Work measurement techniques. Work sampling: need, confidence levels, sample size determinations, with simple problems. Time Study: Time Study, Definition, time study equipment, selection of job, steps in time study. Breaking jobs into elements, recording information. Rating, Systems of rating."
+      },
+      {
+        "no": 4,
+        "text": "Scales of rating, factors affecting rate of working, allowances and standard time determination. Predetermined motion time study – Method time measurement (MTM) Wages and Incentives: introduction, definition, wage differentials,methods of wage payment, Advantages,disadvantages, Financial incentives, non-financial incentives."
+      },
+      {
+        "no": 5,
+        "text": "Ergonomics: Introduction, areas of study under ergonomics, man-machine system. Components of man-machine system and their functions –, study of development of stress in human body and their consequences. computer based ergonomics. Usability Engineering and Human Computer interface. Design of man-machine system: Quantitative, qualitative representation and alphanumeric displays. types of control, layouts of panels and machines. Design of work places, influence of climate on human efficiency. Influence of noise, vibration and light on humanefficiency."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "ILO -Introduction to work study, ISBN 13:9788120406025 Publisher: India Book House Pvt. Ltd, 4th Revised Edition,2008."
+      },
+      {
+        "no": 2,
+        "book": "Ralph M Barnes -Motion and Time study, ISBN:13:978981426182 Publisher: John Wiley, 7th edition 2009."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "M S Sanders and E J McCormic -Human Factors in Engineering Design, ISBN: 13:9780070549012, Mc Graw Hill, 7th Edition,1992."
+      },
+      {
+        "no": 2,
+        "book": "R.S.Bridger -Introduction to Ergonomics, ISBN:13:9780849373060, Publisher Taylor and Francis dated 20th Aug 2008, 3rdEdition."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted; btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (WORK STUDY & ERGONOMICS)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19); btech_mfg-tech_syllabus_2010-11.pdf#5f4df8f382ad0b54 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; 2010-11: detailed syllabus ingested/verified from btech_mfg-tech_syllabus_2010-11.pdf (codes+EMT-502); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): books section header printed 'References Books:' | extraction joins kept verbatim: 'humanefficiency', '3rdEdition' | printed oddities kept: 'Productivity of materials, and, building, machine and power.' | scheme table deptt. column prints 'Core Deptt.' | Print quirks (btech_mfg-tech_syllabus_2010-11.pdf): LTP CONFLICT: p.2 scheme row prints L-T-P 2-1-0 (credit 3) but p.7 subject page prints 'L T P :  3 1 0' — scheme values recorded; detail-page print preserved here as print evidence | p.7 reference table prints letter labels A-G per row; heading 'REFERENCE:' | p.2 scheme row name printed 'Work study &Ergonomics' (missing space, verbatim)",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

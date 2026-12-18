@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S0995",
+    "subject_id": "electronic-workshop-pcb-lab",
+    "subject": "ELECTRONIC WORKSHOP & PCB LAB",
+    "subject_name_print": "ELECTRONIC WORKSHOP & PCB LAB",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"Objective: To create interest in Hardware Technology. \"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Winding shop: Step down transformer winding of less than 5VA."
+      },
+      {
+        "no": 2,
+        "exp": "Soldering shop: Fabrication of DC regulated power supply"
+      },
+      {
+        "no": 3,
+        "exp": "PCB Lab: (a) Artwork & printing of a simple PCB. \n     (b) Etching & drilling of PCB.       "
+      },
+      {
+        "no": 4,
+        "exp": "Wiring & fitting shop: Fitting of power supply along with a meter in cabinet."
+      },
+      {
+        "no": 5,
+        "exp": "Testing of regulated power supply fabricated."
+      },
+      {
+        "no": 6,
+        "exp": "Fabricate and test the audio amplifier circuit by using above power supply"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "#6d5edf4f56798d9b pp.as-drafted (ELECTRONIC WORKSHOP & PCB LAB)",
+    "source_history": "#6d5edf4f56798d9b pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ",
+    "notes": "Print quirks (): Last experiment item 'Fabricate and test the audio amplifier circuit by using above power supply' is unnumbered | Trailing spaces present after objective line and experiment 3 lines | Blank lines between experiments in the print | Code EEC353 prints on this subject in the  scheme, but the code is owned by pcb-electronics-workshop from its 2011-12 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.78 < 0.84 = different subject, not a print variant)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

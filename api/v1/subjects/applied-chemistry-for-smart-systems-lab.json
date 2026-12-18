@@ -1,0 +1,182 @@
+{
+  "data": {
+    "rr_id": "S0206",
+    "subject_id": "applied-chemistry-for-smart-systems-lab",
+    "subject": "Applied Chemistry for Smart Systems Lab",
+    "subject_name_print": "Applied Chemistry for Smart Systems Lab",
+    "primary_code": "AAS152D",
+    "all_codes": [
+      "AAS152D",
+      "AAS252D"
+    ],
+    "code_history_all": "AAS152D (2026-27, sem-[1, 2]) / AAS252D (2026-27, sem-[1, 2])",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "Basic Science Course (BSC)",
+    "program_year": "2",
+    "semester_slots": "[1, 2]",
+    "semesters": null,
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To study the chemical and electrical properties of computing hardware materials\", \"To characterise electrochemical energy storage and power supply systems for smart devices\", \"To study chemical sensors and electrochemical detection methods used in smart systems\", \"To synthesise and characterise nanomaterials and functional coatings for smart applications\", \"To apply green chemistry principles and evaluate e-waste relevant materials\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Measure resistivity of solder alloys and determine semiconductor band gap for device material selection"
+      },
+      {
+        "no": 2,
+        "text": "Characterise Li-ion battery and supercapacitor performance for smart device power systems"
+      },
+      {
+        "no": 3,
+        "text": "Calibrate pH sensors and demonstrate gas sensor response for IoT chemical sensing"
+      },
+      {
+        "no": 4,
+        "text": "Synthesise nanoparticles and measure wettability and thin film properties for smart coatings"
+      },
+      {
+        "no": 5,
+        "text": "Apply green chemistry metrics and demonstrate copper recovery from e-waste"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Chemistry – Jain and Jain"
+      },
+      {
+        "no": 2,
+        "book": "Green Chemistry: Theory and Practice – Anastas and Warner"
+      },
+      {
+        "no": 3,
+        "book": "Nanomaterials: An Introduction to Synthesis, Properties and Applications – Vollath"
+      }
+    ],
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "unit": "Unit I",
+        "exp": "Electrical Conductivity of Soldering Alloys",
+        "desc": "Measure electrical resistivity of different soldering alloys (Sn-Pb, Sn-Ag-Cu, lead-free) using four-probe method; compare and relate to PCB soldering material selection for RoHS compliance"
+      },
+      {
+        "no": 2,
+        "unit": "Unit I",
+        "exp": "Band Gap of Semiconductor Material",
+        "desc": "Determine band gap of Ge/Si by temperature-dependent resistance measurement; plot ln(R) vs 1/T; relate to transistor and memory device material requirements"
+      },
+      {
+        "no": 3,
+        "unit": "Unit II",
+        "exp": "Charge-Discharge Characteristics of Li-ion Battery",
+        "desc": "Study charge and discharge curves of a small Li-ion cell; determine capacity (mAh), C-rate, and cycle efficiency; relate to battery chemistry in laptops, phones, and IoT devices"
+      },
+      {
+        "no": 4,
+        "unit": "Unit II",
+        "exp": "Supercapacitor – Capacitance and Energy Density",
+        "desc": "Charge and discharge a supercapacitor at different current rates; calculate capacitance and energy density; compare with battery; relate to energy harvesting in IoT nodes"
+      },
+      {
+        "no": 5,
+        "unit": "Unit III",
+        "exp": "Electrochemical Detection – pH Sensor Calibration",
+        "desc": "Calibrate a glass pH electrode using standard buffer solutions (pH 4, 7, 10); plot mV vs pH; calculate sensitivity; relate to electrochemical pH sensors in smart systems"
+      },
+      {
+        "no": 6,
+        "unit": "Unit III",
+        "exp": "Gas Sensor Response – Metal Oxide (Demonstration)",
+        "desc": "Observe resistance change of a metal oxide gas sensor (MQ-series) on exposure to different gases (LPG, alcohol vapour); measure response time and recovery; relate to IoT gas sensing"
+      },
+      {
+        "no": 7,
+        "unit": "Unit IV",
+        "exp": "Synthesis and Characterisation of Silver Nanoparticles",
+        "desc": "Synthesise silver nanoparticles by chemical reduction; confirm by UV-Vis spectroscopy; study antimicrobial coating application; relate to nanoparticle-based functional coatings in electronics"
+      },
+      {
+        "no": 8,
+        "unit": "Unit IV",
+        "exp": "Contact Angle and Surface Wettability",
+        "desc": "Measure contact angle of water on uncoated and hydrophobic-coated surfaces (PDMS, Teflon spray); relate to self-cleaning and anti-fouling coatings in smart device displays and sensors"
+      },
+      {
+        "no": 9,
+        "unit": "Unit IV",
+        "exp": "Thin Film Preparation by Spin Coating",
+        "desc": "Prepare thin polymer film on glass by spin coating; measure thickness by Newton's rings or profilometer; relate to thin film deposition in display and sensor fabrication"
+      },
+      {
+        "no": 10,
+        "unit": "Unit V",
+        "exp": "Green Chemistry – Atom Economy Calculation",
+        "desc": "Atom economy calculation for green chemical processes."
+      },
+      {
+        "no": 11,
+        "unit": "Unit V",
+        "exp": "Recovery of Copper from PCB Scrap (E-waste)",
+        "desc": "Leach copper from a small piece of PCB waste using H2SO4/H2O2; electrodeposit recovered copper on a cathode; determine recovery percentage; relate to e-waste hydrometallurgy"
+      },
+      {
+        "no": 12,
+        "unit": "Unit III",
+        "exp": "UV-Vis Spectroscopy – Beer-Lambert Law",
+        "desc": "Measure absorbance of copper sulphate solution at different concentrations at λmax; plot calibration curve; determine unknown concentration relate to optical chemical sensors in smart devices"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted",
+    "source_scheme_line": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (Applied Chemistry for Smart Systems Lab)",
+    "source_history": "btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_cse_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_course-structure_2026-27.pdf): Experiment 11's description runs across the page break p.62→p.63 ('electrodeposit recovered copper on a cathode; determine recovery percentage'). | Experiment 12 is listed under Unit III after the Unit V experiments — printed order kept. | W9a2 probe: print_garbled @ textbooks_structured[1] at btech_che_course-structure_2026-27.pdf#f256be81a97e517b p.13 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "[1, 2]",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

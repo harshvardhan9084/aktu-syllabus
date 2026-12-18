@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S2112",
+    "subject_id": "operating-systems-lab-btech",
+    "subject": "Operating Systems Lab",
+    "subject_name_print": "Operating Systems Lab | detailed-doc print: KCS 451 OPERATING SYSTEM LAB | detailed-doc print: OPERATING SYSTEM LAB",
+    "primary_code": "KCS451",
+    "all_codes": [
+      "KCS451",
+      "KCS451H",
+      "RCS451"
+    ],
+    "code_history_all": "KCS451 (2021-22, sem-4) -> KCS451H (2022-23) - codes printed with detailed syllabus in btech_cse_y2_syllabus-hindi-rev_2022-23.pdf -> RCS451 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of hardware and software requirements of different operating systems (UNIX,LINUX,WINDOWS XP, WINDOWS7/8"
+      },
+      {
+        "no": 2,
+        "exp": "Execute various UNIX system calls for\ni. Process management\nii. File management\niii. Input/output Systems calls"
+      },
+      {
+        "no": 3,
+        "exp": "Implement CPU Scheduling Policies:\ni. SJF\nii. Priority\niii. FCFS\niv. Multi-level Queue"
+      },
+      {
+        "no": 4,
+        "exp": "Implement file storage allocation technique:\ni. Contiguous(using array)\nii. Linked –list(using linked-list)\niii. Indirect allocation (indexing)"
+      },
+      {
+        "no": 5,
+        "exp": "Implementation of contiguous allocation techniques:\ni. Worst-Fit\nii. Best- Fit\niii. First- Fit"
+      },
+      {
+        "no": 6,
+        "exp": "Calculation of external and internal fragmentation\ni. Free space list of blocks from system\nii. List process file from the system"
+      },
+      {
+        "no": 7,
+        "exp": "Implementation of compaction for the continually changing memory layout and calculate total movement of data"
+      },
+      {
+        "no": 8,
+        "exp": "Implementation of resource allocation graph RAG)"
+      },
+      {
+        "no": 9,
+        "exp": "Implementation of Banker‟s algorithm"
+      },
+      {
+        "no": 10,
+        "exp": "Conversion of resource allocation graph (RAG) to wait for graph (WFG) for each type of method used for storing graph."
+      },
+      {
+        "no": 11,
+        "exp": "Implement the solution for Bounded Buffer (producer-consumer)problem using inter process communication techniques-Semaphores"
+      },
+      {
+        "no": 12,
+        "exp": "Implement the solutions for Readers-Writers problem using inter process communication technique -Semaphore"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted; btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted; btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted; btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted; btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted",
+    "source_scheme_line": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (6 KCS451 Operating Systems Lab 0 0 2 25 25 50 1)",
+    "source_history": "B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf#da3b140fa2d8ab1e pp.as-drafted (first ingestion 2021-22); btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf#7e9f48678c248067 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus-hindi-rev_2022-23.pdf#cc4748ed815ef975 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18); btech_csit-cse_y2_model-curriculum_2019-20.pdf#e4844b0381f0ea90 pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_model-curriculum_2019-20.pdf#e44ca075e8598a1c pp.as-drafted (detailed syllabus ingested 2019-20); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf; 2022-23: detailed syllabus ingested/verified from btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf (L, T, type, name_print); 2022-23: detailed syllabus ingested/verified from btech_cse_y2_syllabus-hindi-rev_2022-23.pdf (experiments, name_print, codes+KCS451H); 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (codes+RCS451); 2019-20: scheme-line corroboration from btech_csit-cse_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2019-20: scheme-line corroboration from btech_it_y2_model-curriculum_2019-20.pdf (no field changes; provenance/history extended); 2017-18: scheme-line corroboration from btech_it_y2_scheme-syllabus_2017-18.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (B.Tech 2nd Year CSAI_CSML_CSDS_CSIOT_2021-22 0709.pdf): Experiments with printed sub-items (roman i./ii./iii./iv.) are flattened into the experiment line in reading order — no words changed. | Experiment 1 prints an unclosed parenthesis '(UNIX,LINUX,WINDOWS XP, WINDOWS7/8' (as printed); experiment 8 prints 'resource allocation graph RAG)' with missing opening parenthesis (as printed); experiment 9 prints 'Banker‟s algorithm' with U+201F double-high-reversed-9 apostrophe; experiment 4 prints 'Linked –list(using linked-list)'; experiment 11 prints '(producer-consumer)problem' glued — all verbatim. | No course-outcome table, unit table or book list is printed for this lab; marks print as PS 25 + PE 25, Total 50, Credit 1. | code-reuse: printed code(s) KCS451 also owner-row(s) operating-systems-lab (Operating System Lab) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse) | Print quirks (btech_ai-ml-ai-ds-csd_y2_syllabus-rev_2022-23.pdf): Print oddities kept verbatim: experiment 1 ends '(UNIX,LINUX,WINDOWS XP, WINDOWS7/8' (missing closing parenthesis); experiment 8 prints 'resource allocation graph RAG)' (missing opening parenthesis); experiment 9 prints 'Banker‟s algorithm' (double-high-reversed comma U+201F); '(producer-consumer)problem' missing space (experiment 11). | No COs, units, lectures, objectives or books printed for this lab; L-T-P 0-0-2, PS 25 / PE 25 / Total 50, Credit 1 from the Sem-IV scheme row (p.3 row 6). | Scheme table (p.3 row 6) prints subject name 'Operating Systems Lab' (plural) while the detail header prints 'OPERATING SYSTEM LAB'. | Print quirks (btech_cse_y2_syllabus-hindi-rev_2022-23.pdf): Detailed syllabus page prints code with a space: \"KCS 451H\" (scheme row prints \"KCS451H\"). | Scheme row (p.4 sl.6): L-T-P 0-0-2; CT/TA/Sessional-Total/TE/PE cells printed blank; PS 25, PE 25, End-Sem Total 50, Credit 1. | Print quirks kept verbatim: exp 1 unbalanced parenthesis \"(UNIX,LINUX,WINDOWS XP, WINDOWS7/8\" (no \")\"); exp 8 \"resource allocation graph RAG)\" missing opening paren; exp 9 prints \"Banker′s algorithm\". | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): Bullet sub-items (• FCFS • SJF ...) kept inline verbatim under experiments 1 and 2. | Lab subject: no units/COs/books printed; 3 experiments + instructor note (p16). | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | Print quirks (btech_csit-cse_y2_model-curriculum_2019-20.pdf): Experiment 1 ends '...(UNIX,LINUX,WINDOWS XP, WINDOWS7/8' — closing parenthesis not printed; kept verbatim. | Experiment 8 prints 'Implementation of resource allocation graph RAG)' — opening parenthesis missing; kept verbatim. | Experiment 9 prints 'Banker‟s algorithm' (U+201F quotation mark) — kept verbatim. | Experiments 2-6 carry printed sub-items i./ii./iii./iv. — embedded inline in transcription; experiment 5 prints 'Best- Fit', 'First- Fit' spaced hyphens kept verbatim. | Experiment 11 '(producer-consumer)problem' missing space kept verbatim. | Scheme marks columns: sessional CT/TA/Total printed blank; PS=25, PE=25, Total=50, Credit=1. | Print quirks (btech_it_y2_model-curriculum_2019-20.pdf): Lab: no unit theory by print design; experiment list only (12 experiments, p.13) | Exp-1 closes with 'WINDOWS7/8' and no closing parenthesis in print; kept verbatim | Exp-8 prints 'resource allocation graph RAG)' — opening parenthesis missing in print; kept verbatim | Exp-9 prints 'Banker‟’s algorithm' with doubled apostrophe glyph; kept verbatim | Detailed heading prints 'Operating System Lab' (singular); scheme row (p.3) prints 'Operating Systems Lab' | Marks: CT/TA/sessional-Total/TE printed blank; PS 25, PE 25, Total 50, Credit 1 | Print quirks (btech_it_y2_scheme-syllabus_2017-18.pdf): Scheme row only (p.3): detailed unit-wise syllabus / experiment list for this lab is not printed in this document.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 4
+  }
+}

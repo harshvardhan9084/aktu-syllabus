@@ -1,0 +1,78 @@
+{
+  "data": {
+    "rr_id": "S0787",
+    "subject_id": "departmental-elective-iii",
+    "subject": "Departmental Elective-III",
+    "subject_name_print": "Departmental Elective-III",
+    "primary_code": "BEE06*",
+    "all_codes": [
+      "BEE06*",
+      "ETEF031",
+      "NIC-03*"
+    ],
+    "code_history_all": "BEE06* (2024-25, sem-6) -> ETEF031 () - codes printed with detailed syllabus in  -> NIC-03* () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; #7a468bc7f1bd6ba0 pp.as-drafted; #4337a701ed611aa4 pp.as-drafted; btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (Departmental Elective-III)",
+    "source_history": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (first ingestion 2024-25); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); #7a468bc7f1bd6ba0 pp.as-drafted (detailed syllabus ingested ); #4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2016-17.pdf#4337a701ed611aa4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ee_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (T, P); : detailed syllabus ingested/verified from  (codes+ETEF031); : detailed syllabus ingested/verified from  (codes+NIC-03*); 2016-17: scheme-line corroboration from btech_y4_syllabus_2016-17.pdf (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: ELECTIVE-POOL-ROW,detailed_syllabus_not_printed | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): elective-pool scheme row with wildcard code print 'BEE06*'; member syllabi ARE detailed in this document: BEE061 Special Electrical Machines (pp.43-44), BEE062 Electrical Machine Design (pp.45-46), BEE063 Digital Control System (p.47), BEE064 Electric and Hybrid Vehicles (pp.48-49), BEE065 Digital Design with VHDL (p.50). | Subject name printed wrapped as 'Departmental Elective- III' in the table. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): elective-pool scheme row; member syllabi ARE detailed in this document: BEE061 Special Electrical Machines (pp.43-44), BEN061 Linear Integrated Circuits (pp.45-46), BEE063 Digital Control System (pp.47-48), BEN062 Embedded Systems (pp.49-50), BEE065 Digital Design with VHDL (p.51). | Scheme row prints subject as 'Departmental Elective- III' (hyphen attached to 'III' after line wrap); pool list below the table prints 'DEPARTMENT ELECTIVE III'. | Pool token prints 'BEE*06*' while two members print N-series codes BEN061, BEN062 - recorded as printed (wildcard pool exempt per RULES §2). | Print quirks (): scheme-row extraction empty | Print quirks (): scheme table row only (p.1); detailed syllabus not printed in this document | Print quirks (btech_y4_syllabus_2016-17.pdf): scheme table row only (p.1); detailed syllabus not printed in this document",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

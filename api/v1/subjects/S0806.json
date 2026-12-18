@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S0806",
+    "subject_id": "design-and-modeling-of-biomedical-systems",
+    "subject": "DESIGN AND MODELING OF BIOMEDICAL SYSTEMS",
+    "subject_name_print": "EBM 034 DESIGN AND MODELING OF BIOMEDICAL SYSTEMS | detailed-doc print: DESIGN AND MODELLING OF BIOMEDICAL SYSTEMS",
+    "primary_code": "EBM-034",
+    "all_codes": [
+      "EBM-034",
+      "RBM084"
+    ],
+    "code_history_all": "EBM-034 (2011-12, sem-8) -> RBM084 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "SELECTION OF HARDWARE\nSensor selection and their specifications, Power Supply Design, Filter Design, Amplifier Design, Display Devices, Data Recorders."
+      },
+      {
+        "no": 2,
+        "text": "Simulation of Design on using Simulation Softwre."
+      },
+      {
+        "no": 3,
+        "text": "PCB DESIGN AND FABRICATION TECHNIQUES\nPCB Design Software, types of PCB Design, Different Method of PCB Making."
+      },
+      {
+        "no": 4,
+        "text": "RELIABILITY ASPECT OF BIOMEDICAL EQUIPMENTS\nBasic Reliability related Definitions, Need of reliability in Medical Device, Medical device reliability and Associated areas, Basic reliability Mathematics and Concepts for Medical Devices, Reliability Configuration."
+      },
+      {
+        "no": 5,
+        "text": "SFETY ASPECT OF BIOMEDICAL EQUIPMENTS &\nTHEIR CALIBRATION AND TESTING\nElectrical shock hazards, Leakage current, proper Ground, Shielding, Safety codes for electro medical Equipments, Electrical safety Analyzer. Calibration and Testing of Equipments."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Balbir S Dhillon, “Medical Device Reliability and Associated Areas”, Pub-CRC Press."
+      },
+      {
+        "no": 2,
+        "book": "Khandpur R.S., “Hand book of Biomedical Instrumentation”, Tata McGraw Hill, 2004."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 034 DESIGN AND MODELING OF BIOMEDICAL SYSTEMS)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (unit1, unit3, unit4, unit5, T, P, credit, sessional_ct...)",
+    "notes": "flags: unit_ocr_recovered_no_text_layer | Print quirks (btech_bme_syllabus_2011-12.pdf): Page 51 is a scanned-image page with no text layer; content transcribed by OCR (tesseract 300dpi) - visible print is authoritative. | Unit headers OCR-decoded: 'UNIT-I', 'UNIT-II', 'UNIT-IIT' (Unit-III), 'UNIT-IV', 'UNIT-V'; Unit V title OCR-decoded as 'SFETY' (likely SAFETY). | OCR/print variants kept/listed: 'Simulation of Design on using Simulation Softwre.' (Software), 'Balbir § Dhillon' (S. Dhillon), 'Pub-CRC Press'. | Scheme row (p.7 pool list) prints name 'Design and Modelling of Biomedical Systems' (Modelling) vs page title 'MODELING'. | Elective III pool subject; no Text Books section printed (only REFERENCE BOOKS). | PATCH-B10: unit text transcribed from scanned-image page(s) 51 whose PyMuPDF text layer is EMPTY (parsed json: text_len 0-14 chars); page-image spot-check confirms the transcription is faithful to the visible print (RULES §6: visible print authoritative) — text-layer containment is structurally impossible — patch_b10_verify_fixes.py. | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): p.17 is a scanned image with no text layer; unit/reference text recovered by OCR (tesseract). | OCR-consistent tokens kept verbatim: 'Softwre' (UNIT-II, possibly print typo for 'Software'), 'SFETY' (UNIT-V heading, possibly 'SAFETY'), 'Balbir S Dhillon' (no period after 'S'). | UNIT-II printed without a heading (unit text only). | Reference item 1 printed with ordinal 'i.' per OCR; no textbooks section printed, heading is 'REFERENCE BOOKS:'. | patch-b11: units transcribed from scanned page with empty text layer (page-image spot-check by orchestrator confirmed faithful print; RULES §6 visible print authoritative). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308, btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5) — no printed scheme row recoverable",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

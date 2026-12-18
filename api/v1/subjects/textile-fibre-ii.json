@@ -1,0 +1,99 @@
+{
+  "data": {
+    "rr_id": "S2868",
+    "subject_id": "textile-fibre-ii",
+    "subject": "Textile Fibre-II",
+    "subject_name_print": "Textile Fibre-II",
+    "primary_code": "KTT403",
+    "all_codes": [
+      "KTT403",
+      "RTT403",
+      "RTT404"
+    ],
+    "code_history_all": "KTT403 (2019-20, sem-4) -> RTT403 (2017-18) - codes printed with detailed syllabus in btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf -> RTT404 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Classification of man made fibres, definition of regenerated and synthetic fibres, Concepts of \nmolecular weight, Degree of polymerization, Orientation and Crystallinity, Characteristics of \nfibre forming polymer."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to methods of fibre formation by melt spinning, dry spinning, & wet spinning, \nPolyethylene terepthalate fibre (PET) – History of development, Brief manufacturing process, \nPolymer production by DMT & PTA route, Chips drying, physical & chemical properties of \npolyester fibres, applications."
+      },
+      {
+        "no": 3,
+        "text": "Polyamide Fibres – History of development, Different types of polyamide fibres, Nylon \npolymer production by continuous polymerization in VK Tube, Manufacturing of Nylon 6 \nfibre by melt spinning, Properties of nylon 6 fibre, Polymer production of Nylon 66, Nylon \n66- fibre formation by melt spinning, Physical & chemical properties and, applications."
+      },
+      {
+        "no": 4,
+        "text": "Polyacrylonitrile fibres, Polyurethane fibres brief manufacturing process by wet and dry \nspinning, physical and chemical properties of acrylic fibres & its applications, Properties of \n\n\npolyethylene fibre, Type of polypropylene (PP), Properties of polypropylene fibre. \nIntroduction of High Performance fibres."
+      },
+      {
+        "no": 5,
+        "text": "Introduction to regenerated fibre, Raw material for viscose rayon, Manufacturing sequence of \nviscose fibre, Steeping and pressing, Cutting and shredding, Ageing, Xanthation of sodium \ncellulose, Mixing and filtration, Ripening, Wet spinning of viscose rayon, Introduction to \nAcetate, Triacetate fibres and Lyocell fibres."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted; btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf#a1eadc45e6ecbb98 pp.as-drafted; #54f982d6912f1431 pp.as-drafted; #b583f928cb6c4ed7 pp.as-drafted",
+    "source_scheme_line": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted (Textile Fibre-II)",
+    "source_history": "btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 pp.as-drafted (first ingestion 2019-20); btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf#a1eadc45e6ecbb98 pp.as-drafted (detailed syllabus ingested 2017-18); #54f982d6912f1431 pp.as-drafted (detailed syllabus ingested ); #b583f928cb6c4ed7 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_textile-chemistry_y2_model-curriculum_2019-20.pdf; 2017-18: detailed syllabus ingested/verified from btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf (codes+RTT403); : detailed syllabus ingested/verified from  (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, backfill-unit5, units_count=5, has_det=TRUE); : detailed syllabus ingested/verified from  (codes+RTT404); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_textile-chemistry_y2_model-curriculum_2019-20.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf): scheme-row extraction empty | Print quirks (): Double comma in Unit II: 'Chips drying, , physical & chemical properties' | Stray blank lines between Unit IV and its final line | Reference 4 has leading spaces before '4.Hand book' | Unit IV contains 'polyethylene fibre' but likely intended 'polypropylene' (not corrected) | Print quirks (): UNIT II contains a double comma: 'Chips drying, , physical' | UNIT III contains a hyphen in 'Nylon 66- fibre' | UNIT III ends with 'Physical & chemical properties and, applications.' with a comma before applications | UNIT IV mentions 'polyethylene fibre' which may be a typo for polypropylene, but kept verbatim | W10c probe: no_header_above at btech_textile-tech_y2_model-curriculum_2019-20.pdf#54f982d6912f1431 p.2 | W10c2 probe: no_header_above at btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 p.None; btech_textile-tech_y2_model-curriculum_2019-20.pdf#54f982d6912f1431 p.None | W10f probe: code_found_no_header at btech_textile-chemistry_y2_model-curriculum_2019-20.pdf#58c40cf3f4fc48d9 p.2; btech_textile-tech_y2_model-curriculum_2019-20.pdf#54f982d6912f1431 p.2",
+    "quality_flags": "PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

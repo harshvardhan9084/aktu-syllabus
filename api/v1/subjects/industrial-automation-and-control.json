@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S1553",
+    "subject_id": "industrial-automation-and-control",
+    "subject": "Industrial Automation and Control",
+    "subject_name_print": "INDUSTRIAL AUTOMATION & CONTROL | detailed-doc print: BEE053: INDUSTRIAL AUTOMATION & CONTROL | detailed-doc print: INDUSTRIAL AUTOMATION & CONTROL | detailed-doc print: BEE053: INDUSTRIAL AUTOMATION & CONTROL | detailed-doc print: BEE053: INDUSTRIAL",
+    "primary_code": "KEE053",
+    "all_codes": [
+      "KEE053",
+      "BEE053",
+      "REE075"
+    ],
+    "code_history_all": "KEE053 (2020-21, sem-5) -> BEE053 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> REE075 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Digital Electronics",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concept of automation, its terminology and basic communication protocol."
+      },
+      {
+        "no": 2,
+        "text": "Apply Relay logic for automation."
+      },
+      {
+        "no": 3,
+        "text": "Learn about PLC, its operation and application in automation."
+      },
+      {
+        "no": 4,
+        "text": "Analyze the industrial sensors, its terminology and how one can interface with PLC."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate Pneumatic system and its application in industry."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit1: Introduction of Automation system Introduction to Industrial Automation, Requirement of automation systems, Application areas, Architecture of Industrial Automation system, Introduction of PLC and supervisory control and data acquisition (SCADA). Industrial communication protocols: modbus & Profibus"
+      },
+      {
+        "no": 2,
+        "text": "Unit2: Automation using relay logic Relay Circuits: Construction & Principle of Operation, Types of Relays, Relay as a memory element, Contactor Circuits, Advantages of Contactors over Relay, DOL circuit implementation using contactor, Automation problems based on relays, PLC Introduction: History & Current Trends, Basic Block Diagram of PLC, Classification of PLCs"
+      },
+      {
+        "no": 3,
+        "text": "Unit3: Automation using PLC Types of PLC I/O: Analog and Digital, Sink and Source concept, PLC programming: Ladder diagram, Sequential flow chart, ladder programming, Timer instructions – On delay, Off delay, Cyclic and Retentive timers, Up /Down Counters, math instructions"
+      },
+      {
+        "no": 4,
+        "text": "Unit4: Industrial sensors and its application Introduction to Industrial sensors: optical, inductive, capacitive Sensors, PNP and NPN senor concept, interfacing of sensors with PLC, 4-20 ma current loops, HART protocol, modes of HART protocol"
+      },
+      {
+        "no": 5,
+        "text": "Unit5: Basics of Pneumatics and its use in automation Introduction to Pneumatics, Role in industries, Laws : Boyel’s law, Charle’s Law Bernoulli Equation, Humidity ( Absolute & Relative ), Dew Point ( ADP, PDP) Basic, Pneumatic System ( Compressor, After coolers, Dryers, Air Tank, Service Unit ( FRL), Actuators(single acting, double acting), Valves : 2/2 & 3/2 Valves,Problems based on valves and actuator"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Industrial Instrumentation and Control, by Singh, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Programmable Logic Controllers with Control Logix, by Jon Stenerson, Delmar Publishers, 2009"
+      },
+      {
+        "no": 3,
+        "book": "Webb John W. and Reis A. Ronald, “Programmable Logic Controllers Principles and Applications” PHI,New Delhi, Latest edition"
+      },
+      {
+        "no": 4,
+        "book": "Bolton W, “Programmable Logic Controllers” Elsevier India Pvt. Ltd. New Delhi"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R"
+      },
+      {
+        "no": 2,
+        "book": "John R Hackworth, “Programmable Logic Controllers” Pearson Education New Delhi, Latest edition"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (INDUSTRIAL AUTOMATION & CONTROL)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (codes+REE075); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks, refbooks, name_print); 2019-20: scheme-line corroboration from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (unit1, unit5, name_print); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Pool list (p.2) prints 'Industrial Automation and Control' vs detail header 'INDUSTRIAL AUTOMATION & CONTROL' ('and' vs '&') - both printed forms kept. | Printed typos kept verbatim: 'senor concept' (Unit4), 'Boyel’s law' (Unit5), '4-20 ma' (Unit4), ref 1 odd word order 'B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R', 'PHI ,New Delhi' (textbook 3). | Unit headings print as 'Unit1:'..'Unit5:' (no hyphen) as printed. | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Unit headers printed 'Unit1:'...'Unit5:' without hyphens — kept verbatim. | Printed typos kept verbatim: 'Boyel’s law' (Unit5), 'senor concept' (Unit4), '4-20 ma current loops' (Unit4). | Reference Book 1 prints oddly ordered 'B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R' — kept verbatim. | Member subject of elective pool row 'BEE051- BEE054 Departmental Elective-I' (p.2). | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): detail p.15 under printed header 'DEPARTMENTAL ELECTIVE-4'; semester 7 from DEC-4 pool printed under YEAR 4th / SEMESTER-VII scheme (p.2) | unit headings print as 'Unit 1:'..'Unit 5:' (Arabic numerals, no colon content) as in print | marks not printed on detail page; no COs/objectives printed | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Scheme-table/pool-list name 'Industrial Automation and Control' vs detail header 'INDUSTRIAL AUTOMATION & CONTROL' - both printed forms kept. | Unit headers printed 'Unit1:'..'Unit5:' (no space) as printed. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 4). | Subject code not printed in the detail section; code KEE053 taken from the p.2 DEPARTMENT ELECTIVE - I pool list. | Printed typos kept verbatim: 'Boyel’s law', 'Charle’s Law Bernoulli Equation' (missing comma), 'senor concept', 'Up /Down Counters', reference book 1 garbled author order 'B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Scheme list prints subject name 'Industrial Automation and Control' ('and'); detail header prints '&' - both recorded. | Unit headings printed as 'Unit1:'..'Unit5:' (no hyphen). | Unit-4 prints 'senor concept' (sic) - kept verbatim. | Unit-5 prints 'Boyel’s law' (sic) and irregular spacing/brackets - kept verbatim (multi-space runs normalized to single spaces). | Reference book 1 prints inverted word order: 'B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R' - kept verbatim. | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.14 under printed header 'DEPARTMENTAL ELECTIVE-4'; elective pool COURSE-4 row 1 (p.2); scheme slot row 3: ESE 70, CT 20, TA 10, Total 100, Credit 4 | unit headings print Arabic numerals 'Unit 1:'..'Unit 5:' with no titles | textbook/reference list numbers printed on separate lines in print; reference numbering restarts at 1 | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Department Elective-I slot (p.2 S.No.4): scheme prints L-T-P 3 0 0, 3 credits; L-T-P not printed on the syllabus page. | Scheme elective list (p.2) prints the title as 'Industrial Automation and Control' (with 'and'); syllabus heading prints 'INDUSTRIAL AUTOMATION & CONTROL' (with '&') — both retained. | Unit label style printed without hyphen: 'Unit1:' ... 'Unit5:'. | Unit4 print: 'NPN senor concept' (for sensor) — kept verbatim. | Unit5 print: 'Boyel’s law' (for Boyle's), 'Charle’s Law Bernoulli Equation' (missing comma), stray spaces inside parentheses — kept verbatim. | Reference book 1 print: 'B. Pneumatic Systems-Principles and Maintenance Mazumdar S. R' — garbled author/title order, kept verbatim. | Textbook 3 print: 'PHI ,New Delhi' — stray space before comma, kept verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9a2 probe: print_garbled @ reference_books_structured[0] at btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 p.31 — source print itself ends abruptly (print-faithful storage)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0253",
+    "subject_id": "automatic-flight-control",
+    "subject": "Automatic Flight Control",
+    "subject_name_print": "AUTOMATIC FLIGHT CONTROL",
+    "primary_code": "RAE072",
+    "all_codes": [
+      "RAE072"
+    ],
+    "code_history_all": "RAE072 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Aircraft Navigation: Kinds of navigation - Position Fixing and Dead-reckoning systems. LORAN; DECCA; OMEGA. Very High Frequency Omni-Directional Range (VOR). Celestial navigation and GPS based navigation; Inertial Navigation Systems. Integrated navigation systems"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Radars: Radar equation. Block Diagram and Operation; Radar Frequencies. Application of Radars; Range performance of radars. Minimum detectable signal; Noise effects, Continuous wave and Frequency modulated radars; Doppler effect. CW-radar; Isolation between transmitter and receiver. Radial velocity; CW radar applications; Frequency modulated CW radars, MIT and Pulse Doppler radars; Description of operation."
+      },
+      {
+        "no": 3,
+        "text": "Control Systems: Classical linear time invariant control systems. Transfer function representations; stability; time domain characteristics. proportional–integral–derivative controller design for aerospace systems, Proportional term, Steady-state error, Integral term, Derivative term, Transient Response via Gain Adjustment, Lag Compensation, Lead Compensation, Lag-Lead Compensation."
+      },
+      {
+        "no": 4,
+        "text": "Stability of Control Systems: Equations of motion, Stability derivatives, Routh's discriminant, solving the stability quartic Stability definitions, characteristic equation, location of roots in the s-plane for stability, Routh-Hurwitz criteria of stability, Root locus and Bode techniques and its application to controller design for aerospace systems. concept and construction, frequency response. Gain Margin and Phase Margin via the Nyquist Diagram, Stability, Gain Margin, and Phase Margin via Bode Plots, Relation Between Closed-Loop Transient and Closed-Loop Frequency Responses."
+      },
+      {
+        "no": 5,
+        "text": "Guidance of Missiles: Classifications; Description of tactical missiles. Guidance phases during flight; Categories of Homing and command guidance. The kinematic equations, Missile Guidance laws; Classification of guidance laws; Classical guidance laws; Modern guidance laws. Basic Results in Interception and Avoidance. Engagement between Two Point Objects. Collision Condition and Collision Triangle,Pure Pursuit Guidance Law. Time of Interception; Miss-Distance."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Perkins C.D., &Hage, R.E. \" Airplaneperformance, stability and control \", Wiley Toppan 1974."
+      },
+      {
+        "no": 2,
+        "book": "Babister, A.W. \" Aircraft stability and response \", Pergamum Press, 1980."
+      },
+      {
+        "no": 3,
+        "book": "McCormic, B.W., \" Aerodynamic, Aeronautics and Flight Mechanics \", John Wiley, 1995."
+      },
+      {
+        "no": 4,
+        "book": "Nelson, R.C. \" Fligh Stability & Automatic Control \", McGraw Hill, 1989."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted",
+    "source_scheme_line": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (AUTOMATIC FLIGHT CONTROL)",
+    "source_history": "btech_ae_y4_syllabus-cbcs_2019-20.pdf#39fa4e06a25624cd pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ae_y4_syllabus-cbcs_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ae_y4_syllabus-cbcs_2019-20.pdf): Book typos printed verbatim: 'Airplaneperformance', 'Pergamum Press', 'John Wiely', 'Fligh Stability'. | Unit-II prints 'MIT and Pulse Doppler radars' (sic) verbatim. | Book list headed 'Books and References:' (single combined list). | W12a (owner directive D2 2026-11-13): noted typo(s) Wiely FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010101",
+        "branch": "Aeronautical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

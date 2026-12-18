@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S2358",
+    "subject_id": "power-converters-applications",
+    "subject": "Power Converters Applications",
+    "subject_name_print": "POWER CONVERTER APPLICATIONS",
+    "primary_code": "EEE-063",
+    "all_codes": [
+      "EEE-063"
+    ],
+    "code_history_all": "EEE-063 (2009-10, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "HVDC Transmission: Schematic diagram, modes of operation, twelve pulse line commutated converters, effect of source inductance, control of HVDC converters, converter faults and protection, harmonic filters."
+      },
+      {
+        "no": 2,
+        "text": "FACT Controllers : Principle of power transmission, principles of shunt compensation and series compensation; Shunt compensators-TCR,TSC, SVC,STATCOM Series compensators-TSSC,FCSC,TCSC,SSVC; Phase angle compensator, Unified power flow controller (UPFC),comparison of compensators."
+      },
+      {
+        "no": 3,
+        "text": "Power Supplies: Desirable specifications of power supplies, drawbacks of linear power supply.  Switch-Mode Power supply (SMPS)-schematic diagram, flyback converter, forward converter, push-pull converter, half bridge and full bridge converters; Uninterruptible power supply (UPS)-configurations of off-line and on-line UPS, switch mode and resonant power supplies; air-craft power supply."
+      },
+      {
+        "no": 4,
+        "text": "Industrial Applications: High frequency inverters for induction and dielectric heating, ac voltage controllers for resistance heating and illumination control, high frequency fluorescent lighting, electric welding control."
+      },
+      {
+        "no": 5,
+        "text": "Interconnection of Renewable Energy Sources to the Utility Grid : Photovoltaic array interconnection, wind and small hydro interconnection, interconnection of energy storage systems; DC circuit breaker, single phase and three phase ac switches; Excitation control of synchronous generators."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ned Mohan, T.M.Undeland and William P.Robins, “Power Electronics: Converters, Applications and Design”, John Wiley & Sons."
+      },
+      {
+        "no": 2,
+        "book": "M.H. Rashid, “Power Electronics: Circuits, Devices and Applications” Prentice Hall of India."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 3,
+        "book": "K.R.Padiyar, “HVDC Power Transmission: Technology and System Reactions”  New Age International"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (POWER CONVERTER APPLICATIONS)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Printed typos kept: 'SSVC' (series compensators list), 'William P.Robins', 'air-craft power supply'. | Elective-VI pool (p8); Semester VIII scheme slot 'Departmental Elective-VI' (EEE-061- EEE-064); printed under section header 'ELECTIVE-VI' (p56).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

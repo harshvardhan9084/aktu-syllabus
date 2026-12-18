@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S0924",
+    "subject_id": "e-business-strategies-mca",
+    "subject": "E-Business Strategies",
+    "subject_name_print": "E-Business Strategies",
+    "primary_code": "NBC-705",
+    "all_codes": [
+      "NBC-705"
+    ],
+    "code_history_all": "NBC-705 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Electronic Commerce Environment and Opportunities: Background – The Electronic Commerce Environment – Electronic Marketplace Technologies – Modes of Electronic Commerce: Overview – Electronic Data Interchange – Migration to Open EDI – Electronic Commerce with WWW/Internet – Commerce Net Advocacy – Web Commerce going forward."
+      },
+      {
+        "no": 2,
+        "text": "Approaches to Safe Electronic Commerce: Overview – Secure Transport Protocols – Secure Transactions – Secure Electronic Payment Protocol(SEPP) – Secure Electronic Transaction (SET)- Certificates for Authentication – Security on Web Servers and Enterprise Networks – Electronic cash and Electronic payment schemes: Internet Monetary payment and security requirements – payment and purchase order process - Online Electronic cash."
+      },
+      {
+        "no": 3,
+        "text": "Internet/Intranet Security Issues and Solutions: The need for Computer Security – Specific Intruder Approaches – Security strategies – Security tools – Encryption – Enterprise Networking and Access to the Internet – Antivirus programs – Security Teams."
+      },
+      {
+        "no": 4,
+        "text": "MasterCard/Visa Secure Electronic Transaction: Introduction – Business Requirements – Concepts – Payment processing – E-mail and secure e-mail technologies for electronic commerce. Introduction – The Mean of Distribution – A model for message handling – Working of Email - MIME: Multipurpose Internet Mail Extensions – S/MIME: Secure\nMultipurpose Internet Mail Extensions – MOSS: Message Object Security Services."
+      },
+      {
+        "no": 5,
+        "text": "Internet and Website Establishment: Introduction – Technologies for web servers – Internet tools relevant to Commerce – Internet Applications for Commerce – Internet charges – Internet Access and Architecture – Searching the Internet- Case study."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Daniel Minoli and Emma Minoli, “Web Commerce Technology Handbook”, Tata McGraw-Hill, 2005."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Andrew B. Whinston, Ravi Kalakota, K. Bajaj and D. Nag, “Frontiers of Electronic Commerce”, Tata McGraw-Hill, 2004."
+      },
+      {
+        "no": 2,
+        "book": "Bruce C. Brown, “How to Use the Internet to Advertise, Promote and Market Your Business or Website with Little or No Money”, Atlantic Publishing Company, 2006."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted",
+    "source_scheme_line": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (E-Business Strategies)",
+    "source_history": "mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from mca-dd_y4-5_syllabus_2016-17.pdf",
+    "notes": "Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Scheme table on page 1 prints subject name as 'E-BUSINESS STATEGIES' (typo for STRATEGIES); detail page prints 'E-Business Strategies' | Unit IV contains a line break mid-sentence after 'Secure' in 'S/MIME: Secure' | subject_id 'e-business-strategies' is owned by another course's row; id suffixed to 'e-business-strategies-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:e-business-strategies — kept separate; course boundaries are real.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

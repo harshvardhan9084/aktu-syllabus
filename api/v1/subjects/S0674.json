@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0674",
+    "subject_id": "control-lab-ii",
+    "subject": "Control Lab II",
+    "subject_name_print": "Control Lab II",
+    "primary_code": "KIC751B",
+    "all_codes": [
+      "KIC751B"
+    ],
+    "code_history_all": "KIC751B (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"Understand Discrete Time LTI model.\", \"Evaluate digital DC motor speed control with PID controller.\", \"Design Lead & Lag Compensators and Kalman Filter design.\", \"Write a Matlab Program to find a. LTI characteristics b. PID control response\", \"Write a program to check for controllability and observability for the second order system.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Discrete Time LTI model."
+      },
+      {
+        "no": 2,
+        "exp": "Discrete pole locations & transients response Small damping (ε = 0.1 Wn = 4π/5T) Medium damping (ε = 0.4 Wn = 11 π /5T) Large damping (ε = 0.8 Wn = π /4T)"
+      },
+      {
+        "no": 3,
+        "exp": "Digital DC motor Speed control with PID controller."
+      },
+      {
+        "no": 4,
+        "exp": "Designing Lead & Lag Compensators."
+      },
+      {
+        "no": 5,
+        "exp": "Kalman Filter design."
+      },
+      {
+        "no": 6,
+        "exp": "State space design for the Inverted pendulum."
+      },
+      {
+        "no": 7,
+        "exp": "Consider modeling of DC Motor shown in figure. The motor Physical Parameters are (J) Moment of inertia of the rotor 0.01 kg.m2 (b) Motor viscous friction constant 0.1 N.m.s (Ke) Electromotive force constant 0.01 V/rad/sec (Kt) Motor torque constant 0.01 N.m/Amp (R) Electric resistance 1 Ohm (L) Electric inductance 0.5 H and the design requirements are i. Settling time less than 2 seconds ii. Overshoot less than 5% iii. Steady-state error less than 1% Write a Matlab Program to find a) LTI characteristics b) PID control response"
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to check for controllability and observability for the second order system."
+      },
+      {
+        "no": 9,
+        "exp": "Write a MATLAB program to compute and display the poles and zeros, to compute and display the factored form, and to generate the pole-zero plot of a z-transform that is a ratio of two polynomials in z −1 . Using this program, Find and plot the poles and zeroes of G(z) .Also Find the radius of the resulting poles."
+      },
+      {
+        "no": 10,
+        "exp": "To design feedback and feed-forward compensators to regulate the temperature of a chemical reactor through a heat exchanger."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21",
+    "source_scheme_line": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (KIC751B Control Lab II (Elective Lab pool line, p.2); VII-sem scheme row: 5. KIC751X Lab for Department Elective 0 0 2 2)",
+    "source_history": "btech_ei_syllabus_2021-22.pdf#2eeb39a0520c9d28 pp.1-21 (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ei_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ei_syllabus_2021-22.pdf): No course-outcome section is printed for this lab (pages 20-21 end after experiment 10). | Experiment 7 spans a printed figure image (DC motor schematic, embedded image at p.20 rect ~109-284 x 338-445) and a parameter table; the figure is an image and is not transcribed; the printed parameter table and design requirements are transcribed verbatim into exp 7. | Course-objective items 4-5 are repeated within the experiments list (exps 1, 3, 4, 5, 8 and exp 7's trailing 'Write a Matlab Program to find a) LTI characteristics b) PID control response') — as printed. | Marks print in the PS/PE columns (25/25) with grand Total 50; CT/TA/sessional-Total/TE printed blank — column mapping verified from glyph x-coordinates on p.2. | Exp 2 prints '11 π /5T' and 'π /4T' spacing and exp 9 prints 'z −1 .' and 'G(z) .Also' spacing — verbatim.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "data": {
+    "rr_id": "S2129",
+    "subject_id": "optical-system-networking-lab",
+    "subject": "Optical System & Networking Lab",
+    "subject_name_print": "Optical System & Networking Lab",
+    "primary_code": "KEC-751C",
+    "all_codes": [
+      "KEC-751C",
+      "KEC751C"
+    ],
+    "code_history_all": "KEC-751C (2021-22, sem-7) / KEC751C (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 25,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define the concept of Optical Systems and Networking."
+      },
+      {
+        "no": 2,
+        "text": "Indentify the various types of cables, connectors, routers and switches."
+      },
+      {
+        "no": 3,
+        "text": "Design the various networking protocols."
+      },
+      {
+        "no": 4,
+        "text": "Create various fiber optic link."
+      },
+      {
+        "no": 5,
+        "text": "Interpret the basic knowledge of multiplexing and coding-decoding."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "part": "Part - A",
+        "exp": "Familiarisation of different types of cables and different commands. a) Identify Cat5 cable, RJ 45 Connector, Crimping Tool, Wire Stripper b) Use Wire Stripper for Cutting wire shield and Understanding of Internal Structure of Cat5 Cable c) Finding Pin No-1 on RJ 45 Connector and Inserting Wires in connector d) Crimping of RJ45 connector using Crimping tool e) Preparation of Straight cable (used for Dissimilar devices such as PC to Switch, PC to router ) and Cross cables (used for similar devices such as PC to PC, Router to Router, Switch to Switch) f) Understand different commands like ping, teacart, if config, dig etc.."
+      },
+      {
+        "no": 2,
+        "part": "Part - A",
+        "exp": "Making a subnet and configuring router a) Understand the working of a router & method to access the router via console or using telnet, different types of cables used for connectivity. b) Different types of show commands & their purpose. c) Assignment of IP address and enabling layer 3 connectivity. d) Implement sub netting"
+      },
+      {
+        "no": 3,
+        "part": "Part - A",
+        "exp": "Configuring web and DHCP servers a) Understand Internet Information Services tool and its installation. b) To configure web services using IIS tool. c) Configure DHCP"
+      },
+      {
+        "no": 4,
+        "part": "Part - A",
+        "exp": "Configuring VLAN a) Understand the configuration of Vlan in a switch b) How to make the port of a switch as an access port & a trunk port, purpose of the Vlan ina network c) Different types of show commands & their purpose."
+      },
+      {
+        "no": 5,
+        "part": "Part - A",
+        "exp": "To implement a simple file transfer protocol (FTP) using connection oriented and connectionless sockets."
+      },
+      {
+        "no": 6,
+        "part": "Part - A",
+        "exp": "To develop a concurrent file server that spawns several threads, one for each client requesting specific file."
+      },
+      {
+        "no": 7,
+        "part": "Part - A",
+        "exp": "To develop a simple chatting application using (i) Connection oriented and (ii)Connectionless sockets"
+      },
+      {
+        "no": 1,
+        "part": "Part – B",
+        "exp": "To setting up fiber optic analog link."
+      },
+      {
+        "no": 2,
+        "part": "Part – B",
+        "exp": "Study and measurement of losses in optical fiber."
+      },
+      {
+        "no": 3,
+        "part": "Part – B",
+        "exp": "Study and measurement of numerical aperture of optical fiber."
+      },
+      {
+        "no": 4,
+        "part": "Part – B",
+        "exp": "Study and perform time division multiplexing (digital)."
+      },
+      {
+        "no": 5,
+        "part": "Part – B",
+        "exp": "Study of framing in time division multiplexing."
+      },
+      {
+        "no": 6,
+        "part": "Part – B",
+        "exp": "Study of Manchester coding and decoding."
+      },
+      {
+        "no": 7,
+        "part": "Part – B",
+        "exp": "Study of voice coding and codec chip."
+      },
+      {
+        "no": 8,
+        "part": "Part – B",
+        "exp": "Study and measure characteristics of fiber optic LED’s and photo detector."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (Optical System & Networking Lab)",
+    "source_history": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ece_y4_syllabus-rcode_2021-22.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): lab belongs to the umbrella scheme row 'KEC-751X Lab for Department Elective -' (p.2); p.2 mapping table prints code 'KEC751C' and title 'Optical System and Networking Lab' (and), subject page prints 'KEC-751C' and 'Optical System & Networking Lab' (&) — both forms recorded | header line prints '0L:0T:2P 1 Credit' on one line | experiment list split into 'Part - A' (networking, 7 items) and 'Part – B' (optical fiber, 8 items); items renumber per part as printed | printed typos kept verbatim: 'teacart' (exp 1f), 'Indentify' (CO-2), 'purpose of the Vlan ina network' (exp 4b), 'etc..' (exp 1f) | marks from umbrella scheme row 5 'KEC-751X Lab for Department Elective -' printed tokens '0 0 2 | 25 25 50 | 1'; blank cells dropped by text layer, mapping (CT 25, TA 25, Total 50, End Sem Total 50 implied, Credits 1) is best-fit read anchored on the Project-II row (100+300=400); exact column split ambiguous — recorded | no K-levels printed for COs in this document | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff) — no printed scheme row recoverable",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;kls_not_printed;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

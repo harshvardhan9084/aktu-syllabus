@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S0514",
+    "subject_id": "cmos-analog-vlsi-design",
+    "subject": "CMOS ANALOG VLSI DESIGN",
+    "subject_name_print": "CMOS ANALOG VLSI DESIGN",
+    "primary_code": "BEC-058",
+    "all_codes": [
+      "BEC-058"
+    ],
+    "code_history_all": "BEC-058 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Analyze the basics concepts of MOSFET and modelling of single stage amplifiers."
+      },
+      {
+        "no": 2,
+        "text": "Illustrate the various current mirror structures and layout techniques."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the different types of noise in MOSFET based amplifiers."
+      },
+      {
+        "no": 4,
+        "text": "Illustrate designing of CMOS based operational amplifiers."
+      },
+      {
+        "no": 5,
+        "text": "Analyze the stability analysis in MOSFET based amplifiers and oscillators."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "{'1': 8, '2': 8, '3': 8, '4': 8, '5': 8}",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to MOS: MOS device models and short channel effects MOSFET level 1 and level 2 models, threshold voltage model, MOSFET basics, Single stage amplifiers, Basic concept, Common source stage: with resistive load, with diode connected load, with current- source load, with triode load, with source degeneration Source follower (common-drain) and common gate with various loads."
+      },
+      {
+        "no": 2,
+        "text": "Scheme and Implementation: basic current mirrors, cascode current mirrors and active current mirrors with large and small signal analysis, CMOS amplifier Frequency response: Miller effect, common source (CS), common gate (CG), common drain (CD) stages."
+      },
+      {
+        "no": 3,
+        "text": "Noise: types of noise, significance of flicker and thermal. Analysis and representation of noise in single stage amplifiers: CG, CS, CD (source follower) and cascode stage and noise in differential pairs. Feedback: Feedback topologies (voltage-voltage, current-voltage, voltage-current, current-voltage) and the noise and the loading effect analysis."
+      },
+      {
+        "no": 4,
+        "text": "Design of the CMOS Operational Amplifiers: One-stage opamps and two stage opamps, Gain boosting techniques, folded cascode, telescopic amplifier and common mode feedback (CMFB) amplifier, Design of high speed and high gain amplifiers."
+      },
+      {
+        "no": 5,
+        "text": "Stability and Frequency Compensation: Specification analysis, multi-pole system, three stage opamp, phase margin Frequency compensation, pole-zero doublet analysis, Analog layout techniques, Design rule check (DRC), layout versus schematic (LVS) and antenna effects."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Design of Analog CMOS Integrated Circuits” by Behzad Razavi, McGraw Hill Education."
+      },
+      {
+        "no": 2,
+        "book": "“CMOS Analog Circuit Design” by Phillip Allen and Douglas R. Holberg, OUP USA; Third Edition."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "“Operation and Modeling of the MOS Transistor” by Yannis Tsividis, Oxford University Press; 2nd edition."
+      },
+      {
+        "no": 2,
+        "book": "“Microelectronic Circuits-Theory & Applications” by A.S. Sedra and K.C. Smith, Adapted by A.N. Chandorkar, 6th Edition, Oxford, 2013."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; #4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (CMOS ANALOG VLSI DESIGN)",
+    "source_history": "btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (first ingestion 2024-25); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ece_y3_syllabus_2024-25.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.15) prints code as 'BEC- 058' (hyphen split across lines); credit line prints '3 CREDITS' (uppercase, as printed). | Page 15 text layer word-scattered (Text Book, Reference Books, CO intro, COs); joined with single spaces — the wide gaps are text-layer artifacts, word sequence is intact in both extraction passes. | Text Book entry 1 prints without an opening quotation mark: 'Design of Analog CMOS Integrated Circuits” by Behzad Razavi, McGraw Hill Education.' (closing quote only) — as printed. | CO1 prints 'basics concepts' (sic); CO5 prints 'the stability analysis' — as printed. | Print quirks (): scheme-row extraction empty | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

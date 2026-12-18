@@ -1,0 +1,116 @@
+{
+  "data": {
+    "rr_id": "S1603",
+    "subject_id": "information-storage-management",
+    "subject": "Information Storage & Management",
+    "subject_name_print": "Information Storage & Management | detailed-doc print: Information Storage Management",
+    "primary_code": "MCAE26",
+    "all_codes": [
+      "MCAE26",
+      "NMCAE42",
+      "RCA-E33"
+    ],
+    "code_history_all": "MCAE26 (2010-11, sem-5) -> NMCAE42 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCA-E33 (2018-19) - codes printed with detailed syllabus in mca_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Storage Technology: Data proliferation and the varying value of data with time & usage, Sources of \ndata and states of data creation, Data center requirements and evolution to accommodate storage needs, Overview of basic \nstorage management skills and activities, The five pillars of technology, Overview of storage infrastructure components, \nEvolution of storage, Information Lifecycle Management concept, Data categorization within an enterprise, Storage and \nRegulations."
+      },
+      {
+        "no": 2,
+        "text": "Storage Systems Architecture; Intelligent disk subsystems overview, Contrast of integrated vs. modular arrays, \nComponent architecture of intelligent disk subsystems, Disk physical structure components, properties, performance, and \nspecifications, Logical partitioning of disks, RAID & parity algorithms, hot sparing, Physical vs. logical disk organization, \nprotection, and back end management, Array caching properties and algorithms, Front end connectivity and queuing \nproperties, Front end to host storage provisioning, mapping, and operation, Interaction of file systems with storage, \nStorage system connectivity protocols."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Networked Storage: JBOD, DAS, SAN, NAS, & CAS evolution, Direct Attached Storage (DAS) \nenvironments: elements, connectivity, & management, Storage Area Networks (SAN): elements & connectivity, Fibre \nChannel principles, standards, & network management principles, SAN management principles, Network Attached \nStorage (NAS): elements, connectivity options, \nconnectivity protocols (NFS, CIFS, ftp), & management principles, IP SAN elements, standards (SCSI, FCIP, FCP), \nconnectivity principles, security, and management principles, Content Addressable Storage (CAS): elements, connectivity \noptions, standards, and management principles, Hybrid Storage solutions overview including technologies like \nvirtualization & appliances."
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Information Availability: Business Continuity and Disaster Recovery Basics, Local business continuity \ntechniques, Remote business continuity techniques, Disaster Recovery principles & techniques."
+      },
+      {
+        "no": 5,
+        "text": "Managing & Monitoring: Management philosophies (holistic vs. system & component), Industry management \nstandards (SNMP, SMI-S, CIM), Standard framework applications, Key management metrics (thresholds, availability, \ncapacity, security, performance), Metric analysis methodologies & trend analysis, Reactive and pro-active management \nbest practices, Provisioning & configuration change planning, Problem reporting, prioritization, and handling techniques, \nManagement tools overview."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Information Storage and Management Storing, Managing, and Protecting Digital Information, by EMC, Hopkinton and Massachusetts, Wiley, ISBN: 97881265214"
+      },
+      {
+        "no": 2,
+        "book": "Information storage and management: storing, managing, and protecting digital information by Wiley Pub G Somasundaram, Alok Shrivastava"
+      },
+      {
+        "no": 3,
+        "book": "Meeta Gupta, Storage Area Network Fundamentals, Pearson Education Limited, 2002"
+      },
+      {
+        "no": 4,
+        "book": "Robert Spalding"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted",
+    "source_scheme_line": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (Information Storage & Management)",
+    "source_history": "mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (first ingestion 2010-11); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y3_syllabus_2018-19.pdf#dac91e02f115de3f pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from mca_y3_syllabus_2010-11.pdf; 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (unit1, unit2, unit3, unit4, unit5, P, refbooks, session=2015-16...); 2018-19: detailed syllabus ingested/verified from mca_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, credit, sessional_ct, sessional_ta...); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca_y3_syllabus_2010-11.pdf): Code printed as \"MCA E26\" (with space) on detail page vs \"MCAE26\" in elective list on page 3 | Reference book line has stray comma: \"Protecting Digital Information , by EMC\" | Print quirks (mca_y3_syllabus_2015-16.pdf): Reference line contains a stray comma before 'by': 'Digital Information , by EMC' | Print quirks (mca_y3_syllabus_2018-19.pdf): unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

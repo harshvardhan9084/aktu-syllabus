@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S0306",
+    "subject_id": "basics-of-data-management-with-r",
+    "subject": "Basics of Data Management with R",
+    "subject_name_print": "Basics of Data Management with “R”",
+    "primary_code": "KMBA152",
+    "all_codes": [
+      "KMBA152",
+      "BMBA152"
+    ],
+    "code_history_all": "KMBA152 (2020-21) -> BMBA152 (2024-25) - codes printed with detailed syllabus in mba_business-analytics_y1_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2020-21",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Develop an understanding of the basic syntax and operations in R programming.\", \"2. Equip students with the ability to organize, clean, and modify data using R’s data frames and dplyr \\npackage.\", \"3. Teach students how to create various data visualizations using the ggplot2 package in R.\", \"4. Provide knowledge on applying descriptive statistics in R to summarize and describe data \\ndistributions.\", \"5. Enable students to perform advanced data analysis and hypothesis testing using R.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Students will be able to write and execute basic R \nscripts to manipulate data and perform simple calculations."
+      },
+      {
+        "no": 2,
+        "text": "Students will be able to effectively clean, organize, \nand transform datasets using data frames and dplyr in R."
+      },
+      {
+        "no": 3,
+        "text": "Students will be able to create and customize a \nvariety of data visualizations, such as scatter plots, bar \ncharts, and histograms using ggplot2."
+      },
+      {
+        "no": 4,
+        "text": "Students will be able to calculate and interpret key \ndescriptive statistics (mean, median, mode, variance, \nstandard deviation, quartiles) in R."
+      },
+      {
+        "no": 5,
+        "text": "Students will be able to conduct hypothesis tests \n(e.g. t-tests) using R and interpret the results to make \ninformed decisions based on data."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K6\", \"K4\", \"K4\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to R and Data Handling  \n(8 hrs.) \nLearn the basics of R Syntax: Introduction to RStudio, R data types (vectors, lists, matrices, data frames, \nand factors), basic R commands, writing R scripts, and understanding the workspace. Loading and \nexploring datasets, sub-setting and filtering data, renaming and reordering columns, and creating new \nvariables using the dplyr package."
+      },
+      {
+        "no": 2,
+        "text": "Data Preparation in R (6 hrs.) \nLearn how to prepare data for analysis in R using dplyr and tidyr: Data cleaning techniques, handling \nmissing values, data transformation, reshaping data using pivoting (long to wide and vice versa), \ncombining and splitting datasets, and data manipulation using the tidyr package (e.g. gather, spread, \nseparate, unite)."
+      },
+      {
+        "no": 3,
+        "text": "Data Visualization in R (8 hrs.) \nLearn the basics of how to create visualizations using the popular R package ggplot2: creating different \ntypes of plots (scatter plots, line plots, bar charts, histograms, and boxplots), customizing plots (titles, \nlabels, colors, themes), adding layers (geoms), faceting, and saving and exporting plots. Explore advanced \nvisualization techniques like creating multi-panel plots, and handling overplotting using transparency and \njittering."
+      },
+      {
+        "no": 4,
+        "text": "Descriptive Statistics in R (10 hrs.) \nIntroduction to summarizing data, using functions like summarize(), group_by(), and mutate(). \nUnderstanding central tendency, calculating mean, median, mode, and interpreting results in the context \nof datasets. Understanding and calculating variance, standard deviation, and their importance in data \nanalysis. Understanding quartiles, quantiles, and how they describe data spread, using R functions to \ncompute these statistics, and interpreting boxplots."
+      },
+      {
+        "no": 5,
+        "text": "Advanced Data Analysis and Hypothesis Testing in R (8 hrs.) \nIntroduction to joins in R, different types of joins (inner, left, right, full), merging datasets using dplyr \nfunctions (inner_join, left_join, etc.), and working with multiple data sources. Introduction to hypothesis \ntesting, types of t-tests (one-sample, independent two-sample, paired sample), assumptions of t-tests, \nconducting t-tests in R, interpreting results, and understanding p-values and confidence intervals. Explore \nthe concept of effect size and its calculation."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "“The R Book” Michael J. Crawley, Wiley"
+      },
+      {
+        "no": 2,
+        "book": "“R in Action” -Robert L. Kabacoff, Dream Tech Press"
+      },
+      {
+        "no": 3,
+        "book": "“R for Data Science” – Hadley Wickham and Garrett Gorlemund, O’Reilly"
+      },
+      {
+        "no": 4,
+        "book": "“A First Course in Statistical Programming with R” - by W. John Braun Duncan J. Murdoch, \nCambridge University Press"
+      },
+      {
+        "no": 5,
+        "book": "“Exploratory Data Analysis Using R” - by Ronald K. Pearson, CRC Press"
+      },
+      {
+        "no": 6,
+        "book": "“Beginning Data Science in R: Data Analysis, Visualization, and Modelling for the Data \nScientist” - by Thomas Mailund, Apress"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 pp.as-drafted; mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted",
+    "source_scheme_line": "mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 pp.as-drafted (Basics of Data Management with “R”)",
+    "source_history": "mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 pp.as-drafted (first ingestion 2020-21); mba_business-analytics_y1_syllabus_2024-25.pdf#24e7ded99e84b815 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mba_business-analytics_y1_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from mba_business-analytics_y1_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: objectives_only_no_units_printed | Print quirks (mba_business-analytics_y1_syllabus_2020-21.pdf): Bloom's taxonomy levels (K2, K4, K6) appear after COs without clear mapping; table structure appears broken | Numbering restarts at 1 after third course objective; 10 additional learning outcome lines follow without a separate label | Subject name printed with curly quotes: \"Basics of Data Management with “R”\" | \"Synthesizing ( K6)\" contains a space inside parentheses | \"CO2.To gain\" lacks space after period | \"To gain knowledge of knowledge of R Syntax\" contains duplicated word \"knowledge\" | row repaired in-batch: prior extraction returned empty name/units; re-extracted from the printed detail pages (B42 empty-name class remedy) | detail p.20 prints Course Objectives only (13 items captured verbatim); no unit theory printed | Print quirks (mba_business-analytics_y1_syllabus_2024-25.pdf): Unit numbering inconsistent: UNIT I, UNIT II, UNIT III, UNIT IV, then Unit 5. | CO numbering uses both period and colon (CO1., CO2., CO3:, CO4:, CO5:). | Duplicate 'Course Outcome' header in the CO table. | Suggested Readings list has numbers with periods and extra spaces. | Course title uses curly quotes around R. | Contact hours given as 40 hours but not used in ltp. | W10c probe: no_header_above at mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 p.2 | W10c2 probe: no_header_above at mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 p.None | W10f probe: code_found_no_header at mba_business-analytics_y1_syllabus_2020-21.pdf#cad0594811d2a867 p.2",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

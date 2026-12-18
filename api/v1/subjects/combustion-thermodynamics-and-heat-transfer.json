@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0528",
+    "subject_id": "combustion-thermodynamics-and-heat-transfer",
+    "subject": "Combustion Thermodynamics and Heat Transfer",
+    "subject_name_print": "Combustion Thermodynamics and Heat Transfer",
+    "primary_code": "BAU073",
+    "all_codes": [
+      "BAU073"
+    ],
+    "code_history_all": "BAU073 (2025-26, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand thermodynamic principles to analyze combustion and spray processes in IC engines."
+      },
+      {
+        "no": 2,
+        "text": "Understand chemical kinetics and reaction mechanisms governing combustion in engines."
+      },
+      {
+        "no": 3,
+        "text": "Analyze flame types, propagation characteristics, and ignition phenomena in combustion systems."
+      },
+      {
+        "no": 4,
+        "text": "Examine heat transfer processes and temperature distribution in engine components."
+      },
+      {
+        "no": 5,
+        "text": "Apply advanced sensors and diagnostic tools for in-cylinder combustion and flow analysis."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Thermodynamics of Combustion Combustion process in IC engines-Premixed -diffusion. First and Second Law of Thermodynamics applied to combustion – combustion Stoichiometry- chemical equilibrium- spray formation -droplet combustion."
+      },
+      {
+        "no": 2,
+        "text": "Chemical Kinetics of Combustion Combustion kinetics, rate of reaction, equation of Arrhenius, activation energy, Chemical thermodynamic model for Normal Combustion."
+      },
+      {
+        "no": 3,
+        "text": "Flames Laminar–premixed-diffusion flames–flame speed correlations–quenching- flammability. Ignition-flame stabilization- turbulent premixed, diffusion flames – Damkohler number."
+      },
+      {
+        "no": 4,
+        "text": "Heat Transfer in IC Engines Engine heat transfer-heat Balance. Measurement of instantaneous heat transfer rate. Heat transfer modelling. Heat transfer coefficients- radiative heat transfer. Temperature measurement in Piston-Cylinder-Cylinder Head-liner-valves."
+      },
+      {
+        "no": 5,
+        "text": "Instrumentation Pressure sensors-piezoelectric pickup-crank angle encoder-thermocouples. Hot wire anemometer-laser Doppler anemometry and velocimetry for flow and combustion analysis in IC engines. In- cylinder pressure measurement and Rate of heat release calculation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John. B. Heywood,’Internal Combustion Engines’\", Tata McGraw Hill Co. Newyork, 1988."
+      },
+      {
+        "no": 2,
+        "book": "Ashley Campbel, “Thermodynamic analysis of combustion engine”, john book company, New York, 1979."
+      },
+      {
+        "no": 3,
+        "book": "Ganesan. V. “Computer Simulation of Spark Ignition Engine Process”, Wiley eastern India ltd, 1996."
+      },
+      {
+        "no": 4,
+        "book": "Irvin Glasman, “Combustion” Academic Press, London, 1987, ISBN 0-12-285851-4."
+      },
+      {
+        "no": 5,
+        "book": "J.I. Ramos, “Modeling of Internal Combustion Engine”, Mcgraw hill book company New York 1990."
+      },
+      {
+        "no": 6,
+        "book": "John. B. Heywood, ”Internal Combustion Engines”, Tata McGraw Hill Co. New York, 1988."
+      },
+      {
+        "no": 7,
+        "book": "Spalding.D.B. “Some fundamentals of Combustion”, Butterworth Science Publications, London, 1985."
+      },
+      {
+        "no": 8,
+        "book": "Taylor.E.F. “The Internal Combustion Engine”, International Text Book Co. Pennsylavania, 1982."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted",
+    "source_scheme_line": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted (Combustion Thermodynamics and Heat Transfer)",
+    "source_history": "btech_au_y4_syllabus_2025-26.pdf#6278e31233d5562d pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_au_y4_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'COURSE STRUCTURE/EVALUATION SCHEME FOR B.TECH. 4th YEAR AUTOMOBILE ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_au_y4_syllabus_2025-26.pdf): Printed header above subject code: 'Departmental Elective – IV'. Departmental Electives table (p.3) pairs this subject with Specialization-2 'Thermal Engineering' (Semester VII, Departmental Elective-IV). | Book 2 spans pp.8→9 ('New York, / 1979.'); joined at page break. | Books 1 and 6 print the same Heywood 1988 reference twice — printed duplicate kept verbatim. | Printed typos kept verbatim: 'Campbel' (book 2), 'Newyork' (book 1), 'john book company' (book 2), 'Pennsylavania' (book 8), mismatched/unbalanced quote marks in books 1 and 6. | Unit headings printed indented within unit blocks (e.g. '     Thermodynamics of Combustion'); leading whitespace stripped, words verbatim. | Printed 'In- cylinder' (Unit V) kept verbatim with hyphen-space. | Single combined book list printed under heading 'Books and References:' — recorded verbatim in textbooks[].",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010107",
+        "branch": "Automobile Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

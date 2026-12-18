@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S2743",
+    "subject_id": "statistical-techniques",
+    "subject": "Statistical Techniques",
+    "subject_name_print": "Statistical Techniques",
+    "primary_code": "EAS-302",
+    "all_codes": [
+      "EAS-302",
+      "EAS-402"
+    ],
+    "code_history_all": "EAS-302 (2009-10, sem-3) / EAS-402 (2009-10, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Data type, classification and summarization of data, diagrams and Graphs, Measures of Dispersion, Skewness and kurtosis. 8"
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Introduction to probability, Laws of probability, Baye’s theorem, Binomial distribution Poison distribution, Normal distribution and Gaussian distribution."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Positive and Negative correlation, Pearson and Mathew correlation coefficient, Non parametric tests, Receiver operating characteristics (ROC) curve, Linear and Non linear regression, multiple regression."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Hypothesis tests, Chi squire tests and F-tests, Variant, One way and two way analysis of variants, ANOVA."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Principles of experimental design and analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Georgr W. and William G., Statistical Methods; IBH Publication."
+      },
+      {
+        "no": 2,
+        "book": "Ipsen J et al; Introduction to Biostatistics, Harper & Row Publication."
+      },
+      {
+        "no": 3,
+        "book": "N.T.J. Baily; Statistical methods in Biology; English University Press."
+      },
+      {
+        "no": 4,
+        "book": "R.Rangaswami; A Text book of Agricultural statistics; New Age Int. Pub."
+      },
+      {
+        "no": 5,
+        "book": "P.S.S.Sundar Rao; An Introduction to Biostatics; Prentice Hall."
+      },
+      {
+        "no": 6,
+        "book": "Zar J; Biostatistics; Prentice Hall, Londan."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (Statistical Techniques)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'EAS-302/EAS-402:Statistical Techniques' (no space after colon). Scheme Sem-III row 2 prints 'EAS-302/EOE-031 / EOE038 Statistical Techniques/Science Based Open Electives' and Sem-IV row 2 prints 'EOE-041-EOE-048/EAS-402 Science Based Open Electives / Statistical Techniques' - so EAS-402 is the Sem-IV alternate. Only Unit-I carries a printed hour number (8). Books printed under single heading 'Text books and references' (6 items). Typos kept: 'Poison distribution', 'Chi squire', 'Variant', 'analysis of variants', 'Georgr', 'Baily', 'Biostatics', 'Londan', 'Mathew correlation'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

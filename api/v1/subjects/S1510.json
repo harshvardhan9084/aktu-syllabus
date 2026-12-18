@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S1510",
+    "subject_id": "human-factors-in-engineering",
+    "subject": "Human Factors in Engineering",
+    "subject_name_print": "HUMAN FACTORS IN ENGINEERING",
+    "primary_code": "RMI061",
+    "all_codes": [
+      "RMI061",
+      "RPI062"
+    ],
+    "code_history_all": "RMI061 (2018-19, sem-6) -> RPI062 (2018-19) - codes printed with detailed syllabus in btech_pe-ipe_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction Introduction to Human factors, History of Human factors, Human machine systems, Displaying information, coding of information, information processing, memory, decision making, age and information processing, mental workload."
+      },
+      {
+        "no": 2,
+        "text": "Visual Displays: The process of seeing, Visual acuity types, quantitative visual displays, Dynamic quantitative displays, Qualitative visual displays, Representational displays"
+      },
+      {
+        "no": 3,
+        "text": "Auditory, Tactual & Olfactory Displays: The nature and measurement of sound, The anatomy of ear, Auditory displays, principles of auditory displays, Tactual display types, The Olfactory sense and displays."
+      },
+      {
+        "no": 4,
+        "text": "Human activities: Muscle physiology, Measure of physiological strain, physical work load, factors affecting, energy consumption, Strength and endurance, Biomechanics of human motion, Function of controls, factors in control design, C/R ratio, Optimum C/R ratio, Principles of hand tool and device design."
+      },
+      {
+        "no": 5,
+        "text": "Work space and arrangement: Anthropometry, use of anthropometric data, work spaces, design of work surfaces, science of seating, example of individual work place, human error, accidents and warnings Applications: use of ergonomics in service sector and IT sector. Introduction to BIS on Human factors."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M S Sanders and E J McCormick -Human factors in Engineering & Design, McGraw Hill, 7th Edition."
+      },
+      {
+        "no": 2,
+        "book": "Wickens J. Lee, YD Liu, S Gordan Beckere -Introduction to Human factor in engineering, Prentice Hall Inc, 2003."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "S Dalela and Sourabh -Work Study and Ergonomics, Standard publishers, 5th Revised & Enlarged Edition, 1999."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted; btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted",
+    "source_scheme_line": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (HUMAN FACTORS IN ENGINEERING)",
+    "source_history": "btech_me-ind_y3_syllabus_2018-19.pdf#df5b69780b912bb8 pp.as-drafted (first ingestion 2018-19); btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_me-ind_y3_syllabus_2018-19.pdf; 2018-19: detailed syllabus ingested/verified from btech_pe-ipe_y3_syllabus_2018-19.pdf (P, textbooks, refbooks, codes+RPI062); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_me-ind_y3_syllabus_2018-19.pdf): unit headings printed 'Unit – 1' (Arabic numeral), 'Unit – II', 'Unit – III', 'Unit– IV', 'Unit– V' (inconsistent spacing) | Print quirks (btech_pe-ipe_y3_syllabus_2018-19.pdf): Unit I heading prints 'Unit 1' (arabic numeral; Units II-V print as 'Unit II'..'Unit V') | reference list prints a single item (p.29); no further references printed (p.30 begins the next subject) | no COs/K-levels printed for this subject",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

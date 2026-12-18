@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S2582",
+    "subject_id": "remote-sensing-and-gis-applications",
+    "subject": "REMOTE SENSING AND GIS APPLICATIONS",
+    "subject_name_print": "REMOTE SENSING AND GIS APPLICATIONS",
+    "primary_code": "BAG062",
+    "all_codes": [
+      "BAG062",
+      "NAG063",
+      "NAG-063",
+      "EAG-032"
+    ],
+    "code_history_all": "BAG062 (2024-25, sem-6) -> NAG063 + NAG-063 (2016-17) - codes printed with detailed syllabus in btech_ag_y4_syllabus_2016-17.pdf -> EAG-032 () - codes printed with detailed syllabus in btech_ag_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": "Departmental  Elective-III",
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic knowledge of physics, Computer, Surveying & levelling and Soil & water conservation concepts.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Familiar with remote sensing and GIS software."
+      },
+      {
+        "no": 2,
+        "text": "Familiar with Spectral reflectance curve and different types of sensors and platforms."
+      },
+      {
+        "no": 3,
+        "text": "Understand and analyze aerial photography and preparation of maps for local planning."
+      },
+      {
+        "no": 4,
+        "text": "Analyze digital image processing, scanning and digitization of maps."
+      },
+      {
+        "no": 5,
+        "text": "Understand the components of GIS and data management."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic component of remote sensing (RS), advantages and limitations of RS, possible use of RS techniques in assessment and monitoring of land and water resources; electromagnetic spectrum, energy interactions in the atmosphere and with the Earth's surface; major atmospheric windows."
+      },
+      {
+        "no": 2,
+        "text": "Principal applications of different wavelength regions; typical spectral reflectance curve for vegetation, soil and water; spectral signatures; different types of sensors and platforms; contrast ratio and possible causes of low contrast."
+      },
+      {
+        "no": 3,
+        "text": "Aerial photography; types of aerial photographs, scale of aerial photographs. Planning aerial photography- end lap and side lap; stereoscopic vision, requirements of stereoscopic photographs; air-photo interpretation- interpretation elements; photogrammetry- measurements on a single vertical aerial photograph, measurements on a stereo-pair- vertical measurements by the parallax method."
+      },
+      {
+        "no": 4,
+        "text": "Ground control for aerial photography; satellite remote sensing, multispectral scanner- whiskbroom and push-broom scanner; different types of resolutions; analysis of digital data- image restoration; image enhancement; information extraction, image classification, unsupervised classification, supervised classification, important consideration in the identification of training areas, vegetation indices; microwave remote sensing."
+      },
+      {
+        "no": 5,
+        "text": "GIS and basic components, different sources of spatial data, basic spatial entities, major components of spatial data, Basic classes of map projections and their properties, Methods of data input into GIS, Data editing, spatial data models and structures, Attribute data management, integrating data (map overlay) in GIS, Application of remote sensing and GIS for the management of land and water resources."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3_syllabus_2024-25.pdf#02a51ac056f20f11 pp.as-drafted; btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted; btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3_syllabus_2024-25.pdf#02a51ac056f20f11 pp.as-drafted (REMOTE SENSING AND GIS APPLICATIONS)",
+    "source_history": "btech_ag_y3_syllabus_2024-25.pdf#02a51ac056f20f11 pp.as-drafted (first ingestion 2024-25); btech_ag_y4_syllabus_2016-17.pdf#7e8aff45877e1934 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ag_y3_syllabus_2024-25.pdf; 2016-17: detailed syllabus ingested/verified from btech_ag_y4_syllabus_2016-17.pdf (codes+NAG063,NAG-063); : detailed syllabus ingested/verified from btech_ag_syllabus.pdf (codes+EAG-032); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ag_y3_syllabus_2024-25.pdf): Name variants: annexure-II 'Remote Sensing and GIS' (p.28) vs header 'REMOTE SENSING AND GIS APPLICATIONS' (p.38); module-5 crosses p.38->39 break | Print quirks (btech_ag_y4_syllabus_2016-17.pdf): List name print 'Remote Sensing & GIS' vs detail 'Remote Sensing and GIS Applications'; both recorded. | Unit-1 prints 'water;spectral signatures' without a space; Unit-4 prints 'GI Sand' (print artifact for 'GIS and') — kept verbatim. | Unit-3 begins lowercase 'photogrammetry-' as printed. | Detail L-T-P print '4(3+1)' without space. | List prints under heading 'Suggested Reading'; no separate Text Books/Reference Books sections printed in this document. | Printed sessional sub-columns are 'CA' and 'TA'; draft marks map CA->sessional_ct, TA->sessional_ta. | Print quirks (btech_ag_syllabus.pdf): Subject listed under ELECTIVE III; semester not explicitly stated in document | UNIT-V contains typo 'computerdigitizer' (missing space) printed verbatim | No scheme table details (LTP, credit, marks) printed for this subject in the document | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

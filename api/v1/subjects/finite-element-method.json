@@ -1,0 +1,173 @@
+{
+  "data": {
+    "rr_id": "S1263",
+    "subject_id": "finite-element-method",
+    "subject": "Finite Element Method",
+    "subject_name_print": "FINITE ELEMENT METHOD | detailed-doc print: BME 053- Finite Element Methods | detailed-doc print: Finite Element Methods | detailed-doc print: Finite Element Methods | detailed-doc print: BME 053 - Finite Element Methods | detailed-doc print: FINITE ",
+    "primary_code": "RME053",
+    "all_codes": [
+      "RME053",
+      "BME053",
+      "NAU-062",
+      "ECE032",
+      "RCE081",
+      "NCE032",
+      "KME053",
+      "EME061",
+      "EPL061",
+      "NPL-061"
+    ],
+    "code_history_all": "RME053 (2018-19, sem-5) -> BME053 (2024-25) - codes printed with detailed syllabus in btech_au_y3_syllabus_2024-25.pdf -> NAU-062 (2016-17) - codes printed with detailed syllabus in btech_au_y4_syllabus_2016-17.pdf -> ECE032 (2010-11) - codes printed with detailed syllabus in btech_ce_syllabus_2010-11.pdf -> RCE081 (2019-20) - codes printed with detailed syllabus in btech_ce_y4_syllabus-cbcs_2019-20.pdf -> NCE032 (2016-17) - codes printed with detailed syllabus in btech_ce_y4_syllabus_2016-17.pdf -> KME053 (2020-21) - codes printed with detailed syllabus in btech_me-ind_syllabus_2020-21.pdf; EME061 printed on this 2009-10 scheme for this subject — code stays owned by computer-simulation-of-ic-engines-process per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner) -> EME061 + EPL061 (2009-10) - codes printed with detailed syllabus in btech_plastic_syllabus_2009-10.pdf -> NPL-061 (2016-17) - codes printed with detailed syllabus in btech_plastic_y4_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the basic concepts of FEM and its applications."
+      },
+      {
+        "no": 2,
+        "text": "Apply the procedure involved to solve a problem using Finite Element Methods."
+      },
+      {
+        "no": 3,
+        "text": "Develop the element stiffness matrices using different approach."
+      },
+      {
+        "no": 4,
+        "text": "Analyze 1D and 2D problem using different methods."
+      },
+      {
+        "no": 5,
+        "text": "Analyze the complex geometric problems through FEM software packages."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit 1(8-Hours) Introduction, exact solution vs approximate solution, principle of FEM, application of FEM, general procedure for finite element analysis, pre‐processing, solution, post processing, Stresses and Equilibrium; Boundary Conditions."
+      },
+      {
+        "no": 2,
+        "text": "Unit 2(8-Hours) Strain‐Displacement Relations, Stress–strain relations, Effect of temperature, various approximate methods: weighted residual method, variational or Rayleigh Ritz method, Galerkin’s method, principle of minimum potential energy."
+      },
+      {
+        "no": 3,
+        "text": "Unit 3(8-Hours) Basic element shapes, generalized co‐ordinates, polynomials, natural co‐ordinates in one‐two‐and three‐ dimensions, Lagrange and Hermite polynomials, Application of Finite Element Methods to elasticity problems and heat conduction Problems."
+      },
+      {
+        "no": 4,
+        "text": "Unit 4(8-Hours) One dimensional problem of finite element model, Coordinates and Shape function, Potential‐energy approach, Galerkine approach, Assembly of Global Stiffness Matrix and Load Vector. Plane trusses: Global and local coordinate system and stress calculation. Beams and Frames: finite element formulation and calculation of Shear Force and Bending Moment."
+      },
+      {
+        "no": 5,
+        "text": "Unit 5(8-Hours) Two‐dimensional problem using Constant Strain Triangles and Four‐node Quadrilateral, Problem modelling and Boundary conditions. Practical consideration in finite element applications, problem solving on a general purpose FEM software package like ANSYS, ABAQUS, NISA etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Chandrupatla, T. R. and Belegundu, A. K., Introduction to Finite Elements in Engineering, Pearson  Education, India (2001)."
+      },
+      {
+        "no": 2,
+        "book": "Rao, S. S., Finite element method in engineering, 5th Edition, Pergaman Int. Library of Science, 2010."
+      },
+      {
+        "no": 3,
+        "book": "Huebner, K. H., The Finite Element Method for Engineers, John Wiley, New York (2001)."
+      },
+      {
+        "no": 4,
+        "book": "Logan, D. L., A first course in the finite element method,6th Edition, Cengage Learning, 2016."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Fundamentals of Finite Element Analysis by David V Hutton, McGraw-Hill Learning"
+      },
+      {
+        "no": 2,
+        "book": "A First Course in Finite Element Method 5e by Daryl L Logan, Cengage Learning"
+      },
+      {
+        "no": 3,
+        "book": "Finite Element Analysis by G L Narasaiah, BS Publications."
+      },
+      {
+        "no": 4,
+        "book": "An Introduction to Finite Element Method, 3e by J N Reddy, McGraw-Hill"
+      },
+      {
+        "no": 5,
+        "book": "Finite Element Method with Application in Engineering by Desai, Eldho and Shah, Pearson Education."
+      },
+      {
+        "no": 6,
+        "book": "Introduction to Finite Element Analysis and Design by Kim & Shankar, John Wiley & Sons."
+      },
+      {
+        "no": 7,
+        "book": "Introduction to Finite Elements in Engineering by Chandrupatla&Belagundu, Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted; btech_au_y3_syllabus_2024-25.pdf#791e1e692a29bd76 pp.as-drafted; btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted; btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted; btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted; btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted; btech_me-ind_syllabus_2020-21.pdf#ac5aa46cc1cddded pp.as-drafted; btech_me-ind_y3_evaluation-scheme_2024-25.pdf#9c81bf6940829c7d pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted; btech_me_syllabus_2018-19.pdf#b4463c0a5bda685f pp.as-drafted; btech_me_syllabus_2020-21.pdf#be2a8d8948a6c2d6 pp.as-drafted; btech_me_y3_scheme_2024-25.pdf#6c00370d9f7d0ba5 pp.as-drafted; btech_mfg-tech_y3_evaluation-scheme_2024-25.pdf#60cad5443dd11e27 pp.as-drafted; btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted; btech_plastic_y4_syllabus_2016-17.pdf#0750b96bcb757f95 pp.as-drafted",
+    "source_scheme_line": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted (FINITE ELEMENT METHOD)",
+    "source_history": "btech_au_y3_syllabus_2018-19.pdf#535935b4deadc692 pp.as-drafted (first ingestion 2018-19); btech_au_y3_syllabus_2024-25.pdf#791e1e692a29bd76 pp.as-drafted (detailed syllabus ingested 2024-25); btech_au_y4_syllabus_2016-17.pdf#75947478b3678052 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ce_syllabus_2010-11.pdf#441c7c04a2569344 pp.as-drafted (detailed syllabus ingested 2010-11); btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ce_y4_syllabus_2016-17.pdf#52245ed4397dccfc pp.as-drafted (detailed syllabus ingested 2016-17); btech_me-ind_syllabus_2020-21.pdf#ac5aa46cc1cddded pp.as-drafted (detailed syllabus ingested 2020-21); btech_me-ind_y3_evaluation-scheme_2024-25.pdf#9c81bf6940829c7d pp.as-drafted (detailed syllabus ingested 2024-25); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10); btech_me_syllabus_2018-19.pdf#b4463c0a5bda685f pp.as-drafted (detailed syllabus ingested 2018-19); btech_me_syllabus_2020-21.pdf#be2a8d8948a6c2d6 pp.as-drafted (detailed syllabus ingested 2020-21); btech_me_y3_scheme_2024-25.pdf#6c00370d9f7d0ba5 pp.as-drafted (detailed syllabus ingested 2024-25); btech_mfg-tech_y3_evaluation-scheme_2024-25.pdf#60cad5443dd11e27 pp.as-drafted (detailed syllabus ingested 2024-25); btech_plastic_syllabus_2009-10.pdf#aa8219d685bc8cdb pp.as-drafted (detailed syllabus ingested 2009-10); btech_plastic_y4_syllabus_2016-17.pdf#0750b96bcb757f95 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_au_y3_syllabus_2018-19.pdf; 2024-25: detailed syllabus ingested/verified from btech_au_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2016-17: detailed syllabus ingested/verified from btech_au_y4_syllabus_2016-17.pdf (codes+NAU-062); 2010-11: detailed syllabus ingested/verified from btech_ce_syllabus_2010-11.pdf (codes+ECE032); 2019-20: detailed syllabus ingested/verified from btech_ce_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, lpu...); 2016-17: detailed syllabus ingested/verified from btech_ce_y4_syllabus_2016-17.pdf (codes+NCE032); 2020-21: detailed syllabus ingested/verified from btech_me-ind_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2024-25: detailed syllabus ingested/verified from btech_me-ind_y3_evaluation-scheme_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2009-10: scheme-line corroboration from btech_me-pe_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2018-19: detailed syllabus ingested/verified from btech_me_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, refbooks...); 2020-21: detailed syllabus ingested/verified from btech_me_syllabus_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); EME061 2009-10 scheme print recorded as narrative; ownership stays with computer-simulation-of-ic-engines-process; 2024-25: detailed syllabus ingested/verified from btech_me_y3_scheme_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2024-25: detailed syllabus ingested/verified from btech_mfg-tech_y3_evaluation-scheme_2024-25.pdf (name_print); 2009-10: detailed syllabus ingested/verified from btech_plastic_syllabus_2009-10.pdf (codes+EME061,EPL061); 2016-17: detailed syllabus ingested/verified from btech_plastic_y4_syllabus_2016-17.pdf (codes+NPL-061); EME061 ownership recorded per the 2009-10 print (code-reassigned EME061: owned by computer-simulation-of-ic-engines-process; name identity -> finite-element-me); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_au_y3_syllabus_2018-19.pdf): Detailed heading prints 'FINITE ELEMENT METHOD' while p.2 elective pool prints 'RME053: Finite Element Analysis' — name mismatch recorded, both verbatim | Book 6 prints 'T.R Chandragupta' (vs Chandrupatla elsewhere); book 7 typo 'Zenkiewicy' with trailing dash | No COs/K-levels printed in this document | Print quirks (btech_au_y3_syllabus_2024-25.pdf): Page 26 prints no 'Semester/Departmental Elective/Specialization' header before the title; elective slot taken from the p.4 Departmental Electives table (DE-II, Design Engineering). | Print uses Unicode hyphens in compound words (pre‐processing, co‐ordinates, Potential‐energy, Galerkine approach) — transcribed verbatim. | Verbatim typos retained: 'Pergaman' (book 2), 'method,6th Edition' (book 4), 'Galerkine approach' (unit 4). | Print quirks (btech_au_y4_syllabus_2016-17.pdf): Run-together words as printed: 'limitations,Mathematical', 'Stiffnessapproach', 'Lagrangeequation', 'Galarkinmethod', 'Localand'. | Typos kept verbatim: 'Rayliegh Ritz' (Rayleigh), 'Galarkinmethod' (Galerkin), 'T.R Chandragupta' (Chandrupatla), 'D.S. Malcus' (Malkus), book 7 'O.C. Zenkiewicy& Morgan –' ending with a stray dash. | Print quirks (btech_ce_syllabus_2010-11.pdf): subject page prints no L-T-P and no marks; values from VII Sem scheme Dept Elective-III row | unit texts carry printed hour tags '(08 Hrs)' '(10 Hrs)' '(04 Hrs)' '(05Hrs)' etc., kept verbatim | unit 2 prints typos 'equationsnby' and 'quadrila1teral' (kept verbatim) | Reference item 3 ends abruptly at '... Publishers & Distributors, New' at p23/p24 break; no continuation printed on p24 | book/ref items print typos 'C R Alaval', 'Chandrupatta, et. AI.', 'Krishnanmoorthy', 'wilely' | Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.15 row: Elective -5 pool member | RCE081 | Finite Element Method | Core Deptt. | 3---1---0 | 70 | 20 | 10 | 100 | 4 | name variant: syllabus header (p.16) prints 'RCE081 Finite Element Methods'; scheme table (p.15) prints 'Finite Element Method' (singular) | print typos kept verbatim: 'equationsnby', 'quadrila1teral', 'Hermition', 'Langrage's', 'Jacobin matrix', 'Principal of virtual work', 'Euler's Lagrange’s' (mixed apostrophes) | print quirk: Text Book items 4 and 5 run together on one printed line ('...Pearson Publication. 5. Finite Element Method Basics concept & Applications by Alawala'); split at the explicit printed '5.' marker | print typos kept verbatim in books: '-ZIENKIEWICZ.O.C.Tata', 'C R Alaval', 'Chandrupatta, et. AI.', 'Alawala', 'Devid V. hutton', 'Finite element Methods is fundamentals an application', 'John wilely & sons', 'Krishnanmoorthy' | Print quirks (btech_ce_y4_syllabus_2016-17.pdf): Unit-2 prints 'Derivation of FEM equationsnby Galerkin's method' — 'equationsnby' is one run-together word in the print (verified via word coordinates). | Unit-2 prints 'Shape functions for quadrila1teral elements' — stray '1' inside the word in the print. | Unit lecture counts vary: 8, 10, 8, 8, 6. | Reference book 3 ends '...Publishers & Distributors, New' — print truncates (no 'Delhi'). | Printed typos kept verbatim: 'Jacobin matrix', 'Hermition shape functions', 'Langrage's formula', 'Chandrupatta, et. AI.', 'Alaval', 'Alawala', 'Devid V. hutton', 'Krishnanmoorthy', 'wilely'. | Print quirks (btech_me-ind_syllabus_2020-21.pdf): p.21: CO table printed BEFORE units; no Reference Books list printed | p.21 unit 4 prints 'Galerkine approach' (vs 'Galerkin's method' in unit 2, verbatim) | p.21 textbook 4 prints 'method,6th Edition' (missing space, verbatim) | Print quirks (btech_me-ind_y3_evaluation-scheme_2024-25.pdf): Unit headings print without space before parens: 'Unit 1(8-Hours)' etc. | Textbook 2 prints 'Pergaman' (sic). | Unit 4 prints 'Galerkine approach' (sic). | Textbook 4 prints 'method,6th Edition' (missing space). | Print quirks (btech_me-pe_syllabus_2009-10.pdf): No lecture-hour counts printed for any unit — recorded without them.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

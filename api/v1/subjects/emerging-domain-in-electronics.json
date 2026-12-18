@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S1023",
+    "subject_id": "emerging-domain-in-electronics",
+    "subject": "EMERGING DOMAIN IN ELECTRONICS",
+    "subject_name_print": "EMERGING DOMAIN IN ELECTRONICS",
+    "primary_code": "KEC101TH",
+    "all_codes": [
+      "KEC101TH",
+      "KEC201TH"
+    ],
+    "code_history_all": "KEC101TH () / KEC201TH ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the concept of PN Junction and devices."
+      },
+      {
+        "no": 2,
+        "text": "Understand the concept of BJT, FET and MOSFET."
+      },
+      {
+        "no": 3,
+        "text": "Understand the concept of Operational amplifier"
+      },
+      {
+        "no": 4,
+        "text": "Understand the concept of measurement instrument."
+      },
+      {
+        "no": 5,
+        "text": "Understand the working principle of different type of sensor and their uses."
+      },
+      {
+        "no": 6,
+        "text": "Understand the concept of IoT system  & Understand the component of IoT system"
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Semiconductor Diode: Depletion layer, V-I characteristics, ideal and practical\nDiodes, Diode Equivalent Circuits, Zener Diodes breakdown mechanism (Zener and\navalanche)\nDiode Application: Diode Configuration, Half and Full Wave rectification, Clippers,\nClampers, Zener diode as shunt regulator, Voltage-Multiplier Circuits\nSpecial Purpose two terminal Devices: Light-Emitting Diodes, Photo Diodes,\nVaractor Diodes, Tunnel Diodes, Liquid-Crystal Displays."
+      },
+      {
+        "no": 2,
+        "text": "Bipolar Junction Transistor: Transistor Construction, Operation, Amplification\naction. Common Base, Common Emitter, Common Collector Configuration\nField Effect Transistor: Construction and Characteristic of JFETs. Transfer\nCharacteristic.  MOSFET (MOS) (Depletion and Enhancement) Type, Transfer\nCharacteristic."
+      },
+      {
+        "no": 3,
+        "text": "Operational Amplifiers: Introduction, Op-Amp Basic, Practical Op-Amp Circuits\n(Inverting Amplifier, Non-inverting Amplifier, Unit Follower, Summing Amplifier,\nIntegrator, Differentiator).Differential and Common-Mode Operation, Comparators.  \nIntroduction of IoT System, Components of IoT system: Microprocessor and\nMicrocontroller, Bluetooth Technology, Wi-Fi Technology, Concept of Networking,\nSensor Nodes, concept of cloud."
+      },
+      {
+        "no": 4,
+        "text": "Digital Electronics: Number system & representation. Introduction of Basic and\nUniversal Gates, using Boolean algebra simplification of Boolean function. K Map\nMinimization upto 6 Variable.\nIntroduction To IC Technology: SSI, MSI, LSI, VLSI Integrated Circuits."
+      },
+      {
+        "no": 5,
+        "text": "Fundamentals of Communication Engineering: Basics of signal representation and\nanalysis,  Electromagnetic spectrum Elements of a Communication System, Need of\nmodulation and typical applications, Fundamentals of amplitude modulation and\ndemodulation techniques.  \nIntroduction to Data Communications: Goals and applications of Networks.\nGeneral Model of Wireless Communication: Evolution of mobile radio\ncommunication fundamentals, GPRS, GSM, CDMA. Elements of Satellite & Radar\nCommunication,"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Robert L. Boylestand / Louis Nashelsky “Electronic Devices and Circuit Theory”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "H S Kalsi, “Electronic Instrumentation”, McGraw Publication"
+      },
+      {
+        "no": 3,
+        "book": "George Kennedy, “Electronic Communication Systems”, McGraw Publication"
+      },
+      {
+        "no": 4,
+        "book": "David A. Bell, “Electronic Devices and Circuits”, Oxford University Press."
+      },
+      {
+        "no": 5,
+        "book": "Jacob Millman, C.C. Halkias, Staya brataJit, “Electronic Devices and Circuits”, McGraw Hill"
+      },
+      {
+        "no": 6,
+        "book": "David A. Bell, Electronic Instrumentation and Measurements, Latest Edition, Oxford University Press India"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#51a3878e6071208c pp.as-drafted",
+    "source_scheme_line": "#51a3878e6071208c pp.as-drafted (EMERGING DOMAIN IN ELECTRONICS)",
+    "source_history": "#51a3878e6071208c pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "Print quirks (): CO2 has 'MOFET' instead of 'MOSFET' | Textbook 5 has 'Staya brataJit' instead of 'Satya Brata Jit' | Unit III has 'Differentiator).Differential' missing space after period | Unit V has double space in 'analysis,  Electromagnetic' | CO6 has double space and ampersand: 'IoT system  & Understand' | W3: no K-levels in any cited doc's text layer (deterministic scan + mercury-3 REX zero-null verdict, 2026-11-09) — CO/K table not printed in text layer; K-levels likely not printed for this subject | W12a (owner directive D2 2026-11-13): noted typo(s) MOFET FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "KLS_MISSING;TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

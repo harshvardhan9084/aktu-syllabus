@@ -1,0 +1,155 @@
+{
+  "data": {
+    "rr_id": "S0597",
+    "subject_id": "computer-architecture-and-organization",
+    "subject": "Computer Architecture and Organization",
+    "subject_name_print": "NEC 012 Computer Architecture and Organization | detailed-doc print: Computer Architecture and Organization | detailed-doc print: Computer Architecture and Organization | detailed-doc print: REC052 Computer Architecture and Organization | detailed-do",
+    "primary_code": null,
+    "all_codes": [
+      "NEC 012",
+      "KEC-051",
+      "REC052",
+      "KECZ-051"
+    ],
+    "code_history_all": "NEC 012 (2016-17) - codes printed with detailed syllabus in btech_ece_syllabus_2016-17_2.pdf -> KEC-051 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC052 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-051 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Discuss about the basic concepts of system design methodology and processor level design."
+      },
+      {
+        "no": 2,
+        "text": "Explain the basics of processor and basic formats of data representation."
+      },
+      {
+        "no": 3,
+        "text": "Perform fixed and floating point arithmetic operations."
+      },
+      {
+        "no": 4,
+        "text": "Describe the basic concepts of control design and pipeline performance."
+      },
+      {
+        "no": 5,
+        "text": "Explain the architecture and functionality of central processing unit."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Design Methodology: System Design – System representation, Design Process, the gate level (revision), the register level components and PLD (revision), register level design The Processor Level: Processor level components, Processor level design."
+      },
+      {
+        "no": 2,
+        "text": "Processor basics: CPU organization- Fundamentals, Additional features Data Representation - Basic formats, Fixed point numbers, Floating point numbers. Instruction sets - Formats, Types, Programming considerations."
+      },
+      {
+        "no": 3,
+        "text": "Data path Design: Fixed point arithmetic - Addition and subtraction, Multiplication and Division, Floating point arithmetic, pipelining."
+      },
+      {
+        "no": 4,
+        "text": "Control Design: basic concepts - introduction, hardwired control, Micro programmed control -introduction, multiplier control unit, CPU control unit, Pipeline control- instruction pipelines, pipeline performance."
+      },
+      {
+        "no": 5,
+        "text": "Memory organization: Multi level memories, Address translation, Memory allocation, Caches - Main features, Address mapping, structure vs performance, System Organization: Communication methods- basic concepts, bus control. Introduction to VHDL."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John P Hayes \"Computer Architecture and Organization\", 3rd Edition McGraw Hill Publication. (2017)"
+      },
+      {
+        "no": 2,
+        "book": "M Morris Mano, \"Computer System Architecture\", 3rd Edition, Pearson (2017)"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Carl Hamacher, ZvonkoVranesic and SafwatZaky, \"Computer Organization and Embedded Systems\", McGraw Hill Publication. (2009)"
+      },
+      {
+        "no": 2,
+        "book": "David A. Patterson and John L. Hennessy, \"Computer Organization and Design: The Hardware/Software Interface\", Elsevier Publication. (2007)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32",
+    "source_scheme_line": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (NEC 012 Computer Architecture and Organization)",
+    "source_history": "btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (first ingestion 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ece_syllabus_2016-17.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (P, lpu, name_print, codes+NEC 012); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (unit1, co1, co2, co3, co4, co5, T, credit...); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (unit1, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks, textbooks...); NEC012 ownership recorded per the 2016-17 print (code-reassigned NEC012: owned by computer-organization-and-architecture; name identity -> computer-architectur); REC052 ownership recorded per the 2018-19 print (code-reassigned REC052: owned by computer-organization-and-architecture; name identity -> computer-architectur); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (unit1, unit5, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks...); 2018-19: detailed syllabus ingested/verified from btech_ei_y3_scheme-syllabus_2018-19.pdf (unit1, unit5, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks...); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (unit1, T, credit, sessional_ct, sessional_ta, ese_te_pe, total_marks, textbooks...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ece_syllabus_2016-17.pdf): Printed heading 'TextBooks:' (no space) for this subject. | Code NEC012 prints on this subject in the 2016-17 scheme, but the code is owned by computer-organization-and-architecture from its 2023-24 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.57 < 0.84 = different subject, not a print variant) | Print quirks (btech_ece_syllabus_2016-17_2.pdf): Books header prints 'TextBooks:' (no space) on p.17. | Text book 1 prints no comma after 'John P Hayes'; spacing artifacts kept: 'Micro programmed control -introduction', 'Pipeline control- instruction', 'methods- basic'. | Print quirks (btech_ece_syllabus_2020-21.pdf): Reference Book 1 prints 'ZvonkoVranesic and SafwatZaky' without spaces between names. | Unit IV prints 'Micro     programmed control' with a wide gap in the print; transcribed with a single space. | Text Book 2 prints misplaced punctuation: '3rd Edition ,Pearson,. (2017)'. | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Books print with straight double quotes; transcribed as decoded. | Elective pool: DEPTT ELECTIVE COURSE–1 (scheme row 'REC051-055 Deptt. Elective Course 1', 3--1--0). | Print quirks (btech_ei_syllabus_2020-21.pdf): Unit I print runs 'register level design The Processor Level:' with no separator punctuation (line wrap) — joined verbatim; Unit IV prints 'Micro programmed control -introduction'; Unit V prints 'programmimg' (sic); Text Book 2 prints '3rd Edition ,Pearson,. (2017)' — all verbatim. | Title prints in title case 'Computer Architecture and Organization' (unlike other headers which print in capitals). | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): Header prints 'TextBooks:' joined without space (p.13). | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Reference book 1 prints 'ZvonkoVranesic' and 'SafwatZaky' without spaces — verbatim.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

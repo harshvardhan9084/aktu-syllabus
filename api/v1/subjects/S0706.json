@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0706",
+    "subject_id": "cryptography-network-security-lab",
+    "subject": "Cryptography & Network Security Lab",
+    "subject_name_print": "Cryptography & Network Security Lab",
+    "primary_code": "RIT751",
+    "all_codes": [
+      "RIT751",
+      "EIT751"
+    ],
+    "code_history_all": "RIT751 (2019-20, sem-7) -> EIT751 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a C program that contains a string (char pointer) with a value \\Hello World’. The program should XOR each character in this string with 0 and displays the result."
+      },
+      {
+        "no": 2,
+        "exp": "Write a C program that contains a string (char pointer) with a value \\Hello World’. The program should AND or and XOR each character in this string with 127 and display the result"
+      },
+      {
+        "no": 3,
+        "exp": "Write a Java program to perform encryption and decryption using the following algorithms: a) Ceaser Cipher b) Substitution Cipher c) Hill Cipher"
+      },
+      {
+        "no": 4,
+        "exp": "Write a Java program to implement the DES algorithm logic"
+      },
+      {
+        "no": 5,
+        "exp": "Write a C/JAVA program to implement the BlowFish algorithm logic"
+      },
+      {
+        "no": 6,
+        "exp": "Write a C/JAVA program to implement the Rijndael algorithm logic."
+      },
+      {
+        "no": 7,
+        "exp": "Using Java Cryptography, encrypt the text “Hello world” using BlowFish. Create your own key using Java keytool."
+      },
+      {
+        "no": 8,
+        "exp": "Write a Java program to implement RSA Algoithm"
+      },
+      {
+        "no": 9,
+        "exp": "Implement the Diffie-Hellman Key Exchange mechanism using HTML and JavaScript. Consider the end user as one of the parties (Alice) and the JavaScript application as other party (bob)."
+      },
+      {
+        "no": 10,
+        "exp": "Calculate the message digest of a text using the SHA-1 algorithm in JAVA."
+      },
+      {
+        "no": 11,
+        "exp": "Calculate the message digest of a text using the SHA-1 algorithm in JAVA."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (Cryptography & Network Security Lab)",
+    "source_history": "btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (first ingestion 2019-20); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_it_y4_syllabus-cbcs_2019-20.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+EIT751)",
+    "notes": "Print quirks (btech_it_y4_syllabus-cbcs_2019-20.pdf): Lab list printed under preamble “The following programs may be developed -” (p.5). | Print typos kept verbatim: '\\Hello World’' (curly-quote decode artifact in print), 'Ceaser Cipher', 'BlowFish', 'RSA Algoithm'. | Experiments 10 and 11 are printed identically (duplicate print, p.5). | Scheme table row (p.2) prints 50, [one blank cell], 50, 100 — read as ESE 50, Sessional 50, Total 100 per TOTAL-row cross-check (ESE column total 450). | No unit theory printed (lab by design); no COs/objectives printed. | Print quirks (btech_y3-4_syllabus_2010-11.pdf): scheme-row extraction empty",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "data": {
+    "rr_id": "S2033",
+    "subject_id": "natural-language-processing",
+    "subject": "Natural Language Processing",
+    "subject_name_print": "NATURAL LANGUAGE PROCESSING | detailed-doc print: Natural Language Processing | detailed-doc print: Natural Language Processing (KC072) | detailed-doc print: NATURAL LANGUAGE PROCESSING | detailed-doc print: NATURAL LANGUAGE PROCESSING | detailed-doc",
+    "primary_code": "BCAI052",
+    "all_codes": [
+      "BCAI052",
+      "KAI052",
+      "KCS072",
+      "KC072",
+      "NIT-080",
+      "ECS-086",
+      "KOE088",
+      "BOE089"
+    ],
+    "code_history_all": "KAI052 'Natural Language Processing' (2022-23 CSE-AI, sem-5 Dept. Elective-II member, 3-0-0 slot, 3 cr) - first print in registry; BCAI052 (2024-25 AIML, sem-5 DE-II slot, 3-1-0, 4 cr) - latest print -> KCS072 (2024-25) - codes printed with detailed syllabus in btech_ai-ds_y4_syllabus_2024-25.pdf -> KC072 (2024-25) - codes printed with detailed syllabus in btech_csd_y4_syllabus_2024-25.pdf -> NIT-080 (2016-17) - codes printed with detailed syllabus in btech_it_syllabus_2016-17.pdf -> ECS-086 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf -> KOE088 (2021-22) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2021-22.pdf -> BOE089 (2025-26) - codes printed with detailed syllabus in btech_y4s8_open-elective-3-4-list_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme (elective slot): sessional CT 20 + TA 10 (=30), ESE 70, total 100. Detailed-syllabus header prints 3-0-0 while the 2024-25 Dept. Elective slot prints 3-1-0 / 4 cr - slot adopted (4-credit arithmetic requires L+T=4).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To learn the fundamentals of natural language processing"
+      },
+      {
+        "no": 2,
+        "text": "To understand the use of CFG and PCFG in NLP"
+      },
+      {
+        "no": 3,
+        "text": "To understand the role of semantics of sentences and pragmatic"
+      },
+      {
+        "no": 4,
+        "text": "To Introduce Speech Production And Related Parameters Of Speech."
+      },
+      {
+        "no": 5,
+        "text": "To Show The Computation And Use Of Techniques Such As Short Time Fourier Transform, Linear Predictive Coefficients And Other Coefficients In The Analysis Of Speech."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K2\", \"K1/K2\", \"K3/K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Natural Language Understanding: The study of \nLanguage, \nApplications \nof \nNLP, \nEvaluating \nLanguage \nUnderstanding Systems, Different levels of Language Analysis, \nRepresentations and Understanding, Organization of Natural \nlanguage Understanding Systems, Linguistic Background: An \noutline of English syntax."
+      },
+      {
+        "no": 2,
+        "text": "Introduction to semantics and knowledge representation, some \napplications like machine translation, database interface."
+      },
+      {
+        "no": 3,
+        "text": "Grammars and Parsing: Grammars and sentence Structure, Top-\nDown and Bottom-Up Parsers, Transition Network Grammars, \nTop- Down Chart Parsing. Feature Systems and Augmented \nGrammars: Basic Feature system for English, Morphological \nAnalysis and the Lexicon, Parsing with Features, Augmented \nTransition Networks."
+      },
+      {
+        "no": 4,
+        "text": "Grammars for Natural Language: Auxiliary Verbs and Verb \nPhrases, Movement Phenomenon in Language, Handling questions \nin Context-Free Grammars. Human preferences in Parsing, \nEncoding uncertainty, Deterministic Parser."
+      },
+      {
+        "no": 5,
+        "text": "Ambiguity Resolution: Statistical Methods, Probabilistic Language \nProcessing, Estimating Probabilities, Part-of Speech tagging, \nObtaining \nLexical \nProbabilities, \nProbabilistic \nContext-Free \nGrammars, Best First Parsing. Semantics and Logical Form, Word \nsenses and Ambiguity, Encoding Ambiguity in Logical Form."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Akshar Bharti, Vineet Chaitanya and Rajeev Sangal, “NLP: A Paninian Perspective”, Prentice Hall, New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "James Allen, “Natural Language Understanding”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "D. Jurafsky, J. H. Martin, “Speech and Language Processing”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "L. M. Ivansca, S. C. Shapiro, “Natural Language Processing and Language Representation”, AAAI Press, 2000."
+      },
+      {
+        "no": 5,
+        "book": "T. Winograd, Language as a Cognitive Process, Addison-Wesley."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 4,
+        "book": "Daniel Jurafsky And James H Martin, “Speech And Language Processing – An Introduction To Natural Language Processing, Computational Linguistics, And Speech Recognition”, Pearson Education, 2002."
+      },
+      {
+        "no": 5,
+        "book": "Frederick Jelinek, “Statistical Methods Of Speech Recognition”, MIT Press, 1997."
+      },
+      {
+        "no": 6,
+        "book": "Breck Baldwin, ―Language Processing with Java and LingPipe Cookbook, Atlantic Publisher, 2015."
+      },
+      {
+        "no": 7,
+        "book": "Richard M Reese, ―Natural Language Processing with Java, OReilly Media, 2015."
+      },
+      {
+        "no": 8,
+        "book": "Nitin Indurkhya and Fred J. Damerau, ―Handbook of Natural Language Processing, Second Edition, Chapman and Hall/CRC Press, 2010."
+      },
+      {
+        "no": 9,
+        "book": "Tanveer Siddiqui, U.S. Tiwary, ―Natural Language Processing and Information Retrieval, Oxford University Press, 2008."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": "CG-DE2-CSEAI-3Y;CG-DE2-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-II (Sem-V): the five printed members (KML051, KAI052, KCS056, KAI053, KCS502) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document. || [CG-DE2-AIML-3Y] Departmental Elective-II (Sem-V, AIML 2024-25): the four printed members (BCAM051, BCAI052, BCS056, BCS057) form the basket; the scheme slot counts ONE of them (3-1-0, CT 20 + TA 10, TE 70, total 100, 4 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.15-16; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted; btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-5 (Dept. Elective-II slot, 3-1-0 / 100 / 4 cr) + p.3 (Departmental Elective-II list, member 2)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.14-15 (text superseded by the 2024-25 print (unit3 updated)); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-5 (Dept. Elective-II slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-II list, member 2); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ai-ds_y4_syllabus_2024-25.pdf#d0af03923e1b8b64 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11); btech_y4s8_open-elective-3-4-list_2021-22.pdf#7638826dcfb8d329 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y4s8_open-elective-3-4-list_2025-26.pdf#ef8c5f5c23a8dc17 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-II member) with full detailed syllabus (5 COs, 5 units, 9 textbooks).; v6 merge (2024-25 AIML doc): code KAI052 -> BCAI052; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; elective basket += CG-DE2-AIML-3Y; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit3, unit4, unit5, co5, T, credit, lpu...); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y4_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co5, sessional_ct, sessional_ta...); 2024-25: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2024-25.pdf (textbooks, name_print, codes+KC072); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit1, unit2, unit4, unit5, sessional_ct, sessional_ta, sessional_total, ese_te_pe...); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit1, unit4, unit5, co4, co5, T, credit, textbooks...); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit4, unit5, co4, co5, T, credit, textbooks, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (codes+NIT-080); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-086); 2021-22: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2021-22.pdf (codes+KOE088); 2025-26: detailed syllabus ingested/verified from btech_y4s8_open-elective-3-4-list_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, T, textbooks, session=2025-26...); W9b(W9b/SCHEME_LATEST_PRINT): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "Book no.6 carries a duplicated printed enumeration ('6. 1. Breck Baldwin, ...') kept as-is. Unit V prints two sentence fragments with no connecting text ('Speech Distortion Measures- Mathematical And Perceptual' / 'Real World NLP Challenges-...') - transcribed as printed.; 2024-25 unit-III prints 'sectional restrictions' where 2022-23 printed 'selectional restrictions' - the only textual delta in the subject (containment otherwise 100%). 'sectional' is kept as printed by the latest doc. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 2 under the printed 'Departmental Elective-II' pool on p.3. | Unit-V text ends 'Real World NLP Challenges-Information Extraction and Question Answering,Dialog Engines,Optimization,Parallelization and batch processing' followed by blank lines before the '08' lecture count (as printed; possible truncated print). | Text-book item 6 prints '1. Breck Baldwin, ―Language Processing with Java and LingPipe Cookbook...' (a duplicate '1.' numbering inside item 6); kept verbatim. | Printed typos kept verbatim: 'OReilly', 'Tokenization,Math', 'Representation,Zipf’s', 'Answering,Dialog', 'Measures– Mathematical'. | Book titles print typographic double-dash glyphs (―) transcribed verbatim. | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Book 6 printed with doubled numbering '6.' then '1.' ('6. 1. Breck Baldwin, ...') - verbatim (p.16). | Book 4's title is split across the page break pp.15→16 ('...An Introduction To Natural Language' / 'Processing, Computational Linguistics, And Speech Recognition...'); joined at the page break. | Text-layer dash artifact '―' before several book titles (printed long-dash). | Unit-V lecture count '08' printed after blank gap (p.15). | L-T-P/credit/marks recorded from the printed Dept. Elective-II slot scheme row (p.2); subject's own DETAILED SYLLABUS prints 3-0-0 (p.15). | Departmental Elective-II membership: list printed on p.3 (2. KAI052). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.16 Unit-III prints 'sectional restrictions' (usually 'selectional restrictions'), kept verbatim. | p.16 Unit-V text appears to interleave two fragments ('Speech Distortion Measures– Mathematical and Perceptual' + 'Real World NLP Challenges-...') - transcribed verbatim; page-image rendering unavailable in sub-agent context. | p.17 text books list prints numbered slots 1-9 with titles flowing after; an inline '1.' precedes item 6 (Breck Baldwin) - typesetting artifact; titles transcribed in order as items 1-9. | Listed as Departmental Elective-II (pool list p.3; Sem-V scheme row 5 prints only 'Dept. Elective-II' in codes column). | Print quirks (btech_ai-ds_y4_syllabus_2024-25.pdf): p.6: books 4-9 printed directly under the continuing numbered list with no separate 'Reference books:' heading; PyMuPDF block order on p.6 emits items 4-9 before the 'Text books:' heading (visual y-order is heading, 1-3, then 4-9). | p.5 Unit-IV: line-end hyphen 'Filter- Bank' reconstructed as 'Filter-Bank' (hyphen wrap). | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): Subject heading on p.5 prints code as '(KC072)' — missing 'S' (verified on page image OCR); p.3 Departmental Elective-IV pool list prints 'KCS072'. Both printed codes recorded. | p.3 pool list prints subject name as 'Natural language processing' (lowercase p). | Unit IV line-end hyphen wrap 'Filter- Bank' rejoined as 'Filter-Bank' (compound broken across lines in print). | Text books block printed on p.6, continuing from units on p.5 (same subject). | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): p.16 heading prints the code as 'BCAI 052' (with space); scheme row/list print 'BCAI052' | Textbook numbering misaligned in print: numbers '1.'-'9.' are stacked with no aligned titles, then the nine titles follow as an unnumbered block; title 6 carries a stray '1.' prefix (kept verbatim); titles recorded in printed order | Unit-V text appears jumbled/truncated in print ('Speech Distortion Measures– Mat | W9b scheme adjudication (latest print wins / print-proved extraction error)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_W9b/SCHEME_LATEST_PRINT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

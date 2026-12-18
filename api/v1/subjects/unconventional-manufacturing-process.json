@@ -1,0 +1,108 @@
+{
+  "data": {
+    "rr_id": "S2961",
+    "subject_id": "unconventional-manufacturing-process",
+    "subject": "Unconventional Manufacturing Process",
+    "subject_name_print": "UNCONVENTIONAL MANUFACTURING PROCESSES",
+    "primary_code": "RAE054",
+    "all_codes": [
+      "RAE054",
+      "RAE014",
+      "EME-012"
+    ],
+    "code_history_all": "RAE054 (2018-19, sem-5) / RAE014 (2018-19, sem-5) -> EME-012 (2009-10) - codes printed with detailed syllabus in btech_me-pe_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Limitations of conventional manufacturing process, need of unconventionalmanufacturing processes & its classification and its future possibilities. Electronic-device Manufacturing: Brief description of Diffusion and Photo - Lithography process for electronic-device manufacturing."
+      },
+      {
+        "no": 2,
+        "text": "Unconventional Machining Process: Principle and working and applications of unconventionalmachining process such as Electro-Discharge machining, Electro-chemical machining,ultrasonic machining, Abrasive jet machining etc."
+      },
+      {
+        "no": 3,
+        "text": "Unconventional Machining Process (continued):Principle and working and application ofunconventional machining processes such as Laser beam machining, Electron beam machining, Ultrasonic machining etc. (these can also be used for welding)."
+      },
+      {
+        "no": 4,
+        "text": "Unconventional welding processes: Explosive welding, Cladding etc. Under water welding.Metalizing, Plasma are welding/cutting, gas welding / cutting & Resistance Arce welding etc."
+      },
+      {
+        "no": 5,
+        "text": "Unconventional Forming process: Principle, working and applications of High energy formingprocess such as Explosive Forming, Electromagnetic forming, Electro-Discharge forming, water hammer forming, explosive compaction etc."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Modern Machining Processes - P.C. Pandey"
+      },
+      {
+        "no": 2,
+        "book": "Unconventional Machining - V.K. Jain."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (UNCONVENTIONAL MANUFACTURING PROCESSES)",
+    "source_history": "btech_ae_y3_syllabus_2018-19.pdf#3ca131f5fa6844d6 pp.as-drafted (first ingestion 2018-19); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ae_y3_syllabus_2018-19.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (codes+EME-012); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ae_y3_syllabus_2018-19.pdf): header prints \"RAE – 014: UNCONVENTIONAL MANUFACTURING PROCESSES\" (en-dash) - code RAE-014 conflicts with scheme/elective-list code RAE054; both recorded | heading artifact \"UNIT-18\" = UNIT-1 plus hour digit 8 | print typos preserved verbatim: \"unconventionalmanufacturing\", \"Plasma are welding/cutting\", \"Resistance Arce welding\", \"High energy formingprocess\" | only 2 books printed | single combined book list printed under 'Books and References:'; no separate reference-books list printed in this document | Print quirks (btech_me-pe_syllabus_2009-10.pdf): Page-bottom L-T-P block on p.46 ('L T P 3 1 0') is printed after EME-012's Unit-I text; EME-011 (same page) prints no L-T-P block of its own — block owner ambiguous between the two; recorded 3-1-0 which matches the DE-I scheme slot row either way. | Printed typos kept verbatim: 'Plasma are welding/cutting' (for arc), ':Principle' (missing space).",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

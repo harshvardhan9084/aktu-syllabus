@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S1627",
+    "subject_id": "integrated-circuits-lab",
+    "subject": "Integrated Circuits Lab",
+    "subject_name_print": "INTEGRATED CIRCUITS LAB",
+    "primary_code": "BEC551",
+    "all_codes": [
+      "BEC551",
+      "BEC-551",
+      "NEC-551R",
+      "EEC 551",
+      "KEC-551",
+      "REC551",
+      "KECZ-551"
+    ],
+    "code_history_all": "BEC551 (2025-26, sem-5) / BEC-551 (2025-26, sem-5) -> NEC-551R (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> EEC 551 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf -> KEC-551 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC551 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf -> KECZ-551 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Design different non-linear applications of operational amplifiers such as log, antilog amplifiers and voltage comparators."
+      },
+      {
+        "no": 2,
+        "text": "Explain and design different linear applications of operational amplifiers such as filters."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the function of waveforms generator using op-Amp."
+      },
+      {
+        "no": 4,
+        "text": "Construct multivibrator and oscillator circuits using IC555 and IC566 and perform measurements of frequency and time."
+      },
+      {
+        "no": 5,
+        "text": "Design and practically demonstrate the applications based on IC555 and IC566."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Design the following using Op-Amp: (Through Virtual Lab Link 1) a) A unity gain amplifier. b) An inverting amplifier with a gain of “A”. c) A non-inverting amplifier with a gain of “A”"
+      },
+      {
+        "no": 2,
+        "exp": "Study and design Log and antilog amplifiers."
+      },
+      {
+        "no": 3,
+        "exp": "Voltage to current and current to voltage convertors."
+      },
+      {
+        "no": 4,
+        "exp": "Second order filters using operational amplifier for: (Through Virtual Lab Link 1) a) Low pass filter of cutoff frequency 1 KHz. b) High pass filter of frequency 12 KHz."
+      },
+      {
+        "no": 5,
+        "exp": "Realization of Band pass filter with unit gain of pass band from 1 KHz to 12 KHz."
+      },
+      {
+        "no": 6,
+        "exp": "Study and design voltage comparator and zero crossing detectors."
+      },
+      {
+        "no": 7,
+        "exp": "Function generator using operational amplifier (sine, triangular & square wave)."
+      },
+      {
+        "no": 8,
+        "exp": "Design and construct astable multivibrator using IC 555 and a) Plot the output waveform b) Measure the frequency of oscillation (Through Virtual Lab Link 2)"
+      },
+      {
+        "no": 9,
+        "exp": "Design and construct a monostable multivibrator using IC 555 and a) Plot the output waveform b) Measure the time delay (Through Virtual Lab Link 2)"
+      },
+      {
+        "no": 10,
+        "exp": "Implement Schmitt Trigger Circuit using IC 555. (Through Virtual Lab Link 2)"
+      },
+      {
+        "no": 11,
+        "exp": "Implement voltage-controlled oscillator using IC566 and plot the waveform. (Through Virtual Lab Link 2)"
+      },
+      {
+        "no": 12,
+        "exp": "Study and design ramp generator using IC 566."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; #6d5edf4f56798d9b pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (INTEGRATED CIRCUITS LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested ); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NEC-551R); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC 551); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-551); 2018-19: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2018-19.pdf (codes+REC551); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_ei_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2018-19: scheme-line corroboration from btech_ei_y3_scheme-syllabus_2018-19.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-551); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Lab scheme rows print marks as TA=50, CT+TA/Sessional(SW)=50, TE/PE=50 with CT blank, Total=100 — as printed (verified against page image) | Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Lab page heading prints spaced code 'NEC- 551R'; scheme table prints 'NEC-551R'. | Experiments 3 and 6 print sub-items a.-d. inline (sub-item lines carry wide column spacing in the text layer). | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.4) prints 'Integrated circuits Lab' (lowercase c). | Printed 'convertor'/'convertors' spellings kept verbatim (items 7, 8). | Print quirks (btech_ece_syllabus_2016-17.pdf): Section heading above the lab prints 'LABOROTARY' (printed typo for LABORATORY, kept verbatim). | Quote-mark characters extracted as ‟A‟ / „A‟ / „f‟ (source-document smart-quote artifacts) kept verbatim. | Objective line prints 'MPY634 KP' with space (as printed). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.9 section header above this lab prints 'LABOROTARY' (typo for LABORATORY). | Printed note under the experiment list: 'Note: All listed experiments are compulsory. In addition to it, the Institutes may include more experiments based on the expertise.' | Quote glyph artifacts around 'A' in exp 6b ('‟A‟') and 6c ('„A‟') transcribed as printed. | Experiments 3 and 6 have printed lettered sub-items a-d / a-e, inlined with markers in exp text. | Print quirks (btech_ece_syllabus_2020-21.pdf): No unit-wise theory is printed; only 'SUGGESTIVE LIST OF EXPERIMENTS'. | Lab marks cells print '25 25 50' with CT/TA blank; recorded PS 25 + PE 25 = Total 50 (see doc-level quirk on End-Semester sub-column ambiguity). | Printed after the experiment list: 'Virtual Lab Link: 1. http://vlabs.iitkgp.ernet.in/be/exp17/index.html 2. http://hecoep.vlabs.ac.in/Experiment8/Theory.html?domain=ElectronicsandCommunications&lab=Hybrid%20Electronics%20Lab' and 'Available on: http://www.vlab.co.in/broad-area-electronics-and-communications' (URL 2 wraps across printed lines). | Verbatim spellings kept: 'convertors' (experiments 3), 'IC566' without hyphen (experiments 11-12), 'op-Amp' (CO3). | Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Scheme table (p.2) prints name 'Integrated Circuits Lab'. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Lab header block prints 'BEC-551 INTEGRATED CIRCUITS LAB 0L:0T:2P 1 Credit'. | Experiments list header printed 'SUGGESTIVE LIST OF EXPERIMENTS:'. | CO1 prints 'antilogamplifiers' (sic). | Scheme row (p.2): CT/TA/CT+TA printed blank; Sessional (SW)(TS/PS)=50, ESE TE/PE=50, Total=100 (column mapping per table arithmetic; see document quirk). | Print quirks (btech_ei_syllabus_2020-21.pdf): Lab marks print under scheme columns PS 25 / PE 25 with grand Total 50 (CT/TA/TE blank) — recorded verbatim in marks. | Virtual Lab Link (printed): 1. http://vlabs.iitkgp.ernet.in/be/exp17/index.html 2. http://hecoep.vlabs.ac.in/Experiment8/Theory.html?domain=ElectronicsandCommunications&lab=Hybrid%20Electronics%20Lab ; 'Available on: http://www.vlab.co.in/broad-area-electronics-and-communications'. | Lab page prints no text/reference book block — only the experiment list, virtual-lab links and COs. | Print quirks (btech_ei_y3_scheme-syllabus_2018-19.pdf): Only lab in the document with a printed 'Objective: - ...' (p.10). | Smart-quote decode artifacts printed: '‟A‟', '„A‟', '„f‟' in items 6-7 (kept verbatim). | Note print (p.10): Note: All listed experiments are compulsory. In addition to it, the Institutes may include more experiments based on the expertise. | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Virtual-lab URL 2 is line-wrapped mid-word in the print ('ElectronicsandCommunicati ons'); the wrap is joined without a space to restore the URL — noted here, nothing else altered. | Print quirks (): scheme-row extraction empty | Print quirks (): URL for Virtual Lab Link 2 is broken across lines: 'http://hecoep.vlabs",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

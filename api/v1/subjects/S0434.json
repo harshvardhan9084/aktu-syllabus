@@ -1,0 +1,119 @@
+{
+  "data": {
+    "rr_id": "S0434",
+    "subject_id": "cad-of-electronics-lab",
+    "subject": "CAD of Electronics Lab",
+    "subject_name_print": "EEC-553 CAD OF ELECTRONICS LAB | detailed-doc print: NEC-653 CAD OF ELECTRONICS LAB | detailed-doc print: CAD OF ELECTRONICS LAB",
+    "primary_code": "EEC 653",
+    "all_codes": [
+      "EEC 653",
+      "NEC-653",
+      "NEC 653"
+    ],
+    "code_history_all": "EEC 653 (2009-10, sem-6) -> NEC-653 + NEC 653 (2016-17) - codes printed with detailed syllabus in btech_ece_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "(a)Transient Analysis of BJT inverter using step input. (b)DC Analysis (VTC) of BJT inverter with and without parameters."
+      },
+      {
+        "no": 2,
+        "exp": "(a)Transient Analysis of NMOS inverter using step input. (b)Transient Analysis of NMOS inverter using pulse input. (c)DC Analysis (VTC) of NMOS inverter with and without parameters."
+      },
+      {
+        "no": 3,
+        "exp": "(a) Analysis of CMOS inverter using step input. (b)Transient Analysis of CMOS inverter using step input with parameters. (c)Transient Analysis of CMOS inverter using pulse input. (d)Transient Analysis of CMOS inverter using pulse input with parameters. (e)DC Analysis (VTC) of CMOS inverter with and without parameters."
+      },
+      {
+        "no": 4,
+        "exp": "Transient & DC Analysis of NOR Gate inverter."
+      },
+      {
+        "no": 5,
+        "exp": "Transient & DC Analysis of NAND Gate."
+      },
+      {
+        "no": 6,
+        "exp": "VHDL Experiments a. Synthesis and simulation of Full Adder. b. Synthesis and Simulation of Full Subtractor. c. Synthesis and Simulation of 3 X 8 Decoder. d. Synthesis and Simulation of 8 X 1 Multiplexer. e. Synthesis and Simulation of 9 bit odd parity generator. f. Synthesis and Simulation of Flip Flop (D, and T)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (EEC-553 CAD OF ELECTRONICS LAB)",
+    "source_history": "btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (first ingestion 2009-10); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ece_syllabus_2009-10.pdf; 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17.pdf (L, T, sessional_ct, sessional_ta, experiments, name_print, codes+NEC-653,NEC 653); 2016-17: detailed syllabus ingested/verified from btech_ece_syllabus_2016-17_2.pdf (experiments, name_print)",
+    "notes": "Print quirks (btech_ece_syllabus_2009-10.pdf): CODE CONFLICT (printed): scheme row (p.5) prints 'EEC 653 CAD of Electronics Lab' but the detail header (p.31) prints 'EEC-553 CAD OF ELECTRONICS LAB' — both printed forms recorded in codes. Evidence conclusive that these are the same subject (identical name, Semester-VI practical position between Communication Lab – II and DSP Lab); EEC 653 is the scheme-row code for the semester-VI lab, EEC-553 is a detail-page print artifact. | Experiments are printed in two groups with their own numbering: 'PSPICE Experiments' 1-5 (p.31) and 'VHDL Experiments' 1-6 (pp.31-32); group attribution kept in a 'group' key per experiment. | VHDL items continue onto p.32 (items 5-6). | No objective line printed for this lab. | Code EEC553 prints on this subject in the 2009-10 scheme, but the code is owned by microprocessors-lab from its 2016-17 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.43 < 0.84 = different subject, not a print variant) | Print quirks (btech_ece_syllabus_2016-17.pdf): Scheme table (p.3) prints code 'NEC 653 CAD of Electronics Lab'; detail header (p.14) prints 'NEC-653 CAD OF ELECTRONICS LAB' (hyphenated) — both variants recorded. | Experiment numbering: items 1-4 under 'PSPICE Experiments' on p.14, items 5-6 continue on p.15 with '6. VHDL Experiments' (printed layout; experiment 5 'Transient & DC Analysis of NAND Gate.' sits between the two sub-headings). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.14 heading prints 'NEC-653 CAD OF ELECTRONICS LAB' (code with dash 'NEC-653'). | Printed structure: sub-header 'PSPICE Experiments' precedes numbered items 1-5 (items 1-3 have printed lettered sub-parts (a)-(e) with varying spacing '(a)Transient' vs '(a) Analysis'); item 6 prints the number '6.' followed by the sub-header 'VHDL Experiments' with lettered sub-items a-f (recorded verbatim). | Items 4 and 5 print simply 'Transient & DC Analysis of NOR Gate inverter.' / 'Transient & DC Analysis of NAND Gate.' under the PSPICE Experiments sub-header.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

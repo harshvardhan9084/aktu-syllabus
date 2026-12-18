@@ -1,0 +1,309 @@
+{
+  "data": {
+    "rr_id": "S0307",
+    "subject_id": "basics-of-database-management-systems",
+    "subject": "Basics of Database Management Systems",
+    "subject_name_print": "BASICS OF DATABASE MANAGEMENT SYSTEM | detailed-doc print: Basics of Data Base Management System (BOE067) | detailed-doc print: Basics of Data Base Management System (BOE067) | detailed-doc print: BASICS OF DATA BASE MANAGEMENT SYSTEM | detailed-doc ",
+    "primary_code": "BOE307",
+    "all_codes": [
+      "BOE307",
+      "BOE407",
+      "BOE307H",
+      "BOE407H",
+      "BOE067",
+      "KOE-067"
+    ],
+    "code_history_all": "BOE307 (2023-24) / BOE407 (2023-24) / BOE307H (2023-24) / BOE407H (2023-24) -> BOE067 (2024-25) - codes printed with detailed syllabus in btech_ce-cst-cse_y3_syllabus_2024-25.pdf -> KOE-067 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2023-24",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the features of a database system and its application and compare various types of data models."
+      },
+      {
+        "no": 2,
+        "text": "Construct an ER Model for a given problem and transform it into a relation database schema."
+      },
+      {
+        "no": 3,
+        "text": "Formulate solution to a query problem using SQL Commands, relational algebra, tuple calculus and domain calculus."
+      },
+      {
+        "no": 4,
+        "text": "Explain the need of normalization and normalize a given relation to the desired normal form."
+      },
+      {
+        "no": 5,
+        "text": "Explain different approaches of transaction processing and concurrency control."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K5/K6\", \"K5/K6\", \"K2/K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: An overview of database management system, database system vs file system, database system concepts and architecture, views of data – levels of abstraction, data models, schema and instances, data independence, database languages and interfaces, data definition languages, DML, overall database structure, transaction management, storage management, database users and administrator.\nData Modeling using the Entity Relationship Model: ER model concepts, notation for ER diagram, mapping constraints, keys, concepts of super key, candidate key, primary key, generalization, aggregation, reduction of an ER diagrams to tables, extended ER model, relationships of higher degree."
+      },
+      {
+        "no": 2,
+        "text": "Relational Database Concepts: Introduction to relational database, relational database structure, relational model terminology – domains, attributes, tuples, relations & relational database schema, integrity constraints, entity integrity, referential integrity, keys constraints, domain constraints, Relational algebra - relational calculus, tuple and domain calculus, basic operations – selection and projection, set-theoretic operations, join operations.\nData Base Design & Normalization: Functional dependencies, normal forms, first, second, & third normal forms, BCNF, inclusion dependence, loss less join decompositions, normalization using FD, MVD, and JDs, alternative approaches to database design"
+      },
+      {
+        "no": 3,
+        "text": "Structured Query Language (SQL): Basics of SQL, DDL, DML, DCL, advantage of SQL, SQL data type and literals, types of SQL commands, SQL operators and their procedure, tables – creation & alteration, defining constraints, views and indexes, queries and sub queries, aggregate functions, built-in functions, insert, update and delete operations, joins, unions, intersection, minus, transaction control commands.\nPL/SQL: Introduction, features, syntax and constructs, SQL within Pl/SL, DML in PL/SQL Cursors, stored procedures, stored function, database triggers, indices"
+      },
+      {
+        "no": 4,
+        "text": "Transaction Processing Concepts: Transaction concepts, properties of transaction, testing of serializability, Serializability of schedules, conflict & view serializable schedule, recoverability, recovery from transaction failures, two-phase commit protocol, log based recovery, checkpoints, deadlock handling.\nConcurrency Control Techniques: Concurrency control, locking techniques for concurrency control, time stamping protocols for concurrency control, validation based protocol, multiple granularity, multi-version schemes, recovery with concurrent transaction."
+      },
+      {
+        "no": 5,
+        "text": "Database Security – Types of security, system failure, backup & recovery techniques, authorization & authentication, system policies, levels of security – physical, OS, network & DBMS, privileges – grant & revoke.\nRecent Trends in Database Management Systems: Centralized and Client-Server Architectures, Distributed Databases, Object-Oriented Database, Spatial & Temporal Databases, Decision Support Systems, Data Analysis, Data Mining & Warehousing, Data Visualization, Mobile Databases, OODB & XML Databases, Multimedia & Web Databases, Spatial and Geographical Databases, Web and Mobile Databases, Active Databases"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Elmasri, Navathe, “Fundamentals of Database System”, Addison Wesley."
+      },
+      {
+        "no": 2,
+        "book": "Korth, Silbertz, Sudarshan, “Database Concepts”, Mc Graw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Bipin C. Desai, “An Introduction to Database System”, Galgotia Publication."
+      },
+      {
+        "no": 4,
+        "book": "Majumdar & Bhattacharya, “Database Management System”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Date C.J., “An Introduction to Database System”, Addison Wesley."
+      },
+      {
+        "no": 6,
+        "book": "Ramakrishnan, Gehrke, “Database Management System”, McGraw Hill."
+      },
+      {
+        "no": 7,
+        "book": "Atul Kahate, “Introduction to Database Management Systems”, Pearson Education."
+      },
+      {
+        "no": 8,
+        "book": "Paul Beynon Davies, “Database System”, Palgrave Macmillan."
+      },
+      {
+        "no": 9,
+        "book": "Bharti P.K., “ An Introduction to Database Systems”, JPNP."
+      },
+      {
+        "no": 10,
+        "book": "Rajesh Narang, “Database Management System”, PHI."
+      },
+      {
+        "no": 11,
+        "book": "Singh, S.K., “Database System Concepts – design & application”, Pearson Education."
+      },
+      {
+        "no": 12,
+        "book": "Leon & Leon, “Database Management Systems”, Vikas Publishing House."
+      },
+      {
+        "no": 13,
+        "book": "O’Neil, “Databases”, Elsevier Pub."
+      },
+      {
+        "no": 14,
+        "book": "Ivan Bayross, “SQL, PL/SQL – The Programming Language of Oracle”, BPB Publications."
+      },
+      {
+        "no": 15,
+        "book": "P.S. Deshpande, “SQL and PL/SQL for Oracle 10g, Black Book”, Dreamtech Press."
+      },
+      {
+        "no": 16,
+        "book": "George Koch, Kevin Loney, “Oracle: The Complete Reference”, McGraw Hill."
+      },
+      {
+        "no": 17,
+        "book": "Coronel, Morris and Rob, “Database Principles: Fundamentals of Design, Implementation and Management”, Cengage Learning."
+      },
+      {
+        "no": 18,
+        "book": "Gillenson, Paulraj Ponniah, “Introduction to Database Management”, Wiley."
+      },
+      {
+        "no": 19,
+        "book": "G. K. Gupta, “Database Management Systems”, McGraw Hill."
+      },
+      {
+        "no": 20,
+        "book": "Shraman Shah, “Oracle for Professional”, SPD."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except CSE and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; #ff5f0fe097f3f4bd pp.as-drafted; #a7b5fe659acf462d pp.as-drafted; #f987c26d1e14903f pp.as-drafted; btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted; btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted; btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (7. BOE307/ BOE407 BOE307H/BOE407H Basics of Database Management Systems — Any Engg. Branch except CSE and allied branche)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); #ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested ); #a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested ); #f987c26d1e14903f pp.as-drafted (detailed syllabus ingested ); btech_y3s6_open-elective-1-aicte_2020-21.pdf#ff5f0fe097f3f4bd pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2020-21.pdf#a7b5fe659acf462d pp.as-drafted (detailed syllabus ingested 2020-21); btech_y3s6_open-elective-1_2024-25.pdf#f987c26d1e14903f pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KOE-067); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (unit1, unit2, name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_y3s6_open-elective-1-aicte_2020-21.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_y3s6_open-elective-1_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_y3s6_open-elective-1_2024-25.pdf (session=2024-25, name_print)",
+    "notes": "Print quirks: KL column prints Bloom-verb words (Understanding/Create/Apply/Analyze/Analyze) instead of K-codes | Text books item 3 prints the 'Reference Books' label inline at its end ('…Addision Wesley Reference Books'); stray '8.' printed inside item 4 ('…Gagotia Publications 8. Majumdar & Bhattacharya…') — span-verified genuine print | Item 5 prints 'RAMAKRISHNAN\"Database Management Systems\", McGraw Hill' (missing opening quote/comma) — kept verbatim | 'Addision Wesley' spelling kept verbatim (items 1 and 3) | Cover name 'Basics of Database Management Systems' vs section heading 'BASICS OF DATABASE MANAGEMENT SYSTEM' (plural SYSTEMS only on cover) | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): KL column prints Bloom-verb words (Understanding/Create/Apply/Analyze/Analyze) instead of K-codes | Text books item 3 prints the 'Reference Books' label inline at its end ('…Addision Wesley Reference Books'); stray '8.' printed inside item 4 ('…Gagotia Publications 8. Majumdar & Bhattacharya…') — span-verified genuine print | Item 5 prints 'RAMAKRISHNAN\"Database Management Systems\", McGraw Hill' (missing opening quote/comma) — kept verbatim | 'Addision Wesley' spelling kept verbatim (items 1 and 3) | Cover name 'Basics of Database Management Systems' vs section heading 'BASICS OF DATABASE MANAGEMENT SYSTEM' (plural SYSTEMS only on cover) | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Book list printed under combined heading 'Text Books and References:' (no separate reference list). | Unit-III overflows onto page 36: printed continuation 'PL/SQL Cursors, stored procedures, stored function, database triggers, indices' follows 'DML in' (the Proposed Lecture 08 prints between the two fragments) - merged verbatim into unit 3. | Unit-III prints 'SQL within Pl/SL' (PL/SQL), 'theirprocedure' and 'relationaldatabase', 'decompositions,normalization' (missing spaces) - kept verbatim. | Book 1/5 print 'Addision Wesley' (Addison) - kept verbatim. | Open Elective pool list (p.35) prints code with dash 'BOE-067'; syllabus page prints 'BOE067'. | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.33-34 Unit-III spans two pages (continues 'operations, joins, unions, intersection, minus, transaction control commands. PL/SQL: ...' at top of p.34) | p.34 Unit-III prints 'SQL within Pl/SL' (typo for PL/SQL) — kept verbatim | p.34 books list printed under combined heading 'Text Books and References:'; books 4 and 16 end with double period 'McGraw Hill..' — kept verbatim | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): Unit-II prints 'vs filesystem' glue; Unit-III prints 'theirprocedure' glue and 'Pl/SL' (likely PL/SQL) — kept verbatim | Unit-III text spans the p.35→p.36 page break ('...DML in' + 'PL/SQL Cursors, stored procedures, stored function, database triggers, indices'); the lecture count '08' prints at the break | Book list printed under single heading 'Text Books and References:' (20 items, not split) | Book typos kept verbatim: 'Addision Wesley' (books 1, 5), 'Mc Graw Hill' (book 6), 'Shraman Shah' (book 20) | Print quirks (btech_csit-it_y3_syllabus_2020-21.pdf): Marks/credit from the 'Open Elective-I' slot row of the SEMESTER-VI scheme table (p.3): 3-0-0, CT 30, TA 20, Total 50, End Sem 100, Total 150, Credit 3 (open-elective pages do not print their own marks). | Unit-III spans pp.34-35: '...SQL within Pl/SL, DML in' prints at the end of p.34 and 'PL/SQL Cursors, stored procedures, stored function, database triggers, indices' continues on p.35. | Printed typo kept verbatim: 'SQL within Pl/SL' (Unit-III), 'relation database schema' (CO-2), 'Addision Wesley' (books 1, 5). | Heading prints 'Text Books and References:' — single combined list of 20 items; stored under textbooks. | Print quirks (): CO numbering printed with space: 'CO 1' through 'CO 5' | Typo in Unit III: 'SQL within Pl/SL' (should be PL/SQL) | Typo in Unit II: 'loss less join decompositions' (likely 'lossless') | Textbook 9 has leading space: | W12a (owner directive D2 2026-11-13): noted typo(s) Addision FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

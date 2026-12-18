@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S2295",
+    "subject_id": "physics-of-agricultural-systems-and-environment",
+    "subject": "Physics of Agricultural Systems and Environment",
+    "subject_name_print": "Physics of Agricultural Systems and Environment",
+    "primary_code": "AAS101H",
+    "all_codes": [
+      "AAS101H",
+      "AAS201H"
+    ],
+    "code_history_all": "AAS101H (2026-27, sem-1) / AAS201H (2026-27, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the foundational concepts and principles of quantum mechanics.\", \"To apply the laws of thermodynamics to understand the principles of energy conversion and transfer in agricultural systems.\", \"To explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts.\", \"To analyze the interactions between solar radiation, crop growth, and microclimate parameters to predict and mitigate the effects of environmental stressors on agricultural productivity and sustainability.\", \"To comprehend the principles and applications of photonics.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the foundational concepts and principles of quantum mechanics."
+      },
+      {
+        "no": 2,
+        "text": "Apply the laws of thermodynamics to understand the principles of energy conversion and transfer in agricultural systems."
+      },
+      {
+        "no": 3,
+        "text": "Explore the fundamental properties and phenomena of superconductivity and diverse applications of nano-materials, in advanced technological contexts."
+      },
+      {
+        "no": 4,
+        "text": "Interpret the interactions between solar radiation, crop growth, and microclimate parameters to predict and mitigate the effects of environmental stressors on agricultural productivity and sustainability."
+      },
+      {
+        "no": 5,
+        "text": "Comprehend the principles and applications of photonics."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Quantum Mechanics Wave-particle duality, de-Broglie concept of matter waves, wave packet, phase velocity and group velocity, Schrödinger wave equations (time-dependent and independent), particle confined in one dimensional box, wave function and its physical interpretation."
+      },
+      {
+        "no": 2,
+        "text": "Thermal Physics in Agriculture Laws of thermodynamics, conduction, convection, radiation, soil temperature, and heat transfer in soil, energy balance, evaporation."
+      },
+      {
+        "no": 3,
+        "text": "Superconductivity and Nano-materials Superconductors: Temperature dependence of resistivity and critical field in superconducting materials, Meissner effect, Type I and Type II superconductors, high temperature superconductors, application of superconductors. Nano-materials: Introduction and properties of nano-materials, basic concept of quantum dots, quantum wires and quantum well, top down and bottom-up approaches of nanofabrication, applications of nano-materials."
+      },
+      {
+        "no": 4,
+        "text": "Environmental Physics Solar radiation, crop interaction, microclimate, weather parameters, greenhouse effect, climate change, air and water pollution."
+      },
+      {
+        "no": 5,
+        "text": "Photonics Fiber Optics: Fundamental idea about optical fiber, propagation mechanism, acceptance angle and cone, numerical aperture, attenuation and attenuation coefficient in fiber. Laser: Interaction of radiation with matter (absorption, spontaneous and stimulated emission), principle of laser operation, Einstein’s coefficients, Ruby laser, He-Ne laser, laser applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Engineering Physics: Theory and Practical- Katiyar and Pandey (Wiley India)"
+      },
+      {
+        "no": 2,
+        "book": "Principles of Agricultural Engineering – A.M. Michael & T.P. Ojha"
+      },
+      {
+        "no": 3,
+        "book": "Introduction to Quantum Mechanics – David J. Griffiths (Prentice Hall)"
+      },
+      {
+        "no": 4,
+        "book": "Engineering Physics: Theory and Practical- Katiyar and Pandey (Wiley India)"
+      },
+      {
+        "no": 5,
+        "book": "Engineering Physics Theory and Experiments-Srivastava and Yadav (New Age International)"
+      },
+      {
+        "no": 6,
+        "book": "Concepts of Modern Physics - Aurthur Beiser (Mc-Graw Hill)"
+      },
+      {
+        "no": 7,
+        "book": "Engineering Physics - S K Gupta (Krishna Prakashan)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted",
+    "source_scheme_line": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (Physics of Agricultural Systems and Environment)",
+    "source_history": "btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_ag_course-structure_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_course-structure_2026-27.pdf): Printed 'Suggested Textbooks / Reference Books' is a single combined 7-item list (items 1 and 4 identical print) — not split into textbooks vs references in print. | Weightage-column cells (20%) interleave mid-prose in text layer (unit 3 page-break); relocated to weightage_print. | CO-PO Articulation Matrix printed pp.9-10 (PO1-PO11 values). | Scheme row pairs AAS101H (Sem-I) with AAS102H; detail section covers AAS101H/AAS201H (same syllabus both semesters).",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "1",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

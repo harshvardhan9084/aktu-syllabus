@@ -6,61 +6,23 @@
     "slug": "bachelor-of-hotel-management-and-catering-technology",
     "branch_rows": 7,
     "institute_count": 7,
-    "institutes": [
+    "branch_pair_count": 1,
+    "subject_count": 0,
+    "branches": [
       {
-        "institute_code": "1177",
-        "institute_rr_id": "I01223",
-        "institute_name": "IED HOTEL MANAGEMENT",
+        "branch_rr_id": "B011301",
         "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "1197",
-        "institute_rr_id": "I01241",
-        "institute_name": "BUDDHA INSTITUTE OF HOTEL MANAGEMENT",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "157",
-        "institute_rr_id": "I01389",
-        "institute_name": "INSTITUTE OF HOTEL MANAGEMENT CATERING TECHNOLOGY & APPLIED NUTRITION,MEERUT",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "159",
-        "institute_rr_id": "I01390",
-        "institute_name": "J.P.INSTITUTE OF HOTEL MANAGEMENT & CATERING TECHNOLOGY,MEERUT",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "248",
-        "institute_rr_id": "I01442",
-        "institute_name": "SAMS INSTITUTE OF HOTEL MANAGEMENT,VARANASI",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "450",
-        "institute_rr_id": "I01516",
-        "institute_name": "SRI RAMMURTI SMARAK COLLEGE OF ENGINEERING TECHNOLOGY & RESEARCH,BAREILLY",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
-      },
-      {
-        "institute_code": "548",
-        "institute_rr_id": "I01558",
-        "institute_name": "DEWAN V.S. INSTITUTE OF HOTEL MANAGEMENT & TECHNOLOGY,MEERUT",
-        "branch": "Bachelor of Hotel Management and Catering Technology",
-        "branch_rr_id": "B011301"
+        "offering_institute_count": 7,
+        "subject_count": 0,
+        "detail": "/api/v1/branches/B011301.json"
       }
-    ]
+    ],
+    "common_subjects": [],
+    "note": "Hierarchy: course -> branches -> subjects. Institutes offering this course are indexed in institutes.json / tree.json, not duplicated here."
   },
   "meta": {
-    "api_version": "1.2.0",
-    "generated_at": "2026-11-19T21:37:06+05:30",
-    "count": 7
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
   }
 }

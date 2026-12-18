@@ -1,0 +1,102 @@
+{
+  "data": {
+    "rr_id": "S0810",
+    "subject_id": "design-development-of-applications-mca",
+    "subject": "Design & Development of Applications",
+    "subject_name_print": "Design & Development of Applications",
+    "primary_code": "RCA-E11",
+    "all_codes": [
+      "RCA-E11"
+    ],
+    "code_history_all": "RCA-E11 (2017-18, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: \nIntroduction to Android, Activities and Intents, Testing and Debugging, and Backwards \nCompatibility."
+      },
+      {
+        "no": 2,
+        "text": "User Interface: \nUser Interaction and intuitive navigation, Delightful User Experience, Testing your UI"
+      },
+      {
+        "no": 3,
+        "text": "Background Tasks: \nConnect to the Internet, Notifications and Background Tasks, Triggering, Scheduling and Optimizing \nBackground Tasks"
+      },
+      {
+        "no": 4,
+        "text": "Data  Saving, Retrieving, Loading: \nStoring Data in your app, Storing Data using SQLite, Sharing Data: Content Resolvers and Content \nProviders, Loading Data using Loaders"
+      },
+      {
+        "no": 5,
+        "text": "Polish and Publish: \nPermissions and Libraries, Security best practices, Widgets, Publishing your App, Multiple Form \nFactors, Google Services, Firebase, Google Cloud Messaging,Making your app data searchable"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Trish Cornez & Richard Cornez \"Android Programming Concepts\", Jones & Bartlett Learning."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted",
+    "source_scheme_line": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (Design & Development of Applications)",
+    "source_history": "mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from mca_y2_scheme-syllabus_2017-18.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mca_y2_scheme-syllabus_2017-18.pdf): Unit numbering inconsistent: 'Unit I' vs 'Unit 2', 'Unit 3', 'Unit 4', 'Unit 5' | Double space in 'Data  Saving' | Missing space before comma in 'Messaging ,Making' | Two spaces after colon in header 'RCA-E11:  Design & Development of Applications' | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'design-development-of-applications' is owned by another course's row; id suffixed to 'design-development-of-applications-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:design-development-of-applications — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

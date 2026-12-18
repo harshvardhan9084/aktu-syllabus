@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rr_id": "S0999",
+    "subject_id": "electronics-engineering-lab",
+    "subject": "Electronics Engineering Lab",
+    "subject_name_print": "ELECTRONICS LAB | detailed-doc print: Electronics Engineering Lab | detailed-doc print: Electronics Engineering Lab | detailed-doc print: ELECTRONICS LAB | detailed-doc print: Electronics Engineering Lab | detailed-doc print: Electronics Engineering ",
+    "primary_code": "AEC251A",
+    "all_codes": [
+      "AEC151C",
+      "AEC251C",
+      "AEC151B",
+      "AEC251B",
+      "AEC151",
+      "AEC251",
+      "AEC151A",
+      "AEC251A"
+    ],
+    "code_history_all": "KEC-151P (2020-21, sem-2) / KEC-251P (2020-21, sem-2) -> AEC151C + AEC251C (2026-27) - codes printed with detailed syllabus in btech_ag_course-structure_2026-27.pdf -> AEC151B + AEC251B (2026-27) - codes printed with detailed syllabus in btech_ce_course-structure_2026-27.pdf -> AEC151 + AEC251 (2026-27) - codes printed with detailed syllabus in btech_course-structure_2026-27.pdf -> AEC151A + AEC251A (2026-27) - codes printed with detailed syllabus in btech_cse_course-structure_2026-27.pdf; KEC151P re-assigned by AKTU to Electronics Lab per the  scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model); KEC251P re-assigned by AKTU to Electronics Lab per the  scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Set up diode rectifier and regulated power supply for an electronic control circuit\", \"2. Use transistor as a switch to drive relay and control a real actuator\", \"3. Calibrate a physical sensor (temperature, light) and condition its output using an op-amp\", \"4. Verify logic gate truth tables and understand basic digital control logic\", \"5. Demonstrate industrial electronics — sensor-to-display chain, relay control, and an IIoT demo\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Set up diode rectifier and Zener voltage regulator circuits for industrial instrument supply"
+      },
+      {
+        "no": 2,
+        "text": "Use BJT and optocoupler to switch relays and isolate control circuits from power circuits"
+      },
+      {
+        "no": 3,
+        "text": "Calibrate sensors, set up bridge circuits, and apply op-amp amplification and comparator alarm"
+      },
+      {
+        "no": 4,
+        "text": "Verify logic gate truth tables and demonstrate digital control logic and 7-segment display"
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate a complete sensor-to-display signal chain and an IIoT sensor monitoring demo"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "note_print"
+      },
+      {
+        "no": 2,
+        "exp": "items"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": "(All Branch except Agriculture (AG) and Biotechnology (BT))",
+    "source_syllabus": "btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted; btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted; btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted; btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted; btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted; btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted; btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted; btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted; btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted; #33e3c8f02eb5b32b pp.as-drafted",
+    "source_scheme_line": "btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted (ELECTRONICS LAB)",
+    "source_history": "btech_ag_y1_model-curriculum_2020-21.pdf#3e2c219acdd97acf pp.as-drafted (first ingestion 2020-21); btech_ag_course-structure_2026-27.pdf#1a91d3db84efabbc pp.as-drafted (detailed syllabus ingested 2026-27); btech_bt_course-structure_2026-27.pdf#49a930c63f3156b9 pp.as-drafted (detailed syllabus ingested 2026-27); btech_bt_y1_model-curriculum_2020-21.pdf#0d00a279e82ec901 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ce_course-structure_2026-27.pdf#48fb58b17dc773d4 pp.as-drafted (detailed syllabus ingested 2026-27); btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (detailed syllabus ingested 2026-27); btech_common_y1_model-curriculum_2020-21.pdf#0a0b8671c3e6d768 pp.as-drafted (detailed syllabus ingested 2020-21); btech_course-structure_2026-27.pdf#3791c12eb1101e50 pp.1-21 (Sem-I scheme pp.2-3; Sem-II scheme pp.7-8; stream-variant tables pp.3-5,9-10; SIP/Activity-Points pp.2,11; SoPs pp.12-21) (detailed syllabus ingested 2026-27); btech_cse_course-structure_2026-27.pdf#14da43fe1469a96e pp.as-drafted (detailed syllabus ingested 2026-27); btech_ece_course-structure_2026-27.pdf#b98bd23c56a3c812 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ee_course-structure_2026-27.pdf#17778c4a3a6a7a09 pp.as-drafted (detailed syllabus ingested 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27); #33e3c8f02eb5b32b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ag_y1_model-curriculum_2020-21.pdf; 2026-27: detailed syllabus ingested/verified from btech_ag_course-structure_2026-27.pdf (co1, co2, co3, co4, co5, L, T, total_marks...); 2026-27: detailed syllabus ingested/verified from btech_bt_course-structure_2026-27.pdf (sessional_total, ese_te_pe, experiments, objectives, name_print); 2020-21: detailed syllabus ingested/verified from btech_bt_y1_model-curriculum_2020-21.pdf (sessional_ct, sessional_ta, experiments, name_print); 2026-27: detailed syllabus ingested/verified from btech_ce_course-structure_2026-27.pdf (co1, co2, co3, co4, co5, experiments, objectives, name_print...); 2026-27: detailed syllabus ingested/verified from btech_che_course-structure_2026-27.pdf (experiments, name_print); 2020-21: detailed syllabus ingested/verified from btech_common_y1_model-curriculum_2020-21.pdf (experiments, eligibility, name_print); 2026-27: detailed syllabus ingested/verified from btech_course-structure_2026-27.pdf (name_print, codes+AEC151,AEC251); 2026-27: detailed syllabus ingested/verified from btech_cse_course-structure_2026-27.pdf (co1, co2, co3, co4, co5, experiments, objectives, name_print...); 2026-27: detailed syllabus ingested/verified from btech_ece_course-structure_2026-27.pdf (experiments, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_ee_course-structure_2026-27.pdf (experiments, objectives, name_print); 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (co1, co2, co3, co4, co5, experiments, objectives, name_print); : scheme-line corroboration from  (no field changes; provenance/history extended); KEC151P ownership transferred to electronics-lab per newest printed scheme/syllabus evidence (recorded B3 remedy); KEC251P ownership transferred to electronics-lab per newest printed scheme/syllabus evidence (recorded B3 remedy); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ag_y1_model-curriculum_2020-21.pdf): Page header prints two codes 'KEC-151P KEC-251P'; AG scheme table lists KEC251P (Sem II) as 'Electronics Engineering Lab' while page title prints 'ELECTRONICS LAB' — all kept. | No Course Outcomes are printed for this lab (printed-blank). | Sections labelled inconsistently 'Part A', 'Part B', '(C)', '(D)' — verbatim. | Item prints 'Soldering and disordering of Resistor in PCB. Soldering and disordering of IC in PCB. Soldering and disordering of Capacitor in PCB' (for desoldering) — verbatim. | (C) table notes: PCB Lab practical 'is not possible by virtual lab. It will be conducted only in physical mode'; Part B equipment 'NA, These test equipment can be Demonstrated on line from any lab of ECE department or physical mode is only option.' — verbatim. | Print quirks (btech_ag_course-structure_2026-27.pdf): Lab subject — no theory units; no textbooks/references section printed. | Evaluation Pattern marks 20/30/50 with weightage 20%/30%/50%. | CO-PO Articulation Matrix printed p.75. | Print quirks (btech_bt_course-structure_2026-27.pdf): Course code printed as 'AEC151C / AEC251C' on detail page — Sem-I and Sem-II variants; scheme-table row 8 prints the combined alternative pair 'AEE151C/ AEC151C'. | No textbooks/reference books printed for this lab. | Print quirks (btech_bt_y1_model-curriculum_2020-21.pdf): Subject page prints dual codes 'KEC-151P / KEC-251P'; only KEC251P appears in the BT Semester II scheme table (title 'Electronics Engineering Lab'); KEC-151P not in any BT scheme table. | Experiments printed under headings 'Part A' (1-5), 'Part B' (1-8), '(C)' (a two-row feasibility table: Part A row 'This practical is not possible by virtual lab. It will be conducted only in physical mode'; Part B row 'NA, These test equipment can be Demonstrated on line from any lab of ECE department or physical mode is only option.'), '(D) Experiments available on virtual lab' (7 rows with URLs); Part headings prefixed above; (C) rows numbered 14-15 and (D) rows 16-22. | NO Course Outcomes section is printed for this lab (no COs on the subject page). | Typos kept verbatim: 'Soldering and disordering' (for desoldering), 'P-N Junction on diode' (D-list row 1), 'Lab Equipments' (Part B) vs 'Lab Equipment’s' ((C) row). | Scheme-row PS/TE/PE and grand-Total cells not present in the text layer for lab rows — marks recorded as CT 25, TA 25, Total 50 only. | Print quirks (btech_che_course-structure_2026-27.pdf): CO-PO Articulation Matrix printed (p.75) — values not transcribed (no field in draft spec). | Lab course: no unit theory and no textbooks section printed; experiments list is the course content. | Experiment 7 description spans pp.73-74 with the page header interrupting the text. | Print quirks (btech_common_y1_model-curriculum_2020-21.pdf): No Course Outcomes section printed for this lab (pages 37-38 end with the virtual-lab table; page 39 starts KMC 101/201). | No Text Books / Reference Books section printed. | Section (C) prints 'Study of Lab Equipment’s and Components' (curly apostrophe on 'Equipment’s', as printed). | Part A item 5 prints 'Soldering and disordering' (for desoldering; as printed, three times). | Section (D) first row prints 'P-N Junction on diode:' (extra 'on', as printed). | Print quirks (btech_course-structure_2026-27.pdf): Scheme row prints two alternative courses; split into two subject rows per the subject-first registry (RULES §3/§11); the full printed row title is kept verbatim in name_print. | Sem-II row title prints 'Electrical Engineering Lab /Electronics Engineering Lab' (space before the slash) vs Sem-I 'Lab / Electronics' — verbatim kept in semester_scheme_rows. | Print quirks (btech_cse_course-structure_2026-27.pdf): Experiment 6 '(gain = –10)' spans a line break in print; joined per visible print. | Print quirks (btech_ece_course-structure_2026-27.pdf): Paired-code subject: detail page prints Course Code 'AEC151A / AEC251A'; scheme tables place it in",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

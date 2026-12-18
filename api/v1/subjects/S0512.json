@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S0512",
+    "subject_id": "cluster-computing",
+    "subject": "Cluster Computing",
+    "subject_name_print": "CLUSTER COMPUTING",
+    "primary_code": "NCS-083",
+    "all_codes": [
+      "NCS-083"
+    ],
+    "code_history_all": "NCS-083 (2016-17, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic concepts in Distributed Systems Notion of time Distributed Mutual exclusion, Consensus, Failure models Paradigms for process interaction in distributed programs, Programming Paradigms, Shared memory, Message passing, Workflows"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to Cluster Computing, Cluster Middleware: An Introduction, Early Cluster Architecture and High Throughput Computing Clusters, Networking, Protocols and I/O for Clusters, Setting Up and Administering a Cluster"
+      },
+      {
+        "no": 3,
+        "text": "Cluster Technology for High Availability, Performance Models and Simulation, Process Scheduling, Load Sharing and Load Balancing, Distributed Shared Memory,"
+      },
+      {
+        "no": 4,
+        "text": "Introduction to Grid Architecture, Characterization of Grid, and Grid related standard bodies, Grid types, Topologies, Components and Layers, Comparison with other approaches."
+      },
+      {
+        "no": 5,
+        "text": "System Infrastructure, Traditional paradigms for distributed computing, Web Services, Grid standards: OGSA and WSRF, Case Studies of Cluster Systems: Beowulf, COMPaS, NanOS and PARAM"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Grid and Cluster Computing, Prabhu C.S.R, PHI Learning Private Limited"
+      },
+      {
+        "no": 2,
+        "book": "A networking Approach To Grid Computing by Daniel Minoli (Chapter 1) (John Wiley and Sons, INC Publication)"
+      },
+      {
+        "no": 3,
+        "book": "Distributed and Cloud Computing, First Edition, Geoffrey C. Fox, KaiHwang, Jack J. Dongarra, Elsevier India Pvt. Ltd.-New Delhi"
+      },
+      {
+        "no": 4,
+        "book": "Fran Berman, Geoffrey C. Fox, Anthony J.G Hey Grid Computing making the global infrastructure a Reality"
+      },
+      {
+        "no": 5,
+        "book": "High Performance Cluster Computing: Architectures and Systems, Vol. 1, Prentice Hall"
+      },
+      {
+        "no": 6,
+        "book": "In search of clusters (2nd ed.), Gregory F. Pfister, IBM, Austin, TX, Prentice-Hall"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (CLUSTER COMPUTING)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective V' (scheme row p.2, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL: 45 PERIODS'. | No per-unit lecture hours are printed for this subject (unlike its siblings); Unit-I topic line is 'Basic concepts in Distributed Systems' with body text on the same print block — kept verbatim. | Unit-III ends with a printed trailing comma; printed run-together word 'KaiHwang' (ref 3).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

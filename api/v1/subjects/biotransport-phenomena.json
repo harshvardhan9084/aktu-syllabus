@@ -1,0 +1,111 @@
+{
+  "data": {
+    "rr_id": "S0379",
+    "subject_id": "biotransport-phenomena",
+    "subject": "BIOTRANSPORT PHENOMENA",
+    "subject_name_print": "EBM 703 BIOTRANSPORT PHENOMENA | detailed-doc print: BIOTRANSPORT PHENOMENA",
+    "primary_code": "EBM-703",
+    "all_codes": [
+      "EBM-703",
+      "RBM075"
+    ],
+    "code_history_all": "EBM-703 (2011-12, sem-7) -> RBM075 (2019-20) - codes printed with detailed syllabus in btech_bme_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to fluid mechanics, heat and mass transfer. Physical, chemical and rheological properties of blood."
+      },
+      {
+        "no": 2,
+        "text": "Unified approach of momentum, heat and mass transfer. Heat Transport: Heat production in humans, Loss of heat to the environment, Heat transfer within the body"
+      },
+      {
+        "no": 3,
+        "text": "Transport through cell membranes: Membrane structure, composition and permeability, Osmosis, Passive diffusion, Pressure diffusion, Facilitated transport, Facilitated diffusion of oxygen in haemoglobin solutions, Active transport, Pinocytosis."
+      },
+      {
+        "no": 4,
+        "text": "Compartment modeling: Pharmacokinetic models, The one-compartment and two-compartment open models. Structure and gross operational features of the respiratory system, Gas transport mechanisms in the lungs, Oxygen and carbon dioxide transfer in the blood, Modeling oxygen uptake in the pulmonary capillaries."
+      },
+      {
+        "no": 5,
+        "text": "Structure and general features of operation of kidneys, Transport mechanisms in the tubules, Pore models of the glomerular tuft, Countercurrent mechanism of urine formation, Models of nephron function, Analytical model for Henle’s loop. Artificial kidney devices: Hemodialysis, types of hemodialyzers."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "David O. Cooney, An introduction to fluid, heat & mass transport process- Principles, Vol.1, Marcel Dekker Inc., New York, 1976."
+      },
+      {
+        "no": 2,
+        "book": "EdwinN. Lightfoot, Transport phenomena and living systems – Biomedical aspects of momentum and mass transport, John Wiley, 1974"
+      },
+      {
+        "no": 3,
+        "book": "Ronald L. Fournier, Basic transport phenomena in biomedical engineering, Taylor Francis, 1998."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EBM 703 BIOTRANSPORT PHENOMENA)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_bme_y4_syllabus-cbcs_2019-20.pdf#5ebb94b097938308 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2019-20: detailed syllabus ingested/verified from btech_bme_y4_syllabus-cbcs_2019-20.pdf (P, sessional_ct, sessional_ta, ese_te_pe, total_marks, name_print, codes+RBM075)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): 'EdwinN. Lightfoot' missing space kept verbatim; 'Taylor Francis' verbatim. | Unit headers printed as 'UNIT 1'..'UNIT V' (mixed Arabic/Roman). | Print quirks (btech_bme_y4_syllabus-cbcs_2019-20.pdf): First unit heading printed as 'UNIT 1' (arabic numeral) rather than 'UNIT I' as elsewhere. | Printed typo kept verbatim: 'EdwinN. Lightfoot' (TB-2); UNIT-II and TB-2 end without full stops as printed. | No reference books printed. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "PUNCT_ARTIFACT;w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

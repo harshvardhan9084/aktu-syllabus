@@ -1,0 +1,137 @@
+{
+  "data": {
+    "rr_id": "S1878",
+    "subject_id": "measurements-instrumentation",
+    "subject": "Measurements & Instrumentation",
+    "subject_name_print": "MEASUREMENTS & INSTRUMENTATION",
+    "primary_code": "KIC-501",
+    "all_codes": [
+      "KIC-501",
+      "BIC-501"
+    ],
+    "code_history_all": "KIC-501 (2020-21, sem-5) -> BIC-501 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Classify the Instrumentation and Measurement system and various measurement errors."
+      },
+      {
+        "no": 2,
+        "text": "Analyze and design voltmeter circuits, AC electronic voltmeter, digital frequency meter and current \nmeasurement with electronic instruments."
+      },
+      {
+        "no": 3,
+        "text": "Evaluate various resistance and impedance measuring methods using Bridges and Q-meter."
+      },
+      {
+        "no": 4,
+        "text": "Analyze fundamental operation of CRO and some special type of oscilloscopes like DSO, Sampling \noscilloscope."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate calibration method to calibrate various instruments and classify transducers like for \nforce, pressure, motion, temperature measurement etc."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Electrical \nMeasurements: \nMeasurement \nsystem, \nCharacteristics \nof \ninstruments, Methods of measurement, Errors in Measurement & Measurement \nstandards, Measurement error combination, \nReview of indicating and integrating instruments:  PMMC instrument, \nGalvanometer, DC ammeter, DC voltmeter, Series ohm meter."
+      },
+      {
+        "no": 2,
+        "text": "Electronic Instruments: Transistor voltmeter circuits, AC electronic \nvoltmeter, current measurement with electronic instruments, probes, \nDigital voltmeter systems: Digital multimeter, digital frequency meter \nSystem, Oscilloscope \nInstrument calibration:  Comparison method, digital multimeter as standard \ninstrument, Calibration instrument."
+      },
+      {
+        "no": 3,
+        "text": "Measuring Methods: Voltmeter and Ammeter methods, Wheatstone bridge, \nMeasurement of low, medium and high resistances, Insulation resistance \nmeasurement, AC bridges for inductance and capacitance measurement, Q \nmeter."
+      },
+      {
+        "no": 4,
+        "text": "Electronic Measurements: Electronic instruments: Wattmeter & Energy meter. \nTime, Frequency and phase angle measurements using CRO; Storage \noscilloscope, Spectrum & Wave analyzer, Digital counter, Frequency meter."
+      },
+      {
+        "no": 5,
+        "text": "Instrumentation: Transducers, classification & selection of transducers, strain \ngauges, Thermistors, Thermocouples, LVDT, Inductive & capacitive transducers, \nPiezoelectric and Hall-effect transducers, Measurement of motion, force, \npressure, temperature, flow and liquid level. Concept of signal conditioning and \ndata acquisition systems, Concept of smart sensors and virtual instrumentation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A K Sawhney, “Electrical & Electronic Measurement & Instrument”, Dhanpat Rai & Sons, India (2015)."
+      },
+      {
+        "no": 2,
+        "book": "BC Nakra & K. Chaudhary, “Instrumentation, Measurement and Analysis,” TMH, 2nd Edition (2009)."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "WD Cooper, “Electronic Instrument & Measurement Technique”, Prentice Hall International \n(2001)."
+      },
+      {
+        "no": 2,
+        "book": "E. O. Doebelin, “Measurements systems: Applications and Design”, 6th Edition, Tata McGraw \nHil 2017."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (MEASUREMENTS & INSTRUMENTATION)",
+    "source_history": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (first ingestion 2020-21); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ei_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co2, co4, co5...)",
+    "notes": "Print quirks (btech_ei_syllabus_2020-21.pdf): Scheme table (p.2 row 3) prints code KIC-501 with title 'Instrumentation & Measurement', periods 3-1-0 and Credit 4, but the subject's own syllabus page (p.7) prints 'MEASUREMENTS & INSTRUMENTATION', '3L:0T:0P' and '3 CREDITS' — title, tutorial period and credit mismatch kept verbatim; ltp/credit taken from the syllabus header, marks from the scheme row. | Header prints '3 CREDITS' in capitals; Text Book 4 prints 'Tata McGraw Hil 2017' (sic). | Unit II print runs '...meter System, Oscilloscope' directly into 'Instrument calibration: Comparison method...' across a line gap with no separator punctuation — joined with a single space, nothing added. | Print quirks (btech_y3_syllabus_2024-25.pdf): Subject name printed as 'MEASUREMENTS & INSTRUMENTATION' (possible typo: extra E in MEASUREMENTS). | Code 'BIC-501' is split across lines in the text layer ('BIC- \n501'). | Reference book 2 has 'Hil' instead of 'Hill' (typo). | Lecture count (8) appears as a separate line after each unit; not included in unit text. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

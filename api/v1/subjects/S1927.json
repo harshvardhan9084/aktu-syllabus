@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1927",
+    "subject_id": "microcontrollers-and-sensors-for-iot-applications-lab",
+    "subject": "Microcontrollers and Sensors for IoT Applications Lab",
+    "subject_name_print": "MICROCONTROLLERS AND SENSORS FOR IOT APPLICATIONS LAB",
+    "primary_code": "BEC653C",
+    "all_codes": [
+      "BEC653C",
+      "BEC-653C"
+    ],
+    "code_history_all": "BEC653C (2025-26, sem-6) / BEC-653C (2025-26, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Introduction to IoTs enabled technologies."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the mechanism of Data Acquisition and processing."
+      },
+      {
+        "no": 3,
+        "text": "Understand data classification, process of big data technology, user roles and Detects myths in big data"
+      },
+      {
+        "no": 4,
+        "text": "Analyze software and management tools for Industrial applications of IoTs"
+      },
+      {
+        "no": 5,
+        "text": "Understand the Real-World design constraints and challenges."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a program on Arduino/Raspberry Pi to upload various data of different sensors onto things peak cloud."
+      },
+      {
+        "no": 2,
+        "exp": "Write a program to create TCP server on Arduino/Raspberry Pi and respond with relevant data of sensor to TCP client when requested."
+      },
+      {
+        "no": 3,
+        "exp": "Analysis IoT Data Logging using Beagle Board."
+      },
+      {
+        "no": 4,
+        "exp": "Indoor Air Quality Analysis using ESP32 & Byte beam Cloud."
+      },
+      {
+        "no": 5,
+        "exp": "Collect sensor data from Arduino/ESP32 and Raspberry Pi and analysis onto MATLAB."
+      },
+      {
+        "no": 6,
+        "exp": "Analysis of ESP32 UART Communication and RS232 TTL serial communication."
+      },
+      {
+        "no": 7,
+        "exp": "Analysis of data received from multiple boards at a time. (Many to one mapping"
+      },
+      {
+        "no": 8,
+        "exp": "Perform LED Blinking operation using MSP 430 GPIOs."
+      },
+      {
+        "no": 9,
+        "exp": "Configure the PWM module of the MSPEXP430FR5969 Launchpad to control the brightness of LED."
+      },
+      {
+        "no": 10,
+        "exp": "PWM based DC Motor Speed Control using MSP430 GPIOs."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; #4841a4ca5373183c pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (MICROCONTROLLERS AND SENSORS FOR IOT APPLICATIONS LAB)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Course Outcomes print text identical to BEC-064 theory COs — as printed (lab COs duplicated from the theory subject). | Experiment 7 ends with unclosed parenthesis '(Many to one mapping' — as printed. | Experiment 1 prints 'things peak cloud' (ThingSpeak) — as printed. | p33 footer prints 'Page 31' (misnumbered footer, as printed). | Print quirks (): Code printed as 'BEC-653C' with hyphen. | Name printed across two lines: 'MICROCONTROLLERS AND SENSORS FOR IOT' and 'APPLICATIONS LAB'. | Experiment 7 missing closing parenthesis: '(Many to one mapping'. | Typo 'things peak cloud' likely 'thingspeak cloud'. | Typo 'Detects myths' possibly 'Detect myths'. | Subject type not printed; assumed 'core'. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

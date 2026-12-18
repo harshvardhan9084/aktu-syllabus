@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1000",
+    "subject_id": "electronics-engineering-lab-i",
+    "subject": "ELECTRONICS ENGINEERING LAB I",
+    "subject_name_print": "EEC 351 ELECTRONICS ENGINEERING LAB I",
+    "primary_code": "EEC-351",
+    "all_codes": [
+      "EEC-351"
+    ],
+    "code_history_all": "EEC-351 (2011-12, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"To attain expertise in lab equipment handling and understanding the basic devices, their properties, characteristics in detail. Along with their practical usage in the circuit\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 2,
+        "exp": "Study of lab equipments and components: CRO, Multimeter, Function Generator, Power supply- Active, Passive Components & Bread Board."
+      },
+      {
+        "no": 3,
+        "exp": "P-N Junction Diode: Characteristics of PN Junction diode-Static and dynamic resistance measurement from graph."
+      },
+      {
+        "no": 4,
+        "exp": "Applications of PN junction diode: Half & Full wave rectifier- Measurement of Vrms, Vdc, and ripple factor-use of filter- ripple reduction (RC Filter)-Clipper & Clamper"
+      },
+      {
+        "no": 5,
+        "exp": "Properties of junctions Zener diode characteristics. Heavy doping alters the reverse characteristics. Graphical measurement of forward and reverse resistance."
+      },
+      {
+        "no": 6,
+        "exp": "Application of Zener diode: Zener diode as voltage regulator. Measurement of percentage regulation by varying load resistor."
+      },
+      {
+        "no": 7,
+        "exp": "Characteristic of BJT: BJT in CB and CE configuration- Graphical measurement of h parameters from input and output characteristics. Measurement of Av, AI, Ro and Ri of CE amplifier with potential divider biasing."
+      },
+      {
+        "no": 8,
+        "exp": "Characteristic of FET: FET in common source configuration. Graphical measurement of its parameters gm, rd & m from input and output characteristics."
+      },
+      {
+        "no": 9,
+        "exp": "Characteristic of silicon-controlled rectifier."
+      },
+      {
+        "no": 10,
+        "exp": "To plot V-I Characteristics of DIAC."
+      },
+      {
+        "no": 11,
+        "exp": "To draw V-I characteristics of TRIAC for different values of Gate Currents."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 351 ELECTRONICS ENGINEERING LAB I)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Scheme row (p.2) prints sessional CT as '--' (dash) - omitted as printed blank. | Printed experiment numbering starts at 2 (no experiment 1 printed) - kept verbatim. | Experiment 8 prints 'parameters gm, rd & m' as printed (the Greek mu of 'µ/μ (amplification factor)' is not visible in the text layer) - print-quirk evidence of dropped symbol. | Print quirks (btech_ece_syllabus_2009-10.pdf): Page section header prints 'LABORATORY' on p.10 (spelled 'LABOROTARY' on later lab pages). | No unit-wise theory, COs or books printed for this lab.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S2126",
+    "subject_id": "optical-fiber-communication",
+    "subject": "Optical Fiber Communication",
+    "subject_name_print": "OPTICAL FIBER COMMUNICATION",
+    "primary_code": null,
+    "all_codes": [],
+    "code_history_all": null,
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 3,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "1.  Introduction:  Block diagram of optical fiber communication system, Advantages of optical fiber communication. 2. Optical fiber waveguides: structure of optical wave guide, light propagation in optical fiber using ray theory, acceptance angle, numerical aperture, skew rays, wave theory for optical propagation, modes in a planar and cylindrical guide, mode volume, single mode fibers, cutoff wavelength, mode field diameter, effective refractive index and group and mode delay factor for single mode fiber."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Optical fiber Communication: John M.S Senior PHI, 2nd Ed."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Optical Communication: J. Gowar PHI, 2nd Ed."
+      },
+      {
+        "no": 2,
+        "book": "Optical fiber Communication: G.E. Keiser Mc Graw-Hill, 3rd Ed."
+      },
+      {
+        "no": 3,
+        "book": "Optoelectronics: Wilson & Hawkes PHI, 2nd Ed."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (OPTICAL FIBER COMMUNICATION)",
+    "source_history": "btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_en_syllabus_2009-10.pdf",
+    "notes": "Print quirks (btech_en_syllabus_2009-10.pdf): Elective-IV pool row prints ‘Optical Fibre Communication’ vs syllabus header ‘OPTICAL FIBER COMMUNICATION’. | Unit headers printed ‘UNIT-I’, ‘UNIT-II & III’, ‘UNIT-IV & V’; unit keys kept as printed; numbered topics 1-7 kept inline within units. | Topic 6 heading printed with wide letter-spacing in the text layer (‘d e t e c t i o n  r e c e i v e r  p e r f o r m a n c e ...’); transcribed with normal spacing (print-quirk evidence, RULES §6). | Print typos kept: ‘LED, DH, LED, LED structures’, ‘5.Optical detectors’ (missing space), ‘source laminations’ (for limitations), ‘Direct intercity’ (for intersite/intensity context as printed). | Text books list has a single entry; reference book numbering restarts at 1, as printed. | Code EEC049 prints on this subject in the 2009-10 scheme, but the code is owned by digital-communication from its 2025-26 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.71 < 0.84 = different subject, not a print variant)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

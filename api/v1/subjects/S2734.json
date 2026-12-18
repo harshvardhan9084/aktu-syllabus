@@ -1,0 +1,93 @@
+{
+  "data": {
+    "rr_id": "S2734",
+    "subject_id": "start-up-and-entrepreneurial-activity-assessment",
+    "subject": "Start-up and Entrepreneurial Activity Assessment#",
+    "subject_name_print": "Start-up and Entrepreneurial Activity Assessment#",
+    "primary_code": "BEC754",
+    "all_codes": [
+      "BEC754",
+      "BIC754"
+    ],
+    "code_history_all": "BEC754 (2025-26, sem-7) -> BIC754 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "value-added-mandatory",
+    "subject_type_norm": "value-added-mandatory",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 0,
+    "T": 0,
+    "P": 4,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted; #e06e654542e476ed pp.as-drafted; #5f58df14a6a5bcf9 pp.as-drafted; btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted (Start-up and Entrepreneurial Activity Assessment#)",
+    "source_history": "btech_ece_y4_syllabus_2025-26.pdf#a1cfb31bae23d270 pp.as-drafted (first ingestion 2025-26); #e06e654542e476ed pp.as-drafted (detailed syllabus ingested ); #5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested ); btech_y4_syllabus_2025-26.pdf#5f58df14a6a5bcf9 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ece_y4_syllabus_2025-26.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); : detailed syllabus ingested/verified from  (codes+BIC754); 2025-26: detailed syllabus ingested/verified from btech_y4_syllabus_2025-26.pdf (L, T); 2025-26: scheme-line corroboration from btech_y4_syllabus_2025-26.pdf (no field changes; provenance/history extended); W9c(§6b): subject_type -> controlled vocab via committed precedent class (W8c memo adjudication, before preserved)",
+    "notes": "flags: detailed_syllabus_not_printed | Print quirks (btech_ece_y4_syllabus_2025-26.pdf): scheme-row-only; detailed syllabus not printed in this document. | Learning Mode cell printed blank for this row. | Footnote printed under scheme table (p.2): '#The Startup and Entrepreneurial Activity Assessment will be done in 7th semester under which a student will have to undergo a startup/entrepreneurship activity of at least 60 hours till 6th semester' | Title '#' marker is part of the printed course title cell. | Print quirks (): scheme table row only (p.2); detailed syllabus not printed in this document | Print quirks (btech_y4_syllabus_2025-26.pdf): scheme table row only (p.2); detailed syllabus not printed in this document",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_VOCAB_PRECEDENT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

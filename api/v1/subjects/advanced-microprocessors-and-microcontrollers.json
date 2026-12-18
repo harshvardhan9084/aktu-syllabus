@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S0069",
+    "subject_id": "advanced-microprocessors-and-microcontrollers",
+    "subject": "Advanced Microprocessors and Microcontrollers",
+    "subject_name_print": "ADVANCED MICROPROCESSORS AND MICROCONTROLLERS | detailed-doc print: MICROPROCESSORS AND MICROCONTROLLERS | detailed-doc print: ADVANCED MICRO PROCESSORS & MICRO CONTROLLERS | detailed-doc print: MICROPROCESSORS AND MICROCONTROLLERS | detailed-doc pri",
+    "primary_code": "EEE-032",
+    "all_codes": [
+      "EEE-032",
+      "REE070",
+      "KEE070",
+      "NEE-032"
+    ],
+    "code_history_all": "EEE-032 (2009-10, sem-7) -> REE070 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf -> KEE070 (2021-22) - codes printed with detailed syllabus in btech_ee_y4_syllabus_2021-22.pdf -> NEE-032 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf; NEN032 printed on this  scheme for this subject — code stays owned by engineering-geology per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner); NEN032 printed on this  scheme for this subject — code stays owned by engineering-geology per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Digital Electronics",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the Architecture of 8086, memory segmentation and its mode."
+      },
+      {
+        "no": 2,
+        "text": "Describe the Instruction set of 8086, and develop various type of programs."
+      },
+      {
+        "no": 3,
+        "text": "Illustrate memory interfacing diagram, and explain various type of interfacing"
+      },
+      {
+        "no": 4,
+        "text": "Illustrate various modes of processor."
+      },
+      {
+        "no": 5,
+        "text": "Explain the architecture of MSP430 and Develop GPIO controlling Program."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT1 8086 architecture-functional diagram, register organization, memory segmentation, programming model, memory address, physical memory organization, pins description, maximum mode and minimum mode signal descriptions."
+      },
+      {
+        "no": 2,
+        "text": "UNIT2 Instruction formats, addressing modes, instruction set of 8086, simple programs involves data transfer operation, arithmetic operation, logical operation, branch operation, machine control operation, string manipulations, stack and subroutine operations."
+      },
+      {
+        "no": 3,
+        "text": "UNIT3 Memory interfacing to 8086. Interrupt structure of 8086, interrupt handling, vector interrupt table and interrupt Service routine. Interfacing programmable peripheral interface 8255, Timer IC 8253 and Interrupt controller 8259 to 8086."
+      },
+      {
+        "no": 4,
+        "text": "UNIT4 Mode of operation of higher order processors: Real mode and protected mode, Real mode and protected mode memory addressing, access right byte, Memory paging, System descriptors, Multi-Tasking & TSS, Block Diagram 0f 80286, ARM Processor"
+      },
+      {
+        "no": 5,
+        "text": "UNIT5 MSP430 Microcontroller: block diagram, on-chip peripherals ( analog and digital), and Register sets. Instruction set, instruction formats, addressing modes of MSP microcontroller. Memory Mapped Peripherals, programming System registers, I/O pin multiplexing, pull up/down registers, GPIO control. Interrupts and interrupt programming."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ray, A.K. &Burchandi, K.m., “Advanced Microprocessors and Peripherals: Architeacture, Programming and Interfacing” Tata Mc.Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Renu Sing &B.P.Singh, “Advanced Microprocessors and Microcontrollers” New Age"
+      },
+      {
+        "no": 3,
+        "book": "International. Krishna Kant,”Microprocessors and Microcontrollers” PHI Learning. Brey, Barry B. “The INTEL Microprocessors” Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "John H Davies, “MSP430 Microcontroller Basics” Newnes Publication."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "TI MSP430x5xx and MSP430x6xx Family User's Guide."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (ADVANCED MICROPROCESSORS AND MICROCONTROLLERS)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (detailed syllabus ingested 2021-22); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2021-22: detailed syllabus ingested/verified from btech_ee_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2021-22: detailed syllabus ingested/verified from btech_en_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co3, T, credit...); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-032); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); NEN032  scheme print recorded as narrative; ownership stays with engineering-geology; NEN032  scheme print recorded as narrative; ownership stays with engineering-geology; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): L-T-P cell prints run-on '3 10' (for 3 1 0). | Eighth reference book printed without a number (recorded no: null). | Printed typos kept: 'Architeacture', 'Renu Sing', 'K.m.', 'progam', 'and. com', 'Maizidi', 'Centage', 'Mc.-Graw Hill'. | Elective-III pool (p8) prints 'Advanced microprocessors and  micro controllers'; detailed header prints 'ADVANCED MICROPROCESSORS AND MICROCONTROLLERS'. | Semester VII scheme slot 'Departmental Elective-III' (EEE-031- EEE-034); printed under section header 'ELECTIVE-III' (p45). | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): detail p.10 under printed header 'DEPARTMENTAL ELECTIVE-3'; semester 7 from DEC-3 pool printed under YEAR 4th / SEMESTER-VII scheme (p.2) | print typos verbatim: 'progam' (Unit-IV), 'exe and. com programs', 'C/C ++' split across line break, 'Renu Sing' and 'Maizidi' in books | marks not printed on detail page; DEC-3 scheme slot prints 70/20/10/100 (recorded on slot row) | no COs/objectives printed | Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - IV' pool list (p.2); the detail page (p.5) does not print its own code | Unit headings printed as 'UNIT1'..'UNIT5' (no dash) | CO3 Knowledge level printed lowercase 'k3' (kept verbatim) | Text Book list numbering garbled in print: item 2 ends 'New Age' followed by '3. International. 3. Krishna Kant...'; two items print number '4' (transcribed verbatim as printed runs) | Printed typos kept verbatim: 'Architeacture', 'Renu Sing &B.P.Singh', 'Block Diagram 0f 80286' | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.9 under printed header 'DEPARTMENTAL ELECTIVE-3'; elective pool COURSE-3 row 1 (p.2); scheme slot row 2: ESE 70, CT 20, TA 10, Total 100, Credit 3 | reference books restart printed numbering at 1 | printed spellings kept verbatim: 'progam', 'exe and. com programs', 'C/C ++', 'Renu Sing', 'Centage Learning', 'Maizidi' | Print quirks (btech_en_syllabus_2009-10.pdf): Elective-III pool row prints ‘Advanced Microprocess and Microcontroller’ vs syllabus header ‘ADVANCED MICROPROCESSORS AND MICROCONTROLLERS’. | Unit-2 text spans the printed page break (pp.47-48). | Print typos kept: ‘progam’, ‘exe and. com programs’, ‘Architeacture’, ‘Renu Sing’, ‘K.m.’, ‘Centage Learning’, ‘Maizidi’. | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEE070 printed only in the Department Elective - IV pool list (p.2), not on the subject page. Pool list prints name as 'Advanced Micro processors & Micro Controllers' (split 'Micro processors') vs page heading 'ADVANCED MICRO PROCESSORS & MICRO CONTROLLERS'. | CO table headers printed as 'Course Outcomes:' and 'Knowledge Level, KL'. | CO3 knowledge level printed lowercase 'k3' — kept verbatim. | Unit headers printed 'UNIT1'..'UNIT5' (no dash, no colon). | Unit 4 prints 'Block Diagram 0f 80286' ('0f' typo) — kept verbatim. | Text Book list numbering garbled in print: item 2 ends '...New Age' and the publisher continuation 'International.' begins item 3 with a stray '3.' ('International. 3. Krishna Kant,...'); inline numbering '4. Brey...' appears inside item 3 and a second '4. John H Davies...' follows — transcribed verbatim with printed leading numbers 1-4. | Printed typos kept verbatim: 'Architeacture', 'Renu Sing &B.P.Singh', 'K.m.', '&Burchandi'. | Print quirks (btech_ee_y4_syllabus.pdf): Unit-V header printed without colon ('Unit-V') while other units use 'Unit-I:' style | Typo 'progam' for 'program' in Unit-IV | Typo 'Architeacture' in textbook 1 | Typo 'Maizidi' and 'Mckinlay' in reference book 2 | Odd 'Mc.-Graw' hyphenation in reference book 4 | Code printed as 'NEE-032/NEN032' in heading; scheme table groups NEE-031-033 as one departmental elective row | Unit-II contains 'DRAM & BRAM' as printed | Print quirks (btech_en_y4_syllabus.pdf): Title has double spaces between words. | Code printed as 'NEE-032/NEN032'. | Unit headings inconsistent: 'Unit-I:' vs 'Uni | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_NUMART;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

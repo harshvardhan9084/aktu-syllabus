@@ -1,0 +1,163 @@
+{
+  "data": {
+    "rr_id": "S2446",
+    "subject_id": "process-flow-sheet-simulation",
+    "subject": "Process Flow Sheet Simulation",
+    "subject_name_print": "Process Flow Sheet Simulation",
+    "primary_code": "BCH056",
+    "all_codes": [
+      "BCH056",
+      "NCH013",
+      "RCH061",
+      "ECH024",
+      "KCH056"
+    ],
+    "code_history_all": "BCH056 (2024-25, sem-5) -> NCH013 (2015-16) - codes printed with detailed syllabus in btech_che_syllabus_2015-16.pdf -> RCH061 (2018-19) - codes printed with detailed syllabus in btech_che_syllabus_2018-19.pdf -> ECH024 (2009-10) - codes printed with detailed syllabus in btech_che_y2-4_syllabus_2009-10.pdf -> KCH056 (2020-21) - codes printed with detailed syllabus in btech_che_y3_syllabus_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Numerical methods/Modeling Simulation",
+    "objectives_print": "[\"To introduce about flowsheet simulation.\", \"To teach solution strategy of steady state and unsteady state systems.\"]",
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Synthesize a flowsheet for the process on paper and implement this in a simulation program."
+      },
+      {
+        "no": 2,
+        "text": "Deal with ASPEN PLUS/HYSIS/PRO II/Design II/UniSim/OLI Pro/Aspen Custom Modeler/TK-Solver."
+      },
+      {
+        "no": 3,
+        "text": "Use process flowsheet simulations to solve problems in the chemical industry."
+      },
+      {
+        "no": 4,
+        "text": "Estimate the thermo-physical properties for the chemical species"
+      },
+      {
+        "no": 5,
+        "text": "Identify the correct application of model."
+      },
+      {
+        "no": 6,
+        "text": "Design a distillation column, feed height and number of trays in a column."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "6",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Process Simulation: Different approaches to process simulation; modules and components in a process simulation package, selection of flowsheet and simulation software. Process Flow sheeting: Approaches to flowsheeting, computer aided flow-sheeting, partitioning and tearing a flowsheet."
+      },
+      {
+        "no": 2,
+        "text": "Formalizing the modeling process: Methods of structuring complex chemical processes, procedures for process modeling; degrees of freedom in a flow sheet. Numerical properties of the model equations. Numerical methods for steady-state and dynamic systems: Differential algebraic equations; Synthesis of reaction systems and synthesis of azeotropic separation systems."
+      },
+      {
+        "no": 3,
+        "text": "Processing Simulation with software: ASPEN PLUS/HYSIS/PRO II/Design II/ UniSim/ OLI Pro/ Aspen Custom Modeler/ TK-Solver: Features of simulation packages; Graphical User Interface; Example-1: Flashing of Light Hydrocarbons; Example-2: Vinyl chloride monomer (VCM) flow sheet."
+      },
+      {
+        "no": 4,
+        "text": "Flow sheet Calculations and Model Analysis Tools: Sensitivity and case- study runs; Design specifications and calculator blocks; Example: sour water systems (CO2 and H2S removal for example)"
+      },
+      {
+        "no": 5,
+        "text": "Physical Properties: Overview of physical property system; Property model specifications; Property data requirements and input; Physical property analysis; Introduction to ICARUS (an economic evaluation package inside ASPEN PLUS), Flow sheet Convergence."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Manuals of ASPEN Plus and ChEMCAD"
+      },
+      {
+        "no": 2,
+        "book": "Dimian A. C., “Integrated Design and Simulation of Chemical Processes”, Elsevier, 2003."
+      },
+      {
+        "no": 3,
+        "book": "Westerberg, A. W., Hutchison, H. P., Motard, R. L. & Winter, P., “Process Flowsheeting”, Cambridge University Press, 1979."
+      },
+      {
+        "no": 4,
+        "book": "K.M. Hangos and I. T. Cameron, “Process Modelling and Model Analysis”, Academic Press, 2001."
+      },
+      {
+        "no": 5,
+        "book": "A.K. Jana “Process Simulation and Control using ASPEN”, PHI Learning Pvt Ltd. 2012."
+      },
+      {
+        "no": 6,
+        "book": "Sakari Kaijaluoto “Process Optimization by Flowsheet Simulation”, Technical Research Centre of Finland, 1984."
+      },
+      {
+        "no": 7,
+        "book": "A.W. Westerberg, et al, “Process Flow Sheeting”, Cambridge University Press, 1990."
+      },
+      {
+        "no": 8,
+        "book": "W. F. Ramirez, “Computational Methods for Process Simulation”, 2nd ed., Butterworths, 1997"
+      },
+      {
+        "no": 9,
+        "book": "Kumar, A., “Chemical Process Synthesis and Engineering Design”, Tata McGraw Hill, 1981"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted; btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted; btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted; btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted",
+    "source_scheme_line": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (5 BCH 055-058 Departmental Elective-II 3 0 0 20 10 30 70 100 3)",
+    "source_history": "btech_che_s5-6_syllabus_2024-25.pdf#6ae3a8ec043ecbe5 pp.as-drafted (first ingestion 2024-25); btech_che_syllabus_2015-16.pdf#43311ba67427581a pp.as-drafted (detailed syllabus ingested 2015-16); btech_che_syllabus_2018-19.pdf#1153e3e75b1356b5 pp.as-drafted (detailed syllabus ingested 2018-19); btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (detailed syllabus ingested 2009-10); btech_che_y3_syllabus_2020-21.pdf#108e24cb20fe1213 pp.as-drafted (detailed syllabus ingested 2020-21)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_che_s5-6_syllabus_2024-25.pdf; 2015-16: detailed syllabus ingested/verified from btech_che_syllabus_2015-16.pdf (codes+NCH013); 2018-19: detailed syllabus ingested/verified from btech_che_syllabus_2018-19.pdf (codes+RCH061); 2009-10: detailed syllabus ingested/verified from btech_che_y2-4_syllabus_2009-10.pdf (codes+ECH024); 2020-21: detailed syllabus ingested/verified from btech_che_y3_syllabus_2020-21.pdf (codes+KCH056); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_s5-6_syllabus_2024-25.pdf): CO-PO Mapping (1 to 3 scale) table printed — matrix values not transcribed (no field in draft spec). | Print quirks (btech_che_syllabus_2015-16.pdf): Books printed under heading “Books and Resources:” followed by a bulleted “Resources:” list (recorded in notes_print); bullet glyphs are private-use arrow characters (U+F0D8) in the text layer | Unit-3 prints “software’s” (sic), “Hysis” (sic, Hysys) and “TK-Solve r” (spacing artifact for TK-Solver) — kept verbatim | Unit-4 prints CO2 and H2S with subscripted digits in print (verified by font-size analysis); flattened to CO2/H2S here | Unit-5 prints “( an economic” spacing and “compliment” (sic, complement) | Book 6 uses straight quotes in print (“Process Flow Sheeting”) unlike other entries | Print quirks (btech_che_syllabus_2018-19.pdf): elective pool (p.3) is under heading 'DEPARTMENT ELECTIVE 2:' repeated on both detail pages | marks/credit taken from the shared Deptt Elective Course-2 pool row (individual elective rows print no separate marks) | Unit 3 prints 'Hysis' (HYSYS), 'TK-Solve r' (spacing artifact) and 'software’s' — kept verbatim | Unit 4 prints CO2/H2S without subscript formatting; Unit 5 prints '( an' spacing artifact and 'compliment' (complement) — kept verbatim | books heading 'Books and Resources:' + separate 'Resources:' web-links block (bullet glyphs lost in text layer) | Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Heading printed in title case 'Process flow sheet simulation' unlike other headings (all-caps); elective list (p.5) prints 'Process Flow Sheet Simulation' | Books header printed 'Suggested Books and Resources:'; numbered item '7.Resources:' printed with EMPTY content, followed on p.27 by a 5-item resource list with Wingdings '¾' bullet characters (resources transcribed to description_print verbatim) | Text layer dropped the '¾' bullet glyphs; printed typo 'Hysis' kept verbatim; Unit III ends with stray ';[8],' | Only four units (I-IV) printed; Units I and II each carry two sub-titles | Print quirks (btech_che_y3_syllabus_2020-21.pdf): Unit III text spans pp.24-25: the token 'Example-1' is split across the page break in the print stream and the hours digit '6' is printed at the foot of p.24 before the continuation. | CO-2/unit III print 'HYSIS' (sic, likely HYSYS); book 6 prints 'Process Flow Sheeting' (sic). | Unit lecture hours printed per unit: I=8, II=9, III=6, IV=6, V=6 (printed table total 35). | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

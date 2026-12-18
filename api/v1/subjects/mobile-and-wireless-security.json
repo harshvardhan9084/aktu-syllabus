@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1985",
+    "subject_id": "mobile-and-wireless-security",
+    "subject": "Mobile and Wireless Security",
+    "subject_name_print": "Mobile and Wireless Security (BCCS061)",
+    "primary_code": "BCCS061",
+    "all_codes": [
+      "BCCS061"
+    ],
+    "code_history_all": "BCCS061 (2024-25, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Familiarize with the issues and technologies involved in designing a wireless and mobile system that is robust against various attacks."
+      },
+      {
+        "no": 2,
+        "text": "Gain knowledge and understanding of the various ways in which wireless networks can be attacked and tradeoffs in protecting networks."
+      },
+      {
+        "no": 3,
+        "text": "Have a broad knowledge of the state-of-the-art and open problems in wireless and mobile security, thus enhancing their potential to do research or pursue a career in this rapidly developing area."
+      },
+      {
+        "no": 4,
+        "text": "Learn various security issues involved in cloud computing."
+      },
+      {
+        "no": 5,
+        "text": "Learn various security issues related to GPRS and 3G."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K1/K2\", \"K1/K2\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Security Issues in Mobile Communication: Mobile Communication History, Security – Wired Vs Wireless, Security Issues in Wireless and Mobile Communications, Security Requirements in Wireless and Mobile Communications, Security for Mobile Applications, Advantages and Disadvantages of Application – level Security."
+      },
+      {
+        "no": 2,
+        "text": "Security of Device, Network, and Server Levels: Mobile Devices Security Requirements, Mobile Wireless network level Security, Server Level Security. Application-Level Security in Wireless Networks: Application of WLANs, Wireless Threats, Some Vulnerabilities and Attach Methods over WLANs, Security for 1G Wi-Fi Applications, Security for 2G Wi-Fi Applications, Recent Security Schemes for Wi-Fi Applications"
+      },
+      {
+        "no": 3,
+        "text": "Application-Level Security in Cellular Networks: Generations of Cellular Networks, Security Issues and attacks in cellular networks, GSM Security for applications, GPRS Security for applications, UMTS security for applications, 3G security for applications, Some of Security and authentication Solutions."
+      },
+      {
+        "no": 4,
+        "text": "Application-Level Security in MANETs: MANETs, Some applications of MANETs, MANET Features, Security Challenges in MANETs, Security Attacks on MANETs, External Threats for MANET applications, Internal threats for MANET Applications, Some of the Security Solutions. Ubiquitous Computing, Need for Novel Security Schemes for UC, Security Challenges for UC, and Security Attacks on UC networks, Some of the security solutions for UC."
+      },
+      {
+        "no": 5,
+        "text": "Data Center Operations - Security challenge, implement “Five Principal Characteristics of Cloud Computing, Data center Security Recommendations Encryption for Confidentiality and Integrity, Encrypting data at rest, Key Management Lifecycle, Cloud Encryption Standards."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Pallapa Venkataram, Satish Babu: “Wireless and Mobile Network Security”, 1st Edition, Tata McGraw Hill,2010."
+      },
+      {
+        "no": 2,
+        "book": "Frank Adelstein, K.S.Gupta : “Fundamentals of Mobile and Pervasive Computing”, 1st Edition, Tata McGraw Hill 2005."
+      },
+      {
+        "no": 3,
+        "book": "Randall k. Nichols, Panos C. Lekkas : “Wireless Security Models, Threats and Solutions”, 1st Edition, Tata McGraw Hill, 2006."
+      },
+      {
+        "no": 4,
+        "book": "Bruce Potter and Bob Fleck : “802.11 Security”, 1st Edition, SPD O’REILLY 2005."
+      },
+      {
+        "no": 5,
+        "book": "James Kempf: “Guide to Wireless Network Security, Springer. Wireless Internet Security – Architecture and Protocols”, 1st Edition, Cambridge University Press, 2008."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted",
+    "source_scheme_line": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (Mobile and Wireless Security (BCCS061))",
+    "source_history": "btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (first ingestion 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-cyber-security_y3_syllabus_2024-25.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Unit-II prints 'Some Vulnerabilities and Attach Methods over WLANs' ('Attach' for Attack) — kept verbatim. | Unit-V prints 'implement “Five Principal Characteristics of Cloud Computing,' with an unmatched opening double-quote (as printed). | Text book 3 prints 'Randall k. Nichols' (lowercase k) — kept verbatim. | All five COs print KL 'K1, K2' identically (as printed). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

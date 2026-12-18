@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S2693",
+    "subject_id": "software-project-management",
+    "subject": "Software Project Management",
+    "subject_name_print": "Software Project Management",
+    "primary_code": "BBC504",
+    "all_codes": [
+      "BBC504"
+    ],
+    "code_history_all": "BBC504 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Identify project planning objectives, along with various cost/effort estimation models."
+      },
+      {
+        "no": 2,
+        "text": "Organize & schedule project activities to compute critical path for risk analysis"
+      },
+      {
+        "no": 3,
+        "text": "Monitor and control project activities."
+      },
+      {
+        "no": 4,
+        "text": "Formulate testing objectives and test plan to ensure good software quality under SEI-CMM"
+      },
+      {
+        "no": 5,
+        "text": "Configure changes and manage risks using project management tools."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Project Evaluation and Project Planning: Importance of Software Project Management – Activities – Methodologies – Categorization of Software Projects – Setting objectives – Management Principles – Management Control – Project portfolio Management – Cost-benefit evaluation technology – Risk evaluation – Strategic program Management – Stepwise Project Planning."
+      },
+      {
+        "no": 2,
+        "text": "Project Life Cycle and Effort Estimation: Software process and Process Models – Choice of Process models – Rapid Application development – Agile methods – Dynamic System Development Method – Extreme Programming– Managing interactive processes – Basics of Software estimation – Effort and Cost estimation techniques – COSMIC Full function points – COCOMO II – a Parametric Productivity Model."
+      },
+      {
+        "no": 3,
+        "text": "Activity Planning and Risk Management: Objectives of Activity planning – Project schedules – Activities – Sequencing and scheduling – Network Planning models – Formulating Network Model – Forward Pass & Backward Pass techniques – Critical path (CRM) method – Risk identification – Assessment – Risk Planning –Risk Management – – PERT technique – Monte Carlo simulation – Resource Allocation – Creation of Critical paths – Cost schedules."
+      },
+      {
+        "no": 4,
+        "text": "Project Management and Control: Framework for Management and control – Collection of data – Visualizing progress – Cost monitoring – Earned Value Analysis – Prioritizing Monitoring – Project tracking – Change control Software Configuration Management – Managing contracts – Contract Management."
+      },
+      {
+        "no": 5,
+        "text": "Staffing in Software Projects: Managing people – Organizational behavior – Best methods of staff selection – Motivation – The Oldham – Hackman job characteristic model – Stress – Health and Safety – Ethical and Professional concerns – Working in teams – Decision making – Organizational structures – Dispersed and Virtual teams – Communications genres – Communication plans – Leadership."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Bob Hughes, Mike Cotterell and Rajib Mall: “Software Project Management” – Fifth Edition, McGraw Hill,New Delhi, 2012."
+      },
+      {
+        "no": 2,
+        "book": "Robert K. Wysocki ― “Effective Software Project Management” – Wiley Publication, 2011."
+      },
+      {
+        "no": 3,
+        "book": "Walker Royce: ― “Software Project Management” - Addison-Wesley, 1998."
+      },
+      {
+        "no": 4,
+        "book": "Gopalaswamy Ramesh, ― “Managing Global Software Projects” – McGraw Hill Education (India), Fourteenth Reprint 2013."
+      },
+      {
+        "no": 5,
+        "book": "Koontz Harold & Weihrich Heinz, \"Essentials of Management\", McGraw Hill 5thEdition 2008."
+      },
+      {
+        "no": 6,
+        "book": "Robbins and Coulter, \"Management\", Prentice Hall of India, 9th edition."
+      },
+      {
+        "no": 7,
+        "book": "James A. F., Stoner, \"Management\", Pearson Education Delhi."
+      },
+      {
+        "no": 8,
+        "book": "P. D. Chaturvedi, \"Business Communication\", Pearson Education."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Software Project Management)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.9: Unit-III prints 'Critical path (CRM) method' (likely CPM misprint) and a doubled dash 'Management – – PERT technique'; kept verbatim. | p.10: books 2-4 prefixed with long dash '―' as printed; book 5 prints '5thEdition 2008' (missing space); book 1 prints 'McGraw Hill,New Delhi' (missing space); kept verbatim.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

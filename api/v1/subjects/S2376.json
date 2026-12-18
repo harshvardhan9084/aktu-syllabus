@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S2376",
+    "subject_id": "power-system-laboratory-i",
+    "subject": "POWER SYSTEM LABORATORY - I",
+    "subject_name_print": "BEE551: POWER SYSTEM LABORATORY - I",
+    "primary_code": "BEE551",
+    "all_codes": [
+      "BEE551"
+    ],
+    "code_history_all": "BEE551 (2024-25, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 50,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic understanding of Scilab/MATLAB/C/C++",
+    "objectives_print": null,
+    "co_count": 1,
+    "co": [
+      {
+        "no": 1,
+        "text": "Use programming tools /Software: Scilab, MATLAB or any C, C++ - Compiler and formulate a program/simulation model for calculation of various parameters related to transmission line."
+      }
+    ],
+    "co_kls": "[\"K6\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Calculate the parameters of single-phase transmission line"
+      },
+      {
+        "no": 2,
+        "exp": "Calculate the parameters of three phase single circuit transmission line"
+      },
+      {
+        "no": 3,
+        "exp": "Calculate the parameters of three phase double circuit transmission line"
+      },
+      {
+        "no": 4,
+        "exp": "Determine the ABCD constant for transmission line."
+      },
+      {
+        "no": 5,
+        "exp": "Simulate the Ferranti effect in transmission line"
+      },
+      {
+        "no": 6,
+        "exp": "Calculate the corona loss of transmission line"
+      },
+      {
+        "no": 7,
+        "exp": "Calculation of sag & tension of transmission line"
+      },
+      {
+        "no": 8,
+        "exp": "Calculation of string efficiency of insulator of transmission line"
+      },
+      {
+        "no": 9,
+        "exp": "Calculation for grading of underground cables"
+      },
+      {
+        "no": 10,
+        "exp": "Simulate the skin effect in the transmission line"
+      },
+      {
+        "no": 11,
+        "exp": "Calculation of ground clearance of transmission line"
+      },
+      {
+        "no": 12,
+        "exp": "Calculate the parameters for underground cable."
+      },
+      {
+        "no": 13,
+        "exp": "Simulation of small PV generation and finding their characteristics."
+      },
+      {
+        "no": 14,
+        "exp": "Simulation of small wind generation and finding their characteristics."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (BEE551: POWER SYSTEM LABORATORY - I)",
+    "source_history": "btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (first ingestion 2024-25); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ee_y3_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (L, T, sessional_total); 2024-25: scheme-line corroboration from btech_electrical-computer_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Scheme row prints 'Power System-I Lab'; detail header prints 'BEE551: POWER SYSTEM LABORATORY - I'. | Lab note printed: 'Note: Minimum ten experiments are to be performed from the following list, on a software platform preferably on Scilab, MATLAB, or any C, C++ - Compiler'. | Printed: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | Only one CO printed (CO1, K6). | Scheme row prints CT 50, TA 50, sessional Total blank, TE blank, PE 50, Total 100, Credit 1. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Scheme row prints TA 50, sessional Total 50, PE 50; CT and TE cells print blank; row Total 100, Credit 1 (adjudicated from table cell geometry, PyMuPDF word/cell coordinates). | Lab page: no unit-wise syllabus; prints a single CO and a 14-experiment list. | Printed note above experiment list: 'Note: Minimum ten experiments are to be performed from the following list, on a software platform preferably on Scilab, MATLAB, or any C, C++ - Compiler'. | Printed MOOC note: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | No textbooks or reference books printed for this lab. | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Printed lab note: 'Note: Minimum ten experiments are to be performed from the following list, on a softwareplatform preferably on Scilab, MATLAB, or any C, C++ - Compiler' — 'softwareplatform' printed as one word, kept verbatim. | Only one course outcome (CO1, K6) is printed for this lab. | Printed MOOCs note: 'Spoken Tutorial (MOOCs): Spoken Tutorial MOOCs, ' Course on Scilab', IIT Bombay (http://spoken-tutorial.org/)'. | No textbooks/reference books printed for this lab; no unit syllabus printed. | Scheme row (p.2 S.No.6) prints 'Power System-I Lab' as title, L-T-P 0 0 2, credits 1, PS 50 PE 50 Total 100. | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: accepted-print @ sessional_total at btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 p.2 newest-print-wins printed[L=0.0 P=2.0 T=0.0 credit=1.0 ese_te_pe=50.0 sessional_ta=50.0 sessional_total=50.0 total_marks=100.0] row=SEMESTER V | Sl. No. Subject Codes Subject Periods Evaluation Scheme End Semester Total Credit | L T P CT TA T",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S1926",
+    "subject_id": "microcontrollers-and-sensors-for-iot-applications",
+    "subject": "Microcontrollers and Sensors for IoT Applications",
+    "subject_name_print": "MICROCONTROLLERS AND SENSORS FOR IOT APPLICATIONS",
+    "primary_code": "BEC064",
+    "all_codes": [
+      "BEC064",
+      "BEC-064",
+      "BIC063"
+    ],
+    "code_history_all": "BEC064 (2025-26, sem-6) / BEC-064 (2025-26, sem-6) -> BIC063 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Introduction to IoTs enabled technologies."
+      },
+      {
+        "no": 2,
+        "text": "Analyze the mechanism of Data Acquisition and processing."
+      },
+      {
+        "no": 3,
+        "text": "Understand data classification, process of big data technology, user roles and Detects myths in big data"
+      },
+      {
+        "no": 4,
+        "text": "Analyze software and management tools for Industrial applications of IoTs"
+      },
+      {
+        "no": 5,
+        "text": "Understand the Real-World design constraints and challenges."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of IOT: Introduction to IoT, IoT Design Methodology, Design Principles for Connected Devices: Calm and Ambient Technology, Internet Communications overview, IoT enabled Technologies – Wireless Sensor Networks, Cloud Computing."
+      },
+      {
+        "no": 2,
+        "text": "Data Acquisition with IOT Devices: Prototyping embedded devices: Sensors and Actuators, Electronics and Power Components, Working mechanism of range of sensors and data acquisition, Data processing and analysis, Wireless Data transmission, IoT Point to point communication technology, IoT Communication Patterns, Selection of Wireless technologies ( 6LoWPAN, Zigbee, WIFI, BLE,NFC, LORA, Li-Fi, Widi)."
+      },
+      {
+        "no": 3,
+        "text": "MSP430 Microcontrollers: Functional Block diagram, Addressing modes, Instruction Set, Examples, Reflections on the CPU and Instruction Set, DPR for M.Tech IoT and Sensor Systems 2022 19 Exceptions, Clock system. Development: Development Environment, Access to the Microcontroller for Programming and Debugging, Demonstration Boards, Examples. Functions, Interrupts, and Low-Power Modes. Functions and Subroutines, Interrupts, ISR, Low-Power Modes of Operation."
+      },
+      {
+        "no": 4,
+        "text": "Sensor Interfacing and Applications: Sensors interfacing: Sensors interfacing techniques- Port Programming, ADC, SPI thermometer, I2C thermometer, PWM generation and demodulation, DTH11Cloud interfacing: Interfacing and data logging with cloud: Thing speak. IoT’s Applications – Smart Farming: Smart Greenhouse, Drones for pesticides, Smart Energy Meters, Home automation, Smart Grid and Solar Energy Harvesting, Intelligent Parking, IoT for Healthcare, and weather analysis."
+      },
+      {
+        "no": 5,
+        "text": "Security and Privacy in IoT: The problem- “Identity of Things”, Device On-Boarding, Symmetric Encryption Standards: Symmetric Encryption (DES, AES 128), Hashing, Authentication, CCMP Authentication and Encryption protocol, Non-Symmetric Encryption Standards: Diffie Hellman (principle, Man in the Middle attack), RSA, Digital Signature and Authentication."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "A Beginner’s Guide to Internet of Things Security: Attacks, Applications, B.B. Gupta, Aakansha Tiwari, CRC Press, Taylor and Francis Group, 2020."
+      },
+      {
+        "no": 2,
+        "book": "Donald Norris, “The Internet of Things: Do-It-Yourself at Home Projects for Arduino, Raspberry Pi and BeagleBone Black”, McGraw Hill, 2015."
+      },
+      {
+        "no": 3,
+        "book": "John H. Davies, “MSP430 Microcontroller Basics”, 2011, 2nd ed., Newnes publishing, New York."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peter Waher, 'Learning Internet of Things', Packt Publishing, 2015."
+      },
+      {
+        "no": 2,
+        "book": "A First Course in Fuzzy and Neural Control by Nguyen, Prasad, Walker, and Walker. CRC 2003."
+      },
+      {
+        "no": 3,
+        "book": "Jacob Fraden, “Hand Book of Modern Sensors: physics, Designs and Applications”, 2014, 4th ed., Springer, New York."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (MICROCONTROLLERS AND SENSORS FOR IOT APPLICATIONS)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (codes+BIC063); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Unit-III prints 'DPR for M.Tech IoT and Sensor Systems 2022 19 Exceptions' — stray source-text contamination (as printed). | Unit-IV prints 'DTH11Cloud interfacing' run-on — as printed. | Course Outcomes are phrased as noun phrases (e.g. 'Introduction to IoTs enabled technologies.') — as printed. | Print quirks (): Code printed as 'BEC-064' with hyphen | Unit III contains stray text 'DPR for M.Tech IoT and Sensor Systems 2022 19' | Unit IV contains 'DTH11Cloud' - merged words, likely typo for 'DHT11' followed by 'Cloud' | Print quirks (btech_y3_syllabus_2024-25.pdf): Unit III contains garbled text: 'DPR for M.Tech IoT and Sensor Systems 2022 19 Exceptions' | Unit IV contains 'DTH11Cloud' which appears to be a typo for 'DHT11 Cloud' | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed;corrected_TYPE_NORM_RECORDED;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

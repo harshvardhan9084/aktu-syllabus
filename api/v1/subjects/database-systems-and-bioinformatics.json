@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S0772",
+    "subject_id": "database-systems-and-bioinformatics",
+    "subject": "Database Systems and Bioinformatics",
+    "subject_name_print": "DATABASE SYSTEMS AND BIOINFORMATICS",
+    "primary_code": "BBI402",
+    "all_codes": [
+      "BBI402"
+    ],
+    "code_history_all": "BBI402 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the basic concepts of database systems, architecture, and applications in computing."
+      },
+      {
+        "no": 2,
+        "text": "Design conceptual models using the Entity-Relationship model and apply E-R to relational schema mapping."
+      },
+      {
+        "no": 3,
+        "text": "Analyze relational model concepts, functional dependencies, and normalization techniques in database design."
+      },
+      {
+        "no": 4,
+        "text": "Develop and execute SQL queries using various operations and constraints."
+      },
+      {
+        "no": 5,
+        "text": "Understand the challenges and strategies of biological data integration in bioinformatics."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTRODUCTION: Database -System Applications- Purpose of Database Systems, View of Data, Database Languages, introduction to Relational Databases, Database Design, Data Storage and Querying, Transaction Management, Database Architecture, Database Users and Administrators, History of Database Systems."
+      },
+      {
+        "no": 2,
+        "text": "DATABASE DESIGN AND THE E-R MODEL : Overview of the Design Process, The Entity- Relationship Model, Constraints, Removing Redundant Attributes in Entity Sets, Entity- Relationship Diagrams, Reduction to Relational Schemas, Entity- Relationship Design Issues, Extended E-R Features, Alternative Notations for Modeling Data, Other Aspects of Database Design."
+      },
+      {
+        "no": 3,
+        "text": "RELATIONAL MODELAND ITS DESIGN TECHNIQUE:  Introduction to the Relational model: Structure of Relational Databases, Database Schema, Keys, Schema Diagrams, Relational Query Languages, Relational Operations. Relational Database Design: Features of Good Relational Designs, Atomic Domains and First Normal Form, Decomposition Using Functional Dependencies, Functional- Dependency Theory, Algorithms for Decomposition, Decomposition Using Multivalued Dependencies, More Normal Forms, Database- Design Process, Modeling Temporal Data."
+      },
+      {
+        "no": 4,
+        "text": "STRUCTURED QUERY LANGUAGE: Overview of the SQL Query Language, SQL Data Definition, Basic Structure of SQL Queries, Additional Basic Operations, Set Operations, Null Values, Aggregate Functions, Nested Subqueries, Modification of the Database."
+      },
+      {
+        "no": 5,
+        "text": "BIOLOGICAL DATA BASE MANAGEMENT:  Introduction to Biological Data Integration - specifications. - Challenges Faced in the Integration of Biological Information: - Nature of Biological data,- Data sources in Life Sciences, - Challenges in information integration-. Data management in Bioinformatics, Dimensions -Describing the Space of Integration Solutions."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Raghu Ramakrishnan, Johannes Gehrke, “Database Management System”,McGrawHill,3rdEdition2003"
+      },
+      {
+        "no": 2,
+        "book": "Elmashri & Navathe, “Fundamentals of Database System”, Addison-Wesley Publishing,3rdEdition,2000"
+      },
+      {
+        "no": 3,
+        "book": "DateC.J,“AnIntroductiontoDatabase”,Addison-WesleyPubCo,7th Edition, 2001"
+      },
+      {
+        "no": 4,
+        "book": "Jeffrey D. Ullman, Jennifer Widom, “A First Course in Database System”, Prentice Hall, AWL 1st Edition, 2001"
+      },
+      {
+        "no": 5,
+        "book": "PeterRob, Carlos Coronel, “Database Systems- Design, Implementation, and Management”,4th Edition,ThomsonLearning,2001."
+      },
+      {
+        "no": 6,
+        "book": "Zoe Lacroix, Terence Critchlow,” Bioinformatics: Managing Scientific Data”,Morgan Kaufmann Publishers (Elsevier Science), 2003"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (DATABASE SYSTEMS AND BIOINFORMATICS)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.11) prints the code with a space: 'BBI 402'; scheme table (p.3) prints 'BBI402'. | CO table prints the fifth outcome label as 'CP 5' instead of 'CO 5' — kept verbatim (recorded as label_print). | Unit III heading prints run-together 'RELATIONAL MODELAND ITS DESIGN TECHNIQUE' — kept verbatim. | Unit III prints 'Functional- Dependency Theory' and 'Database- Design Process' with a space after the hyphen across the printed line wrap — kept verbatim. | Textbook 1 prints 'McGrawHill,3rdEdition2003' run together; textbook 2 prints 'Elmashri' (likely 'Elmasri') and ',3rdEdition,2000'; textbook 3 prints 'DateC.J,“AnIntroductiontoDatabase”,Addison-WesleyPubCo' run together; textbook 5 prints 'PeterRob' and 'ThomsonLearning' run together — all kept verbatim. | Each unit prints 'Proposed Lecture 08'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

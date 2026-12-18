@@ -1,0 +1,131 @@
+{
+  "data": {
+    "rr_id": "S0903",
+    "subject_id": "distributed-dbms",
+    "subject": "Distributed DBMS",
+    "subject_name_print": "Distributed DBMS",
+    "primary_code": "BBC015",
+    "all_codes": [
+      "BBC015"
+    ],
+    "code_history_all": "BBC015 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": 0,
+    "P": 0,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand theoretical and practical aspects of distributed database systems."
+      },
+      {
+        "no": 2,
+        "text": "Study and identify various issues related to the development of distributed database system"
+      },
+      {
+        "no": 3,
+        "text": "Understand the design aspects of object-oriented database system and related development"
+      },
+      {
+        "no": 4,
+        "text": "Equip students with principles and knowledge of distributed reliability."
+      },
+      {
+        "no": 5,
+        "text": "Equip students with principles and knowledge of parallel and object-oriented databases."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Distributed Data Processing, Distributed Database System, Promises of DDBSs, Problem areas. Distributed DBMS Architecture: Architectural Models for Distributed DBMS, DDMBS Architecture. Distributed Database Design: Alternative Design Strategies, Distribution Design issues, Fragmentation, Allocation."
+      },
+      {
+        "no": 2,
+        "text": "Query processing and decomposition: Query processing objectives, characterization of query processors, layers of query processing, query decomposition, localization of distributed data. Distributed query Optimization: Query optimization, centralized query optimization, distributed query optimization algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Transaction Management: Definition, properties of transaction, types of transactions, distributed concurrency control: Serializability, concurrency control mechanisms & algorithms, time - stamped & optimistic concurrency control Algorithms, deadlock Management."
+      },
+      {
+        "no": 4,
+        "text": "Distributed DBMS Reliability: Reliability concepts and measures, fault- tolerance in distributed systems, failures in Distributed DBMS, local & distributed reliability protocols, site failures and network partitioning. Parallel Database Systems: Parallel database system architectures, parallel data placement, parallel query processing, load balancing, database clusters."
+      },
+      {
+        "no": 5,
+        "text": "Distributed object Database Management Systems: Fundamental object concepts and models, object distributed design, architectural issues, object management, distributed object storage, object query Processing. Object  Oriented  Data  Model:  Inheritance,  object  identity, persistent programming languages, persistence of objects, comparison OODBMS and ORDBMS"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M. Tamer OZSU and Patuck Valduriez: Principles of Distributed Database Systems, Pearson Edn. Asia, 2001."
+      },
+      {
+        "no": 2,
+        "book": "Stefano Ceri and Giuseppe Pelagatti: Distributed Databases, McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Hector Garcia-Molina, Jeffrey D. Ullman, Jennifer Widom: “Database Systems: TheComplete Book”, Second Edition, Pearson International Edition"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted",
+    "source_scheme_line": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (Distributed DBMS)",
+    "source_history": "bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (first ingestion 2026-27); bca_y3_syllabus_2026-27.pdf#aea8d72d902a0edb pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from bca_y3_syllabus_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from bca_y3_syllabus_2026-27.pdf (T, P); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (bca_y3_syllabus_2026-27.pdf): p.19: Unit-I prints 'DDMBS Architecture' (misprint of DDBMS); Unit-III prints 'time - stamped' with spaced hyphen; Unit-IV prints 'fault- tolerance'; spacing kept verbatim. | p.20: book 1 prints 'Patuck Valduriez' (likely Patrick); book 3 prints 'TheComplete Book' unspaced; kept verbatim. | Elective-I pool subject (Sem-V); scheme values from printed 'Elective-I' scheme row (p.2). | W9a2 probe: verified_complete @ textbooks_structured[2] at mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 p.20 — printed entry verified complete (verbatim print)",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

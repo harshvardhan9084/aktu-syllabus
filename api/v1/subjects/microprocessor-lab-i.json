@@ -1,0 +1,129 @@
+{
+  "data": {
+    "rr_id": "S1936",
+    "subject_id": "microprocessor-lab-i",
+    "subject": "MICROPROCESSOR LAB-I",
+    "subject_name_print": "MICROPROCESSOR LAB-I",
+    "primary_code": "RBM553",
+    "all_codes": [
+      "RBM553"
+    ],
+    "code_history_all": "RBM553 (2017-18, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of 8085 Microprocessor kit."
+      },
+      {
+        "no": 2,
+        "exp": "Write a program using 8085 and verify for a. Addition of two 8-bit numbers. b. Addition of two 8-bit numbers (with carry)."
+      },
+      {
+        "no": 3,
+        "exp": "Write a program using 8085 and verify for a. 8-bit subtraction (display borrow) b. 16-bit subtraction (display borrow)"
+      },
+      {
+        "no": 4,
+        "exp": "Write a program using 8085 for multiplication of two 8- bit numbers by repeated addition or by bit rotation method."
+      },
+      {
+        "no": 5,
+        "exp": "Write a program using 8085 for division of two 8- bit numbers by repeated subtraction method and test for typical data."
+      },
+      {
+        "no": 6,
+        "exp": "Study of 8086 microprocessor kit."
+      },
+      {
+        "no": 7,
+        "exp": "Write a program using 8086 for finding the square root of a given number and verify."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program using 8086 for copying 12 bytes of data from source to destination and"
+      },
+      {
+        "no": 9,
+        "exp": "Write a program using 8086 and verify for: a. Finding the largest number from an array. b. Finding the smallest number from an array."
+      },
+      {
+        "no": 10,
+        "exp": "Write a program using 8086 for arranging an array of numbers in descending order."
+      },
+      {
+        "no": 11,
+        "exp": "Write a program using 8086 for arranging an array of numbers in ascending order and verify."
+      },
+      {
+        "no": 12,
+        "exp": "Write a program for finding square of a number using look-up table and verify. ."
+      },
+      {
+        "no": 14,
+        "exp": "Write a program to control the operation of stepper motor using 8085/8086 Microprocessor and 8255 PPI."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (MICROPROCESSOR LAB-I)",
+    "source_history": "btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_bme_y3_syllabus_2017-18.pdf",
+    "notes": "Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Experiment numbering prints 1-12 then 14; number 13 is not printed. | Experiment 8 ends with the word 'and' before item 9, as printed (sentence left dangling in print). | Experiment 12 ends with a doubled period 'verify. .' as printed. | Printed scheme sessional CT cell is blank for lab rows; only TA 50 is printed (scheme p.2).",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

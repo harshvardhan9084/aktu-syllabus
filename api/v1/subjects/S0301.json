@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S0301",
+    "subject_id": "basic-molecular-genetics-lab",
+    "subject": "Basic Molecular Genetics Lab",
+    "subject_name_print": "BASIC MOLECULAR GENETICS LAB",
+    "primary_code": "BBI451",
+    "all_codes": [
+      "BBI451"
+    ],
+    "code_history_all": "BBI451 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Remember principles of DNA structure, sources (plasmid, plant, bacterial) and isolation basics."
+      },
+      {
+        "no": 2,
+        "text": "Explain the principles of electrophoresis, PCR, and spectrophotometry in DNA analysis."
+      },
+      {
+        "no": 3,
+        "text": "Perform DNA isolation, amplification, and quantification using standard protocols."
+      },
+      {
+        "no": 4,
+        "text": "Interpret agarose gel patterns and PCR products,"
+      },
+      {
+        "no": 5,
+        "text": "Applying knowledge of absorbance to quantify DNA concentration."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Preparation of buffers"
+      },
+      {
+        "no": 2,
+        "exp": "Preparation of different concentration of Agarose gel"
+      },
+      {
+        "no": 3,
+        "exp": "Horizontal Agarose gel electrophoresis"
+      },
+      {
+        "no": 4,
+        "exp": "Isolation of Plant genome"
+      },
+      {
+        "no": 5,
+        "exp": "Isolation of Bacterial genome"
+      },
+      {
+        "no": 6,
+        "exp": "Isolation of Plasmid DNA"
+      },
+      {
+        "no": 7,
+        "exp": "PCR amplification of DNA and visualization by gel electrophoresis"
+      },
+      {
+        "no": 8,
+        "exp": "Estimation of DNA by spectrophotometric method"
+      },
+      {
+        "no": 9,
+        "exp": "Estimation of Tm of duplex DNA strand using UV-Spectrophotometer"
+      },
+      {
+        "no": 10,
+        "exp": "Demonstration of DNA Sequencing"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (BASIC MOLECULAR GENETICS LAB)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): Detailed-syllabus page (p.13) prints the code with a space: 'BBI 451'; scheme table (p.3) prints 'BBI451'. | Scheme row (p.3) prints L0 T0 P2, PS=50, PE=50, Total=100, Credit=1 (CT/TA/Sessional-Total printed blank). | CO1 prints 'Remember...' with K3 (verb/K-level mismatch typical of print) — kept verbatim. | CO4 prints a trailing comma — kept verbatim. | Printed note kept verbatim: 'Note: The instructor may add/delete/modify/tune experiments; (* two can be demonstration)'.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

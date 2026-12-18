@@ -1,0 +1,192 @@
+{
+  "data": {
+    "rr_id": "S0743",
+    "subject_id": "data-structure-bca",
+    "subject": "Data Structure",
+    "subject_name_print": "Data Structure | detailed-doc print: BBC203: DATA STRUCTURE | detailed-doc print: BBC203: DATA STRUCTURE",
+    "primary_code": "BBC203",
+    "all_codes": [
+      "BBC203"
+    ],
+    "code_history_all": "BBC203 (2024-25, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe how arrays, linked lists, stacks, queues, trees, and graphs are represented in memory, used by the algorithms and their common applications."
+      },
+      {
+        "no": 2,
+        "text": "Discuss the computational efficiency of the sorting and searching algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Implementation of Trees and Graphs and perform various operations on these data structure."
+      },
+      {
+        "no": 4,
+        "text": "Understanding the concept of recursion, application of recursion and its implementation and removal of recursion."
+      },
+      {
+        "no": 5,
+        "text": "Identify the alternative implementations of data structures with respect to its performance to solve a real world problem."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2\", \"K3\", \"K4\", \"K5/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Data Structure operations, Algorithm Complexity and Time-Space trade-off Arrays: Array Definition, Representation and Analysis, Single and Multidimensional Arrays, Character String in C, Character string operation, Ordered List, Sparse Matrices, and Vectors. Stacks: Array Representation and Implementation of stack, Operations on Stacks: Push & Pop, Array Representation of Stack, Linked Representation of Stack, Operations Associated with Stacks, Applications of stack: Conversion of Infix to Prefix and Postfix Expressions, Evaluation of postfix expression using stack. Recursion: Recursive definition and processes, Tower of Hanoi Problem, tail recursion, removal of recursion."
+      },
+      {
+        "no": 2,
+        "text": "Queues: Array and linked representation and implementation of queues, Operations on Queue: Create, Add, Delete, Full and Empty. Circular queue, Deque, and Priority Queue, Linked list: Representation and Implementation of Singly Linked Lists, Two-way Header List, Traversing and Searching of Linked List, Overflow and Underflow, Insertion and deletion to/from Linked Lists, Insertion and deletion Algorithms, doubly linked list, Linked List in Array, Polynomial representation and addition, Generalized linked list."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Basic terminology, Binary Trees, Binary tree representation, algebraic Expressions, Complete Binary Tree. Extended Binary Trees, Array and Linked Representation of Binary trees, Traversing Binary trees, Threaded Binary trees. Traversing Threaded Binary trees, Huffman algorithm. Searching and Hashing: Sequential search, binary search, comparison and analysis, Hash Table, Hash Functions, Collision Resolution Strategies, Hash Table Implementation."
+      },
+      {
+        "no": 4,
+        "text": "Sorting: Insertion Sort, Bubble Sorting, Quick Sort, Two Way Merge Sort, Heap Sort, Sorting on Different Keys. Binary Search Tree (BST): Introduction, Insertion and Deletion in BST, Complexity of Search Algorithm, Path Length, AVL Trees, B-trees."
+      },
+      {
+        "no": 5,
+        "text": "Graphs: Terminology & Representations, Graphs & Multi-graphs, Directed Graphs, Sequential Representations of Graphs, Adjacency Matrices, Traversal, Connected Component and Spanning Trees, Minimum Cost Spanning Trees. File Structures: Physical Storage Media File Organization, Organization of records into Blocks, Sequential Files, Indexing and Hashing, Primary indices, Secondary indices, B+ Tree index Files, B Tree index Files, Indexing and Hashing Comparisons."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Langsam Y., Augenstin M. and Tanenbaum A., “Data Structures using C and C++”, Pearson Education Asia."
+      },
+      {
+        "no": 2,
+        "book": "Horowitz E., Sahni S. and Mehta D., “Fundamentals of Data Structures in C++”, Golgotha Book Source, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Lipchitz S., “Data Structures”, Mc-Graw Hill International."
+      },
+      {
+        "no": 4,
+        "book": "Goyal K. K., Sharma Sandeep & Gupta Atul, “Data Structures and Analysis of Algorithms”, HP Hamilton."
+      },
+      {
+        "no": 5,
+        "book": "Tremblay J.P., Sores P.G., “An Introduction to Data Structures with Applications”, Tata Mc-Graw Hill International."
+      },
+      {
+        "no": 6,
+        "book": "Salaria R.S., “Data Structures”, Khanna Publishing House"
+      },
+      {
+        "no": 7,
+        "book": "Berman A.M., “Data structures via C++”, Oxford University Press."
+      },
+      {
+        "no": 8,
+        "book": "Weiss W., “Data Structures and Algorithm Analysis in C++”, Pearson Education."
+      },
+      {
+        "no": 9,
+        "book": "Patel R.B., “Expert Data Structures with C”, Khanna Publishing House."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Langsam Y., Augenstin M. and Tanenbaum A., “Data Structures using C and C++”, Pearson Education Asia."
+      },
+      {
+        "no": 2,
+        "book": "Horowitz E., Sahni S. and Mehta D., “Fundamentals of Data Structures in C++”, Golgotha Book Source, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Lipchitz S., “Data Structures”, Mc-Graw Hill International."
+      },
+      {
+        "no": 4,
+        "book": "Goyal K. K., Sharma Sandeep & Gupta Atul, “Data Structures and Analysis of Algorithms”, HP Hamilton."
+      },
+      {
+        "no": 5,
+        "book": "Tremblay J.P., Sores P.G., “An Introduction to Data Structures with Applications”, Tata Mc-Graw Hill International."
+      },
+      {
+        "no": 6,
+        "book": "Salaria R.S., “Data Structures”, Khanna Publishing House"
+      },
+      {
+        "no": 7,
+        "book": "Berman A.M., “Data structures via C++”, Oxford University Press."
+      },
+      {
+        "no": 8,
+        "book": "Weiss W., “Data Structures and Algorithm Analysis in C++”, Pearson Education."
+      },
+      {
+        "no": 9,
+        "book": "Patel R.B., “Expert Data Structures with C”, Khanna Publishing House."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted; bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted",
+    "source_scheme_line": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (SN3 | BBC203 | Data Structure | 3 1 0 | CT:20 TA:10 CT+TA:30 | ESE:70 | Total:100 | Cr:4)",
+    "source_history": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (first ingestion 2024-25); bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted (detailed syllabus ingested 2025-26); bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from bca_y1_syllabus_2024-25.pdf; 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (P, textbooks, type); 2024-25: detailed syllabus ingested/verified from bca_y1_syllabus_2024-25.pdf (name_print); 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (name_print)",
+    "notes": "Print quirks (bca_y1_syllabus_2024-25.pdf): Book 1 prints ‘Augenstin M.’ as printed. | Book 3 prints ‘Lipchitz S.’ as printed. | Book 5 prints ‘Sores P.G.’ as printed. | Book 6 prints without trailing period — verbatim. | Book 8 prints ‘Weiss W.’ as printed. | subject_id 'data-structure' is owned by another course's row; id suffixed to 'data-structure-bca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:data-structure — kept separate; course boundaries are real. | Print quirks (bca_y1_syllabus_2025-26.pdf): Books are printed under a single 'Suggested Readings:' heading; no separate textbooks/reference-books split is printed. | Print typos kept verbatim: 'Augenstin M.' (item 1), 'Lipchitz S.' (item 3), 'Sores P.G.' (item 5), 'Mc-Graw Hill' hyphenation (items 3, 5); item 6 prints without a trailing full stop. | Print quirks (bca_y1_syllabus_2024-25.pdf): Unit-I prints 'Time-Space trade-off Arrays:' with no separator before 'Arrays' (line-break join, as printed). | Unit-III prints 'Complete Binary Tree. Extended Binary Trees' and 'Threaded Binary trees. Traversing Threaded Binary trees' with full stops mid-list (as printed). | Book 1 prints 'Augenstin M.' (spelling as printed). | Book 3 prints 'Lipchitz S.' and 'Mc-Graw Hill International' (spelling as printed). | Book 5 prints 'Sores P.G.' and 'Tata Mc-Graw Hill International' (spelling as printed). | Book 6 prints without trailing period (as printed). | Print quirks (bca_y1_syllabus_2025-26.pdf): Unit I prints run-on 'Time-Space trade-off Arrays:' (no separator) verbatim. | Book item 1 prints 'Augenstin M.' and item 3 'Lipchitz S.', item 5 'Sores P.G.', item 8 'Weiss W.' verbatim; item 6 printed without trailing period. | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

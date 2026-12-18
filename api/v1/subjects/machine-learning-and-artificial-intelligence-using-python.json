@@ -1,0 +1,177 @@
+{
+  "data": {
+    "rr_id": "S1774",
+    "subject_id": "machine-learning-and-artificial-intelligence-using-python",
+    "subject": "MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE USING PYTHON",
+    "subject_name_print": "MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE\nUSING PYTHON | detailed-doc print: Artificial Intelligence & Machine Learning using Python",
+    "primary_code": "KMBA352",
+    "all_codes": [
+      "KMBA352",
+      "BMBA351"
+    ],
+    "code_history_all": "KMBA352 (2021-22) -> BMBA351 (2025-26) - codes printed with detailed syllabus in mba_business-analytics_y2_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"Make use of Data sets in implementing the machine learning algorithms\", \"Implement the machine learning and artificial intelligence concepts and algorithms using python\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Ability to use data sets in implementing the machine learning algorithms"
+      },
+      {
+        "no": 2,
+        "text": "Ability to build an Artificial Neural Network"
+      },
+      {
+        "no": 3,
+        "text": "Understand and apply k-Nearest Neighbour algorithm"
+      },
+      {
+        "no": 4,
+        "text": "Ability to implement the Regression algorithms"
+      },
+      {
+        "no": 5,
+        "text": "Ability to use Scikit-learn for machine learning"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K1\", \"K2\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a Python program to load the iris data from a given csv file into a data frame\nand print the shape of the data, type of the data and first 3 rows."
+      },
+      {
+        "no": 2,
+        "exp": "Write a Python program using Scikit-learn to print the keys, number of rows-\ncolumns, feature names and the description of the Iris data"
+      },
+      {
+        "no": 3,
+        "exp": "Write a Python program to split the iris dataset into its attributes (X) and labels (y).\nThe X variable contains the first four columns (i.e. attributes) and y contains the labels\nof the dataset"
+      },
+      {
+        "no": 4,
+        "exp": "Write a Python program to draw a scatterplot, then add a joint density estimate to\ndescribe individual distributions on the same plot between Sepal length and \nSepal width."
+      },
+      {
+        "no": 5,
+        "exp": "Write a Python program using Scikit-learn to split the iris dataset into 70% train\ndata and 30% test data. Out of total 150 records, the training set will contain 120\nrecords and the test set contains 30 of those records. Print both datasets."
+      },
+      {
+        "no": 6,
+        "exp": "Implement and demonstrate the any suitable algorithm for finding the most\nspecific hypothesis based on a given set of training data samples. Read the\ntraining data from a .CSV file."
+      },
+      {
+        "no": 7,
+        "exp": "For a given set of training data examples stored in a .CSV file, implement and \ndemonstrate the Candidate-Elimination algorithm to output a description of the set of \nall hypotheses consistent with the training examples."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to demonstrate the working of the decision tree using any \nsuitable algorithm. Use an appropriate data set for building the decision tree \nand apply this knowledge to classify a new sample."
+      },
+      {
+        "no": 9,
+        "exp": "Build an Artificial Neural Network by implementing the Back propagation \nalgorithm."
+      },
+      {
+        "no": 10,
+        "exp": "Write a program to implement the naïve Bayesian classifier for a sample \ntraining data set stored as a .CSV file"
+      },
+      {
+        "no": 11,
+        "exp": "Write a program to construct a Bayesian network considering medical data. \nUse this model to demonstrate the diagnosis of heart patients using standard \nHeart Disease Data Set."
+      },
+      {
+        "no": 12,
+        "exp": "Apply any suitable algorithm to cluster a set of data stored in a .CSV file. Use \nthe same data set for clustering using k-Means algorithm. Compare the results \nof these two algorithms and comment on the quality of clustering."
+      },
+      {
+        "no": 13,
+        "exp": "Write a program to implement k-Nearest Neighbor algorithm to classify the iris \ndata set."
+      },
+      {
+        "no": 14,
+        "exp": "Implement the non-parametric Regression algorithm in order to fit data points. \nSelect appropriate data set for your experiment and draw graphs."
+      },
+      {
+        "no": 15,
+        "exp": "Write a Python program to get the accuracy of the Logistic Regression."
+      },
+      {
+        "no": 16,
+        "exp": "Demonstrate min-max scaling and standardization using Scikit-learn on a \nnumerical dataset. Show how scaling affects different ML algorithms."
+      },
+      {
+        "no": 17,
+        "exp": "Implement the k-Nearest Neighbors classifier using Scikit-learn on the Iris \ndataset. Evaluate using accuracy, precision, and confusion matrix."
+      },
+      {
+        "no": 18,
+        "exp": "Implement linear regression using Scikit-learn on a dataset (e.g. housing \nprices). Visualize the regression line and report error metrics (MAE, RMSE)."
+      },
+      {
+        "no": 19,
+        "exp": "Build a Decision Tree classifier using Scikit-learn on a suitable dataset. \nVisualize the tree structure."
+      },
+      {
+        "no": 20,
+        "exp": "Write a Python program to handle missing data using mean/median imputation, \nlabel encoding, and one-hot encoding for categorical variables in a dataset (e.g. \nTitanic dataset)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 pp.as-drafted; mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 pp.as-drafted",
+    "source_scheme_line": "mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 pp.as-drafted (MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE\nUSING PYTHON)",
+    "source_history": "mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 pp.as-drafted (first ingestion 2021-22); mba_business-analytics_y2_syllabus_2025-26.pdf#a0ead45f881771c2 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from mba_business-analytics_y2_syllabus_2021-22.pdf; 2025-26: detailed syllabus ingested/verified from mba_business-analytics_y2_syllabus_2025-26.pdf (co1, co3, experiments, objectives, session=2025-26, name_print, codes+BMBA351); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "flags: lab_course_no_units_numbered_topic_list | Print quirks (mba_business-analytics_y2_syllabus_2021-22.pdf): Printed subject name is 'MACHINE LEARNING AND ARTIFICIAL INTELLIGENCE USING PYTHON' (with line break), requested as 'Machine Learning using PYTHON' | Lecture contents printed without unit divisions (no Unit-I, Unit-II, etc.) | Header indicates 'III & IV semester' without specifying which semester this subject belongs to | 'is practical scenario' appears to be a typo for 'its practical scenario' (kept verbatim) | Lab work table includes a 'Lab work / Class' column with values 2,2,2,2,2,2,2,2,2,2,2,1,1,1,1 | Course outcomes list two Bloom's taxonomy levels for CO1-CO4 and one for CO5 | Contact Hours: 36 hours printed; no LTP breakdown provided | lab row prints a numbered experiment/topic list (15 items captured); no unit theory printed | Print quirks (mba_business-analytics_y2_syllabus_2025-26.pdf): Lab table header reads 'S.N Lab Module Lab work / Class' with class column values 1/2 | Lecture contents have no unit labels; no Unit-I/II headings printed | Typo in lecture content: 'is practical scenario' (likely 'its') | CO table header 'Bloom's K Levels' with K-level values printed as 'K2, K4' or 'K4' | Teaching Hours: 30 printed but no LTP/credit/marks details | W10c probe: no_header_above at mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 p.6 | W10c2 probe: no_header_above at mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 p.None | W10f probe: code_found_no_header at mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 p.6; mba_business-analytics_y2_syllabus_2021-22.pdf#31bad743ca0a6795 p.21",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

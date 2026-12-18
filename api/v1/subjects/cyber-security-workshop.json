@@ -1,0 +1,232 @@
+{
+  "data": {
+    "rr_id": "S0718",
+    "subject_id": "cyber-security-workshop",
+    "subject": "Cyber Security Workshop",
+    "subject_name_print": "Cyber Security Workshop | detailed-doc print: BCS453- Cyber Security Workshop | detailed-doc print: BCS453- Cyber Security Workshop | detailed-doc print: Cyber Security Workshop | detailed-doc print: Cyber Security Workshop",
+    "primary_code": "BCS453",
+    "all_codes": [
+      "BCS453"
+    ],
+    "code_history_all": "NEW 2023-24 (occupies the practical slot freed by the retired KCS453 Python Language Programming Lab)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2023-24 scheme: labs/workshops carry sessional (SW) 50 + end-term (TE/PE) 50 = 100.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 0,
+    "co": [],
+    "co_kls": null,
+    "units_count": 2,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Module 1: Packet Analysis using Wireshark - Basic Packet Inspection; Detecting Suspicious Activity; Malware Traffic Analysis; Password Sniffing; ARP Poisoning Attack."
+      },
+      {
+        "no": 2,
+        "text": "Module 2: Web Application Security using DVWA - SQL Injection; Cross-Site Scripting (XSS); Cross-Site Request Forgery (CSRF); File Inclusion Vulnerabilities; Brute-Force and Dictionary Attacks."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Basic Pack et Inspection: Capture network traffic using Wire shark and analyze basic protocols like HTTP, DNS, and SMTP to understand how data is transmitted and received.",
+        "module": "Module 1: Packet Analysis using Wire shark"
+      },
+      {
+        "no": 2,
+        "exp": "Detecting Suspicious Activity: Analyze network traffic to identify suspicious patterns, such as repeated connection attempts or unusual communication between hosts.",
+        "module": "Module 1: Packet Analysis using Wire shark"
+      },
+      {
+        "no": 3,
+        "exp": "Malware Traffic Analysis: Analyze captured traffic to identify signs of malware communication, such as command-and-control traffic or data infiltration.",
+        "module": "Module 1: Packet Analysis using Wire shark"
+      },
+      {
+        "no": 4,
+        "exp": "Password Sniffing: Simulate a scenario where a password is transmitted in plaintext. Use Wireshark to capture and analyze the packets to demonstrate the vulnerability and the importance of encryption.",
+        "module": "Module 1: Packet Analysis using Wire shark"
+      },
+      {
+        "no": 5,
+        "exp": "ARP Poisoning Attack: Set up an ARP poisoning attack using tools like Ettercap. Analyze the captured packets to understand how the attack can lead to a Man-in-the-Middle scenario.",
+        "module": "Module 1: Packet Analysis using Wire shark"
+      },
+      {
+        "no": 1,
+        "exp": "SQL Injection: Use DVWA to practice SQL injection attacks. Demonstrate how an attacker can manipulate input fields to extract, modify, or delete database information.",
+        "module": "Module 2: Web Application Security using DVWA"
+      },
+      {
+        "no": 2,
+        "exp": "Cross-Site Scripting (XSS): Exploit XSS vulnerabilities in DVWA to inject malicious scripts into web pages. Show the potential impact of XSS attacks, such as stealing cookies or defacing websites.",
+        "module": "Module 2: Web Application Security using DVWA"
+      },
+      {
+        "no": 3,
+        "exp": "Cross-Site Request Forgery (CSRF): Set up a CSRF attack in DVWA to demonstrate how attackers can manipulate authenticated users into performing unintended actions.",
+        "module": "Module 2: Web Application Security using DVWA"
+      },
+      {
+        "no": 4,
+        "exp": "File Inclusion Vulnerabilities: Explore remote and local file inclusion vulnerabilities in DVWA. Show how attackers can include malicious files on a server and execute arbitrary code.",
+        "module": "Module 2: Web Application Security using DVWA"
+      },
+      {
+        "no": 5,
+        "exp": "Brute-Force and Dictionary Attacks: Use DVWA to simulate login pages and demonstrate brute-force and dictionary attacks against weak passwords. Emphasize the importance of strong password policies.",
+        "module": "Module 2: Web Application Security using DVWA"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 pp.17-18; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted; btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#b5579aefa7a2 p.3 SN-8 (0-0-2 / 1 cr)",
+    "source_history": "No K-era counterpart: 2021-22 SN-8 was KCS453 Python Language Programming Lab (retired).; B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (detailed syllabus ingested 2023-24); btech_cyber-security_y2_syllabus_2026-27.pdf#828bc060c7a92278 pp.as-drafted (detailed syllabus ingested 2026-27); btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "NEW subject 2023-24 (2 tool modules: Wireshark, DVWA). The K-era Python LAB KCS453 (0-0-2, 1 cr, 14 Python programming exercises incl. Pygame) is completely retired - Python survives only as the value-added theory course python-programming (BCC302).; 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (sessional_ta, experiments, name_print); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2023-24: detailed syllabus ingested/verified from B.Tech_2nd_Yr_CSE_v3.pdf (name_print); 2026-27: detailed syllabus ingested/verified from btech_cyber-security_y2_syllabus_2026-27.pdf (experiments, name_print); 2025-26: detailed syllabus ingested/verified from btech_ds_y2_syllabus_2025-26.pdf (experiments, name_print); W8c §6b normalization (W4/TYPE_NORM_OWNER_LAB: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Source spells the tool 'Wire shark' with a space in the module heading; structured as 'Wireshark' (tool's real name). | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Module 1 heading prints 'Packet Analysis using Wire shark' (spaced 'Wire shark') and experiment 1 repeats 'Wire shark'; experiment 4 prints 'Wireshark' unspaced — inconsistent within the same section, both verbatim. | Experiments are numbered 1-5 within each Module (Module 1 and Module 2); module heading recorded per experiment in 'module'. | No COs or Unit-I..V print for this workshop; content is the two-module experiment list only. | Print quirks (btech_cyber-security_y2_syllabus_2026-27.pdf): experiments printed under “List of Experiments (Indicative & not limited to)” in two modules with printed numbering restarting 1-5 per module; module headers prefixed to entries here to preserve mapping | typos kept verbatim: “Wire shark” (module header), “Pack et” (item 1); item 4 uses “Wireshark” (single word) as printed | no L-T-P/credit/marks printed anywhere in the doc for BCS453 — keys omitted (zero-guess) | Print quirks (btech_ds_y2_syllabus_2025-26.pdf): Printed within the FOURTH SEMESTER detailed-syllabus section (p.23, between BCS452 and BDS451) but ABSENT from both printed scheme tables (Semester-III lists BCS353 Web Designing Workshop; Semester-IV lists no BCS453). No scheme row exists for BCS453 in this document. | Experiment items numbered 1-5 within each of two printed modules (Module 1: Packet Analysis using Wire shark; Module 2: Web Application Security using DVWA); 'module' key records the printed module header. | Print keeps 'Wire shark' and 'Pack et' with stray internal spaces (Module 1); Module 2 item 4 prints 'Wireshark' unspaced. | No printed L-T-P, credit, marks or subject type for this subject anywhere in the document (no scheme row); keys omitted per zero-guessing policy.",
+    "quality_flags": "TYPE_RAW;TYPE_UNMAPPED;corrected_TYPE_NORM_OWNER_LAB",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 13
+  }
+}

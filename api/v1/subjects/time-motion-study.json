@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2915",
+    "subject_id": "time-motion-study",
+    "subject": "Time & Motion Study",
+    "subject_name_print": "Time & Motion Study",
+    "primary_code": "KMT055",
+    "all_codes": [
+      "KMT055"
+    ],
+    "code_history_all": "KMT055 (2020-21, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Develop a case for productivity improvement in any manufacturing"
+      },
+      {
+        "no": 2,
+        "text": "Calculate the basic work content of a specific job for employees of an organization. Thereby they will be able to calculate the production capacity of man power of an organization"
+      },
+      {
+        "no": 3,
+        "text": "Provide appropriate allowances for the jobs under analysis."
+      },
+      {
+        "no": 4,
+        "text": "Conduct a method study in any organization with the objective of improving a process, material movement system or design of a work place"
+      },
+      {
+        "no": 5,
+        "text": "Develop time standards for operations, identify production bottlenecks and improvise operations"
+      },
+      {
+        "no": 6,
+        "text": "Devise appropriate wage and incentive plan for the employees of an organization"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to industrial Engineering, productivity, measurement of productivity"
+      },
+      {
+        "no": 2,
+        "text": "Introduction to work‐study.The basic procedure of work‐study. Work study for establishing the standard time for a given activity. Method study, procedure for Method study, Principles of motion economy, Filming techniques and micro motion analysis, recording technique. Construction of process chart, Gantt chart, SIMO chart, string chart, Travel chart, Multiple activity chart, Sampling process, Critical examination analysis. Primary, secondary and tertiary stages. Search for alternatives. Steps involved in evaluation of alternatives"
+      },
+      {
+        "no": 3,
+        "text": "Introduction to work measurement, objectives of work measurement, Techniques of work measurement.Basic procedure in time study. Advantages and limitations of time study. Time recording techniques in time study. Performance rating standard allowances, personal allowance, fatigue allowance, production delay allowance. Factors affecting the rating.Synthetic rating method."
+      },
+      {
+        "no": 4,
+        "text": "Work sampling, process of work sampling, predetermined motion time systems, standard data system, job evaluation and merit rating. work factor method. Method time measurement system, basic, motion time study system"
+      },
+      {
+        "no": 5,
+        "text": "Wages and incentive plans. relationship between wages productivity and cost. Case studies"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "ILO International labor organization “Introduction to work study” TATA McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "M.E.Mundel” Motion and Time study”"
+      },
+      {
+        "no": 3,
+        "book": "R.M.Barynes “Motion and Time study”"
+      },
+      {
+        "no": 4,
+        "book": "E.S.Buffa “Modern production management” TATA McGraw Hill"
+      },
+      {
+        "no": 5,
+        "book": "Dr.A.K.Singh “Time and motion study” Jaico publishing houses"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted (Time & Motion Study)",
+    "source_history": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_mfg-tech_syllabus_2020-21.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2020-21.pdf): unit headings print without spaces: 'UnitI', 'UnitII' (Units III–V print normally) | CO1 sentence ends truncated: 'productivity improvement in any manufacturing' (no noun) | book list headed 'REFERENCE:'; items 1–4 print on p.29, item 5 (no period: '5 Dr.A.K.Singh...') spills to p.30 | typo verbatim: 'work‐study.The', 'measurement.Basic', 'rating.Synthetic', 'systems,standard', 'M.E.Mundel”', 'R.M.Barynes' | no textbooks section; combined reference list only",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0748",
+    "subject_id": "data-structure-mca",
+    "subject": "DATA STRUCTURE",
+    "subject_name_print": "DATA STRUCTURE",
+    "primary_code": "BMI203",
+    "all_codes": [
+      "BMI203",
+      "RCA202"
+    ],
+    "code_history_all": "BMI203 (2024-25, sem-2) -> RCA202 (2016-17) - codes printed with detailed syllabus in mca_y1_scheme_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe how arrays, linked lists, stacks, queues, trees, and graphs are\nrepresented in memory, used by the algorithms and their common\napplications."
+      },
+      {
+        "no": 2,
+        "text": "Discuss the computational efficiency of the sorting and searching\nalgorithms."
+      },
+      {
+        "no": 3,
+        "text": "Implementation of Trees and Graphs and perform various operations on\nthese data structure."
+      },
+      {
+        "no": 4,
+        "text": "Understanding the concept of recursion, application of recursion and its\nimplementation and removal of recursion."
+      },
+      {
+        "no": 5,
+        "text": "Identify the alternative implementations of data structures with respect to\nits performance to solve a real world problem."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2\", \"K3\", \"K4\", \"K5/K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Data\nStructure operations, Algorithm Complexity and Time-Space trade-off\nArrays: Array Definition, Representation and Analysis, Single and\nMultidimensional Arrays, Character String in C, Character string operation,\nOrdered List, Sparse Matrices, and Vectors. Stacks: Array Representation\nand Implementation of stack, Operations on Stacks: Push & Pop, Array\nRepresentation of Stack, Linked Representation of Stack, Operations\nAssociated with Stacks, Applications of stack: Conversion of Infix to Prefix\nand Postfix Expressions, Evaluation of postfix expression using stack.\nRecursion: Recursive definition and processes, Tower of Hanoi Problem,\ntail recursion, removal of recursion."
+      },
+      {
+        "no": 2,
+        "text": "Queues: Array and linked representation and implementation of queues,\nOperations on Queue: Create, Add, Delete, Full and Empty. Circular queue,\nDeque,\nand\nPriority\nQueue,\nLinked\nlist:\nRepresentation\nand\nImplementation of Singly Linked Lists, Two-way Header List, Traversing\nand Searching of Linked List, Overflow and Underflow, Insertion and\ndeletion to/from Linked Lists, Insertion and deletion Algorithms, doubly\nlinked list, Linked List in Array, Polynomial representation and addition,\nGeneralized linked list."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Basic terminology, Binary Trees, Binary tree representation,\nalgebraic Expressions, Complete Binary Tree. Extended Binary Trees,\nArray and Linked Representation of Binary trees, Traversing Binary trees,\nThreaded Binary trees. Traversing Threaded Binary trees, Huffman\nalgorithm. Searching and Hashing: Sequential search, binary search,\ncomparison and analysis, Hash Table, Hash Functions, Collision\nResolution Strategies, Hash Table Implementation."
+      },
+      {
+        "no": 4,
+        "text": "Sorting: Insertion Sort, Bubble Sorting, Quick Sort, Two Way Merge Sort,\nHeap Sort, Sorting on Different Keys. Binary Search Tree (BST):\nIntroduction, Insertion and Deletion in BST, Complexity of Search\nAlgorithm, Path Length, AVL Trees, B-trees."
+      },
+      {
+        "no": 5,
+        "text": "Graphs: Terminology & Representations, Graphs & Multi-graphs,\nDirected Graphs, Sequential Representations of Graphs, Adjacency\nMatrices, Traversal, Connected Component and Spanning Trees, Minimum\nCost Spanning Trees. File Structures: Physical Storage Media File\nOrganization, Organization of records into Blocks, Sequential Files,\nIndexing and Hashing, Primary indices, Secondary indices, B+ Tree index\nFiles, B Tree index Files, Indexing and Hashing Comparisons."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Langsam Y., Augenstin M. and Tanenbaum A., “Data Structures using C and C++”,\nPearson Education Asia."
+      },
+      {
+        "no": 2,
+        "book": "Horowitz E., Sahni S. and Mehta D., “Fundamentals of Data Structures in C++”,\nGolgotha Book Source, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Lipchitz S., “Data Structures”, Mc-Graw Hill International."
+      },
+      {
+        "no": 4,
+        "book": "Goyal K. K., Sharma Sandeep & Gupta Atul, “Data Structures and Analysis of\nAlgorithms”, HP Hamilton."
+      },
+      {
+        "no": 5,
+        "book": "Tremblay J.P., Sores P.G., “An Introduction to Data Structures with Applications”, Tata\nMc-Graw Hill International."
+      },
+      {
+        "no": 6,
+        "book": "Salaria R.S., “Data Structures”, Khanna Publishing House"
+      },
+      {
+        "no": 7,
+        "book": "Berman A.M., “Data structures via C++”, Oxford University Press."
+      },
+      {
+        "no": 8,
+        "book": "Weiss W., “Data Structures and Algorithm Analysis in C++”, Pearson Education."
+      },
+      {
+        "no": 9,
+        "book": "Patel R.B., “Expert Data Structures with C”, Khanna Publishing House."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted; mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (DATA STRUCTURE)",
+    "source_history": "mca-integrated_y1_syllabus_2024-25.pdf#62ead51d44a5e4ea pp.as-drafted (first ingestion 2024-25); mca_y1_scheme_2016-17.pdf#413af7f0008252fa pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from mca-integrated_y1_syllabus_2024-25.pdf; 2016-17: detailed syllabus ingested/verified from mca_y1_scheme_2016-17.pdf (codes+RCA202)",
+    "notes": "Print quirks (mca-integrated_y1_syllabus_2024-25.pdf): Unit II contains odd word-by-word line wrapping in the PDF for the phrase 'Deque, and Priority Queue, Linked list: Representation and Implementation' | subject_id 'data-structure' is owned by another course's row; id suffixed to 'data-structure-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:data-structure, BCA:data-structure-bca — kept separate; course boundaries are real. | Print quirks (mca_y1_scheme_2016-17.pdf): Stray periods on lines 15 and 20 of the syllabus (after 'AVL Trees.' and 'Internal Sorting'). | Missing spaces in compound words: 'ElementaryData', 'AlgorithmComplexity', 'addresscalculation', 'example ofrecursion', 'Tower of HanoiProblem', 'simulating recursion', 'Traversingand', 'algorithm(Beginning', 'addition,Generalized', 'Complete BinaryTree', 'SearchAlgorithm', 'DifferentKeys', 'SequentialRepresentations', 'DirectedGraphs', 'SequentialFiles', 'HashingTechniques'. | Inconsistent unit heading dashes: 'Unit –I', 'Unit - II', 'Unit - III', 'Unit ‐IV', 'Unit - V'. | Line numbers (1., 2., etc.) appear as part of the printed text and are included verbatim in unit strings. | W12a (owner directive D2 2026-11-13): noted typo(s) Tannenbaum FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

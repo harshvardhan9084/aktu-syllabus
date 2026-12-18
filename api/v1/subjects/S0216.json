@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S0216",
+    "subject_id": "applied-linear-algebra",
+    "subject": "Applied Linear Algebra",
+    "subject_name_print": "j. ROE039/ROE049 Applied Linear Algebra (Science Based Open Electives pool listing, pp.2-3)",
+    "primary_code": null,
+    "all_codes": [
+      "NOE-039/NOE-049",
+      "ROE039",
+      "ROE049"
+    ],
+    "code_history_all": "NOE-039/NOE-049 (2014-15) - codes printed with detailed syllabus in btech_y2_common-subjects-syllabus-rev_2014-15.pdf -> ROE039 + ROE049 () - codes printed with detailed syllabus in btech_s3-4_roe030-roe040-open-electives-science.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Fields, Vector-spaces, sub-spaces, linear-combination, linear-dependence and independence.\nBasis, dimensions and coordinates (each and every fact to be illustrated by suitable\nexamples)."
+      },
+      {
+        "no": 2,
+        "text": "Linear-transformation, definition and examples, matrix representation, similarity, range and\nkernel, rank-nullity theorem and its consequences."
+      },
+      {
+        "no": 3,
+        "text": "Singular and non singular linear transformations, sum and product of linear transformations,\nvector space of linear transformations, nilpotent linear transformations."
+      },
+      {
+        "no": 4,
+        "text": "Inner product spaces, definition and examples, orthogonality, Cauchy-Schwartz Inquality,\nMinkowski Inequality, polarization Identity, complete ortho normal   set, Bessel’s Inequality,\nGram-Schmidt’s orthogonalization  process."
+      },
+      {
+        "no": 5,
+        "text": "Linear functional, definition and examples, vector space of linear functional, dual vector spaces,\nadjoint, self adjoint, unitary and normal operators, examples and properties, eigen values and\neigen vectors, diagonalisation of linear operators, quadratic forms, principle axis\ntheorem(without proof), some applications to engineering problems."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted; btech_y2_common-subjects-syllabus-rev_2014-15.pdf#d32696e27932336c pp.as-drafted; btech_s3-4_roe030-roe040-open-electives-science.pdf#701580683420ef6e pp.as-drafted",
+    "source_scheme_line": "btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted (j. ROE039/ROE049 Applied Linear Algebra (Science Based Open Electives pool listing, pp.2-3))",
+    "source_history": "btech_ft_y2_scheme-syllabus_2017-18.pdf#cbbe78b0fd8083e9 pp.as-drafted (first ingestion 2017-18); btech_y2_common-subjects-syllabus-rev_2014-15.pdf#d32696e27932336c pp.as-drafted (detailed syllabus ingested 2014-15); btech_s3-4_roe030-roe040-open-electives-science.pdf#701580683420ef6e pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ft_y2_scheme-syllabus_2017-18.pdf; 2014-15: detailed syllabus ingested/verified from btech_y2_common-subjects-syllabus-rev_2014-15.pdf (backfill-unit1, backfill-unit2, backfill-unit3, backfill-unit4, backfill-unit5, codes+NOE-039/NOE-049, units_count=5, has_det=TRUE); : detailed syllabus ingested/verified from btech_s3-4_roe030-roe040-open-electives-science.pdf (codes+ROE039,ROE049); ROE039 ownership recorded per the  print (code-reassigned ROE039,ROE049: owned by science-based-open-elective; name identity -> applied-linear-algebra); ROE049 ownership recorded per the  print (code-reassigned ROE039,ROE049: owned by science-based-open-elective; name identity -> applied-linear-algebra)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_ft_y2_scheme-syllabus_2017-18.pdf): Detailed syllabus NOT printed — the subject appears only as code+name in the 'Science Based Open Electives' pool list (printed identically on pp.2 and 3) and in the shared scheme rows. | Pool listing line (pp.2-3): 'j. ROE039/ROE049 Applied Linear Algebra'. | Sem III shared scheme row (p.2): '1. ROE030 to 039/ RAS301 Science Based Open Elective/ Mathematics-III 3-1-0 70 20 10 100 4'. | Sem IV shared scheme row (p.3): '1. RAS401/ ROE040 to 049 Mathematics-III/ Science Based Open Elective 3-1-0 70 20 10 100 4'. | Spans Sem III (ROE03x code) and Sem IV (ROE04x code); semester left null (no semester-specific row for the individual elective). | L-T-P 3-1-0, ESE 70, CT 20, TA 10, Total 100, Credit 4 taken from the printed shared scheme rows (values apply to the elective slot). | Code ROE039,ROE049 prints on this subject in the 2017-18 scheme, but the code is owned by science-based-open-elective from its 2017-18 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.32 < 0.84 = different subject, not a print variant) | Print quirks (btech_y2_common-subjects-syllabus-rev_2014-15.pdf): Unit headings are 'UNIT-1' etc. with lecture counts in parentheses on separate lines (e.g., (8)) not included in unit text. | Typo: 'Cauchy-Schwartz Inquality' (should be Inequality). | Double spaces in 'ortho normal   set' and 'orthogonalization  process'. | Heading 'TEXT/REFERENCE BOOKS' combines both categories; all books placed under textbooks. | Code printed as 'NOE-039/NOE-049' without space, while list on page 3 has 'NOE-039/ NOE-049'. | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (btech_s3-4_roe030-roe040-open-electives-science.pdf): unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | compound/en-dashed code print(s) 'ROE039/ROE049' split to atomic codes ['ROE039', 'ROE049'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class)",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

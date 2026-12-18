@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1242",
+    "subject_id": "fibre-manufacturing-process-control",
+    "subject": "Fibre Manufacturing & Process Control",
+    "subject_name_print": "Fibre Manufacturing & Process Control",
+    "primary_code": "EF702",
+    "all_codes": [
+      "EF702"
+    ],
+    "code_history_all": "EF702 (, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-1: Melt spinning line-extruder, design features of extruder screws (2) mixing of additives,Continous polymer filter, spin pack and spinneret(2)spinning pump.disassemmly and cleaning of spinnerets, inspection of spinnerets (2) spinning variables and conditions for continuous spinning, special features of high speed spinning(3)\nTotal of lectures required=9"
+      },
+      {
+        "no": 2,
+        "text": "Unit-2: Quenching system and quench chamber, Different quenching system (2).High speed winder, automatic winder, metering pump (1)spin finish application, chips drying. (1)Effects of variable throughout rate. (2)Consequence of crystallization in chips on fibre spinning (2) structure formation during spinning (1)\nTotal of lectures required=9"
+      },
+      {
+        "no": 3,
+        "text": "Unit-3: Introduction to solution spinning classification of solution spinning (2)wet spinning, coagulation in wet spinning, effect of coagulation conditions on fibre properties(2) dry spinning, spinning cell for dry spinning (2),Cross-section formation in dry-spinning, spin finish during dry-spinning, coagulation of viscose fibre in coagulation bath(4)\nTotal of lectures required=10"
+      },
+      {
+        "no": 4,
+        "text": "Unit-4: Dry-jet-wet spinning, coagulation process (2) development of structure & morphology during dry-jet-wet spinning (2) importance of dry-jet-wet spinning (2) process control in dry-jet-wet spinning (2)\nTotal of lectures required=8"
+      },
+      {
+        "no": 5,
+        "text": "Unit-5: Role of spin-finish (2) introduction to spin finishes components (2) spin finish application. Different techniques of spin finish application, dipping roller method, metered finish system, quench duct lubricating system, spray technique(4)\nTotal of lectures required=8\nTotal of lectures required=44"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "1-Manufactured fibre technology-V.B.Gupta&V.K.Kothari,Chapmann&Hall"
+      },
+      {
+        "no": 2,
+        "book": "2-Textile Fibre- V.K.Kothari(vol.2) IAFL Publication"
+      },
+      {
+        "no": 3,
+        "book": "3-High speed fibre spinning-A.Ziabickey-john Wiley"
+      },
+      {
+        "no": 4,
+        "book": "4-Essential fibre chemistry-ME CarterMarcel Dekker mc.N.york"
+      },
+      {
+        "no": 5,
+        "book": "5-Handbook of fibre science &technology-M.Leoineli and M.Pearse"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Fibre Manufacturing & Process Control)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "Print quirks (): Reference section header printed as 'Referenceces:' instead of 'Reference Books:' | 'disassemmly' appears to be a typo for 'disassembly' | 'Continous' appears to be a typo for 'Continuous' | 'variable throughout rate' may be intended as 'variable throughput rate' | Duplicate 'Total of lectures required' line after Unit-5 (grand total of 44) | W10d probe: 9/9 spans verified (unit1_text@7a468bc7f1bd6ba0 pp.120; unit1_text@7a468bc7f1bd6ba0 pp.120; unit2_text@7a468bc7f1bd6ba0 pp.120 …) — (n)+lowercase spans verified verbatim in cited docs (printed inline lecture-hour annotations / academic notation; faithful print, RULES §6b evidence surfaces unchanged); TOKEN_N_LOWER recorded honest (audit v20 guard) | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'department') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.100; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.120 | W12a (owner directive D2 2026-11-13): noted typo(s) willey FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "TOKEN_N_LOWER;w10d_token_n_faithful_print;reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

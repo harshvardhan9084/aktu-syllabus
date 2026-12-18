@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S0745",
+    "subject_id": "data-structure-lab-bca",
+    "subject": "Data Structure Lab",
+    "subject_name_print": "Data Structure Lab | detailed-doc print: BBC251: DATA STRUCTURE LAB",
+    "primary_code": "BBC251",
+    "all_codes": [
+      "BBC251"
+    ],
+    "code_history_all": "BBC251 (2024-25, sem-2)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 0,
+    "T": 0,
+    "P": 3,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Write and execute programs to implement various searching and sorting algorithms."
+      },
+      {
+        "no": 2,
+        "text": "Write and execute programs to implement various operations on two-dimensional arrays."
+      },
+      {
+        "no": 3,
+        "text": "Implement various operations of Stacks and Queues using both arrays and linked lists data structures."
+      },
+      {
+        "no": 4,
+        "text": "Implement graph algorithm to solve the problem of minimum spanning tree"
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a program to implement Bubble sort /Merge sort/ Insertion sort/ Selection sort/. Quick sort to sort an array of numbers."
+      },
+      {
+        "no": 2,
+        "exp": "Write a program to implement Linear Search."
+      },
+      {
+        "no": 3,
+        "exp": "Write a program to implement Binary Search."
+      },
+      {
+        "no": 4,
+        "exp": "Write a program to implement Stack / Queue/ Circular Queue/ Linked List using array."
+      },
+      {
+        "no": 5,
+        "exp": "Write a program to implement Stack using linked list."
+      },
+      {
+        "no": 6,
+        "exp": "Write a program to perform conversion of an expression from Infix to Prefix."
+      },
+      {
+        "no": 7,
+        "exp": "Write a program to perform conversion of an expression from Infix to Postfix."
+      },
+      {
+        "no": 8,
+        "exp": "Write a program to implement Queue/ Circular Queue/ Linked List using dynamic memory allocation."
+      },
+      {
+        "no": 9,
+        "exp": "Write a program to implement Binary tree."
+      },
+      {
+        "no": 10,
+        "exp": "Write a program to implement Btree."
+      },
+      {
+        "no": 11,
+        "exp": "Write a program to traverse a tree in preorder / inorder / post order."
+      },
+      {
+        "no": 12,
+        "exp": "Write a program to apply Breadth First Search on a graph."
+      },
+      {
+        "no": 13,
+        "exp": "Write a program to apply Depth First Search on a graph."
+      },
+      {
+        "no": 14,
+        "exp": "Write a program to find shortest path of a graph."
+      },
+      {
+        "no": 15,
+        "exp": "Write a program to implement minimum cost spanning tree."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted; bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted",
+    "source_scheme_line": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (SN6 | BBC251 | Data Structure Lab | 0 0 3 | CT:30 TA:20 CT+TA:50 | ESE:50 | Total:100 | Cr:2)",
+    "source_history": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (first ingestion 2024-25); bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from bca_y1_syllabus_2024-25.pdf; 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (co1, co2, co3, co4, L, T, experiments, kls...); 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (name_print)",
+    "notes": "flags: no_detailed_syllabus_in_doc | Print quirks (bca_y1_syllabus_2024-25.pdf): No detailed syllabus section (no COs, units, experiments or books) is printed for BBC251 anywhere in the 19-page document; subject recorded from the Semester-II evaluation scheme row only (verified by fulltext scan: ‘BBC251’ occurs only on p.2). | subject_id 'data-structure-lab' is owned by another course's row; id suffixed to 'data-structure-lab-bca' for global uniqueness (course boundaries are real, RULES §1b) | Print quirks (bca_y1_syllabus_2025-26.pdf): No detailed-syllabus unit table and no books are printed for this lab; only COs and the numbered experiment list are printed. | Experiment item 1 print kept verbatim: 'Bubble sort /Merge sort/ Insertion sort/ Selection sort/. Quick sort' (full stop after 'sort/' as printed); CO4 prints without a trailing full stop. | Print quirks (bca_y1_syllabus_2025-26.pdf): CO table intro printed 'At the end of course, the student will be able to' (no 'understand'); CO4 printed without trailing period. | Experiment 1 printed 'Selection sort/. Quick sort' (stray '/.') verbatim; experiment 10 prints 'Btree' verbatim. | Printed note after experiment list: 'Note: The Instructor may add/delete/modify experiments, wherever he/she feels in a justified manner.' | W9b2 probe: accepted-print — printed scheme row matches storage verbatim (AKTU's own table breaks the arithmetic) — recorded-honest; printed row: bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (SN6 | BBC251 | Data  (provenance-quote; provenance-pipe)",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;formula_variance_faithful_print",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "2",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

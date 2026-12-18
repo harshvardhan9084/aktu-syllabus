@@ -1,0 +1,142 @@
+{
+  "data": {
+    "rr_id": "S1989",
+    "subject_id": "mobile-computing",
+    "subject": "Mobile Computing",
+    "subject_name_print": "Mobile Computing | detailed-doc print: Mobile Computing (KCS711)",
+    "primary_code": "KCS711",
+    "all_codes": [
+      "KCS711",
+      "KECZ-078",
+      "NIT-801",
+      "ECS-087"
+    ],
+    "code_history_all": "KCS711 (2024-25, sem-7) -> KECZ-078 (2022-23) - codes printed with detailed syllabus in btech_electronics-computer_y4_syllabus-rev_2022-23.pdf -> NIT-801 (2016-17) - codes printed with detailed syllabus in btech_it_syllabus_2016-17.pdf -> ECS-087 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain and discuss issues in mobile computing and illustrate overview of wireless telephony and channel allocation in cellular systems."
+      },
+      {
+        "no": 2,
+        "text": "Explore the concept of Wireless Networking and Wireless LAN."
+      },
+      {
+        "no": 3,
+        "text": "Analyse and comprehend Data management issues like data replication for mobile computers, adaptive clustering for mobile wireless networks and Disconnected operations."
+      },
+      {
+        "no": 4,
+        "text": "Identify Mobile computing Agents and state the issues pertaining to security and fault tolerance in mobile computing environment."
+      },
+      {
+        "no": 5,
+        "text": "Compare and contrast various routing protocols and will identify and interpret the performance of network systems using Adhoc networks."
+      }
+    ],
+    "co_kls": "[\"K1/K4\", \"K1\", \"K4\", \"K1/K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction, issues in mobile computing, overview of wireless telephony: cellular concept, GSM: air-interface, channel structure, location management: HLR-VLR, hierarchical, handoffs, channel allocation in cellular systems, CDMA, GPRS."
+      },
+      {
+        "no": 2,
+        "text": "Wireless Networking, Wireless LAN Overview: MAC issues, IEEE 802.11, Blue Tooth, Wireless multiple access protocols, TCP over wireless, Wireless applications, data broadcasting, Mobile IP, WAP: Architecture, protocol stack, application environment, applications."
+      },
+      {
+        "no": 3,
+        "text": "Data management issues, data replication for mobile computers, adaptive clustering for mobile wireless networks, File system, Disconnected operations."
+      },
+      {
+        "no": 4,
+        "text": "Mobile Agents computing, security and fault tolerance, transaction processing in mobile computing environment."
+      },
+      {
+        "no": 5,
+        "text": "Ad Hoc networks, localization, MAC issues, Routing protocols, global state routing (GSR), Destination sequenced distance vector routing (DSDV), Dynamic source routing (DSR), Ad Hoc on demand distance vector routing (AODV), Temporary ordered routing algorithm (TORA), QoS in Ad Hoc Networks, applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "J. Schiller, Mobile Communications, Addison Wesley."
+      },
+      {
+        "no": 2,
+        "book": "A. Mehrotra, GSM System Engineering."
+      },
+      {
+        "no": 3,
+        "book": "M. V. D. Heijden, M. Taylor, Understanding WAP, Artech House."
+      },
+      {
+        "no": 4,
+        "book": "Charles Perkins, Mobile IP, Addison Wesley."
+      },
+      {
+        "no": 5,
+        "book": "Charles Perkins, Ad hoc Networks, Addison Wesley."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted; btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted; btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted; btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (Mobile Computing)",
+    "source_history": "btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf pp.as-drafted (first ingestion 2024-25); btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y4_syllabus_2021-22.pdf#00d3e59ca026a953 pp.as-drafted (detailed syllabus ingested 2021-22); btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b pp.as-drafted (detailed syllabus ingested 2022-23); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_y4_syllabus_2021-22.pdf#7901eb38c7e30d04 pp.as-drafted (detailed syllabus ingested 2021-22); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_ai-ml_y4_syllabus_2024-25.pdf; 2024-25: detailed syllabus ingested/verified from btech_csd_y4_syllabus_2024-25.pdf (P, name_print); 2021-22: scheme-line corroboration from btech_cse_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2022-23: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus-rev_2022-23.pdf (codes+KECZ-078); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (codes+NIT-801); 2021-22: scheme-line corroboration from btech_it_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-087); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ai-ml_y4_syllabus_2024-25.pdf): Detailed syllabus prints L-T-P '3-1-0' but Sem-VII scheme table (p.2) prints Dept. Elective-V as 3-0-0 | 'Blue Tooth', 'Adhoc' spellings kept as printed | Print quirks (btech_csd_y4_syllabus_2024-25.pdf): DETAILED SYLLABUS line prints L-T-P as '3-1-0' while the p.2 Sem-VII scheme table Departmental Elective rows print '3 0 0' (credit 3) — printed discrepancy recorded; L-T-P taken from the subject's own detailed-syllabus print. | Scheme-table marks/credit (CT 30, TA 20, Total 50, TE 100, Total 150, Credit 3) are printed only at the Departmental Elective-V pool row level (p.2), not per subject. | Print quirks (btech_cse_y4_syllabus_2021-22.pdf): Detailed page prints L-T-P '3-1-0' while the Semester-VII scheme table prints 3-0-0 for all elective slots (Credit 3); recorded as printed with scheme conflict noted. | Departmental Elective-V slot (elective list p.3). | Print quirks (btech_electronics-computer_y4_syllabus-rev_2022-23.pdf): Department Elective-V (CS Domain) per p.2 scheme; detailed syllabus header p.13 prints 'KECZ-078 / MOBILE COMPUTING (all caps) / 3L:0T:0P / 3 Credits'; name from p.2 list print 'Mobile Computing'. | Unit 2 prints 'Blue Tooth' as two words — verbatim. | CO 5 ends without a final period as printed; CO 4 prints a double space after the number ('4.  Identify') — spacing collapsed in transcription. | Book list header prints 'Text Book:' (singular) though 5 books listed; CO header prints 'Course Outcome:' (singular); no Reference Books printed for this subject. | CO K-levels not printed in this document. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL:   44 PERIODS'. | Hour counts: I=8, II=12, III=8, IV=8, V=8. | Scheme row p.2 prints name 'Mobile Computing'. | No COs/eligibility/prerequisites printed. | Print quirks (btech_it_y4_syllabus_2021-22.pdf): DETAILED SYLLABUS prints L-T-P '3-1-0' while the printed Sem-VII KCS07X slot row (p.2) prints 3-0-0 / Credit 3; credit recorded from the printed slot row. | CO 5 prints 'using Adhoc networks' [sic]. | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Only Unit-I is printed; rest of syllabus absent in this document. | Unit heading appears as 'Unit – I' with spaces around an en dash. | Blank line after unit heading. | patch-b39: Unit-II prints at the top of p.48 under the p.47 detail section (cross-page junction) — filled verbatim from the p.48 text-layer print ('IEEE 802.11' present) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ai-ml_y4_syllabus_2024-25.pdf#01306748db62aecf, btech_csd_y4_syllabus_2024-25.pdf#6db264fcd825bdae, btech_electronics-computer_y4_syllabus-rev_2022-23.pdf#61431db0fbb04b7b) — no printed scheme row recoverable",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "data": {
+    "rr_id": "S3042",
+    "subject_id": "web-technology-mca",
+    "subject": "WEB TECHNOLOGY",
+    "subject_name_print": "WEB TECHNOLOGY | detailed-doc print: Web Technology | detailed-doc print: WEB TECHNOLOGY",
+    "primary_code": "MCA501",
+    "all_codes": [
+      "MCA501",
+      "NBC-801",
+      "BMI302",
+      "BMC201",
+      "RCA-302",
+      "RCA302",
+      "NMCA-412",
+      "KCA021",
+      "MCA511"
+    ],
+    "code_history_all": "MCA501 (2004-05) -> NBC-801 (2016-17) - codes printed with detailed syllabus in mca-dd_y4-5_syllabus_2016-17.pdf -> BMI302 (2025-26) - codes printed with detailed syllabus in mca-integrated_y2_syllabus_2025-26.pdf -> BMC201 (2024-25) - codes printed with detailed syllabus in mca_y1_syllabus_2024-25.pdf -> RCA-302 + RCA302 (2017-18) - codes printed with detailed syllabus in mca_y2_scheme-syllabus_2017-18.pdf -> NMCA-412 (2014-15) - codes printed with detailed syllabus in mca_y2_syllabus_2014-15.pdf -> KCA021 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> MCA511 (2010-11) - codes printed with detailed syllabus in mca_y3_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Apply the knowledge of HTML and DHTML to develop web application and\nanalyze the insights of internet programming to implement complete application \nover the web."
+      },
+      {
+        "no": 2,
+        "text": "Recognize and apply the elements of Creating Style Sheet (CSS), Understand \nBootstrap"
+      },
+      {
+        "no": 3,
+        "text": "Understand, analyze and apply the role of JavaScript in the workings of the web \nand web applications, Understand XML."
+      },
+      {
+        "no": 4,
+        "text": "Understand, analyze and build dynamic web applications using servlet and JSP."
+      },
+      {
+        "no": 5,
+        "text": "Develop Spring-based Java applications using Java configuration, annotation-\nbased configuration, beans and their scopes, and properties. Develop web \napplication using Spring Boot."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Web Page Designing: Introduction and Web Development Strategies, History of \nWeb and Internet, Protocols Governing Web, HTML-Introduction, HTML Tags,\nHTML-Grouping Using Div & Span, HTML-Lists, HTML-Images, HTML-\nHyperlink, HTML Table, HTML- Iframe, HTML-Form, \nDynamic HTML, Document Object Model, Features of DHTML, DHTML Events"
+      },
+      {
+        "no": 2,
+        "text": "CSS: Creating Style Sheet, CSS Properties, CSS Styling,Working with block \nelements and objects, Working with Lists and Tables, CSS Id and Class, Box \nModel (Introduction, Border properties, Padding Properties, Margin properties), \nCSS Advanced (Grouping, Dimension, Display, Positioning, Floating, Align, \nPseudo class, Navigation Bar, Image Sprites, Attribute sector), Introduction to \nBootstrap"
+      },
+      {
+        "no": 3,
+        "text": "Java Script and XML: Introduction to JavaScript, Creating Variables in \nJavaScript, Creating Functions in JavaScript, UI Events, Returning Data from \nFunctions, Working with Conditions, looping in JavaScript, Block Scope \nVariables, Working with Objects, Creating Object using Object Literals,\nManipulating DOM Elements with JavaScript, Introduction to XML, Defining \nXML tags"
+      },
+      {
+        "no": 4,
+        "text": "Web Application development using JSP & Servlets: Servlet Overview and\nArchitecture,  \nInterface Servlet and the Servlet Life Cycle, Handling HTTP get Requests,\nHandling HTTP post Requests, Redirecting Requests to Other Resources, Session \nTracking, Cookies, Session Tracking with Http Session. Java Server Pages (JSP), \nImplicit Objects, Scripting, Standard Actions, Directives, Custom Tag Libraries"
+      },
+      {
+        "no": 5,
+        "text": "Spring & Spring Boot: Spring Core Basics-Spring Dependency Injection \nconcepts, Introduction to Design patterns, Factory Design Pattern, Strategy \nDesign pattern, Spring Inversion of Control, AOP, Bean Scopes Singleton, \nPrototype, Request, Session, Application, Spring Boot Configuration, Spring \nBoot Annotations, Spring Boot Actuator, Spring Boot Build Systems, Spring \nBoot Code Structures"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Burdman, Jessica, “Collaborative Web Development” Addison Wesley"
+      },
+      {
+        "no": 2,
+        "book": "Xavier, C, “ Web Technology and Design”, New Age International"
+      },
+      {
+        "no": 3,
+        "book": "Ivan Bayross,” HTML, DHTML, Java Script, Perl & CGI”, BPB Publication"
+      },
+      {
+        "no": 4,
+        "book": "Bhave, “Programming with Java”, Pearson Education"
+      },
+      {
+        "no": 5,
+        "book": "Herbert Schildt, “The Complete Reference:Java”, TMH."
+      },
+      {
+        "no": 6,
+        "book": "Hans Bergsten, “Java Server Pages”, SPD O’Reilly"
+      },
+      {
+        "no": 6,
+        "book": "Ullman, “PHP for the Web: Visual QuickStart Guide”, Pearson Education"
+      },
+      {
+        "no": 7,
+        "book": "Margaret Levine Young, “The Complete Reference Internet”, TMH"
+      },
+      {
+        "no": 8,
+        "book": "Naughton, Schildt, “The Complete Reference JAVA2”, TMH"
+      },
+      {
+        "no": 9,
+        "book": "Balagurusamy E, “Programming in JAVA”, TMH"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Burdman J., “Collaborative Web Development – Strategies and Best practices for Web Teams”, Addison-Wesley."
+      },
+      {
+        "no": 2,
+        "book": "Xavier C, “Web Technology & Design”, New Age International Publishers."
+      },
+      {
+        "no": 3,
+        "book": "Bayross I., “Web Technologies”, BPB Publications."
+      },
+      {
+        "no": 4,
+        "book": "Schieldth H., “The Complete Reference – HTML & CSS”, McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Bergsten H., “Java Server Pages”, SPD O’ Reilly."
+      },
+      {
+        "no": 6,
+        "book": "Walls C., “Spring Boot in Action”, Manning Publications."
+      },
+      {
+        "no": 7,
+        "book": "Bakliwal S., “Hands-on Application Development using Spring Boot”, BPB Publications"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted; mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted; mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted; mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (WEB TECHNOLOGY)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (detailed syllabus ingested 2016-17); mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y1_syllabus_2024-25.pdf#d50305830baaa549 pp.as-drafted (detailed syllabus ingested 2024-25); mca_y2_scheme-syllabus_2017-18.pdf#1849f3a91f41d7b2 pp.as-drafted (detailed syllabus ingested 2017-18); mca_y2_syllabus_2014-15.pdf#328835122d45eda6 pp.as-drafted (detailed syllabus ingested 2014-15); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2016-17: detailed syllabus ingested/verified from mca-dd_y4-5_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, L, T, P...); 2025-26: detailed syllabus ingested/verified from mca-integrated_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from mca_y1_syllabus_2024-25.pdf (codes+BMC201); 2017-18: detailed syllabus ingested/verified from mca_y2_scheme-syllabus_2017-18.pdf (codes+RCA-302,RCA302); 2014-15: detailed syllabus ingested/verified from mca_y2_syllabus_2014-15.pdf (codes+NMCA-412); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (codes+KCA021); 2010-11: detailed syllabus ingested/verified from mca_y3_syllabus_2010-11.pdf (codes+MCA511); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): LTP row appears at the bottom of the page, duplicated, and is not explicitly attached to this subject in the text. | Space missing in 'Sharma &Sharma' (printed as 'Sharma &Sharma'). | Next subject's code printed as 'MCA 502(1)' with a parenthetical, but not relevant to this extraction. | unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | subject_id 'web-technology' is owned by another course's row; id suffixed to 'web-technology-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:web-technology, BCA:web-technology-bca — kept separate; course boundaries are real. | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Textbook list has duplicate number 6 (two entries numbered 6). | Reference 4 has typo 'Programing' instead of 'Programming'. | Unit headings include a period after the number (e.g., 'UNIT I.'). | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca-integrated_y2_syllabus_2025-26.pdf): Header 'Propose\\nd Lecture' has a broken line break (Propose\\nd) | Unit II contains a stray space before 'Bootstrap' | Unit I has 'HTML- Iframe' with a space | Subject name appears as 'WEB TECHNOLOGY' on detail page vs 'Web Technology' in scheme row | Print quirks (mca_y1_syllabus_2024-25.pdf): Detailed syllabus header shows 3-1-0 but scheme table lists L=3, T=0, P=0 | Reference 'Schieldth H.' appears to be a typo (likely 'Schildt H.') | CO 5 text lacks trailing period compared to other COs | Print quirks (mca_y2_syllabus_2021-22.pdf): Textbook number 5 is missing from the list | Unit I contains '< link >' with spaces | Print quirks (mca_y3_syllabus_2010-11.pdf): References are listed under 'References' heading; no separate textbooks/reference books split. | Unit IV contains 'data base action' with space and 'java beans' in lowercase as printed. | Unit IV line break: 'JSP application' and 'design' are separated by a line wrap in the PDF. | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W12a (owner directive D2 2026-11-13): noted typo(s) Schieldt FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S1001",
+    "subject_id": "electronics-engineering-lab-ii",
+    "subject": "ELECTRONICS ENGINEERING LAB II",
+    "subject_name_print": "EEC 451 ELECTRONICS ENGINEERING LAB II",
+    "primary_code": "EEC-451",
+    "all_codes": [
+      "EEC-451"
+    ],
+    "code_history_all": "EEC-451 (2011-12, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"To design and implement the circuits to gain knowledge on performance of the circuit and its application.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Measurement of Operational Amplifier Parameters-Common Mode Gain, Differential Mode Gain, CMRR, Slew Rate."
+      },
+      {
+        "no": 2,
+        "exp": "Applications of Op-amp- Op-amp as summing amplifier, Difference amplifier, Integrator and differentiator"
+      },
+      {
+        "no": 3,
+        "exp": "Field Effect Transistors-Single stage Common source FET amplifier –plot of gain in dB Vs frequency, measurement of, bandwidth, input impedance, maximum signal handling capacity (MSHC) of an amplifier"
+      },
+      {
+        "no": 4,
+        "exp": "Bipolar Transistors- Design of single stage RC coupled amplifier –design of DC biasing circuit using potential divider arrangement –Plot of frequency Vs gain in dB. Measurement of bandwidth of an amplifier, input impedance and Maximum Signal Handling Capacity of an amplifier."
+      },
+      {
+        "no": 5,
+        "exp": "Two stage Amplifier. Plot of frequency Vs gain. Estimation of Q factor, bandwidth of an amplifier"
+      },
+      {
+        "no": 6,
+        "exp": "Common Collector Configuration-Emitter Follower (using Darlington pair)-Gain and input impedance measurement of the circuit."
+      },
+      {
+        "no": 7,
+        "exp": "Power Amplifiers-Push pull amplifier in class B mode of operation –measurement of gain."
+      },
+      {
+        "no": 8,
+        "exp": "Differential Amplifier –Implementation of transistor differential amplifier .Non ideal characteristics of differential amplifier"
+      },
+      {
+        "no": 9,
+        "exp": "Oscillators -Sinusoidal Oscillators- (a) Wein bridge oscillator (b) phase shift oscillator"
+      },
+      {
+        "no": 10,
+        "exp": "Simulation of Amplifier circuits studied in the lab using any available simulation software and measurement of bandwidth and other parameters with the help of simulation software."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 451 ELECTRONICS ENGINEERING LAB II)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Scheme row (p.3) prints sessional CT as '--' (dash) - omitted as printed blank. | Objective printed as 'Objective -To design and implement...' (hyphen spacing verbatim). | Printed typos kept: 'Wein bridge oscillator', 'measurement of, bandwidth' (stray comma). | Print quirks (btech_ece_syllabus_2009-10.pdf): Scheme row (p.3) prints 'Electronics Engineering lab II' (lowercase l in 'lab'). | Experiment 9 prints 'Wein bridge oscillator' (usually Wien) — verbatim. | Print quirks (): Code printed as 'EEC 451' with a space. | Objective line has missing space after dash: 'Objective -To'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

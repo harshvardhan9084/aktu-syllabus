@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0070",
+    "subject_id": "advanced-numerical-analysis",
+    "subject": "Advanced Numerical Analysis",
+    "subject_name_print": "RCH078: Advanced Numerical Analysis (3:1:0)",
+    "primary_code": "RCH078",
+    "all_codes": [
+      "RCH078"
+    ],
+    "code_history_all": "RCH078 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 6,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Module 1: Equation Forms in Process Modeling\nSections\n1 | Introduction and Motivation, Linear and Nonlinear Algebraic Equation | 1,2.12.2\n2 | Optimization based Formulations, ODE-IVPs and Differential Algebraic Equations | 2.3,2.4, 3\n3 | ODE-BVPs and PDEs | 4\n4 | ODE-BVPs and PDEs, Abstract model forms | 4,5"
+      },
+      {
+        "no": 2,
+        "text": "Module 2: Fundamentals of Vector Spaces\nSections\n5 | Generalized concepts of vector space, sub-space, linear dependence | 1,2\n6 | Concept of basis, dimension, norms defined on general vector spaces | 2\n7 | Examples of norms defined on different vector spaces, Cauchy sequence and convergence, introduction to concept of completeness and Banach spaces | 3\n8 | Inner product in a general vector space, Inner-product spaces and their examples, | 4\n9 | Cauchy-Schwartz inequality and orthogonal sets | 4\n10 | Gram-Schmidt process and generation of orthogonal basis, well known orthogonal basis | 5\n11 | Matrix norms | 6"
+      },
+      {
+        "no": 3,
+        "text": "Module 3: Problem Discretization Using Approximation Theory\nSections\n12 | Transformations and unified view of problems through the concept of transformations, classification of problems in numerical analysis, Problem discretization using approximation theory | 1,2\n13 | Weierstrass theorem and polynomial approximations, Taylor series approximation | 2, 3.1\n14 | Finite difference method for solving ODE-BVPs with examples | 3.2\n15 | Finite difference method for solving PDEs with examples | 3.3\n16 | Newton’s Method for solving nonlinear algebraic equation as an application of multivariable Taylor series, Introduction to polynomial interpolation | 3.4\n17 | Polynomial and function interpolations, Orthogonal Collocations method for solving ODE-BVPs | 4.1,4.2,4.3\n18 | Orthogonal Collocations method for solving ODE-BVPs with examples | 4.4\n19 | Orthogonal Collocations method for solving PDEs with examples | 4.5\n20 | Necessary and sufficient conditions for unconstrained multivariate optimization, Least square approximations | 8\n21 | Formulation and derivation of weighted linear least square estimation, Geormtraic interpretation of least squares | 5.1,5.2\n22 | Projections and least square solution, Function approximations and normal equation in any inner product space | 5.3\n23 | Model Parameter Estimation using linear least squares method, Gauss Newton Method | 5.4\n24 | Method of least squares for solving ODE-BVP | 5.5\n25 | Gelarkin’s method and generic equation forms arising in problem discretization | 5.5\n26 | Errors in Discretization, Generaic equation forms in transformed problems | 6,7"
+      },
+      {
+        "no": 4,
+        "text": "Module 4: Solving Linear Algebraic Equations\nSections\n27 | System of linear algebraic equations, conditions for existence of solution - geometric interpretations (row picture and column picture), review of concepts of rank and fundamental theorem of linear algebra | 1,2\n28 | Classification of solution approaches as direct and iterative, review of Gaussian elimination | 3\n29 | Introduction to methods for solving sparse linear systems: Thomas algorithm for tridiagonal and block tridiagonal matrices | 4\n30 | Block-diagonal, triangular and block-triangular systems, solution by matrix decomposition | 4\n31 | Iterative methods: Derivation of Jacobi, Gauss-Siedel and successive over-relaxation methods | 5.1\n32 | Convergence of iterative solution schemes: analysis of asymptotic behavior of linear difference equations using eigen values | 9\n33 | Convergence of iterative solution schemes with examples | 5.2\n34 | Convergence of iterative solution schemes, Optimization based solution of linear algebraic equations | \n35 | Matrix conditioning, examples of well conditioned and ill-conditioned linear systems | 7"
+      },
+      {
+        "no": 5,
+        "text": "Module 5: Solving Nonlinear Algebraic Equations\nSections\n36 | Method of successive substitutions derivative free iterative solution approaches | 1,2\n37 | Secant method, regula falsi method and Wegsteine iterations | 3.1,3.2\n38 | Modified Newton’s method and qausi-Newton method with Broyden’s update | 3.3, 3.4, 3.5\n39 | Optimization based formulations and Leverberg-Marquardt method | 4\n40 | Contraction mapping principle and introduction to convergence analysis (Optional lecture) | 6"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Gilbert Strang, Linear Algebra and Its Applications (4th Ed.), Wellesley Cambridge Press (2009)."
+      },
+      {
+        "no": 2,
+        "book": "Philips, G. M.,Taylor, P. J. ; Theory and Applications of Numerical Analysis (2nd Ed.), Academic Press, 1996."
+      },
+      {
+        "no": 3,
+        "book": "Gourdin, A. and M Boumhrat; Applied Numerical Methods. Prentice Hall India, New Delhi, (2000)."
+      },
+      {
+        "no": 4,
+        "book": "Gupta, S. K.; Numerical Methods for Engineers. Wiley Eastern, New Delhi, 1995."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted",
+    "source_scheme_line": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (RCH078: Advanced Numerical Analysis (3:1:0))",
+    "source_history": "btech_che_y4_syllabus_2019-20.pdf#8502954d3fcefcb6 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_che_y4_syllabus_2019-20.pdf",
+    "notes": "Print quirks (btech_che_y4_syllabus_2019-20.pdf): Scheme row (p.2) prints \"Advance Numerical Analysis\"; syllabus header prints \"Advanced Numerical Analysis\" (both verbatim). | Content is printed as a 50-lecture schedule in 6 Modules (3-column table: Lecture | Contents | Sections), NOT as Unit-I..V; modules transcribed into units keys 1-6, rows as \"<lecture> | <contents> | <sections>\" with row breaks as newlines; blank section cells kept empty between the pipes. | Table preface prints: \"Lecture | Contents | (1 hr) | (Sections from a module, which are relevant for each lecture, are indicated in the last column)\". | Lecture numbering quirk: Module 5 ends at lecture 40 but Module 6 restarts at \"39\"/\"40\" (duplicate lecture numbers 39-40 printed; 50 lectures total by final count). | Lecture 34 (Module 5) prints no Sections value (blank cell). Lecture 39 (Module 6) contents end with a trailing comma (as printed). | Typos preserved verbatim: \"Geormtraic interpretation\" (lect 21), \"Gelarkin’s method\" (lect 25), \"Generaic equation forms\" (lect 26), \"qausi-Newton\" (lect 38), \"Leverberg-Marquardt\" (lect 39), \"Wegsteine iterations\" (lect 37). | REFERENCES item 2 prints \"Philips, G. M.,Taylor, P. J. ; Theory...\" (spacing/punctuation as printed); item 3 prints \"Gourdin, A. and M Boumhrat; Applied Numerical Methods.\" (as printed).",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

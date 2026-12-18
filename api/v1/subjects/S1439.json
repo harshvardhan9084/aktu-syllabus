@@ -1,0 +1,95 @@
+{
+  "data": {
+    "rr_id": "S1439",
+    "subject_id": "gulley-and-ravine-control-structures",
+    "subject": "Gulley and Ravine Control Structures",
+    "subject_name_print": "Gulley and Ravine Control Structures",
+    "primary_code": "EAG-024",
+    "all_codes": [
+      "EAG-024"
+    ],
+    "code_history_all": "EAG-024 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction; floods - causes of occurrence, flood classification - probable maximum flood, \nstandard project flood, design flood, flood estimation - methods of estimation;"
+      },
+      {
+        "no": 2,
+        "text": "Estimation of flood peak - Rational method, empirical methods, Unit hydrograph method; \nStatistics in hydrology, flood frequency methods - Log normal,"
+      },
+      {
+        "no": 3,
+        "text": "Gumbel’s extreme value, Log-Pearson type-III distribution; depth-area-duration analysis; \nflood forecasting, flood routing – channel routing, Muskingum method, reservoir routing, \nmodified Pul’s method;"
+      },
+      {
+        "no": 4,
+        "text": "Flood control - history of flood control, structural and non-structural methods of flood control \nmeasures, storage and detention reservoirs, levees, channel improvement;"
+      },
+      {
+        "no": 5,
+        "text": "Gulley erosion and its control; soil erosion and sediment control measures; river training \nworks, planning of flood control projects and their economics."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (Gulley and Ravine Control Structures)",
+    "source_history": "btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from btech_ag_syllabus.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (btech_ag_syllabus.pdf): Subject name printed as 'Gulley' (double 'l') rather than standard 'Gully' | Unit texts end with semicolons and lack closing periods | Subject appears under 'ELECTIVE II' heading | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

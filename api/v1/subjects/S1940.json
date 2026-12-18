@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S1940",
+    "subject_id": "microprocessor-microcontroller",
+    "subject": "Microprocessor & Microcontroller",
+    "subject_name_print": "MICROPROCESSOR & MICROCONTROLLER",
+    "primary_code": "BEC502",
+    "all_codes": [
+      "BEC502",
+      "BEC-502",
+      "KEC-502",
+      "REC401",
+      "KEE602"
+    ],
+    "code_history_all": "BEC502 (2025-26, sem-5) / BEC-502 (2025-26, sem-5) -> KEC-502 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> REC401 (2017-18) - codes printed with detailed syllabus in btech_ece_y2_syllabus_2017-18.pdf -> KEE602 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the basic architecture of 8085."
+      },
+      {
+        "no": 2,
+        "text": "Illustrate the programming model of microprocessors & write program using 8085microprocessors."
+      },
+      {
+        "no": 3,
+        "text": "Demonstrate the basics of 8086 Microprocessor and interface different external Peripheral Devices like timer, USART etc. with Microprocessor (8085/8086)."
+      },
+      {
+        "no": 4,
+        "text": "Compare Microprocessors & Microcontrollers, and comprehend the architecture of 8051 microcontroller."
+      },
+      {
+        "no": 5,
+        "text": "Illustrate the programming model of 8051 and implement them to design projects on real time problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Microprocessor: Microprocessor architecture and its operations, Memory, Input & output devices, The 8085 MPU- architecture, Pins and signals, Timing Diagrams, Logic devices for interfacing, Memory interfacing, Interfacing output displays, Interfacing input devices, Memory mapped I/O."
+      },
+      {
+        "no": 2,
+        "text": "Basic Programming concepts: Flow chart symbols, Data Transfer operations, Arithmetic operations, Logic Operations, Branch operation, writing assembly language programs, Programming techniques: looping, counting and indexing. Additional data transfer and 16-bit arithmetic instruction, Logic operation: rotate, compare, counter and time delays, 8085 Interrupts."
+      },
+      {
+        "no": 3,
+        "text": "16-bit Microprocessors (8086): Architecture, Pin Description, Physical address, segmentation, memory organization, Addressing modes. Peripheral Devices: 8237 DMA Controller, 8255 programmable peripheral interface, 8253/8254programmable timer/counter, 8259 programmable interrupt controller, 8251 USART and RS232C."
+      },
+      {
+        "no": 4,
+        "text": "8051 Microcontroller Basics: Inside the Computer, Microcontrollers and Embedded Processors, Block Diagram of 8051, PSW and Flag Bits, 8051 Register Banks and Stack, Internal Memory Organization of 8051, IO Port Usage in 8051, Types of Special Function Registers and their uses in 8051, Pins Of 8051. Memory Address Decoding, 8031/51 Interfacing with External ROM And RAM. 8051 Addressing Modes."
+      },
+      {
+        "no": 5,
+        "text": "Assembly programming and instruction of 8051: Introduction to 8051 assembly programming, Assembling and running an 8051 program, Data types and Assembler directives, Arithmetic, logic instructions and programs, Jump, loop and call instructions, IO port programming. Programming 8051 Timers. Serial Port Programming, Interrupts Programming, Interfacing: LCD & Keyboard Interfacing, ADC, DAC & Sensor Interfacing, External Memory Interface, Stepper Motor and Waveform generation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Ramesh Gaonkar, “Microprocessor Architecture, Programming, and Applications with the 8085”, 6th Edition, Penram International Publication (India) Pvt. Ltd.,2013"
+      },
+      {
+        "no": 2,
+        "book": "D. V. Hall: Microprocessors Interfacing, TMH 3rd Edition,"
+      },
+      {
+        "no": 3,
+        "book": "Mazidi Ali Muhammad, Mazidi Gillispie Janice, and McKinlay Rolin D., “The 8051 Microcontroller and Embedded Systems using Assembly and C”, Pearson, 2nd Edition,2006"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kenneth L. Short, “Microprocessors and programmed Logic”, 2nd Ed, Pearson Education Inc.,2003"
+      },
+      {
+        "no": 2,
+        "book": "Barry B. Brey, “The Intel Microprocessors, 8086/8088, 80186/80188, 80286, 80386, 80486, Pentium, Pentium-Pro Processor, Pentium-II, Pentium-III, Pentium-IV, Architecture, Programming & Interfacing”, Eighth Edition, Pearson Prentice Hall, 2009."
+      },
+      {
+        "no": 3,
+        "book": "Shah Satish, “8051 Microcontrollers MCS 51 Family and its variants”, Oxford,2010"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; #4841a4ca5373183c pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (MICROPROCESSOR & MICROCONTROLLER)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); #4841a4ca5373183c pp.as-drafted (detailed syllabus ingested ); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-502); 2017-18: detailed syllabus ingested/verified from btech_ece_y2_syllabus_2017-18.pdf (codes+REC401); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (codes+KEE602); 2020-21: scheme-line corroboration from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (no field changes; provenance/history extended); 2020-21: scheme-line corroboration from btech_ei_syllabus_2020-21.pdf (no field changes; provenance/history extended); : scheme-line corroboration from  (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_act_y3_syllabus-rev_2025-26.pdf): Prints '8085 MPU- architecture', '8253/8254programmable timer/counter' (run-on), '8085microprocessors' (run-on) — as printed. | Text Book 2 line ends with trailing comma 'TMH 3rd Edition,' (as printed). | Print quirks (btech_ece_syllabus_2020-21.pdf): Unit II first line prints 'Basic Programming concepts:, Flow chart symbols' (comma before the colon — transcribed verbatim). | Unit III prints '8253/8254programmable timer/counter' without a space after 8253/8254. | CO lead line prints without a trailing colon ('...demonstrate the ability to'). | Text Book 2 prints with a trailing comma and no edition year: 'D. V. Hall : Microprocessors Interfacing, TMH 3rd Edition,'. | Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Textbook 5 is printed at the top of the next PDF page (p.14), before the 'Reference Books:' heading — continuation transcribed verbatim. | Unit V ends with an unclosed quotation mark around the case-study title — transcribed verbatim. | Reference book 3 prints 'Advance Microprocessor and Peripherals' (sic) — transcribed verbatim. | Reference book 2 URL is hyphenation-split in print ('MSP430_16-Bit_Ultra- / Low_Power_MCU_Training'); rejoined as printed across the line break. | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.6) prints code as 'BEC- 502' (hyphen split across lines). | Textbook 2 ends with a trailing comma: 'D. V. Hall: Microprocessors Interfacing, TMH 3rd Edition,' — as printed. | Unit III prints '8253/8254programmable' (missing space, sic); CO2 prints '8085microprocessors' (sic). | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Printed typos kept verbatim: 'Basic Programming concepts:,' (double punctuation, Unit-I), '8253/8254programmable' (missing space, Unit-III), textbook 4 double comma 'Interfacing, , McGraw', 'Soumitta' (textbook 6), 'PentiumII, PentiumIII, Pentium IV' spacing as printed. | Unit-III 'Peripheral Devices:' phrase line-fragmented across the text layer (joined; visible print authoritative). | Subject code not printed in the detail section; code KEE602 taken from the p.3 scheme table. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Unit-III and Unit-V print fragmented text-layer lines (one word/phrase per line); joined across breaks, visible print authoritative. | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table row (Sl. No. 2). | Subject code not printed in the detail section; code KEE602 taken from the p.3 scheme table. | Printed typos kept verbatim: 'concepts:,', '8253/8254programmable', 'D. V. Hall : Microprocessors Interfacing, , McGraw', 'Soumitta', 'K. Ayala ,', 'PentiumII, PentiumIII', COs printed without trailing periods. | Reference book 3 duplicates textbook 3 (same Senthil Kumar Saravanan entry printed in both lists) as printed. | Print quirks (btech_ei_syllabus_2020-21.pdf): Unit II opens 'Basic Programming concepts:, Flow chart symbols' (comma directly after the colon) and Unit III prints '8253/8254programmable' without a space — verbatim print quirks. | Text Books block prints 3 items; Text Book 2 ends with a trailing comma ('TMH 3rd Edition,'). | Print quirks (): 8253/8254programmable timer/counter — missing space between 8254 and programmable | 8085microprocessors — missing space in CO2 | Double spaces in 'Interfacing: LCD  &  Keyboard  Interfacing' and 'ADC,  DAC  &  Sensor  Interfacing' | Unit III content wraps across two table rows (16-bit Microprocessors section and Peripheral Devices section) | Print quirks (btech_y3_syllabus_2024-25.pdf): Code printed as 'BEC-502' with hyphen; extracted as BEC502. | Unit III: '8253/8254programmable' missing space between '8254' and 'programmable'. | CO2: '8085microprocessors' missing space between '8085' and 'microprocessors'. | Unit V: 'LCD  &  Keyboard' contains double spaces. | Unit headings are Roman numerals without periods. | Page number 'Page 6' appears in header.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

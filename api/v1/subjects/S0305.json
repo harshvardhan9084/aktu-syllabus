@@ -1,0 +1,284 @@
+{
+  "data": {
+    "rr_id": "S0305",
+    "subject_id": "basics-data-structure-algorithms",
+    "subject": "Basics Data Structure & Algorithms",
+    "subject_name_print": "BASICS DATA STRUCTURES AND ALGORITHM",
+    "primary_code": "BOE306",
+    "all_codes": [
+      "BOE306",
+      "BOE406",
+      "BOE306H",
+      "BOE406H",
+      "KOE035",
+      "KOE045",
+      "KOE035H",
+      "KOE045H",
+      "KOE035/045"
+    ],
+    "code_history_all": "BOE306 (2023-24) / BOE406 (2023-24) / BOE306H (2023-24) / BOE406H (2023-24) -> KOE035 + KOE045 + KOE035H + KOE045H (2019-20) - codes printed with detailed syllabus in btech_cse_y2_engg-science-course.pdf -> KOE035/045 (2019-20) - codes printed with detailed syllabus in btech_y2_engg-science-course_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "open-elective",
+    "subject_type_norm": "open-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3;4",
+    "semesters": [
+      3,
+      4
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe how arrays, linked lists, stacks, queues, trees, and graphs are represented in memory, used by the algorithms and their common applications."
+      },
+      {
+        "no": 2,
+        "text": "Discuss the computational efficiency of the sorting and searching algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Implementation of Trees and Graphs and perform various operations on these data structure."
+      },
+      {
+        "no": 4,
+        "text": "Understanding the concept of recursion, application of recursion and its implementation and removal of recursion."
+      },
+      {
+        "no": 5,
+        "text": "Identify the alternative implementations of data structures with respect to its performance to solve a real world problem."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Built in Data Types in C, Efficiency of an Algorithm, Asymptotic notations, Abstract Data Types (ADT)\nArrays: Definition, Single and Multidimensional Arrays, Representation of Arrays: Row Major Order, and Column Major Order.\nLinked lists: Array Implementation and Pointer Implementation of Singly Linked Lists, Doubly Linked List, Circularly Linked List, Operations on a Linked List. Insertion, Deletion, Traversal, Polynomial Representation and Addition Subtraction & Multiplications of Single variable & Two variables Polynomial."
+      },
+      {
+        "no": 2,
+        "text": "Stacks: Abstract Data Type, Primitive Stack operations: Push & Pop, Array and Linked Implementation of Stack in C, Application of stack: Prefix and Postfix Expressions, Evaluation of postfix expression, Iteration and Recursion- Principles of recursion, Tail recursion, Fibonacci numbers, and Hanoi towers, Tradeoffs between iteration and recursion.\nQueues: Operations on Queue: Create, Add, Delete, Full and Empty, Circular queues, Array and linked implementation of queues in C, Dequeue and Priority Queue."
+      },
+      {
+        "no": 3,
+        "text": "Searching: Concept of Searching, Sequential search, Index Sequential Search, Binary Search. Concept of Hashing & Collision resolution Techniques used in Hashing.\nSorting: Insertion Sort, Selection, Bubble Sort, Quick Sort, Merge Sort, Heap Sort and Radix Sort."
+      },
+      {
+        "no": 4,
+        "text": "Trees: Basic terminology used with Tree, Binary Trees, Binary Tree Representation: Binary Search Tree, Strictly Binary Tree, Complete Binary Tree, Extended Binary Trees, Tree Traversal algorithms: Inorder, Preorder and Postorder, Constructing Binary Tree from given Tree Traversal, Insertion, Deletion, Searching & Modification of data in Binary Search tree."
+      },
+      {
+        "no": 5,
+        "text": "Graphs: Terminology used with Graph, Data Structure for Graph Representations: Adjacency Matrices, Adjacency List, Graph Traversal: Depth First Search and Breadth First Search, Minimum Spanning Trees, Prims and Kruskal algorithm."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Aaron M. Tenenbaum, Yedidyah Langsam and Moshe J. Augenstein, “Data Structures Using C and C++”, PHI Learning Private Limited, Delhi India"
+      },
+      {
+        "no": 2,
+        "book": "Gilberg,Forouzan, Data Structures: A Pseudocode Approach with C 3rd edition, Cengage Learning publication"
+      },
+      {
+        "no": 3,
+        "book": "Horowitz and Sahani, “Fundamentals of Data Structures”, Galgotia Publications Pvt Ltd Delhi India."
+      },
+      {
+        "no": 4,
+        "book": "Lipschutz, “Data Structures” Schaum’s Outline Series, Tata McGraw-hill Education (India) Pvt. Ltd."
+      },
+      {
+        "no": 5,
+        "book": "Thareja, “Data Structure Using C” Oxford Higher Education."
+      },
+      {
+        "no": 6,
+        "book": "AK Sharma, “Data Structure Using C”, Pearson Education India."
+      },
+      {
+        "no": 7,
+        "book": "Rajesh K. Shukla, “Data Structure Using C and C++” Wiley Dreamtech Publication."
+      },
+      {
+        "no": 8,
+        "book": "Michael T. Goodrich, Roberto Tamassia, David M. Mount “Data Structures and Algorithms in C++”, Wiley India."
+      },
+      {
+        "no": 9,
+        "book": "P. S. Deshpande, “C and Data structure”, Wiley Dreamtech Publication."
+      },
+      {
+        "no": 10,
+        "book": "R. Kruse etal, “Data Structures and Program Design in C”, Pearson Education."
+      },
+      {
+        "no": 11,
+        "book": "Berztiss, AT: Data structures, Theory and Practice, Academic Press."
+      },
+      {
+        "no": 12,
+        "book": "Jean Paul Tremblay and Paul G. Sorenson, “An Introduction to Data Structures with applications”, McGraw Hill."
+      },
+      {
+        "no": 13,
+        "book": "Adam Drozdek “Data Structures and Algorithm in Java”, Cengage Learning"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-BOE-2YR",
+    "choice_group_policy": "Exactly one subject from the university Science-Based Open Elective pool is taken in the SN-1 slot not occupied by Mathematics-IV (group CG-Y2-BSC-SLOT); KOE031-038/KOE041-048 are the K-era range prints (2021-22 CSE-family and 2020-21 E&C), BOE3**/BOE4** the B-era wildcard prints (2023-24). The individual member subjects are NOT named in any authorized document; the member list exists in a quarantined companion source, pending owner approval (see quarantine_companion_docs/).",
+    "eligibility_print": "Any Engg. Branch except CSE and allied branches",
+    "source_syllabus": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19; btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted; btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted; btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted",
+    "source_scheme_line": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (6. BOE306/ BOE406 BOE306H/BOE406H Basics Data Structure & Algorithms — Any Engg. Branch except CSE and allied branches)",
+    "source_history": "Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (first ingestion 2023-24); Open-Elective-BTech-2nd-year-2023-08092023.pdf#e18a3256f09b7f6e p.1-p.19 (detailed syllabus ingested 2023-24); btech_cse_y2_engg-science-course.pdf#4c31564856b485da pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2019-20.pdf#15b0a95caac1c9be pp.as-drafted (detailed syllabus ingested 2019-20); btech_y2_engg-science-course_2021-22.pdf#f6dd443a91edb0ca pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from Open-Elective-BTech-2nd-year-2023-08092023.pdf (released companion doc); 2023-24: scheme-line corroboration from Open-Elective-BTech-2nd-year-2023-08092023.pdf (no field changes; provenance/history extended); 2019-20: detailed syllabus ingested/verified from btech_cse_y2_engg-science-course.pdf (codes+KOE035,KOE045,KOE035H,KOE045H); 2019-20: detailed syllabus ingested/verified from btech_y2_engg-science-course_2019-20.pdf (codes+KOE035/045); 2021-22: scheme-line corroboration from btech_y2_engg-science-course_2021-22.pdf (no field changes; provenance/history extended); W1(AUTH_TYPO_deshpandey): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_trembley): primary-field correction per RULES §6b — before-form preserved in corrections_json; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks: Section split across pages: CO table + DETAILED SYLLABUS on p.8, Text books on p.9 | Single 'Text books:' list of 13 — no separate Reference Books list | Run-ons kept verbatim: 'Gilberg ,Forouzan', 'R. Kruse etal' | Print quirks (Open-Elective-BTech-2nd-year-2023-08092023.pdf): Section split across pages: CO table + DETAILED SYLLABUS on p.8, Text books on p.9 | Single 'Text books:' list of 13 — no separate Reference Books list | Run-ons kept verbatim: 'Gilberg ,Forouzan', 'R. Kruse etal' | Print quirks (btech_cse_y2_engg-science-course.pdf): Detail pages (p.8, p.9) title 'Basics Data Structure and Algorithms' vs scheme row 'Basics Data Structure & Algorithms'. | 'Proposed Lecture' column prints 08 per unit. | CO-table caption prints 'At the end of course , the student will be able to understand'. | CO 5 prints with irregular spacing: 'Understand operation on  Queue , Priority  Queue , D-Queue.' | Printed typos kept verbatim: 'spare matrices', 'Polish experession', 'representing binary tress', 'Transversal', 'Coreman', 'Addision Wesley' (x2), 'Basse', 'hopcropt', 'Hopcraft', 'Introduction to hoisting'. | Print quirks (btech_y2_engg-science-course_2019-20.pdf): \"spare matrices\" printed (likely \"sparse matrices\") | \"Polish experession\" printed (likely \"Polish expression\") | \"representing binary tress in memory\" — \"tress\" typo | \"Addision Wesley\" printed for Addison Wesley (textbooks 3, 4, 6) | \"hopcropt\" printed for Hopcroft (textbook 6) | \"Basse\" printed for Baase (textbook 4) | \"Introduction to hoisting\" — likely \"hashing\" | \"Transversal\" printed for Traversal | \"Algebraic/expressions\" — stray slash | Textbook 5 has mismatched quotes: \"Lipschutz, \"Data structure, \"Schaum series.\" | \"Representation  Queue\" — double space in unit II | CO5 has double spaces: \"operation on  Queue , Priority  Queue\" | \"Operation associated with stacks Application of stacks\" — missing separator | Unit numbers printed as Roman numerals I–V; \"Proposed Lecture\" column shows 08 for each unit | Print quirks (btech_y2_engg-science-course_2021-22.pdf): Unit I: \"spare matrices\" printed (likely meant \"sparse matrices\") | Unit II: \"Polish experession\" printed (likely meant \"Polish expression\") | Unit III: \"representing binary tress\" printed (likely meant \"representing binary trees\") | Unit IV: \"Transversal\" printed (likely meant \"Traversal\") | Unit IV: \"Prims\" printed without apostrophe | Unit V: \"Introduction to hoisting\" printed (likely meant \"hashing\") | Textbook 3/4/6: \"Addision Wesley\" printed (likely meant \"Addison Wesley\") | Textbook 6: \"hopcropt\" printed (likely meant \"Hopcroft\") | Textbook 4: \"Basse\" printed (likely meant \"Baase\") | Textbook 5: unmatched double quote in \"Data structure, \"Schaum series\" | Course outcome 5: \"D-Queue\" used instead of \"Deque\" | No semester, LTP, credit, marks, reference books, experiments, objectives, or prerequisites printed on this page | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged) | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_AUTH_TYPO_deshpandey;corrected_AUTH_TYPO_trembley;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010121",
+        "branch": "Computer Science and Design",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010137",
+        "branch": "Electronic and Computer Engineering",
+        "semester_slots": "3;4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 14
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0839",
+    "subject_id": "developing-soft-skills-personality",
+    "subject": "DEVELOPING SOFT SKILLS & PERSONALITY",
+    "subject_name_print": "DEVELOPING SOFT SKILLS & PERSONALITY",
+    "primary_code": "NONCREDIT",
+    "all_codes": [
+      "NONCREDIT"
+    ],
+    "code_history_all": "NONCREDIT (2018-19, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_y1_model-curriculum_2018-19.pdf#5f39223631bdad43 pp.as-drafted",
+    "source_scheme_line": "mba_y1_model-curriculum_2018-19.pdf#5f39223631bdad43 pp.as-drafted (DEVELOPING SOFT SKILLS & PERSONALITY)",
+    "source_history": "mba_y1_model-curriculum_2018-19.pdf#5f39223631bdad43 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from mba_y1_model-curriculum_2018-19.pdf",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (mba_y1_model-curriculum_2018-19.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | scheme prints this non-credit row once (p.2); the model returned it twice — single row kept (B44 dedup class) | W10c probe: no_code_print_found (text-layer pages probed) | W10c2 probe: no_code_print_found (cited docs full text layer probed) | W10f probe: code_really_absent (cited docs full text layer, token-concat locator)",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

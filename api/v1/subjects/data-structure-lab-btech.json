@@ -1,0 +1,178 @@
+{
+  "data": {
+    "rr_id": "S0746",
+    "subject_id": "data-structure-lab-btech",
+    "subject": "Data Structure Lab",
+    "subject_name_print": "BCS351-  Data Structure Lab",
+    "primary_code": null,
+    "all_codes": [
+      "ECS-352",
+      "NEC-451"
+    ],
+    "code_history_all": "BCS351 (2023-24, sem-3) - BCS351 slot print owned by data-structure-lab per the 2023-24 era scheme (primary-code claimant, newest session (B06-prep rule 2/3)); narrative mention retained (baseline G2 repair, RULES §5 course-scoped idempotency; B06-prep rule re-derived from the published B06 manifest) -> ECS-352 (2009-10) - codes printed with detailed syllabus in btech_cse_y2_scheme-syllabus_2009-10.pdf -> NEC-451 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2023-24",
+    "first_introduced_session": "2023-24",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Implementing Sorting Techniques: Bubble Sort, Insertion Sort, Selection Sort, Shell, Sort, Radix Sort, Quick sort"
+      },
+      {
+        "no": 2,
+        "exp": "Implementing Searching and Hashing Techniques: Linear search, Binary search, Methods for Hashing: Modulo Division, Digit Extraction, Fold shift, Fold Boundary, Linear Probe for Collision Resolution. Direct and Subtraction hashing"
+      },
+      {
+        "no": 3,
+        "exp": "Implementing Stacks: Array implementation, Linked List implementation, Evaluation of postfix expression and balancing of parenthesis, Conversion of infix notation to postfix notation"
+      },
+      {
+        "no": 4,
+        "exp": "Implementing Queue: Linked List implementation of ordinary queue, Array implementation of circular queue, Linked List implementation of priority queue, Double ended queue"
+      },
+      {
+        "no": 5,
+        "exp": "Implementing Linked List: Singly Linked Lists, Circular Linked List, Doubly Linked Lists : Insert, Display, Delete, Search, Count, Reverse(SLL), Polynomial, Addition, Comparative study of arrays and linked list"
+      },
+      {
+        "no": 6,
+        "exp": "Implementing Trees: Binary search tree : Create, Recursive traversal: preorder, post order, in order, Search Largest, Node, Smallest Node, Count number of nodes, Heap: Min Heap, Max Heap: reheap Up, reheap Down, Delete, Expression Tree, Heapsort"
+      },
+      {
+        "no": 7,
+        "exp": "Implementing  Graphs: Represent a graph using the Adjacency Matrix, BFS, Find the minimum spanning tree (using any method Kruskal’s Algorithm or Prim’s Algorithm) Self Learning Topics : Shortest Path Algorithm"
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted; btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted",
+    "source_scheme_line": "B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (SN6 | BCS351 | Data Structure  Lab | P | PC | 0 0 2 | CT:- TA:50 CT+TA:50 TE/PE:50 | Total:100 | Cr:1)",
+    "source_history": "B.Tech_2nd_Yr_CSE_v3.pdf#4f09e0095540f04e pp.as-drafted (first ingestion 2023-24); btech_cse_y2_scheme-syllabus_2009-10.pdf#650b28eaef8d2b07 pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_it_y2_scheme-syllabus_2009-10.pdf#377d5661e94123a6 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2023-24): verbatim from B.Tech_2nd_Yr_CSE_v3.pdf; 2026-10-29T07:06:17+00:00: baseline G2 repair — code BCS351 dropped to narrative (owner: data-structure-lab); 2009-10: detailed syllabus ingested/verified from btech_cse_y2_scheme-syllabus_2009-10.pdf (codes+ECS-352); 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (codes+NEC-451); 2009-10: scheme-line corroboration from btech_it_y2_scheme-syllabus_2009-10.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: experiments_printed | Print quirks (B.Tech_2nd_Yr_CSE_v3.pdf): Scheme name cell prints 'Data Structure  Lab' (double space); heading prints 'BCS351-  Data Structure Lab' (dash + double space) — verbatim. | Experiment 1 prints 'Shell , Sort' (stray space+comma) — as printed; experiment 7 appends 'Self Learning Topics : Shortest Path Algorithm' inline — as printed. | code-reuse: printed code(s) BCS351 also owner-row(s) data-structure-lab (Data Structures Lab) from a different curriculum's print — the prints name DIFFERENT subjects; both rows keep their printed codes (AKTU cross-era code reuse) | Print quirks (btech_cse_y2_scheme-syllabus_2009-10.pdf): Scheme table prints the name 'Data structures Lab' (lowercase 's' in 'structures'); syllabus page title prints 'Data Structure Lab' (both verbatim; syllabus form used as name). | Practice list printed as bullets introduced by the preamble 'Write Program in C or C++ for following.' (preamble recorded here; bullets are the experiments). | L-T-P printed on the syllabus page as '0 0 2'. | Scheme row (p.2, Sem-III row 9): ECS-352 | Data structures Lab | 0 0 2 | 10 10 20 30 50 | Credits 1; syllabus p.9. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Lab page (p.13) header prints code with stray space: 'NEC- 451 DATA STRUCTURE LAB'. | Preamble line 'Program in C or C++ for following:' is printed (not labeled 'Objective'); recorded in objectives_print. | Print quirks (btech_it_y2_scheme-syllabus_2009-10.pdf): Experiments printed as unnumbered bullets under 'Write Program in C or C++ for following.'; numbered 1-5 here for list representation only. | Scheme row (p.2) prints name 'Data structures Lab' (lowercase s) while detail header (p.9) prints 'Data Structure Lab' — both as printed. | No unit theory printed (lab by design). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010127",
+        "branch": "Computer Science and Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010115",
+        "branch": "Computer Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010116",
+        "branch": "Computer Science & Engineering (Cyber Security)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010132",
+        "branch": "Computer Science and Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010148",
+        "branch": "Information Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010123",
+        "branch": "Computer Science and Engineering (Artificial Intelligence & Machine Learning)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010124",
+        "branch": "Computer Science and Engineering (Data Science)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010125",
+        "branch": "Computer Science and Engineering (Internet of Things)",
+        "semester_slots": "3",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010103",
+        "branch": "Artificial Intelligence (AI) and Data Science",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 10
+  }
+}

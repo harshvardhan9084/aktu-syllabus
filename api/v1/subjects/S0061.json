@@ -1,0 +1,126 @@
+{
+  "data": {
+    "rr_id": "S0061",
+    "subject_id": "advanced-java-programming",
+    "subject": "ADVANCED JAVA PROGRAMMING",
+    "subject_name_print": "ADVANCED JAVA PROGRAMMING",
+    "primary_code": "RCAI-802",
+    "all_codes": [
+      "RCAI-802"
+    ],
+    "code_history_all": "RCAI-802 (2020-21, sem-8)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "EJB : Introduction to EJB, Types of EJB, Advantages of EJB, Lifecycle of enterprise beans, Working withSession Bean, Introduction to Java message service(JMS), JMS Architecture, JMS Programming API, Stepsfor writing JMS clients (sender and receiver), JMS and message driven bean, Entity bean, session bean,Message driven bean."
+      },
+      {
+        "no": 2,
+        "text": "J2EE :Overview of J2EE Technologies, Why J2EE?, J2EE Architecture, J2EE APIs, J2EE Containers, JavaServer Pages: Basic JSP Architecture, Life Cycle of JSP (Translation, compilation), JSP Tags andExpressions, Role of JSP in MVC-2, JSP with Database, JNDI: The Java Naming and Directory Interface,Java Mail: An overview of the Java Mail API."
+      },
+      {
+        "no": 3,
+        "text": "JAVA Script :Introduction to JavaScript, Difference between Java and JavaScript,JavaScript Characteristics, JavaScript and Common Programming Concepts: Variables,JavaScript Expressions, Operators, Inline Scripting, Keywords and Reserved Words, controlflow, array, built-in functions, user defined function, dialog box.Handling events using JavaScript, Built-in objects in JavaScript, session andcookies."
+      },
+      {
+        "no": 4,
+        "text": "JSP :Introduction to java server pages (JSP), JSP applicationdesign, tomcat server, JSP objects, declaring variables, and methods, debugging, sharing databetween JSP pages, Session, Application: data base action, development of java beans in JSP,"
+      },
+      {
+        "no": 5,
+        "text": "Servlets:Web Application Basics, Architecture and challenges of Web Application, Introduction toservlet, Servlet life cycle, Handling Request and Response, Initializing a Servlet, The Servlet API, HTTPServelets, HTTP request and Response, Developing and Deploying Servlets, Accessing Database, SessionTracking & Management, Dealing with cookies, Transferring Request, Accessing Web Context, PassingINIT and CONTEXT Parameter, Sharing information using scope object, Controlling concurrent access,User Authentication."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Sierra K and Bates B., \"Head fFirst EJB\", SPD Publication."
+      },
+      {
+        "no": 2,
+        "book": "Keogh J, \"J2EE the Complete Reference\", McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Hunter J and William C., \"Java Servlet Programming\", SPD Publication."
+      },
+      {
+        "no": 4,
+        "book": "Bayross I., \" Web Enabled Commercial Application Development using HTML,DHTML,JavaScript, Perl, CGI\", BPB Publication."
+      },
+      {
+        "no": 5,
+        "book": "Bangia R., \"Internet and Web Design\", New Age International"
+      },
+      {
+        "no": 6,
+        "book": "Zukowski J., \"Java 2 J2SE 1.4\", BPB Publication."
+      },
+      {
+        "no": 7,
+        "book": "Maruyama H., Tamura K. and Uramoto N., \"XML and Java Developing Web Application\", Pearson Education"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (ADVANCED JAVA PROGRAMMING)",
+    "source_history": "mca-integrated_y4_syllabus_2020-21.pdf#b3c5743eb5e159b5 pp.as-drafted (first ingestion 2020-21)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from mca-integrated_y4_syllabus_2020-21.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (mca-integrated_y4_syllabus_2020-21.pdf): Unit-I: \"withSession Bean\" missing space | Unit-I: \"Stepsfor writing\" missing space | Unit-II: \"andExpressions\" missing space | Unit-III: \"controlflow\" missing space | Unit-III: \"andcookies\" missing space | Unit-IV: \"applicationdesign\" missing space | Unit-IV: \"databetween\" missing space | Unit-V: \"toservlet\" missing space | Unit-V: \"HTTPServelets\" missing space | Unit-V: \"SessionTracking\" missing space | Unit-V: \"PassingINIT\" missing space | Reference 1: \"Head fFirst EJB\" typo (likely \"Head First EJB\") | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

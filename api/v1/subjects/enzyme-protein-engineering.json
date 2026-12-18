@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S1145",
+    "subject_id": "enzyme-protein-engineering",
+    "subject": "Enzyme & Protein Engineering",
+    "subject_name_print": "ENZYME & PROTEIN ENGINEERING",
+    "primary_code": "EBT-021",
+    "all_codes": [
+      "EBT-021"
+    ],
+    "code_history_all": "EBT-021 (2009-10, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit I Stability of enzymes: Enzyme stabilization by selection and genetic engineering, protein engineering, Reaction environment rebuilding, chemical modification, intra-molecular Cross-linking and immobilization. Molecular structure and function of enzymes. Folding and active site formation in enzymes. Phenomena of allosterism and allosteric kinetics."
+      },
+      {
+        "no": 2,
+        "text": "Unit II Various techniques used for the immobilization of enzymes, chemical modifications. Applications of immobilized enzyme in Biotechnology. Kinetics of immobilized enzymes. Kinetics of inhibition of immobilized enzymes. mass transfer effects on enzyme kinetics both in free and immobilized enzyme system. Different types of enzyme reactors, Heterogeneous reaction systems, transient analysis of enzyme reactors. Process design and operational strategies of immobilized enzyme reactors."
+      },
+      {
+        "no": 3,
+        "text": "Unit III Biosynthesis of proteins. Conformation studies of different proteins. Specific conformation of enzymes considering position of active sites. Effect of amino acids on structure of proteins. Energy status of a protein molecule, structure, function relation of  enzymes."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV Physical methods such as X-ray crystallography for determination of protein structure. Site directed mutagenesis for specific protein function. Basic concept for designing a new protein/enzyme molecule. Specific examples of enzyme engineering, Tryesyl t RNA synthetase, Dihydrofolate reductase, Subtilisin."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Enzymes-Dixon and Webb"
+      },
+      {
+        "no": 2,
+        "book": "Practical Chemical Biochemistry Ed. H. V. Varley, A. H. Goven Lock and M. Bell William Heinnemann Medical Books Ltd. London."
+      },
+      {
+        "no": 3,
+        "book": "Biochemistry- A. L. Lehninger- Kalyani Publication  "
+      },
+      {
+        "no": 4,
+        "book": "Biochemical Engg. Aiba, Humphrey & Miller, Academic Press."
+      },
+      {
+        "no": 5,
+        "book": "Fermentation & Enzyme Technology- Wangs & Humphrey, Wiley International"
+      },
+      {
+        "no": 6,
+        "book": "Microbial Enzymes & Bioconversions- A. H. Rose, Academic Press."
+      },
+      {
+        "no": 7,
+        "book": "Heat & Mass Transfer- Srivastava & Murthy S., TMH publication."
+      },
+      {
+        "no": 8,
+        "book": "Biotech. For Engineering Biological Systems in Technological Process- Scorgy A. H.- Christopher Ellis Horwood Press  "
+      },
+      {
+        "no": 9,
+        "book": "Protein Biotechnology and Biochemistry, 2nd ed.- Walsh, Wiley Publications."
+      },
+      {
+        "no": 10,
+        "book": "Handbook of Metaloproteins- Messer-schmidt, Wiley Publications."
+      },
+      {
+        "no": 11,
+        "book": "Novel Therapeutic Proteins-Klaus Dembowsky, Wiley Publications."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted",
+    "source_scheme_line": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (ENZYME & PROTEIN ENGINEERING)",
+    "source_history": "btech_bt_syllabus_2009-10.pdf#2f6cdc135e2e6643 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_bt_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_syllabus_2009-10.pdf): Heading prints 'EBT-021 : ENZYME & PROTEIN ENGINEERING' with L-T-P '2 1 0' in body, matching scheme Sem-VI Departmental Elective-II row (2-1-0, credit 3). Only Units I-IV printed (no Unit-V). Books under heading 'Recommended books:'. Typos kept: 'engineering,, protein engineering' (double comma), 'Tryesyl t RNA synthetase', 'Wangs', 'Scorgy', 'Messer-schmidt', 'Metaloproteins'.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

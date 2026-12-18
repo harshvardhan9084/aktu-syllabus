@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S2401",
+    "subject_id": "principles-of-cellular-biology",
+    "subject": "Principles of Cellular Biology",
+    "subject_name_print": "Principles of Cellular Biology",
+    "primary_code": "BBI051",
+    "all_codes": [
+      "BBI051"
+    ],
+    "code_history_all": "BBI051 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the origin, evolution, and molecular composition of cells, including enzymes, metabolism, and membranes."
+      },
+      {
+        "no": 2,
+        "text": "Apply knowledge of cell organelles and bioenergetics (nucleus, ER, Golgi, mitochondria, chloroplasts, peroxisomes)."
+      },
+      {
+        "no": 3,
+        "text": "Explain the cytoskeleton, cell movement, transport, and cell–cell interactions."
+      },
+      {
+        "no": 4,
+        "text": "Explain cell signaling, regulation, the cell cycle, programmed cell death, and stem cell applications."
+      },
+      {
+        "no": 5,
+        "text": "Describe cellular diseases including cancer and neurodegenerative disorders."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "AN OVERVIEW OF CELLS AND CELL RESEARCH: Origin and evolution of cells, cells as experimental models, tools of cell biology – chemistry of cells–molecular composition of cells, central role of enzymes, metabolic energy, biosynthesis of cell constituents, cell membrane."
+      },
+      {
+        "no": 2,
+        "text": "CELL STRUCTURE AND FUNCTION–I: Nucleus, Endoplasmic reticulum, Golgi apparatus and Lysosomes, Bioenergetics and Metabolism – Mitochondria, chloroplasts, Peroxisomes."
+      },
+      {
+        "no": 3,
+        "text": "CELL STRUCTURE AND FUNCTION–II: The cytoskeleton and cell movement, cell surface – transport of small molecules, Endocytosis, cell–cell interactions-Adhesion junctions-Tight junctions-Gap junctions-Plasmodesmata."
+      },
+      {
+        "no": 4,
+        "text": "CELL SIGNALING–CELL REGULATION: Signaling molecules and their receptors, functions, pathways of intracellular signal transduction–the Cell Cycle–Mitosis and Meiosis–Cell death and cell renewal- Programmed cell death-Stem cells-Embryonic stem cells and therapeutic cloning."
+      },
+      {
+        "no": 5,
+        "text": "DISEASES OF CELLS: Epithelial cells and Cancer–Neurobiology and Neurodegenerative diseases."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Geoffrey M. Cooper and Robert E. Hausman, “The Cell: A Molecular Approach”, Fifth Edition, ASM Press and Sinauer Associates, 2009."
+      },
+      {
+        "no": 2,
+        "book": "Channarayappa, “Cell biology”, Orient Blackswan, 2010."
+      },
+      {
+        "no": 3,
+        "book": "Rastogi SC, “Cell biology”, New Age International, 2005."
+      },
+      {
+        "no": 4,
+        "book": "Cecie Starr, Ralph Taggart, “Biology: The Unity and Diversity of Life”, Brooks/Cole, 11th Edition, 2006."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI051-BBI054 Departmental Elective-I' (p.2); L-T-P 3-0-0 from detailed syllabus. | Detailed-syllabus locator: pp.11-12.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

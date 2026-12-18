@@ -1,0 +1,118 @@
+{
+  "data": {
+    "rr_id": "S1916",
+    "subject_id": "microbiology-immunology",
+    "subject": "Microbiology & Immunology",
+    "subject_name_print": "Microbiology & Immunology",
+    "primary_code": "KBT302",
+    "all_codes": [
+      "KBT302"
+    ],
+    "code_history_all": "KBT302 (2019-20, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": null,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Morphology and Ultra structure of bacterial cell, Classification of bacteria, Culture media, Isolation of microbes and its identification, culture techniques, Preservation of cultures, Methods for the control of microbes. Enumeration of bacteria. Microbial growth kinetics."
+      },
+      {
+        "no": 2,
+        "text": "Basic features of transduction, conjugation and transformation, Viruses: Classification and structure of viruses, Viral reproduction: lytic and lysogenic cycle, Overview of biological nitrogen fixation, Bacterial photosynthesis and electron transport system."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to immune system: Innate and Adaptive immunity, Humoral and Cell mediated immune response, Cells and Molecules of the immune system, Primary and Secondary lymphoid organs, T &B cell maturation and its activation, Characteristics and types of Antigens, Haptens, adjuvants and Epitopes, Antibodies: Structure, functions and characteristics of different classes of antibodies. Monoclonal antibodies."
+      },
+      {
+        "no": 4,
+        "text": "Antigen and antibody interactions, precipitation reactions, Serological techniques: ELISA, RIA and western blotting, Structure and Function of MHC molecules, Exogenous and Endogenous pathways of antigen processing and presentation, Overview of Complement system and cytokines, immune tolerance."
+      },
+      {
+        "no": 5,
+        "text": "Applications of microbiology and Immunology: Mirobiology of domestic water and waste water. Microbes in bioremediation, Microbes of industrial use, Immunity against: Bacterial disease- tuberculosis, typhoid, Protozoan disease- Malaria, Amebieosis and Viral diseases - AIDS, Dengue, Chikungunya,Vaccine’s, Hypersensitivity and Immunotherapy"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Microbiology by Pelczar (W C Brown publication)"
+      },
+      {
+        "no": 2,
+        "book": "Genral Microbiology by stainer (Mac Millan Publication)"
+      },
+      {
+        "no": 3,
+        "book": "Microbiology by Pawar and Dagniwala (Himalaya publishing House)."
+      },
+      {
+        "no": 4,
+        "book": "Immunology and immunotechnology by Ashim K. Chakravarty (Oxford university Press)"
+      },
+      {
+        "no": 5,
+        "book": "Immunology by C. Fatima Immunology by Kuby (Free man publication)"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted",
+    "source_scheme_line": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (Microbiology & Immunology)",
+    "source_history": "btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_bt_y2_model-curriculum_2019-20.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_bt_y2_model-curriculum_2019-20.pdf): Syllabus page p.5 header prints 'MICROBIOLOGY AND IMMUNOLOGY' (AND) vs scheme table name 'Microbiology & Immunology' (&). | Printed typos kept verbatim (p.5): 'Genral', 'stainer', 'Mirobiology', 'Amebieosis', 'Chikungunya,Vaccine’s' run-on, 'T &B cell', 'activation ,' spacing. | Reference book item 5 embeds a stray '3.' — 'Immunology by C. Fatima 3. Immunology by Kuby (Free man publication)' (p.5). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_header_above at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.2 | W10c2 probe: no_header_above at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.None | W10f probe: code_found_no_header at btech_bt_y2_model-curriculum_2019-20.pdf#cd99a5656cc12101 p.2",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010110",
+        "branch": "Biotechnology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

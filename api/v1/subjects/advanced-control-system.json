@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S0045",
+    "subject_id": "advanced-control-system",
+    "subject": "Advanced Control System",
+    "subject_name_print": "ADVANCED CONTROL SYSTEM",
+    "primary_code": "EEE-052",
+    "all_codes": [
+      "EEE-052",
+      "REE080"
+    ],
+    "code_history_all": "EEE-052 (2009-10, sem-8) -> REE080 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "State Space Analysis of Continuous System: Review of state variable representation of continuous system, conversion of state variable models to transfer function and vice-versa, solution of state equations and state transition matrix, controllability and obsrvability, design of state observer and controller"
+      },
+      {
+        "no": 2,
+        "text": "Analysis of Discrete System: Discrete system and discrete time signals, state variable model and transfer function model of discrete system, conversion of state variable model to transfer function model and vice-versa, modeling of sample- hold circuit, solution of state difference equations, steady state accuracy, stability on the z-plane and Jury stability  criterion, bilinear transformation, Routh-Hurwitz criterion on rth planes"
+      },
+      {
+        "no": 3,
+        "text": "Stability: Lyapunov’s stability theorems for continuous and discrete systems, methods for generating Lyapunov function for continuous and discrete system, Popov’s criterion. Non linear System: Types of non linearities, phenomena related to non - linear systems.  Analysis of non linear systems-Linearization method, second order non-linear system on the phase plane, types of phase portraits, singular points, system analysis by phase-plane method, describing function and its application to system analysis."
+      },
+      {
+        "no": 4,
+        "text": "Optimal Control: Introduction, formation of optimal control problem, calculus of variations minimization of functions, constrained optimization.Pontryagin’s Minimum Maximum Principle, Linear Quadratic Problem-Hamilton Jacobi equation, Riccati equation and its solution."
+      },
+      {
+        "no": 5,
+        "text": "Adaptive Control: Introduction, modal reference adaptive control systems, controller structure, self tuning regulators. Introduction to neural network, fuzzy logic and genetic algorithms"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M.Gopal, “Digital Control and  State variable Methods”, Tata Mc Graw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Ajit K.Madal, “Introduction to Control Engineering: Modelling, Analysis and Design” New Age International."
+      },
+      {
+        "no": 3,
+        "book": "D.Landau, “Adaptive Control”, Marcel Dekker Inc."
+      },
+      {
+        "no": 4,
+        "book": "S.Rajasekaran & G.A.Vjayalakshmi Pai, “Neural Networks,Fuzzy Logic and Genetic    Alogorithms: Synthesis and Applications” Prentice Hall of India."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Donald E. Kiv, “Optimal Control Theory: An Introduction” Prentice Hall"
+      },
+      {
+        "no": 2,
+        "book": "B.C. Kuo, “Digital Control Systems” Sounders College Publishing"
+      },
+      {
+        "no": 3,
+        "book": "C.H.Houpis and G.B.Lamont,“Digital Control Systems:Theory,Hardware, Software”Mc Graw Hill."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (ADVANCED CONTROL SYSTEM)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, P, textbooks, refbooks...); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, refbooks); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Book list printed numbering 1-9 with wrap artifacts: item 3 ('New Age International.') is the wrapped publisher of item 2 (Ajit K.Madal) and item 6 ('Alogorithms: Synthesis and Applications” Prentice Hall of India.') is the wrapped title continuation of item 5 (S.Rajasekaran); recorded as merged entries with printed numbers 1,2,4,5 for Text Books; 'Reference Book:' list prints 7-9. | Printed typos kept: 'Ajit K.Madal', 'Vjayalakshmi', 'Alogorithms', 'obsrvability', 'Donald E. Kiv', 'Sounders College Publishing', 'modal reference adaptive control' (model), 'constrained optimization.Pontryagin’s'. | Semester VIII scheme slot 'Departmental Elective-V' (EEE-051- EEE-054); printed under section header 'ELECTIVE V' (p53). | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): detail p.19 under printed header 'DEPARTMENTAL ELECTIVE-5'; semester 8 from DEC-5 pool printed under YEAR 4th / SEMESTER-VIII scheme (p.3) | print typos verbatim: 'Phase Plan Analysis' (Unit-IV heading), '(Inverted Pendulum)via', 'Caley-Hamilton', 'Ajit K. Madal', 'Sounders College Publishing' | marks not printed on detail page; no COs/objectives printed | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.18 under printed header 'DEPARTMENTAL ELECTIVE-5'; elective pool COURSE-5 row 1 (p.3); scheme slot row 2: ESE 70, CT 20, TA 10, Total 100, Credit 4 | printed spellings kept verbatim: 'Ajit K. Madal', 'Sounders College Publishing', 'Caley-Hamilton', 'Phase Plan Analysis', ')via Linearization' | reference numbering restarts at 1 | Print quirks (btech_en_syllabus_2009-10.pdf): Print typos kept: ‘obsrvability’, ‘optimization.Pontryagin’s’ (missing space), ‘Ajit K.Madal’ (for Mandal), ‘Vjayalakshmi’, ‘Alogorithms’, ‘Donald E. Kiv’ (for Kirk), ‘Sounders College Publishing’ (for Saunders), ‘sample- hold circuit’ (line-break hyphen as printed). | Reference book numbering restarts at 1, as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "8",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

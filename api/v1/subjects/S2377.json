@@ -1,0 +1,154 @@
+{
+  "data": {
+    "rr_id": "S2377",
+    "subject_id": "power-system-operation-and-control",
+    "subject": "Power System Operation and Control",
+    "subject_name_print": "POWER SYSTEM OPERATION AND CONTROL | detailed-doc print: POWER SYSTEM OPERATION & CONTROL",
+    "primary_code": "EEE-031",
+    "all_codes": [
+      "EEE-031",
+      "KEN070",
+      "NEE-031"
+    ],
+    "code_history_all": "EEE-031 (2009-10, sem-7) -> KEN070 (2021-22) - codes printed with detailed syllabus in btech_en_y4_syllabus_2021-22.pdf -> NEE-031 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf; NEN031 printed on this  scheme for this subject — code stays owned by soil-and-water-conservation-engineering per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner); NEN031 printed on this  scheme for this subject — code stays owned by soil-and-water-conservation-engineering per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Pre-requisites of the course: Power System-I, Power System-II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the significance of Power System Operation and Control."
+      },
+      {
+        "no": 2,
+        "text": "Describe Real power-frequency interaction and explicate the concept of designing a power-frequency controller."
+      },
+      {
+        "no": 3,
+        "text": "Illustrate Reactive power-voltage interaction and the control actions to be implemented for maintaining the voltage profile against varying system load."
+      },
+      {
+        "no": 4,
+        "text": "Determine the necessary variables for an operating state to obtain the economic operation."
+      },
+      {
+        "no": 5,
+        "text": "Describe power system security and identification of Linear and non-linear models"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT-I: Introduction: Structure of power systems, significance of voltage and frequency control. Power system control center and real time computer control, SCADA and EMS functions, system monitoring- RTU, PMU- concept of synchrophasor, data acquisition and controls. Power scenario in Indian grid, National and Regional load dispatching centers"
+      },
+      {
+        "no": 2,
+        "text": "UNIT-II: Load Frequency Control: Concept of load frequency control, Load frequency control of single area system: Turbine speed governing system and modeling, block diagram representation of single area system, steady state analysis, dynamic response, control area concept, P-I control, load frequency control and economic dispatch control. Load frequency control of two area system: Tie line power modeling, block diagram representation of two area system, static and dynamic response"
+      },
+      {
+        "no": 3,
+        "text": "UNIT-III: Automatic Voltage Control: Schematic diagram and block diagram representation, different types of Excitation systems & their controllers, static and dynamic analysis of AVR Voltage and Reactive Power control: Concept of voltage control, methods of voltage control by tap changing transformer. Shunt Compensation, series compensation, phase angle compensation, concept of voltage stability in power system"
+      },
+      {
+        "no": 4,
+        "text": "UNIT-IV: Economic Operation of Power System- Concept and problems of unit commitment Input-output characteristics of thermal and hydro-plants System constraints, optimal operation of thermal units without and with transmission losses (no derivation of transmission loss coefficients), penalty factor, incremental transmission loss, Hydrothermal scheduling long and short terms, Concept of optimal power flow, Formulation"
+      },
+      {
+        "no": 5,
+        "text": "Unit – V: Power System Security- Three state model, operating states, state transition, Distribution factors- Generation Shift Distribution Factor, Outage Distribution Factor- Derivation through DC load flow State Estimation: Detection and identification, Linear and non-linear models."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "D.P. Kothari & I.J. Nagrath, “Modern Power System Analysis”  Mc Graw Hill, 3rd Edition."
+      },
+      {
+        "no": 2,
+        "book": "P.S.R. Murty, “Operation and control in Power Systems” B.S. Publications."
+      },
+      {
+        "no": 3,
+        "book": "Olle. I. Elgerd, “Electric Energy systems theory- An Introduction”, Tata Mc Graw Hill publishing Ltd, New Delhi, 2008"
+      },
+      {
+        "no": 4,
+        "book": "A. J. Wood & B.F. Wollenburg, “ Power Generation, Operation and Control “ John Wiley & Sons."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "P. Kundur, “ Power System Stability and Control Mc Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Abhijit Chakrabarti and Sunita Halder, ‘Power System Analysis Operation and Control’, PHI learning Pvt. Ltd., New Delhi, Third Edition, 2010."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (POWER SYSTEM OPERATION AND CONTROL)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit5, P, textbooks, refbooks); 2021-22: detailed syllabus ingested/verified from btech_en_y4_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-031); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); NEN031  scheme print recorded as narrative; ownership stays with soil-and-water-conservation-engineering; NEN031  scheme print recorded as narrative; ownership stays with soil-and-water-conservation-engineering; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Text Books and Reference Books headers printed without colons; numbering 1-4 and 5-8 continuous. | Printed typos kept: book 3 title '“ Understanding FACTs” Concepts and Technology of Flexible AC Transmission Systems”' (unbalanced quotes), 'Sukhiza', 'P. Kundur, “ Power System Stability and Control Mc Graw Hill.' (missing closing quote). | Elective-III pool (p8); Semester VII scheme slot 'Departmental Elective-III' (EEE-031- EEE-034); printed under section header 'ELECTIVE-III' (p45). | Print quirks (btech_en_syllabus_2009-10.pdf): Elective-III pool row prints ‘Power System Operation & Control’ vs syllabus header ‘POWER SYSTEM OPERATION AND CONTROL’. | Print typos kept: ‘Sukhiza’, ‘“ Understanding FACTs”’ spacing/casing, ‘Control Mc Graw Hill.’ (book 2 missing closing quote), ‘Hydrothermal scheduling long  and short terms’. | Reference book numbering restarts at 1, as printed. | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEN070 printed only in the Department Elective - IV pool list (p.2), not on the subject page. | CO5 printed without a trailing period. | Unit-5 header printed as 'Unit – V:' (spaced dash), other units 'UNIT-I:'.. 'UNIT-IV:' — verbatim. | Draft repair note: an interrupted prior run had already extracted this subject; on resume a duplicate append was removed and provenance keys merged (content identical, verified against fulltext). | Unit-IV prints 'Input-output' hyphenated across a line break ('Input-'/'output'); joined without space as printed compound. | Print quirks (btech_ee_y4_syllabus.pdf): Code printed with space before dash: 'NEE –031/NEN-031' | Reference book 2 missing closing quote: '“ Power System Stability and Control Mc Graw Hill.' | Textbook 3 has line break in title and missing closing quote after 'Flexible AC Transmission Systems”' | Unit V printed without colon after 'UNIT-V' | compound/en-dashed code print(s) 'NEE–031/NEN-031' split to atomic codes ['NEE-031', 'NEN-031'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class; en-dash U+2013 print) | Print quirks (btech_en_y4_syllabus.pdf): Code printed as 'NEE –031/NEN-031' with space before en-dash | UNIT-V lacks colon after 'UNIT-V' (printed as 'UNIT-V' then newline 'State Estimation:') | 'FACTs' capitalization inconsistent throughout | Textbook 3 has line break mid-title: 'Understanding FACTs' Concepts and Technology of Flexible\\nAC Transmission Systems' | Reference book 3 uses single quote instead of double: 'T. K. Nagsarkar & M.S. Sukhiza,' Power System Analysis'' | Multiple double spaces present in text | compound/en-dashed code print(s) 'NEE–031', 'NEN-031' split to atomic codes ['NEE-031', 'NEN-031'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 atomic_codes class; en-dash U+2013 print)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

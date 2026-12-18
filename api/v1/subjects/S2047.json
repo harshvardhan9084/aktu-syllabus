@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S2047",
+    "subject_id": "neural-network",
+    "subject": "NEURAL NETWORK",
+    "subject_name_print": "NEURAL NETWORK | detailed-doc print: Neural Networks | detailed-doc print: Neural Networks | detailed-doc print: Neural Networks",
+    "primary_code": "MCA505(5)",
+    "all_codes": [
+      "MCA505(5)",
+      "NBC-804",
+      "KCA042",
+      "BMC042",
+      "MCAE35",
+      "NMCAE22",
+      "RCAI024"
+    ],
+    "code_history_all": "MCA505(5) (2004-05) -> NBC-804 (2016-17) - codes printed with detailed syllabus in mca-dd_y4-5_syllabus_2016-17.pdf -> KCA042 (2021-22) - codes printed with detailed syllabus in mca_y2_syllabus_2021-22.pdf -> BMC042 (2025-26) - codes printed with detailed syllabus in mca_y2_syllabus_2025-26.pdf -> MCAE35 (2010-11) - codes printed with detailed syllabus in mca_y3_syllabus_2010-11.pdf -> NMCAE22 (2015-16) - codes printed with detailed syllabus in mca_y3_syllabus_2015-16.pdf -> RCAI024 (2021-22) - codes printed with detailed syllabus in mca_y5_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications",
+    "course_rr_id": "C0106",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2004-05",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Study of basic concepts of Neuro Computing, Neuroscience and ANN. Understand the \ndifferent supervised and unsupervised and neural networks performance."
+      },
+      {
+        "no": 2,
+        "text": "Study of basic Models of neural network. Understand the Perception network. and \nCompare neural networks and their algorithm."
+      },
+      {
+        "no": 3,
+        "text": "Study and Demonstrate different types of neural network. Make use of neural networks \nfor specified problem domain."
+      },
+      {
+        "no": 4,
+        "text": "Understand and Identify basic design requirements of recurrent network and Self- \norganizing feature map."
+      },
+      {
+        "no": 5,
+        "text": "Able to understand the some special network. Able to understand the concept"
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K1\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Neurocomputing and Neuroscience: The human brain, biological neurons, neural \nprocessing, biological neural network. \nArtificial Neural Networks: Introduction, historical notes, neuron model, knowledge \nrepresentation, comparison with biological neural network, applications. \nLearning process: Supervised learning, unsupervised learning, error correction \nlearning, competitive learning, adaptation learning, Statistical nature of the learning \nprocess."
+      },
+      {
+        "no": 2,
+        "text": "Basic Models: McCulloch-Pitts neuron model, Hebb net, activation functions, \naggregation functions. \nPerceptron networks: Perceptron learning, single layer perceptron networks, \nmultilayer perceptron networks. \nLeast mean square algorithm, gradient descent rule, nonlinearly separable problems \nand bench mark problems in NN."
+      },
+      {
+        "no": 3,
+        "text": "Multilayer neural network: Introduction, comparison with single layer networks. \nBack propagation network: Architecture, back propagation algorithm, local minima \nand global minima, heuristics for making back propagation algorithm performs better, \napplications. \nRadial basis function network: Architecture, training algorithm, approximation \nproperties of RBF networks, comparison of radial basis function network and back \npropagation networks."
+      },
+      {
+        "no": 4,
+        "text": "Recurrent network: Introduction, architecture and types. \nSelf-organizing feature map: Introduction, determining winner, Kohonen Self \nOrganizing feature maps (SOM) architecture, SOM algorithm, properties of feature map; \nLearning vector quantization-architecture and algorithm. \nPrincipal component and independent component analysis."
+      },
+      {
+        "no": 5,
+        "text": "Special networks: Cognitron, Support vector machines. Complex valued NN and \ncomplex valued BP. \nSoft computing: Introduction, Overview of techniques, Hybrid soft computing \ntechniques."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Simon Haykin, “Neural Networks – A Comprehensive Foundation”, Macmillan Publishing Co., New\nYork, 1994."
+      },
+      {
+        "no": 2,
+        "book": "K. Mahrotra, C.K. Mohan and Sanjay Ranka, “Elements of Artificial Neural Networks”, MIT Press,\n1997 – Indian Reprint Penram International Publishing (India), 1997"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kumar S., “Neural Networks- A Classroom Approach”, McGraw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Haykin S., “Neural Networks – A Comprehensive Foundation”, Pearson Education."
+      },
+      {
+        "no": 3,
+        "book": "Yegnanarayana B. “Artificial Neural Networks”, Prentice Hall of India."
+      },
+      {
+        "no": 4,
+        "book": "Freeman J. A., “Neural Networks”, Pearson Education."
+      },
+      {
+        "no": 5,
+        "book": "James F., “Neural Networks – Algorithms, Applications and Programming Techniques”, Pearson Education."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted; mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted; mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted; mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted; mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted; mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted; mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted",
+    "source_scheme_line": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (NEURAL NETWORK)",
+    "source_history": "mba_electives_2004-05_2.pdf#ab5c068f2ca37915 pp.as-drafted (first ingestion 2004-05); mca-dd_y4-5_syllabus_2016-17.pdf#4c4757568f431526 pp.as-drafted (detailed syllabus ingested 2016-17); mca_y2_syllabus_2021-22.pdf#9b0edf6dd621c4d1 pp.as-drafted (detailed syllabus ingested 2021-22); mca_y2_syllabus_2025-26.pdf#833a8b7ef60f0826 pp.as-drafted (detailed syllabus ingested 2025-26); mca_y3_syllabus_2010-11.pdf#a4f273baab09cdb9 pp.as-drafted (detailed syllabus ingested 2010-11); mca_y3_syllabus_2015-16.pdf#1a425db0ddc35c7c pp.as-drafted (detailed syllabus ingested 2015-16); mca_y5_syllabus_2021-22.pdf#c0687594a4e7aea3 pp.as-drafted (detailed syllabus ingested 2021-22)",
+    "change_note_vs_previous": "First ingestion (2004-05): verbatim from mba_electives_2004-05_2.pdf; 2016-17: detailed syllabus ingested/verified from mca-dd_y4-5_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...); 2021-22: detailed syllabus ingested/verified from mca_y2_syllabus_2021-22.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from mca_y2_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2010-11: detailed syllabus ingested/verified from mca_y3_syllabus_2010-11.pdf (codes+MCAE35); 2015-16: detailed syllabus ingested/verified from mca_y3_syllabus_2015-16.pdf (codes+NMCAE22); 2021-22: detailed syllabus ingested/verified from mca_y5_syllabus_2021-22.pdf (codes+RCAI024); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_electives_2004-05_2.pdf): Typo: 'feed-forword' printed for 'feed-forward' | Typo: 'fenetic algorithm' printed for 'genetic algorithm' | Typo: 'Iterated radiant descent' printed for 'Iterated gradient descent' | Typo: 'Boltzman machine' printed for 'Boltzmann machine' | Typo: 'perception-linear separability' printed for 'perceptron-linear separability' | Typo: 'K. Mahrotra' printed for 'K. Mehrotra' | L T P row (3 1 0) printed twice at end of section | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca-dd_y4-5_syllabus_2016-17.pdf): Unit-I: 'neuron Mode l' (typo for 'model') | Unit-I: 'Al and NN' (likely 'AI and NN') | Unit-I: 'unsupervised' (typo for 'unsupervised') | Unit-III: 'BPalgorithm' (missing space) | Unit-III: 'perceptran' (typo for 'perceptron') | Unit-III: 'bench mark' (space instead of 'benchmark') | Unit-IV: 'self organizing' (missing hyphen) | Unit-III lacks a colon after 'Unit-III' while other units have it | Print quirks (mca_y2_syllabus_2021-22.pdf): CO 2 has 'Understand the Perception network. and' with a period before 'and' (likely typo). | CO 3 KL is 'K2 K3, K4' missing comma between K2 and K3. | CO 5 KL is 'K1, K2 K3' missing comma between K2 and K3. | Unit I has double space after 'Neuroscience:'. | Detailed syllabus uses 'Suggested Readings' heading instead of separate Text books/Reference books. | Print quirks (mca_y2_syllabus_2025-26.pdf): unit 5 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (mca_y3_syllabus_2010-11.pdf): Typo: 'Mode l' instead of 'Model' in Unit-I | Typo: 'unsuperv ised' instead of 'unsupervised' in Unit-I | Line break inside word: 'co-\nvariance' in Unit-II | Typo: 'perceptran' instead of 'perceptron' in Unit-III | Double space in 'Soft  ' in Unit-V | Typo: 'Intoduction' instead of 'Introduction' in reference 1 | Possibly 'Al' instead of 'AI' in Unit-I | Print quirks (mca_y3_syllabus_2015-16.pdf): Scheme table lists subject as 'Neural Network' (singular) while detail page says 'Neural Networks'. | Unit-I: 'neuron Mode l' has space before 'l'. | Unit-I: 'unsuperv ised' has space. | Unit-I: 'Al' instead of 'AI'. | Unit-I: 'competitive learning' missing comma before 'adaptation'. | Unit-III: heading printed as 'Unit-III' without colon. | Unit-III: 'perceptran' typo. | Unit-V: 'Soft' and 'computing.' split across lines. | Reference 1: 'Intoduction' typo.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0106",
+        "course": "Master of Computer Applications",
+        "branch_rr_id": "B010601",
+        "branch": "Master of Computer Applications",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S2359",
+    "subject_id": "power-electronics",
+    "subject": "Power Electronics",
+    "subject_name_print": "POWER    ELECTRONICS | detailed-doc print: POWER ELECTRONICS | detailed-doc print: BEE603: POWER ELECTRONICS | detailed-doc print: POWER ELECTRONICS | detailed-doc print: POWER ELECTRONICS | detailed-doc print: BEE603: POWER ELECTRONICS | detailed-do",
+    "primary_code": "EEE-602",
+    "all_codes": [
+      "EEE-602",
+      "KEE603",
+      "BEE603",
+      "REE601"
+    ],
+    "code_history_all": "EEE-602 (2009-10, sem-6) -> KEE603 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEE603 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> REE601 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2,3,4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Electrical Engineering, Network Analysis & Synthesis",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Demonstrate the characteristics as well as the operation of BJT, MOSFET, IGBT, SCR, TRIAC and GTO and identify their use in the power switching applications."
+      },
+      {
+        "no": 2,
+        "text": "Comprehend the non-isolated DC-DC converters and apply their use in different Power electronics applications."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the phase controlled rectifiers and evaluate their performance parameters."
+      },
+      {
+        "no": 4,
+        "text": "Apprehend the working of single-phase ac voltage controllers, cyclo-converters and their various applications."
+      },
+      {
+        "no": 5,
+        "text": "Explain the single-phase and three phase bridge inverters differentiate between CSI and VSI and apply PWM for harmonic reduction."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Power semiconductor Devices: Power semiconductor devices their symbols and static characteristics Characteristics and specifications of switches, types of power electronic circuits Operation, steady state and switch characteristics & switching limits of Power  Transistor Operation and steady state characteristics of Power MOSFET and IGBT Thyristor – Operation V- I characteristics, two transistor model, methods of turn-on Operation of GTO, MCT and TRIAC"
+      },
+      {
+        "no": 2,
+        "text": "Power Semiconductor Devices(Contd) Protection of devices. Series and parallel operation of thyristors Commutation techniques of thyristor DC-DC Converters: Principles of step-down chopper, step down chopper with R-L load Principle of step-up chopper, and operation with RL load, classification of choppers"
+      },
+      {
+        "no": 3,
+        "text": "Phase Controlled Converters Single phase half wave controlled rectifier with resistive and inductive loads, effect of freewheeling diode. Single phase fully controlled and half controlled bridge converters. Performance Parameters Three phase half wave converters Three phase fully controlled and half controlled bridge converters, Effect of source impedance Single phase and three phase dual converters"
+      },
+      {
+        "no": 4,
+        "text": "AC Voltage Controllers Principle of On-Off and phase controls Single phase ac voltage controller with resistive and inductive loads Three phase ac voltage controllers (various configurations and comparison only) Single phase transformer tap changer. Cyclo Converters Basic principle of operation, single phase to single phase, three phase to single phase and three phase to three phase cyclo converters, output voltage equation"
+      },
+      {
+        "no": 5,
+        "text": "Inverters Single phase series resonant inverter Single phase bridge inverters Three phase bridge inverters Voltage control of inverters Harmonics reduction techniques Single phase and three phase current source inverters"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "M.H. Rashid,“Power Electronics: Circuits, Devices & Applications”, Prentice Hall of India Ltd. 3rd Edition,2004."
+      },
+      {
+        "no": 2,
+        "book": "M.D. Singh and K.B.Khanchandani, “Power Electronics”Tata MC Graw Hill, 2005"
+      },
+      {
+        "no": 3,
+        "book": "V.R. Moorthy, “ Power Electronics : Devices, Circuits and Industrial Applications” Oxford University Press,2007."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 4,
+        "book": "M.S. Jamil Asghar, “Power Electronics” Prentice Hall of India Ltd., 2004"
+      },
+      {
+        "no": 5,
+        "book": "Chakrabarti & Rai, “Fundamentals of Power Electronics &Drives”Dhanpat Rai & Sons."
+      },
+      {
+        "no": 6,
+        "book": "Ned Mohan, T.M.Undeland and W.P.Robbins, “Power Electronics:Converters, Applications and Design”, Wiley India Ltd,2008."
+      },
+      {
+        "no": 7,
+        "book": "S.N.Singh, “A Text Book of Power Electronics” Dhanpat Rai & Sons"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (POWER    ELECTRONICS)",
+    "source_history": "btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (first ingestion 2009-10); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ee_syllabus_2009-10.pdf; 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, textbooks...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (unit2, unit3, unit4, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks...); 2024-25: detailed syllabus ingested/verified from btech_electrical-computer_y3_syllabus_2024-25.pdf (name_print); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_syllabus_2009-10.pdf): Detailed header prints 'EEE-602:      POWER    ELECTRONICS' with L-T-P on the title line; multiple spaces kept in name_print trimmed. | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Printed typos kept verbatim: 'freewheelingdiode' (Unit-III, missing space), 'Cyclo Converters:Basic' (missing space, Unit-IV), 'P.S. Bhimbra' (textbook 4; 'Bimbhra' spelled so elsewhere in this document), '& Drives”Dhanpat' missing space (ref 2). | Subject code not printed in the detail section; code KEE603 taken from the p.3 scheme table. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Unit-IV prints 'Cyclo Converters:Basic' without space after colon — kept verbatim. | Printed typos kept verbatim: 'Bhimbra' (TB4, commonly Bimbhra), missing spaces in 'Ltd,2008', 'Drives”Dhanpat', 'University Press,2007'. | Print quirks (btech_eee-ece-ee_y3_syllabus_2018-19.pdf): Printed typos kept verbatim: 'single phaseinverters' (unit V), 'P.S. Bhimbra' (book 4), 'Power Electronics:Converters' (book 2), 'DhanpatRai& Sons', 'Chakrabarti &Rai'. | Reference Books numbering continues from Text Books (5-8) as printed. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Cyclo-converters paragraph printed under Unit-IV on p.21 (after the Unit-IV body on p.20). | Detail pages print no L-T-P/credit/marks; these taken from the p.3 scheme table row (Sl. No. 3). | Subject code not printed in the detail section; code KEE603 taken from the p.3 scheme table. | Printed typos kept verbatim: 'freewheelingdiode', 'P.S. Bhimbra', 'T.M.Undeland', 'W.P.Robbins', '“Fundamentals of Power Electronics & Drives”Dhanpat', Unit-III no trailing period. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Unit-IV prints 'Cyclo Converters:Basic principle' (missing space after colon) - kept verbatim. | Reference book 2 prints '”Dhanpat Rai & Sons.' with quote touching word - kept verbatim. | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): Scheme row (p.3 S.No.2) prints L-T-P 3 1 0, 4 credits, marks CT 20 TA 10 Total 30 TE 70 Total 100; L-T-P not printed on the syllabus page. | Printed prerequisite label: 'Pre-requisites of course:'. | Unit-I print runs 'desired Characteristics of controllable switches Power semiconductor switches and their characteristics:' together across lines — kept verbatim. | Unit-IV print: 'Cyclo Converters:Basic principle' — missing space after colon, kept verbatim. | Textbook 4 print: 'P.S. Bhimbra' (for Bimbhra) — kept verbatim. | Reference book 2 print: 'Drives”Dhanpat' — missing space after closing quote, kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Sub-headings within units kept inline as printed. | Print typos kept: ‘Power Electronics”Tata MC Graw Hill’ (missing space, ‘MC Graw’), ‘&Drives”Dhanpat’, ‘Power Electronics:Converters’. | Reference books numbered 4-7 continuing from text books 1-3, as printed.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "2,3,4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

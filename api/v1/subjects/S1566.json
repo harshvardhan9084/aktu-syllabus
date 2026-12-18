@@ -1,0 +1,163 @@
+{
+  "data": {
+    "rr_id": "S1566",
+    "subject_id": "industrial-instrumentation-lab",
+    "subject": "Industrial Instrumentation Lab",
+    "subject_name_print": "INDUSTRIAL INSTRUMENTATION LAB",
+    "primary_code": "KIC-653",
+    "all_codes": [
+      "KIC-653",
+      "BIC652"
+    ],
+    "code_history_all": "KIC-653 (2020-21, sem-6) -> BIC652 (2024-25) - codes printed with detailed syllabus in btech_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To design instrumentation amplifier."
+      },
+      {
+        "no": 2,
+        "text": "To execute PCM technique and demonstrate the concept."
+      },
+      {
+        "no": 3,
+        "text": "To design equipments related to temperature measurement."
+      },
+      {
+        "no": 4,
+        "text": "To analyze the performance of various pressure gauges."
+      },
+      {
+        "no": 5,
+        "text": "To conceptualize the principle of flow meters using various flow measurement instruments."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Instrumentation Amplifier: Design for specific gain and verification of CMRR."
+      },
+      {
+        "no": 2,
+        "exp": "Realization of PCM signal using ADC and reconstruction using DAC using 4-bit/8bit systems. Observe the Quantization noise in each case."
+      },
+      {
+        "no": 3,
+        "exp": "Study of low noise and low frequency amplifier for biomedical application."
+      },
+      {
+        "no": 4,
+        "exp": "Design of temperature transmitter using RTD."
+      },
+      {
+        "no": 5,
+        "exp": "Design of cold junction compensation circuit."
+      },
+      {
+        "no": 6,
+        "exp": "Design of Linearization circuit for thermistor."
+      },
+      {
+        "no": 7,
+        "exp": "Design of pressure transmitter."
+      },
+      {
+        "no": 8,
+        "exp": "Performance evaluation of pressure gauges using Dead weight tester."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of level using capacitance probe, differential pressure transmitter."
+      },
+      {
+        "no": 10,
+        "exp": "Measurement of flow using orifice, electromagnetic and positive displacement flowmeters."
+      },
+      {
+        "no": 11,
+        "exp": "Study of PID controllers in flow measurement."
+      },
+      {
+        "no": 12,
+        "exp": "Measurement of solar energy using sensor."
+      },
+      {
+        "no": 13,
+        "exp": "Experiment using PLC Trainer Kits"
+      },
+      {
+        "no": 14,
+        "exp": "Simulate and analyze the frequency domain measurement of electrical signals using spectrum analyzer."
+      },
+      {
+        "no": 15,
+        "exp": "Range finding and object detection using detection sensor."
+      },
+      {
+        "no": 16,
+        "exp": "Measurement \nusing \nvarious sensors and \nanalyzing \nthe \noutput using\n Virtual Instrumentation Lab-VIEW software."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (INDUSTRIAL INSTRUMENTATION LAB)",
+    "source_history": "btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (first ingestion 2020-21); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ei_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (L, T, experiments, codes+BIC652)",
+    "notes": "Print quirks (btech_ei_syllabus_2020-21.pdf): Lab marks print under scheme columns PS 25 / PE 25 with grand Total 50 (CT/TA/TE blank) — recorded verbatim in marks. | Scheme title prints 'Industrial Instrumentation Lab' (p.3) vs syllabus header 'INDUSTRIAL INSTRUMENTATION LAB' — verbatim; exp 13 ends without a full stop; 'Lab-VIEW' printed verbatim. | CO intro prints 'At the end of this course students will demonstrate the ability:' (no 'to'). | Print quirks (btech_y3_syllabus_2024-25.pdf): Subject is a lab-only course; no theory units printed. | The list of experiments is marked as 'SUGGESTIVE LIST OF EXPERIMENTS'. | Experiment 16 contains line breaks in the source text. | Semester not explicitly printed; page covers V & VI semesters. | detail header prints the code/name over three lines: 'BIC652' / 'INDUSTRIAL INSTRUMENTATION' / 'LAB' (LAB wrapped to its own line); scheme table (p.3) prints the paired name 'Industrial Measuring Instruments Lab' — name variant recorded; theory pair BIC602 (Industrial Measuring Instruments) is a separate subject | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

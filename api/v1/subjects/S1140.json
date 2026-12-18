@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S1140",
+    "subject_id": "environmental-system-modeling-lab",
+    "subject": "Environmental System Modeling Lab",
+    "subject_name_print": "Environmental System Modeling Lab",
+    "primary_code": "KNE751B",
+    "all_codes": [
+      "KNE751B"
+    ],
+    "code_history_all": "KNE751B (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Exercise on computer simulation of air pollution."
+      },
+      {
+        "no": 2,
+        "exp": "Exercise on computer simulation of surface water quality."
+      },
+      {
+        "no": 3,
+        "exp": "Exercise on computer simulation of soil water balance."
+      },
+      {
+        "no": 4,
+        "exp": "Exercise on application of storm water management model."
+      },
+      {
+        "no": 5,
+        "exp": "Exercise on application of linear programming in environmental engineering."
+      },
+      {
+        "no": 6,
+        "exp": "Exercise on application of transportation problem in environmental engineering"
+      },
+      {
+        "no": 7,
+        "exp": "Exercise on application of dynamic programming in environmental engineering."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted",
+    "source_scheme_line": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (p.2 row 5: KNE75X | Elective  Lab | 0 0 2 | CT blank TA blank Total blank | PS 25 | TE blank | PE 25 | Total 50 | Credit)",
+    "source_history": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_env_y4_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_env_y4_syllabus_2021-22.pdf): Code printed 'KNE-751B' on p.15; the Sem-VII scheme table (p.2) prints the umbrella code 'KNE75X' for 'Elective  Lab' (double space, as printed). | L-T-P prints as '0L:0T2P' (no colon between T and 2P) and credit as '1 Credits' — as printed. | No marks printed on p.15; the p.2 'KNE75X Elective Lab' row prints PS 25 | PE 25 | Total 50 | Credit 1. | Experiment 6 ends without a full stop while 5 and 7 end with one — as printed.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

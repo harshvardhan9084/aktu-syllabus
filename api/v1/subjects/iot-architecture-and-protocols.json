@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1714",
+    "subject_id": "iot-architecture-and-protocols",
+    "subject": "IoT Architecture and Protocols",
+    "subject_name_print": "KOT 601                               IOT ARCHITECTURE AND PROTOCOLS | detailed-doc print: IOT ARCHITECTURE AND PROTOCOLS(BCIT052)",
+    "primary_code": "KOT601",
+    "all_codes": [
+      "KOT601",
+      "BCIT052"
+    ],
+    "code_history_all": "KOT601 (2022-23, sem-6) -> BCIT052 (2024-25) - codes printed with detailed syllabus in btech_cse-iot_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "To Understand the Architectural Overview of IoT"
+      },
+      {
+        "no": 2,
+        "text": "To Understand the IoT Reference Architecture and RealWorldDesign Constraints"
+      },
+      {
+        "no": 3,
+        "text": "To Understand the various IoT Protocols ( Datalink, Network, Transport, Session, Service)"
+      },
+      {
+        "no": 4,
+        "text": "Application of various IoT Protocols ( Datalink, Network, Transport, Session, Service)"
+      },
+      {
+        "no": 5,
+        "text": "To Understand the various Real-World Design Constraints."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K3\", \"K4/K5\", \"K4/K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "IoT-An Architectural Overview: Building an architecture, Main design principles and needed capabilities, An IoT architecture outline, standards considerations. M2M and IoT Technology Fundamentals- Devices and gateways, Local and wide area networking, Data management, Business processes in IoT, Everything as a Service(XaaS), M2M and IoT Analytics, Knowledge Management"
+      },
+      {
+        "no": 2,
+        "text": "Reference Architecture: IoT Architecture-State of the Art – Introduction, State of the art, Reference Model and architecture, IoT reference Model - IoT Reference Architecture- Introduction, Functional View, Information View, Deployment and Operational View, Other Relevant architectural views. Real-World Design Constraints- Introduction, Technical Design constraints- hardware is popular again, Data representation and visualization, Interaction and remote control."
+      },
+      {
+        "no": 3,
+        "text": "IOT Data Link Layer & Network Layer Protocols : PHY/MAC Layer(3GPP MTC, IEEE 802.11, IEEE 802.15), WirelessHART, ZWave, Bluetooth Low Energy, Zigbee Smart Energy, DASH7 - Network Layer-IPv4, IPv6, 6LoWPAN, 6TiSCH,ND, DHCP, ICMP, RPL, CORPL, CARP"
+      },
+      {
+        "no": 4,
+        "text": "Transport & Session Layer Protocols: Transport Layer (TCP, MPTCP, UDP, DCCP, SCTP)- (TLS, DTLS) – Session Layer-HTTP, CoAP, XMPP, AMQP, MQTT"
+      },
+      {
+        "no": 5,
+        "text": "Service Layer Protocols & Security : Service Layer -oneM2M, ETSI M2M, OMA, BBF – Security in IoT Protocols – MAC 802.15.4, 6LoWPAN, RPL, Application Layer"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jan Holler, VlasiosTsiatsis, Catherine Mulligan, Stefan Avesand,StamatisKarnouskos, David Boyle, “From Machine-to-Machine to the Internet of Things: Introduction to a New Age of Intelligence”, 1st Edition, Academic Press,2014."
+      },
+      {
+        "no": 2,
+        "book": "Peter Waher, “Learning Internet of Things”, PACKT publishing, BIRMINGHAM –MUMBAI"
+      },
+      {
+        "no": 3,
+        "book": "Bernd Scholz-Reiter, Florian Michahelles, “Architecting the Internet of Things”,ISBN 978-3-642-19156-5 e- ISBN 978-3-642-19157-2, Springer"
+      },
+      {
+        "no": 4,
+        "book": "Daniel Minoli, “Building the Internet of Things with IPv6 and MIPv6: The Evolving World of M2M Communications”, ISBN: 978-1-118-47347-4, Willy Publications"
+      },
+      {
+        "no": 5,
+        "book": "Vijay Madisetti and ArshdeepBahga, “Internet of Things (A Hands-on-Approach)”, 1st Edition, VPT, 2014."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (KOT 601                               IOT ARCHITECTURE AND PROTOCOLS)",
+    "source_history": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (first ingestion 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from btech_cse-iot_y3_syllabus-rev_2022-23.pdf; 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (unit2, unit3, unit4, co4, T, P, credit, sessional_ct...); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): L-T-P mismatch inside document: Semester-VI scheme table prints 3-1-0 while the detailed syllabus page prints '3-0-0'; scheme table value recorded in ltp | Proposed Lecture column prints 06 for Unit-I and 08 for Units II-V (not uniform; lectures_per_unit omitted) | CO 2 prints 'RealWorldDesign Constraints' without spaces | Unit-III prints 'WirelessHART,ZWave' and '6TiSCH,ND, DHCP' without space after comma | Text book 1 prints 'VlasiosTsiatsis' and 'Stefan Avesand,StamatisKarnouskos' without spaces; book 4 prints 'Willy Publications' (for Wiley); book 5 prints 'ArshdeepBahga' without space | Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Detail heading prints 'IOT ARCHITECTURE AND PROTOCOLS(BCIT052)' with no space before the parenthesis; the p.3 pool list prints 'IoT Architecture and Protocols' — both kept | Unit-I Proposed Lecture cell prints 06 (all other units print 08) — non-uniform lecture count printed | CO2 prints 'RealWorldDesign' with no spaces | Text books print run-together author names 'VlasiosTsiatsis', 'Avesand,StamatisKarnouskos', 'ArshdeepBahga', '”,ISBN 978-3-642-19156-5' (missing spaces) and 'Willy Publications' (book 4) | KL values print without spaces after commas ('K1,K2', 'K4,K5', 'K4,K5')",
+    "quality_flags": "KLS_MISSING;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

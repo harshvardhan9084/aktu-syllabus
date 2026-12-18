@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rr_id": "S1329",
+    "subject_id": "foundation-of-artificial-intelligence-and-machine-learning",
+    "subject": "Foundation of Artificial Intelligence and Machine Learning",
+    "subject_name_print": "Foundation of Artificial and Machine Learning",
+    "primary_code": "BDS401",
+    "all_codes": [
+      "BDS401"
+    ],
+    "code_history_all": "BDS401 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamental concepts of Artificial Intelligence, intelligent agents, search techniques, and problem-solving strategies for AI-based applications."
+      },
+      {
+        "no": 2,
+        "text": "Apply first-order logic, knowledge representation techniques, inference mechanisms, and ontological engineering for knowledge-based systems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the architecture and learning process of Artificial Neural Networks, including perceptron, activation functions, and backpropagation algorithms."
+      },
+      {
+        "no": 4,
+        "text": "Apply supervised machine learning algorithms and evaluate their performance using appropriate classification and validation metrics."
+      },
+      {
+        "no": 5,
+        "text": "Analyze unsupervised learning techniques, clustering algorithms, and dimensionality reduction methods for discovering hidden patterns in data."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K4\", \"K4\", \"K5\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Foundations of Artificial Intelligence What is AI? History of AI, Foundations of AI. Intelligent Agents: Rational agents, Agent architectures, Environment types. Problem Solving by Search: State-space graphs. Uninformed search strategies, Informed Search: Greedy Best-First Search, A* Search, Hill Climbing"
+      },
+      {
+        "no": 2,
+        "text": "Knowledge Representation First order logic – Knowledge Representation, Syntax and semantics in first order logic, Knowledge engineering in first order logic, Inference in First order logic. Prepositional versus first order logic, Unification and lifting, Forward chaining and Backward Chaining, Ontological Engineering."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to Artificial Neural Network Foundations: Biological neurons vs. Artificial neurons, The Perceptron model, limitations of the single-layer perceptron. Network Architecture: Multi-Layer Perceptron (MLP) and Feedforward Neural Networks. Activation Functions: Linear, Sigmoid, Tanh, Softmax, and ReLU. Training the Network-The Backpropagation algorithm, calculating gradients, Loss functions, updating weights using Gradient Descent."
+      },
+      {
+        "no": 4,
+        "text": "Supervised Learning Introduction to Machine learning, Learning Strategies. Classification Algorithms: Logistic Regression, K-Nearest Neighbors, Decision Trees, Support Vector Machines and Naive Bayes Classifier. Ensemble Learning: Introduction to Bagging and Boosting, Random Forests. Evaluation Metrics: Confusion Matrix, Accuracy, Precision, Recall, F1-Score, ROC-AUC Curve."
+      },
+      {
+        "no": 5,
+        "text": "Unsupervised Learning Supervised vs. Unsupervised Learning, Clustering Algorithms, K-Means Clustering Hierarchical Clustering, DBSCAN etc., Dimensionality Reduction: The Curse of Dimensionality, Introduction to Principal Component Analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stuart Russell and Peter Norvig, Artificial Intelligence: A Modern Approach, 4th Edition, Pearson, 2021."
+      },
+      {
+        "no": 2,
+        "book": "Elaine Rich and Kevin Knight, Artificial Intelligence, 3rd Edition, McGraw-Hill Education."
+      },
+      {
+        "no": 3,
+        "book": "Tom M. Mitchell, Machine Learning, McGraw-Hill Education, 1997."
+      },
+      {
+        "no": 4,
+        "book": "Ethem Alpaydin, Introduction to Machine Learning, 4th Edition, The MIT Press, Cambridge, Massachusetts, 2020."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted",
+    "source_scheme_line": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (Foundation of Artificial and Machine Learning)",
+    "source_history": "btech_ds_y2_syllabus_2025-26.pdf#068b1edbf8596b90 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ds_y2_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ds_y2_syllabus_2025-26.pdf): Detailed-page title prints 'BDS401 Foundation of Artificial and Machine Learning' (word 'Intelligence' missing) while the Semester-IV scheme row prints 'Foundation of Artificial Intelligence and Machine Learning'. | Readings printed under label 'Suggested Readings:'. | Unit-II prints 'Prepositional versus first order logic' (kept verbatim).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010133",
+        "branch": "Data Science",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

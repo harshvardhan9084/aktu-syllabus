@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0885",
+    "subject_id": "disaster-management-and-mitigation",
+    "subject": "Disaster Management and Mitigation",
+    "subject_name_print": "DISASTER MANAGEMENT AND MITIGATION",
+    "primary_code": "REV071",
+    "all_codes": [
+      "REV071"
+    ],
+    "code_history_all": "REV071 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Concepts of Hazard, Vulnerability, Risks, Natural Disasters (earthquake, Cyclone, Floods, Volcanoes), and Man Made Disaster ( Armed conflicts and civil strip, Technological disasters, Human Settlement, Slow Disasters (famine, draught, epidemics) and Rapid Onset Disasters(Air Crash, tidal waves, Tsunami) Risks, Difference between Accidents and Disasters, Simple and Complex Disasters, Refugee problems, Political, Social, Economic impacts of Disasters, Gender and Social issues during disasters."
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Disaster Risk Reduction Strategies, Disaster Cycle, Phases of Disaster, Preparedness Plans, Action Plans and Procedures, Early warning Systems Models in disaster preparedness, Components of Disaster Relief-(Water, food, sanitation, shelter, Health and Waste Management), Community based DRR, Structural non structural measures in DRR, Factors affecting Vulnerabilities, Mainstreaming disaster risk reduction in development, Undertaking risk and vulnerability assessments,"
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Policies for Disaster Preparedness Programs, Preparedness Planning, Roles and Responsibilities, Public Awareness and Warnings, Conducting a participatory capacity and vulnerability analysis, Sustainable Management, Survey of Activities Before Disasters Strike, Survey of Activities During Disasters, DRR Master Planning for the Future, Capacity Building, Sphere Standards. Rehabilitation measures and long term reconstruction. Psychosocial care provision during the different phases of disaster"
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Introduction to disaster medicine, Various definitions in disaster medicine, Disaster life cycle, Disaster planning, Disaster preparation, Disaster recovery in relation to disaster medical management, Medical surge, Surge capacity, Medical triage, National Assessing the nature of hazardous material - Types of injuries caused, Self protection contaminated area and decontaminated area – Pre hospital medical management of victims – Triaging medical & psychosocial identification of hospitals and other medical facilities to offer efficient disastrous medical service"
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Hazard and Vulnerability Profile India, Disaster Management Indian scenario, India’s vulnerability profile, Disaster Management Act 2005 and Policy guidelines, National Institute of Disaster Management, National Disaster Response Force (NDRF)National Disaster Management Authority, States Disaster Management Authority, District Disaster Management Authority Cases Studies : Bhopal Gas Disaster, Gujarat Earth Quake, Orissa Super-cyclone, south India Tsunami, Bihar floods, PlagueSurat"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Disaster Management Guidelines. GOI-UNDP Disaster Risk Reduction Programme (2009-2012."
+      },
+      {
+        "no": 2,
+        "book": "Disaster Medical Systems Guidelines. Emergency Medical Services Authority, State of California, EMSA no.214, June 2003"
+      },
+      {
+        "no": 3,
+        "book": "Guerisse P. 2005 Basic Principles of Disaster Medical Management. Act Anaesth. Belg;56:395-401"
+      },
+      {
+        "no": 4,
+        "book": "Aim and Scope of Disaster Management. Study Guide prepared by Sharman and Hansen. UW-DMC, University of Washington."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted",
+    "source_scheme_line": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (DISASTER MANAGEMENT AND MITIGATION)",
+    "source_history": "btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_env_y4_syllabus-cbcs_2019-20.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_env_y4_syllabus-cbcs_2019-20.pdf): Printed code 'REV-071' on syllabus page (p.4); scheme table (p.2) prints 'REV071' under 'Elective -3' (Core Deptt., 3---0---0, 70/20/10/100, credit 3). | Printed typos kept verbatim: 'civil strip', 'draught', doubled commas in Units II/III/V ('Vulnerabilities, ,', 'analysis, ,', 'Management, ,'), 'India,,', '(NDRF)National', 'PlagueSurat', 'Earth Quake'. | No COs/K-levels printed in this document. | Repair (B25-D10 verification pass): ltp field corrected to 3-0-0; printed evidence is conclusive — subject's own syllabus page prints 'L T P 3 0 0' and scheme table prints '3---0---0' under Elective -3 (p.2); earlier draft pass erroneously recorded t=1.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

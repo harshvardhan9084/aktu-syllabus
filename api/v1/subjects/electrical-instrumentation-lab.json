@@ -1,0 +1,144 @@
+{
+  "data": {
+    "rr_id": "S0958",
+    "subject_id": "electrical-instrumentation-lab",
+    "subject": "Electrical Instrumentation Lab",
+    "subject_name_print": "ELECTRICAL INSTRUMENTATION LAB. | detailed-doc print: ELECTRICAL INSTRUMENTATION LAB",
+    "primary_code": "NEE-453",
+    "all_codes": [
+      "NEE-453",
+      "EEE-553",
+      "REE454",
+      "EEN-751"
+    ],
+    "code_history_all": "NEE-453 (2014-15, sem-4) -> EEE-553 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> REE454 (2017-18) - codes printed with detailed syllabus in btech_ee_y2_scheme-syllabus_2017-18.pdf -> EEN-751 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Measurement of displacement using LVDT."
+      },
+      {
+        "no": 2,
+        "exp": "Measurement of load using strain gauge based load cell."
+      },
+      {
+        "no": 3,
+        "exp": "Measurement of water level using strain gauge based water level transducer"
+      },
+      {
+        "no": 4,
+        "exp": "Measurement of temperature by RTD."
+      },
+      {
+        "no": 5,
+        "exp": "Design and Test a signal conditioning circuit for any transducer."
+      },
+      {
+        "no": 6,
+        "exp": "Simulate and analyze the frequency domain measurement of electrical signals using spectrum analyzer."
+      },
+      {
+        "no": 7,
+        "exp": "Study of PID controllers in flow measurement."
+      },
+      {
+        "no": 8,
+        "exp": "Measurement of flow rate by anemometer."
+      },
+      {
+        "no": 9,
+        "exp": "Measurement of solar energy using sensor."
+      },
+      {
+        "no": 10,
+        "exp": "Implementation of Color Sensor for differentiating frequencies."
+      },
+      {
+        "no": 11,
+        "exp": "Determine rotational speed and angle of a motor shaft using Encoder."
+      },
+      {
+        "no": 12,
+        "exp": "Range finding and object detection using detection sensor."
+      },
+      {
+        "no": 13,
+        "exp": "Measurement using various sensors and analyzing the output using Lab-VIEW software."
+      },
+      {
+        "no": 14,
+        "exp": "Design a circuit for noise reduction in measurement system."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted",
+    "source_scheme_line": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (ELECTRICAL INSTRUMENTATION LAB.)",
+    "source_history": "btech_ee-group_y2_syllabus-rev_2014-15.pdf#2a559deeb26d4e0d pp.as-drafted (first ingestion 2014-15); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y2_scheme-syllabus_2017-18.pdf#bddd363be8c50739 pp.as-drafted (detailed syllabus ingested 2017-18); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ee-group_y2_syllabus-rev_2014-15.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-553); 2017-18: detailed syllabus ingested/verified from btech_ee_y2_scheme-syllabus_2017-18.pdf (L, T, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, experiments...); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEN-751)",
+    "notes": "Print quirks (btech_ee-group_y2_syllabus-rev_2014-15.pdf): header prints 'NEE – 453: ELECTRICAL INSTRUMENTATION LAB.' (spaced code, trailing period) — kept verbatim | the printed instruction line carries no 'Note:' prefix (unlike sibling labs) — kept verbatim | Print quirks (btech_ee_syllabus_2009-10.pdf): Printed note: 'Note: Minimum ten experiments should be performed from the following'. | Printed trailing note: 'Note :- Three more software based experiments may be added in place of experiments nos. 13 to 15.at the institute level.' — kept verbatim. | Scheme table prints 'Electrical Instrumentation Lab'; detailed header prints 'ELECTRICAL INSTRUMENTATION LAB.' | Print quirks (btech_ee_y2_scheme-syllabus_2017-18.pdf): Printed note: 'Note: Minimum ten experiments are to be performed from the following list' | Printed experiment 3 has no trailing full stop in print. | Print quirks (btech_en_syllabus_2009-10.pdf): Scheme pairs codes ‘EEN-751/ EEE-553’ against this subject; both printed codes recorded. | Trailing printed note kept verbatim in notes_print: ‘Note: - Three more software based experiments may be added in place of experiments nos.13 to 15.at the institute level.’ | Print typos kept: ‘“lab view”’ vs ‘“labview”’ vs ‘Lab view’ spelling varies between items 13-15 as printed.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

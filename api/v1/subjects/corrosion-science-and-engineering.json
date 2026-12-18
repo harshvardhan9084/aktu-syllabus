@@ -1,0 +1,123 @@
+{
+  "data": {
+    "rr_id": "S0686",
+    "subject_id": "corrosion-science-and-engineering",
+    "subject": "Corrosion Science and Engineering",
+    "subject_name_print": "Corrosion Science and Engineering",
+    "primary_code": "ECH042",
+    "all_codes": [
+      "ECH042"
+    ],
+    "code_history_all": "ECH042 (2009-10, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Basic aspects introduction, classification, economics and cost of corrosion. Emf series, Galvanic series, corrosion theories derivation of potential- current relationship of activation controlled and diffusion corrosion processes. Potential- pH diagrams Fe-H2O system, application and limitations. Passivation- definition, anodic Passivation, theory of Passivation, oxidation laws, effects of oxygen and alloying on oxidation rates."
+      },
+      {
+        "no": 2,
+        "text": "Forms of corrosion-definition, factors and control methods of various forms of corrosion such as pitting, inter granular, crevice, stress corrosion, corrosion fatigue, hydrogen embrittlement, corrosion processes and control methods in fertilizers, petrochemical and petroleum refineries"
+      },
+      {
+        "no": 3,
+        "text": "Environmental aspects: Atmospheric corrosion- classification, factors influencing atmospheric corrosion, temporary corrosion preventive methods, corrosion in immersed condition, effect of dissolved gases, salts, pH, temperature and flow rates on corrosion, Underground corrosion- corrosion process in the soil, factors influencing soil corrosion."
+      },
+      {
+        "no": 4,
+        "text": "Corrosion control aspects: Electrochemical methods of protection-theory of cathodic protection, design of cathodic protection, sacrificial anodes, anodic protection. Corrosion inhibitors for acidic, neutral and alkaline media, cooling water system-boiler water system. Organic coating-surface preparation, natural synthetic resin, paint formulation and applications. Design aspects in corrosion prevention, corrosion resistant materials."
+      },
+      {
+        "no": 5,
+        "text": "Corrosion Testing, monitoring and inspection, laboratory corrosion tests, accelerated chemical tests for studying different forms of corrosion. Electrochemical methods of corrosion rate measurements by DC and AC methods, corrosions monitoring methods, chemical and electrochemical removal of corrosion products,"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "S.N. Banerjee, An Introduction to Corrosion and Corrosion Inhibition, Oxonian Press Ltd. New Delhi."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "LL Shrier Corrosion Vol. I & II George NownonsLtd. Southhampton Street London Endn. II"
+      },
+      {
+        "no": 2,
+        "book": "M.G. Fontana & N.D. Greene,Corrosion Engineering, McGraw Hill, New York (3/e)"
+      },
+      {
+        "no": 3,
+        "book": "H.H. Uhlig, Corrosion and Corrosion Control. A Wiley- Inter Science. Publication John Wiley & Sons, New York."
+      },
+      {
+        "no": 4,
+        "book": "C.T.Munger- Organic Coatings"
+      },
+      {
+        "no": 5,
+        "book": "Jain & Jain, Engineering Chemistry, Dhanpat Rai & Sons, New Delhi"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (Corrosion Science and Engineering)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Heading printed in title case 'Corrosion Science and Engineering'; no per-unit lecture markers printed | Unit V ends with dangling comma after 'corrosion products,' (printed line break artifact) | Reference book 1 severely garbled in print: 'LL Shrier Corrosion Vol. I & II George NownonsLtd., Southhampton Street London Endn. II' (likely L.L. Shreir, Corrosion Vol. I & II, George Newnes Ltd., Southampton Street, London) — kept verbatim | Text Book / Reference Books headers printed as 'Text Book:' / 'Reference Books:' on p.34-35 split across pages",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "7",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

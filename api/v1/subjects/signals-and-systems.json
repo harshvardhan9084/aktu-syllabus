@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S2664",
+    "subject_id": "signals-and-systems",
+    "subject": "SIGNALS AND SYSTEMS",
+    "subject_name_print": "EEC 404 SIGNALS AND SYSTEMS | detailed-doc print: SIGNALS AND SYSTEMS | detailed-doc print: SIGNALS & SYSTEMS",
+    "primary_code": "EEC-404",
+    "all_codes": [
+      "EEC-404",
+      "NEC-303",
+      "REC303"
+    ],
+    "code_history_all": "EEC-404 (2011-12, sem-4) -> NEC-303 (2014-15) - codes printed with detailed syllabus in btech_ece-group_y2_syllabus_2014-15.pdf -> REC303 (2017-18) - codes printed with detailed syllabus in btech_ece_y2_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2011-12",
+    "first_introduced_session": "2011-12",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Signals: Representation of Signals, Singularity Functions, Discrete Time Signals, Types of Signals, Time Scaling and Shifting, Convolution and Correlation of LTI Systems, Correlation of energy and power signals."
+      },
+      {
+        "no": 2,
+        "text": "Systems and Analysis of System: System Classification, Linearity/Time Invariance, Causal System, Characterization of LTI Systems, Unit Sample Response, Generalization of D.T. Systems, Concept of Stability, Convolution Integrals/summations, Energy and Power spectral density, Properties of Power spectral Density, Analysis of First order systems, Analysis of second order systems."
+      },
+      {
+        "no": 3,
+        "text": "Fourier Transforms: Properties and Significance of CTFT, CTFT of Common Signals, Inverse CTFT; Introduction to DTFT, DTFT of Common Signals, Theorems and Properties – DTFT, Inverse DTFT; Continuous Time and Discrete Time Hilbert Transform and its Properties. Introduction of Gaussian signal and its Fourier transform."
+      },
+      {
+        "no": 4,
+        "text": "Laplace Transform and Z Transform: Laplace Transforms- Introduction, Laplace Transforms of common signals, Theorems and properties of Laplace Transforms, Concept of Region of Convergence, Inverse Laplace Transforms; Z Transforms – Introduction, Z Transforms of Common Signals, Theorems and properties of Z Transforms, Inverse Z Transforms."
+      },
+      {
+        "no": 5,
+        "text": "Sampling of Time Signals: Nyquist Criterion, Sampling theorem and frequency domain representation of sampling, Sampling Techniques, Reconstruction of band limited signal from its samples, Sampling of Sinusoidal and other signals."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "AV Oppenheim, A.S. Willsky and S. Hamid Nawab, ‘Signals and Systems’, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "TK Rawat, “Signals and Systems”, Oxford University Press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "BP Lathi, “Principals of Linear Systems and Signals”, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "P. Ramakrishna Rao, ‘Signal and System’, Tata McGraw Hill, New Delhi."
+      },
+      {
+        "no": 3,
+        "book": "Kishore S. Trivedi, “Probability & Statistics with Reliability Queuing and Computer Science Applications”, Wiley Publication."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted; #6d5edf4f56798d9b pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (EEC 404 SIGNALS AND SYSTEMS)",
+    "source_history": "btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (first ingestion 2011-12); btech_ece-group_y2_syllabus_2014-15.pdf#5184dfbd04413ba6 pp.as-drafted (detailed syllabus ingested 2014-15); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_y2_syllabus_2017-18.pdf#59146449255604f8 pp.as-drafted (detailed syllabus ingested 2017-18); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2011-12): verbatim from btech_bme_syllabus_2011-12.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus B.TECH. BIOMEDICAL ENGINEERING (Effective from Session 2011-12)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2014-15: detailed syllabus ingested/verified from btech_ece-group_y2_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, P, refbooks, name_print...); 2009-10: scheme-line corroboration from btech_ece_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2017-18: detailed syllabus ingested/verified from btech_ece_y2_syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); : scheme-line corroboration from  (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_bme_syllabus_2011-12.pdf): Unit III Chapter/Section prints '4.1 4.11;' - the range connector word is not printed. | Unit II / Unit III lecture counts printed as '3+5' and '6+4' - kept verbatim. | Book titles printed with mismatched backtick/quote marks (`Signal and Systems') - kept verbatim. | Unit IV topic ends with a trailing comma after 'power spectral density,' as printed; table column headers print 'Topics'/'No.' instead of 'Topic'. | Print quirks (btech_ece-group_y2_syllabus_2014-15.pdf): Unit-III Chapter/Section cell prints '4.1 4.11;' — the word 'to' appears to be dropped in print (likely '4.1 to 4.11'); transcribed verbatim. | Unit-II and Unit-III 'Proposed number of Lectures' cells print '3+5' and '6+4' (sub-parts i/ii), not single numbers. | Book citations print mixed backtick/curly-quote style: `Signal and Systems’ (Text Book, Ref 1) and ‘Signals & System’ (Ref 2); kept verbatim. | Reference books print unnumbered in source; numbered positionally here. | Print quirks (btech_ece_syllabus_2009-10.pdf): Unit-III chapter/section prints '4.1 4.11;' — no hyphen between the two tokens (confirmed against page image via VLM); recorded as printed. | Book titles print odd quote marks (backtick/ `’) — kept verbatim. | Unit-IV prints lowercase sentence start 'convolution integral' after 'stability.' — verbatim. | Table header on p.14 prints 'Unit No. | Topics' (other subjects print 'Unit | Topic'). | Print quirks (btech_ece_y2_syllabus_2017-18.pdf): Reference book prints 'Principals of Linear Systems and Signals' (sic; 'Principals') — transcribed verbatim. | Text/reference titles mix curly single (‘’) and double (“”) quote glyphs — transcribed verbatim. | Print quirks (): Lecture count column contains expressions '3+5' and '6+4' instead of plain integers | Chapter/section column has stray semicolons and missing 'to': '4.1 4.11;' and trailing semicolon in '7.1 to 7.12;' | Unit IV contains 'co-relations' (possibly intended 'correlations') | Double spaces after '(ZT):' in Unit II and '(FT):' in Unit III | Header row wraps 'Chapter/ Section' across two lines",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

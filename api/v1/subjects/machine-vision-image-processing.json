@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S1784",
+    "subject_id": "machine-vision-image-processing",
+    "subject": "Machine Vision & Image Processing",
+    "subject_name_print": "Machine Vision & Image Processing",
+    "primary_code": "KMT061",
+    "all_codes": [
+      "KMT061",
+      "RME066"
+    ],
+    "code_history_all": "KMT061 (2020-21, sem-6) -> RME066 (2018-19) - codes printed with detailed syllabus in btech_mfg-tech_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the fundamentals of Image Processing"
+      },
+      {
+        "no": 2,
+        "text": "Understand theory behind each image processing algorithm"
+      },
+      {
+        "no": 3,
+        "text": "Differentiate between computer and machine vision as well as their applications"
+      },
+      {
+        "no": 4,
+        "text": "Understand importance in applications including security, healthcare, industry, mobility."
+      },
+      {
+        "no": 5,
+        "text": "Analyse images and videos"
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K2\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction Digital image representation; fundamental steps in image processing; elements of digital image processing systems: image acquisition, storage, processing and display. 2. Digital Image Fundamentals : Structure of the human eye; image formation; brightness adaptation and discrimination; a simple image model; uniform and non‐uniform sampling and quantization; some basic relationships between pixels; neighbors of a pixel; connectivity; Labeling. Distance measures; imaging geometry."
+      },
+      {
+        "no": 2,
+        "text": "Image Enhancement in the spatial domain 4L Basic gray level transformations‐histogram processing‐Enhancement using arithmetic/logic operations‐Basics of spatial filtering‐comparison between smoothing and sharpening spatial filters."
+      },
+      {
+        "no": 3,
+        "text": "Image Enhancement in the frequency domain 4L1D Fourier transform‐2D Fourier transform and its Inverse‐Smoothing & sharpening frequency domain filters (Ideal, Butterworth, Gaussian)‐homomorphic filtering. Image compression 4L Fundamentals‐Image compression, Error‐free compression: Huffman coding, block coding, constant area coding, variable length coding; bit‐plane coding; lossless predictive coding."
+      },
+      {
+        "no": 4,
+        "text": "Machine Vision 12L Introduction, definition, human visual system. Active vision system, increasing of machine vision. Machine vision components, hardware’s and algorithms, image function and characteristics, image formation & image sensing frequency space analysis, Fourier transform, convolution algorithms, image gaussion, image enhancement, image analysis and segmentation data reduction, feature extraction, edge detection, image recognition and decisions, m/c learning, image processing, machine vision edges detection, application in the area such as inspection part identification, industrial robot control, mobile robot application. Industrial MVs in production and services, structure of industrial m/c vision, generic standards, rules of thumb, image formation, illumination, optics, interfacing machine vision system. Vision system calibration."
+      },
+      {
+        "no": 5,
+        "text": "2D&3D vision 6L 16 Competing technologies, principle, CCD, Videcon and other cameras, data capture. Triangulation geometry, resolution, passive and active 3‐D stereo imaging, data processing"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Principles of Artificial Intelligence by N.J.Nilsson, Kaufmann."
+      },
+      {
+        "no": 2,
+        "book": "Introduction to AI and Expert Systems by D.W.Patterson, Prentice Hall."
+      },
+      {
+        "no": 3,
+        "book": "Image Processing, Analysis and Machine Vision by Milan Sonka, Vaclav Hlavac, Roger Boyle, 2nd Edition, PWS Publishers."
+      },
+      {
+        "no": 4,
+        "book": "Machine Learning, V.K. Jain, Khanna Publishing House"
+      },
+      {
+        "no": 5,
+        "book": "Robotics (Control, Sensing, Vision and Intelligence) by K. S. Fu, R. C. Gonzalez and C. S. G. Lee, McGrawHill Publications."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted; btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted; btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted",
+    "source_scheme_line": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted (Machine Vision & Image Processing)",
+    "source_history": "btech_mfg-tech_syllabus_2020-21.pdf#e441e28ab6b822d4 pp.as-drafted (first ingestion 2020-21); btech_mfg-tech_y3_syllabus_2018-19.pdf#0ade72fa693fbd9c pp.as-drafted (detailed syllabus ingested 2018-19); btech_pe-ipe_y3_syllabus_2018-19.pdf#819674f872d40b8d pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_mfg-tech_syllabus_2020-21.pdf; 2018-19: detailed syllabus ingested/verified from btech_mfg-tech_y3_syllabus_2018-19.pdf (codes+RME066); 2018-19: scheme-line corroboration from btech_pe-ipe_y3_syllabus_2018-19.pdf (no field changes; provenance/history extended)",
+    "notes": "Print quirks (btech_mfg-tech_syllabus_2020-21.pdf): unit texts embed merged lecture-hour markers: 'spatial domain 4L', 'frequency domain 4L1D Fourier transform' (= '4L' + '1D'), 'Image compression 4L', 'Machine Vision 12L', '2D&3D vision 6L 16' — hour tags run into following words in print; kept verbatim | Unit I contains a stray numbered sub-item '2. Digital Image Fundamentals :' inside the unit text | elective slot line: 'Semester – VI: Departmental Elective – III: Specialization – Manufacturing Engineering' | typo verbatim: 'image gaussion' (Gaussian), 'hardware’s', 'Videcon' (Vidicon), 'MVs' | Print quirks (btech_mfg-tech_y3_syllabus_2018-19.pdf): body title printed 'MACHINE VISION &IMAGE PROCESSING' (no space after '&') vs scheme 'Machine Vision and Image Processing' | lecture-hour tokens glued inside unit texts: '4L', '12L', '6L 16' — kept verbatim | stray '2.' (inner list number) inside Unit-I | Print quirks (btech_pe-ipe_y3_syllabus_2018-19.pdf): units embed printed lecture-hour markers '4L' (Unit II, Unit III x2), '12L' (Unit IV) and '6L 16' (Unit V) inside the unit text (as printed) | reference numbering prints item 3 TWICE ('3. Rajiv Chopra, Machine Learning...' on p.28 and '3. Image Processing, Analysis and Machine Vision...' on p.29) then item 4; recorded with printed numbers | heading prints 'References:' (only a references list; no Text Books section printed) | Unit V ends 'data processing' with no closing punctuation (as printed) | no COs/K-levels printed for this subject",
+    "quality_flags": "KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010152",
+        "branch": "Manufacturing Technology",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

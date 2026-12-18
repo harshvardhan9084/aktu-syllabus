@@ -1,0 +1,133 @@
+{
+  "data": {
+    "rr_id": "S2688",
+    "subject_id": "software-engineering-and-management",
+    "subject": "SOFTWARE ENGINEERING AND MANAGEMENT",
+    "subject_name_print": "SOFTWARE ENGINEERING AND MANAGEMENT",
+    "primary_code": "BMBIT01",
+    "all_codes": [
+      "BMBIT01"
+    ],
+    "code_history_all": "BMBIT01 (2025-26)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To understand the fundamentals of information system development and system design\\nprocesses.\", \"To apply structured analysis and documentation techniques such as DFDs, ERDs, and data\\ndictionaries.\", \"To develop practical skills in application prototyping, project planning, cost estimation, and\\nresource analysis.\", \"To evaluate design methodologies in data management and e-commerce system\\narchitectures.\", \"To identify security and auditing requirements in software systems and suggest appropriate\\ncontrol mechanisms.\", \"To implement best practices for software quality assurance, system maintenance, and\\nbusiness continuity.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the lifecycle stages of system development and distinguish\nbetween types of information systems."
+      },
+      {
+        "no": 2,
+        "text": "Apply structured analysis techniques to design business applications and\ndocument systems using appropriate tools."
+      },
+      {
+        "no": 3,
+        "text": "Analyze cost estimation models, risk management strategies, and project\nplanning techniques in software development."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate database design principles and e-commerce architectures in the\ncontext of online business systems."
+      },
+      {
+        "no": 5,
+        "text": "Develop and justify software control, auditing, and continuity plans to\nensure quality and system integrity."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K5\", \"K5\", \"K6\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Information System Development: Overview of System Analysis and Design;\nBusiness System Concepts; Categories of Information Systems; Strategies for System\nDevelopment; Implementation and Evaluation of Systems; Managing the Application Development\nPortfolio"
+      },
+      {
+        "no": 2,
+        "text": "Analysis Techniques & Tools: Study of Existing Systems - Information Requirement Analysis,\nSystem Documentation; Structured Analysis - Data Flow Tools: Data Flow Diagrams (DFD), Data\nDictionary Concepts; Application Prototype Development - Steps, Uses, Tools, and Strategies;\nComputer-Aided System Tools (CASE); Project Planning Fundamentals- Cost Estimation, Work\nand Resource Estimation, Risk Analysis in Software Projects"
+      },
+      {
+        "no": 3,
+        "text": "System Design and Data Management: Principles of System Design; Input-Output Design for\nBusiness Applications; Design of Online Catalogues; File Organization and Design Techniques;\nDatabase Concepts and Design"
+      },
+      {
+        "no": 4,
+        "text": "Systems Analysis and Design in E-Commerce: E-Commerce Models: B2B, B2C, and C2C;\nAdvantages and Disadvantages of E-Commerce Systems; E-Commerce System Architectures;\nSecurity Considerations in E-Commerce"
+      },
+      {
+        "no": 5,
+        "text": "Business System Development and Implementation: System Testing and Quality Assurance;\nDocumentation for Systems; Implementation and Development Processes; Hardware and Software\nSelection Criteria; System Maintenance and Support\nSecurity Control and Auditing: Security and Auditing of Information Systems; Objectives and\nTechniques of Information System Controls; Auditing Information Systems; Disaster Recovery and\nBusiness Process Continuity Planning"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Senn, J. A., Analysis & Design of Information System; McGrawHill"
+      },
+      {
+        "no": 2,
+        "book": "Jalote, P., An Integrated Approach to Software Engineering, Narosa Publications"
+      },
+      {
+        "no": 3,
+        "book": "Awad, E. M., System Analysis and Design, Galgotia"
+      },
+      {
+        "no": 4,
+        "book": "Hoffer, J. A., George, J. F. and Valacich, J. S., Modern Systems Analysis and Design,\nPearson"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_common_y2_syllabus_2025-26.pdf#06a98edeaab37570 pp.as-drafted",
+    "source_scheme_line": "mba_common_y2_syllabus_2025-26.pdf#06a98edeaab37570 pp.as-drafted (SOFTWARE ENGINEERING AND MANAGEMENT)",
+    "source_history": "mba_common_y2_syllabus_2025-26.pdf#06a98edeaab37570 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mba_common_y2_syllabus_2025-26.pdf",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (mba_common_y2_syllabus_2025-26.pdf): Header prints 'INFORMATION TECNOLOGY (IT)' with typo 'TECNOLOGY' | Contact hours printed as 'Contact Hours 40 L' (total lecture hours, not standard LTP) | Unit hours vary: 6, 8, 8, 8, 10 hrs | Readings heading is 'Suggested Readings:' rather than 'Text Books'/'Reference Books' | Unit V contains two sections: 'Business System Development and Implementation' and 'Security Control and Auditing' without separate unit heading for the second | CO3 KL printed as K5 (Evaluating) though verb 'Analyze' typically maps to K4 | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

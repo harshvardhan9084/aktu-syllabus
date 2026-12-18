@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S1957",
+    "subject_id": "mine-machinery-lab",
+    "subject": "Mine Machinery Lab",
+    "subject_name_print": "Subject Code: BMN751 Mine Machinery Lab",
+    "primary_code": "BMN751",
+    "all_codes": [
+      "BMN751",
+      "BMN-751"
+    ],
+    "code_history_all": "BMN751 (2026-27, sem-7) / BMN-751 (2026-27, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Identify and examine wire ropes, rope capels and rope-end attachments used in mines and explain their maintenance procedure."
+      },
+      {
+        "no": 2,
+        "text": "Demonstrate the construction and operation of haulages, conveyors and hoisting installations through working models."
+      },
+      {
+        "no": 3,
+        "text": "Explain the constructional features and operating principles of face and development machinery (SDL, LHD, AFC, shearer)."
+      },
+      {
+        "no": 4,
+        "text": "Analyse the working of mine pumps, compressors and comminution equipment and select suitable machinery for given mining conditions."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K4\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of different types of rope capels (white-metal, wedge and resin) and rope-end attachments."
+      },
+      {
+        "no": 2,
+        "exp": "Study of wire-rope splicing techniques and rope-changing procedure in haulage and winding installations."
+      },
+      {
+        "no": 3,
+        "exp": "Study of safety devices on rope haulages — Lilly controller, stop block, runaway switch, drag and manhole."
+      },
+      {
+        "no": 4,
+        "exp": "Study of cage suspension gear and detaching hook (King–Hepburn type)."
+      },
+      {
+        "no": 5,
+        "exp": "Study of Koepe winding arrangement and its comparison with drum winding (cut-section model)."
+      },
+      {
+        "no": 6,
+        "exp": "Study of constructional features and tensioning arrangement of a belt conveyor."
+      },
+      {
+        "no": 7,
+        "exp": "Study of monocable and bicable aerial ropeway systems through working models."
+      },
+      {
+        "no": 8,
+        "exp": "Study of armoured face conveyor (AFC) used at longwall faces."
+      },
+      {
+        "no": 9,
+        "exp": "Study of side-discharge loader (SDL) and load-haul-dump (LHD) machine."
+      },
+      {
+        "no": 10,
+        "exp": "Study of double-ended ranging-drum shearer (DERDS) and its interface with powered supports."
+      },
+      {
+        "no": 11,
+        "exp": "Study of constructional features and working of single-stage and multi-stage reciprocating compressors."
+      },
+      {
+        "no": 12,
+        "exp": "Study of hydraulic coupling and torque converter (cut-section model)."
+      },
+      {
+        "no": 13,
+        "exp": "Study of mine pumps — turbine, multi-stage centrifugal and submersible pumps; study of balancing disc."
+      },
+      {
+        "no": 14,
+        "exp": "Study of construction and operation of jaw crusher and roll crusher (laboratory model)."
+      },
+      {
+        "no": 15,
+        "exp": "Study of ball mill / tube mill operation; determination of critical speed (calculation exercise)."
+      },
+      {
+        "no": 16,
+        "exp": "Selection case-study: choose appropriate haulage / hoisting / shovel–dumper combination for a given mining scenario."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_mining_y4_syllabus_2026-27.pdf#1b93096db8304b23 pp.as-drafted",
+    "source_scheme_line": "btech_mining_y4_syllabus_2026-27.pdf#1b93096db8304b23 pp.as-drafted (Subject Code: BMN751 Mine Machinery Lab)",
+    "source_history": "btech_mining_y4_syllabus_2026-27.pdf#1b93096db8304b23 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_mining_y4_syllabus_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_mining_y4_syllabus_2026-27.pdf): Detail page prints 'Subject Code: BMN751' (no hyphen) while the Sem-VII scheme row prints 'BMN-751' (pp.2, 18). | CO table prints no 'Bloom Level' column — no K-levels printed for lab COs (p.18). | 'Note:' prints at the very end of p.18 with no text after it; the three note bullets print on p.19 (page-break split).",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010155",
+        "branch": "Mining Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

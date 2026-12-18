@@ -1,0 +1,76 @@
+{
+  "data": {
+    "rr_id": "S0944",
+    "subject_id": "elective-lab",
+    "subject": "Elective Lab",
+    "subject_name_print": "Elective  Lab",
+    "primary_code": "KNE75X",
+    "all_codes": [
+      "KNE75X"
+    ],
+    "code_history_all": "KNE75X (2021-22, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": 25,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted",
+    "source_scheme_line": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (5 | KNE75X | Elective  Lab | 0 0 2 | CT blank TA blank Total blank | PS 25 | TE blank | PE 25 | Total 50 | Credit 1)",
+    "source_history": "btech_env_y4_syllabus_2021-22.pdf#bf77e3978ffc422f pp.as-drafted (first ingestion 2021-22)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_env_y4_syllabus_2021-22.pdf; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: scheme_row_only_detailed_syllabus_not_printed | Print quirks (btech_env_y4_syllabus_2021-22.pdf): Row prints placeholder-style code 'KNE75X' and name 'Elective  Lab' (double space) — as printed. | p.15 prints the two elective-lab options KNE-751A 'Finishing Lab' and KNE-751B 'Environmental System Modeling Lab' with experiment lists (emitted as separate subjects); no syllabus is printed under the code KNE75X itself in this document. | 'End Semester' in the scheme table is a spanning header over the separate TE and PE columns; ese_te_pe set from the printed TE (theory) or PE (practical) cell; see marks_print.",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

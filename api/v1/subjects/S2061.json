@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2061",
+    "subject_id": "nonwoven",
+    "subject": "Nonwoven",
+    "subject_name_print": "Non Woven",
+    "primary_code": "ETE022",
+    "all_codes": [
+      "ETE022"
+    ],
+    "code_history_all": "ETE022 (, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Concept about felts and non woven (3), application of non-woven fabrics (2), fibre- characteristics needed for the manufacture of non-woven (2)."
+      },
+      {
+        "no": 2,
+        "text": "Manufacturing passage for the felt preparation (4), web chrematistic and their influence properties (3)"
+      },
+      {
+        "no": 3,
+        "text": "Process variable (2), and their effect on properties of non woven (4)."
+      },
+      {
+        "no": 4,
+        "text": "Various system of binding the web (5), and their merits (2)."
+      },
+      {
+        "no": 5,
+        "text": "Flocked fabric (2), Laminates (2), latest development in non-woven industry (3)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Non Woven – N.N. Banarjee"
+      },
+      {
+        "no": 2,
+        "book": "Non woven – NCUTE"
+      },
+      {
+        "no": 3,
+        "book": "Fibre to fabric – Corbman Bernard P."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Non Woven)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): Subject name printed as 'Non Woven' with a space; code printed as 'ETE 022' | 'web chrematistic' appears to be a typo for 'web characteristics' | 'fibre- characteristics' contains an odd hyphen | Header reads 'Reference Book & Text Book –' combining both categories; all three books listed under textbooks | Lecture totals per unit: 7, 7, 6, 7, 7; grand total 34 | unit 4 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": "corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

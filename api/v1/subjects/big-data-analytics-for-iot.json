@@ -1,0 +1,127 @@
+{
+  "data": {
+    "rr_id": "S0311",
+    "subject_id": "big-data-analytics-for-iot",
+    "subject": "Big Data Analytics for IoT",
+    "subject_name_print": "KOT 061                                          BIG DATA  ANALYTICS FOR IOT",
+    "primary_code": "KOT061",
+    "all_codes": [
+      "KOT061"
+    ],
+    "code_history_all": "KOT061 (2022-23, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand  the Concepts of big data analytics"
+      },
+      {
+        "no": 2,
+        "text": "Understand  the concepts about Internet of things"
+      },
+      {
+        "no": 3,
+        "text": "understand and implement smart systems"
+      },
+      {
+        "no": 4,
+        "text": "Understand the Concept of FOG Computing"
+      },
+      {
+        "no": 5,
+        "text": "Understand the   Sustainability Data and Analytics"
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K1/K2\", \"K1/K2\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "BIG DATA PLATFORMS FOR THE INTERNET OF THINGS Big Data Platforms for the Internet of Things: network protocol- data dissemination – current state of art- Improving Data and Service Interoperability with Structure,Compliance, Conformance and Context Awareness: interoperability problem in the IoT context- Big Data Management Systems for the Exploitation of PervasiveEnvironments - Big Data challenges and requirements coming from different SmartCity applications"
+      },
+      {
+        "no": 2,
+        "text": "RFID FALSE AUTHENTICATIONS On RFID False Authentications: YA TRAP – Necessary and sufficient condition for false authentication prevention - Adaptive Pipelined Neural Network Structure in SelfawareInternet of Things: self-healing systems- Role of adaptive neural network- Spatial Dimensions of Big Data: Application of Geographical Concepts and SpatialTechnology to the Internet of Things- Applying spatial relationships, functions, andmodels"
+      },
+      {
+        "no": 3,
+        "text": "FOG COMPUTING Fog Computing: A Platform for Internet of Things and Analytics: a massivelydistributed number of sources - Big Data Metadata Management in Smart Grids:semantic inconsistencies – role of metadata"
+      },
+      {
+        "no": 4,
+        "text": "WEB ENHANCED BUILDING Toward Web Enhanced Building Automation Systems: heterogeneity between existing installations and native IP devices - loosely-coupled Web protocol stack –energysaving in smart building- Intelligent Transportation Systems and Wireless Access inVehicular Environment Technology for Developing Smart Cities: advantages andachievements- Emerging Technologies in Health Information Systems: GenomicsDriven Wellness Tracking and Management System (GO-WELL) – predictive care –personalized medicine"
+      },
+      {
+        "no": 5,
+        "text": "SUSTAINABILITY DATA AND ANALYTICS Sustainability Data and Analytics in Cloud-Based M2M Systems – potential stakeholders and their complex relationships to data and analytics applications – Social Networking Analysis - Building a useful understanding of a social network – Leveraging Social Media and IoT to Bootstrap Smart Environments : lightweight Cyber Physical Social Systems - citizen actuation"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Stackowiak, R., Licht, A., Mantha, V., Nagode, L.,” Big Data and The Internet of Things Enterprise Information Architecture for A New Age”, Apress, 2015."
+      },
+      {
+        "no": 2,
+        "book": "Dr. John Bates, “Thingalytics - Smart Big Data Analytics for the Internet of Things”, john Bates, 2015."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (KOT 061                                          BIG DATA  ANALYTICS FOR IOT)",
+    "source_history": "btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (first ingestion 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from btech_cse-iot_y3_syllabus-rev_2022-23.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus-rev_2022-23.pdf): Proposed Lecture column prints 08 for Units I and V only; lecture cells for Units II, III and IV are printed blank (verified via word coordinates) — lectures_per_unit omitted | Unit-IV and Unit-II/III topic text printed in narrow justified column with glued words: 'Structure,Compliance', 'PervasiveEnvironments', 'SelfawareInternet', 'SpatialTechnology', 'andmodels', 'massivelydistributed', 'Grids:semantic', 'stack –energysaving', 'inVehicular', 'advantages andachievements-', 'GenomicsDriven', 'care –personalized' — all verbatim | Unit-II prints 'YA TRAP' verbatim (presumed YATRAP; not corrected) | CO 3 prints 'understand and implement smart systems' starting lowercase | Text book 2 prints 'john Bates' lowercase twice | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_KLS_FORMAT_NORMALIZE;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

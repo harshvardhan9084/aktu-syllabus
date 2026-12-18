@@ -1,0 +1,125 @@
+{
+  "data": {
+    "rr_id": "S2757",
+    "subject_id": "strength-of-materials-lab",
+    "subject": "Strength of Materials Lab",
+    "subject_name_print": "Strength of Materials Lab",
+    "primary_code": "NAG-354",
+    "all_codes": [
+      "NAG-354"
+    ],
+    "code_history_all": "NAG-354 (2014-15, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2014-15",
+    "first_introduced_session": "2014-15",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "To perform the tension test on metal specimen (M.S. C.I.)."
+      },
+      {
+        "no": 2,
+        "exp": "To observe the behaviour of materials under load, to calculate the value of E, ultimate stress, permissible stress, percentage elongation etc. and to study its fracture."
+      },
+      {
+        "no": 3,
+        "exp": "To perform the compression tension."
+      },
+      {
+        "no": 4,
+        "exp": "Concrete cylinders &cubes, C.I., M.S. & Wood specimens and to determine various physical and mechanical properties."
+      },
+      {
+        "no": 5,
+        "exp": "To perform the bending test on the specimens; M.S.Girder, Wooden beam, Plain concrete beams & R.C.C. beam, and to determine the various physical and mechanical properties."
+      },
+      {
+        "no": 6,
+        "exp": "To determine Young’s modulus of elasticity of beam with the help of deflection produced at centre due to loads placed at centre & quarter points."
+      },
+      {
+        "no": 7,
+        "exp": "To study the behaviour of materials (G.I. pipes, M.S., C.I.) under torsion and to evaluate various elastic constants."
+      },
+      {
+        "no": 8,
+        "exp": "To study load deflection and other physical properties of closely coiled helical spring in tension and compression."
+      },
+      {
+        "no": 9,
+        "exp": "To perform the Rockwell, Vicker’s and Brinell’s Hardness tests on the given specimens."
+      },
+      {
+        "no": 10,
+        "exp": "To perform the Drop Hammer Test, Izod Test and Charpay’s impact tests on the given specimens."
+      },
+      {
+        "no": 11,
+        "exp": "To determine compressive & tensile strength of cement after making cubes and briquettes."
+      },
+      {
+        "no": 12,
+        "exp": "To measure workability of concrete (slump test, compaction factor test)."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (Strength of Materials Lab)",
+    "source_history": "btech_ag_y2_syllabus_2014-15.pdf#544eb3ca93b0e4a5 pp.as-drafted (first ingestion 2014-15)",
+    "change_note_vs_previous": "First ingestion (2014-15): verbatim from btech_ag_y2_syllabus_2014-15.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_ag_y2_syllabus_2014-15.pdf): Detail heading (p.8) prints 'NAG -354 : Strength of Materials  Lab' (spaced dash and double space verbatim); scheme table p.2 prints the name as 'SOM Lab'. | Print typos kept verbatim: '&cubes' (item 4), 'M.S.Girder' (item 5), 'compression tension' (item 3), 'Charpay’s' (item 10). | The 'Text Book' block (p.8: Strength of Materials, R. K. Bansal / Strength of Materials, R. K. Rajput) is printed immediately after this lab's experiment list; attached to paired theory subject NAG-304.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

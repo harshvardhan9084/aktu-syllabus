@@ -1,0 +1,143 @@
+{
+  "data": {
+    "rr_id": "S2816",
+    "subject_id": "technical-communication-mca",
+    "subject": "Technical Communication",
+    "subject_name_print": "TECHNICAL COMMUNICATION",
+    "primary_code": "BMI404",
+    "all_codes": [
+      "BMI404"
+    ],
+    "code_history_all": "BMI404 (2025-26, sem-4)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the nature and remember the objectives of Technical Communication relevant for the work place as a software Engineers."
+      },
+      {
+        "no": 2,
+        "text": "Analyze and understand the key concepts of writing, designing and speaking."
+      },
+      {
+        "no": 3,
+        "text": "Utilize the technical writing skills for the purposes of Technical Communication and its exposure in various dimensions."
+      },
+      {
+        "no": 4,
+        "text": "Buildup interpersonal communication traits that will make the transition from institution to workplace smoother and help them to excel in their jobs."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate and apply technical communication to build their personal brand and handle crisis communication."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K4\", \"K3\", \"K3\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Fundamentals of Communication and Voice Dynamics: Role and Purpose of Technical Communication, Types & Flow of Communication, Barriers to Effective Communication, 7 C’s of Communication, Code and Content; Stimulus & Response, Vowel Sounds, Consonant Sounds, Tone: Rising and Falling Tone."
+      },
+      {
+        "no": 2,
+        "text": "Communication Skills for Career Building: CV and Résumé Writing, Interview Skills, Group Discussion, Effective Profiling, Communication and Networking: Building relationships, Writing the Statement of Purpose (SOP) for admission in Higher Studies, Seminar & Conference Paper Writing, Expert Technical Lecture: Writing and Presenting."
+      },
+      {
+        "no": 3,
+        "text": "Communication Skills for Presentation: Writing, Designing, and Speaking: Thesis and Project Report Writing, Technical Proposal Writing, How to Pitch an Idea: Process, Preparation and Structure, Elements of Speech Delivery: Passion, Poise & Illustrations."
+      },
+      {
+        "no": 4,
+        "text": "Communication and Leadership Development: Leadership Communication, Communication and Social competence: context, feelings, intentions, behaviors, Providing and Receiving feedback, Difference between Tact and Intelligence, Emotional Intelligence: Trust through Communication, Thinking Skills: Meaning and Types."
+      },
+      {
+        "no": 5,
+        "text": "Digital Communication and Personality Making: Content Creation for Social Media: Emails, Webinars, podcasts, Blogs. Effective and Ethical use of Social Media by Text and Technique, Speech and Personality, Personality Analysis: Types of Personality; Concept of Personality: Maslow, Freud, Vivekananda, Jung Typology &Personality Assessment."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Raman M. & Sharma S., “Technical Communication – Principles and Practices”, Oxford Univ. Press."
+      },
+      {
+        "no": 2,
+        "book": "Mitra B. K., “Personality Development and Soft Skills”, Oxford Univ. Press."
+      },
+      {
+        "no": 3,
+        "book": "Pfeiffer, “Technical Communication”, Pearson."
+      },
+      {
+        "no": 4,
+        "book": "Pillai S. and Fernandez A., “Soft Skills & Employability”, Cambridge University Press."
+      },
+      {
+        "no": 5,
+        "book": "Pandey L. U. B., “Practical Communication: Process and Practice”, A.I.T.B.S. Publications India Ltd."
+      },
+      {
+        "no": 6,
+        "book": "M. Ashraf Rizvi, “Effective Technical Communication”, McGraw Hill Education India Pvt. Ltd."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (TECHNICAL COMMUNICATION)",
+    "source_history": "mca-integrated_y2_syllabus_2025-26.pdf#b84b485c8419a816 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from mca-integrated_y2_syllabus_2025-26.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "subject_id 'technical-communication' is owned by another course's row; id suffixed to 'technical-communication-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:technical-communication, BCA:technical-communication-bca — kept separate; course boundaries are real.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

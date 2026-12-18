@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S0863",
+    "subject_id": "digital-image-processing-lab",
+    "subject": "Digital Image Processing Lab",
+    "subject_name_print": "Digital Image Processing  Lab",
+    "primary_code": "KEC-751A",
+    "all_codes": [
+      "KEC-751A",
+      "KEC751A",
+      "ECS752"
+    ],
+    "code_history_all": "KEC-751A (2021-22, sem-7) / KEC751A (2021-22, sem-7) -> ECS752 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2021-22",
+    "first_introduced_session": "2021-22",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 25,
+      "sessional_ta": 25,
+      "sessional_total": 50,
+      "ese_te_pe": 25,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain image processing operations using MATLAB tool."
+      },
+      {
+        "no": 2,
+        "text": "Evaluate the appropriate methods for image enhancement and image restoration."
+      },
+      {
+        "no": 3,
+        "text": "Formulate spatial and frequency domain filters to obtain better quality image."
+      },
+      {
+        "no": 4,
+        "text": "Select various attributes of image such as texture and edges from the image."
+      },
+      {
+        "no": 5,
+        "text": "Design and develop the applications of transforms such as DCT and wavelet."
+      }
+    ],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Introduction to MATLAB Image Processing Toolbox."
+      },
+      {
+        "no": 2,
+        "exp": "Write a MATLAB program to learn the basic image processing operations."
+      },
+      {
+        "no": 3,
+        "exp": "Write a MATLAB program for geometric transformation."
+      },
+      {
+        "no": 4,
+        "exp": "Write a MATLAB program for image enhancement using Histogram equalization."
+      },
+      {
+        "no": 5,
+        "exp": "Write a MATLAB program to perform smoothing or averaging filter in spatial domain."
+      },
+      {
+        "no": 6,
+        "exp": "Write a MATLAB program to perform smoothing or averaging filter in frequency domain."
+      },
+      {
+        "no": 7,
+        "exp": "Write a MATLAB program for image restoration."
+      },
+      {
+        "no": 8,
+        "exp": "Write a MATLAB program of sharpening of image using gradient mask."
+      },
+      {
+        "no": 9,
+        "exp": "Write a MATLAB program for performing morphological operations on the image."
+      },
+      {
+        "no": 10,
+        "exp": "Write a MATLAB program to fill the region of interest of the image."
+      },
+      {
+        "no": 11,
+        "exp": "Write a MATLAB program for edge detection of an image."
+      },
+      {
+        "no": 12,
+        "exp": "Write a MATLAB program for DCT based image compression."
+      },
+      {
+        "no": 13,
+        "exp": "Write a MATLAB program to remove high frequency components in the image using frequency domain approach."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (Digital Image Processing  Lab)",
+    "source_history": "btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff pp.as-drafted (first ingestion 2021-22); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2021-22): verbatim from btech_ece_y4_syllabus-rcode_2021-22.pdf; 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS752); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_y4_syllabus-rcode_2021-22.pdf): lab belongs to the umbrella scheme row 'KEC-751X Lab for Department Elective -' (p.2); p.2 mapping table prints code as 'KEC751A' (no dash), subject page prints 'KEC-751A' — both recorded | name_print keeps double space in 'Digital Image Processing  Lab' as printed on subject page; p.2 table prints single-space 'Digital Image Processing Lab' | marks from umbrella scheme row 5 'KEC-751X Lab for Department Elective -' printed tokens '0 0 2 | 25 25 50 | 1'; blank cells dropped by text layer, mapping (CT 25, TA 25, Total 50, End Sem Total 50 implied, Credits 1) is the best-fit read anchored on the Project-II row (100+300=400); exact column split ambiguous — recorded | no K-levels printed for COs in this document | Print quirks (btech_y3-4_syllabus_2010-11.pdf): scheme-row extraction empty | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ece_y4_syllabus-rcode_2021-22.pdf#0579856dc67bbeff, btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34) — no printed scheme row recoverable",
+    "quality_flags": "kls_not_printed;w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S1934",
+    "subject_id": "microprocessor-its-applications",
+    "subject": "MICROPROCESSOR & ITS APPLICATIONS",
+    "subject_name_print": "MICROPROCESSOR & ITS APPLICATIONS | detailed-doc print: EBM 502  MICROPROCESSOR & ITS APPLICATIONS | detailed-doc print: MICROPROCESSOR & APPLICATION",
+    "primary_code": "EBM-502",
+    "all_codes": [
+      "EBM-502",
+      "RBM503"
+    ],
+    "code_history_all": "EBM-502 (2010-11, sem-5) -> RBM503 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "THE 8085 PROCESSOR: Introduction to microprocessor, 8085 microprocessor: Architecture, instruction set."
+      },
+      {
+        "no": 2,
+        "text": "THE 8086 MICROPROCESSOR : Architecture, block diagram of 8086, memory segmentation and physical address computations, program relocation, addressing modes, Pin Diagram and description of various signals instruction formats, Instruction Set, Assembler instruction format, Directives and Operators"
+      },
+      {
+        "no": 3,
+        "text": "INTERFACING DEVICE: The 8255 PPI chip: DMA CONTROLLER (8237),"
+      },
+      {
+        "no": 4,
+        "text": "INTERRUPT AND TIMER: 8259 Programmable interrupt controller, Programmable interval timer chips (8253/8254)."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Microprocessor Architecture, Programming & Applications with 8085: Ramesh S Gaonkar; Wiley Eastern Ltd."
+      },
+      {
+        "no": 2,
+        "book": "The Intel Microprocessors 8086- Pentium processor: Brey; PHI"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Microprocessors and interfacing: Hall; TMH"
+      },
+      {
+        "no": 2,
+        "book": "The 8088 & 8086 Microprocessors-Programming, interfacing, Hardware & Applications : Triebel & Singh; PHI"
+      },
+      {
+        "no": 3,
+        "book": "Microcomputer systems: the 8086/8088 Family: architecture, Programming & Design: Yu-Chang Liu & Glenn A Gibson; PHI."
+      },
+      {
+        "no": 4,
+        "book": "Advanced Microprocessors and Interfacing: Badri Ram; TMH"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (MICROPROCESSOR & ITS APPLICATIONS)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (unit4, T, P, textbooks, name_print); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (sessional_ct, sessional_total, ese_te_pe, total_marks, textbooks, name_print, codes+RBM503); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Unit headers printed 'UNIT1.'..'UNIT4'; Unit 3 text ends with a comma as printed ('DMA CONTROLLER (8237),'); Unit 2 ends without a period. | Scheme prints name 'Micro-Processor & its Applications'; subject page prints 'MICROPROCESSOR & ITS APPLICATIONS'. | Printed p.10. | Print quirks (btech_bme_syllabus_2011-12.pdf): Only FOUR units are printed (UNIT1., UNIT2., UNIT3, UNIT4) - no Unit 5; unit headers printed without space before the number. | Unit 3 text ends with a trailing comma after 'DMA CONTROLLER (8237),' as printed. | Scheme row (p.4) prints name 'Micro-Processor & its Applications'; L-T-P per scheme 3-0-0 (no L-T-P printed on the syllabus page). | Textbook list numbering printed as '1.Microprocessor...' and '2 The Intel...' - kept verbatim. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Only Unit1-Unit4 printed; no Unit-5 is printed for this subject. | Unit headings print as 'UNIT1'...'UNIT4' (no dash), as printed. | Reference book 3 prints 'Yu-Chang Liu' as printed.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

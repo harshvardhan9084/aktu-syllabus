@@ -1,0 +1,152 @@
+{
+  "data": {
+    "rr_id": "S1541",
+    "subject_id": "image-processing",
+    "subject": "Image Processing",
+    "subject_name_print": "IMAGE PROCESSING | detailed-doc print: Image Processing (BCS057) | detailed-doc print: BCS057 Image Processing | detailed-doc print: IMAGE PROCESSING | detailed-doc print: IMAGE PROCESSING | detailed-doc print: IMAGE PROCESSING | detailed-doc print: ",
+    "primary_code": "BCS057",
+    "all_codes": [
+      "BCS057",
+      "BCS057H",
+      "BCS-057H",
+      "KCS-062",
+      "RCS082",
+      "EEC-068"
+    ],
+    "code_history_all": "BCS057 'Image Processing' (2024-25 AIML, sem-5 Dept. Elective-II member, 3-1-0 slot, 4 cr) - first print in registry -> BCS057H + BCS-057H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> KCS-062 (2020-21) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2020-21.pdf -> RCS082 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf -> EEC-068 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf; NEN043 printed on this  scheme for this subject — code stays owned by river-engineering per the newer establishing print (newest-print-wins era model; recorded B19 adjudication: older draft never steals a code from a newer-session published owner)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the basic concepts of two-dimensional signal acquisition, sampling, quantization and color model."
+      },
+      {
+        "no": 2,
+        "text": "Apply image processing techniques for image enhancement in both the spatial and frequency domains."
+      },
+      {
+        "no": 3,
+        "text": "Apply and compare image restoration techniques in both spatial and frequency domain."
+      },
+      {
+        "no": 4,
+        "text": "Compare edge based and region-based segmentation algorithms for ROI extraction."
+      },
+      {
+        "no": 5,
+        "text": "Explain compression techniques and descriptors for image processing."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K2/K3\", \"K2/K3\", \"K3/K4\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "DIGITAL IMAGE FUNDAMENTALS: Steps in Digital Image Processing – Components – Elements of Visual Perception – Image Sensing and Acquisition – Image Sampling and Quantization – Relationships between pixels – Color image fundamentals – RGB, HSI models, Two-dimensional mathematical preliminaries, 2D transforms – DFT, DCT."
+      },
+      {
+        "no": 2,
+        "text": "IMAGE ENHANCEMENT: Spatial Domain: Gray level transformations – Histogram processing – Basics of Spatial Filtering– Smoothing and Sharpening Spatial Filtering, Frequency Domain: Introduction to Fourier Transform– Smoothing and Sharpening frequency domain filters – Ideal, Butterworth and Gaussian filters, Homomorphic filtering, Color image enhancement."
+      },
+      {
+        "no": 3,
+        "text": "IMAGE RESTORATION: Image Restoration – degradation model, Properties, Noise models – Mean Filters – Order Statistics – Adaptive filters – Band reject Filters – Band pass Filters – Notch Filters – Optimum Notch Filtering – Inverse Filtering – Wiener filtering"
+      },
+      {
+        "no": 4,
+        "text": "IMAGE SEGMENTATION: Edge detection, Edge linking via Hough transform – Thresholding – Region based segmentation – Region growing – Region splitting and merging – Morphological processing- erosion and dilation, Segmentation by morphological watersheds – basic concepts – Dam construction – Watershed segmentation algorithm."
+      },
+      {
+        "no": 5,
+        "text": "IMAGE COMPRESSION AND RECOGNITION: Need for data compression, Huffman, Run Length Encoding, Shift codes, Arithmetic coding, JPEG standard, MPEG. Boundary representation, Boundary description, Fourier Descriptor, Regional Descriptors – Topological feature, Texture – Patterns and Pattern classes – Recognition based on matching."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Rafael C. Gonzalez, Richard E. Woods,Digital Image Processing Pearson, Third Edition, 2010"
+      },
+      {
+        "no": 2,
+        "book": "Anil K. Jain,Fundamentals of Digital Image Processing Pearson, 2002."
+      },
+      {
+        "no": 3,
+        "book": "Kenneth R. Castleman,Digital Image Processing Pearson, 2006."
+      },
+      {
+        "no": 4,
+        "book": "Rafael C. Gonzalez, Richard E. Woods, Steven Eddins,Digital Image Processing using MATLAB Pearson Education, Inc., 2011."
+      },
+      {
+        "no": 5,
+        "book": "D,E. Dudgeon and RM. Mersereau,Multidimensional Digital Signal Processing Prentice Hall Professional Technical Reference, 1990."
+      },
+      {
+        "no": 6,
+        "book": "William K. Pratt,Digital Image Processing John Wiley, New York, 2002"
+      },
+      {
+        "no": 7,
+        "book": "Milan Sonka et al Image processing, analysis and machine vision Brookes/Cole, Vikas Publishing House, 2nd edition, 1999"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": "CG-DE2-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-II (Sem-V, AIML 2024-25): the four printed members (BCAM051, BCAI052, BCS056, BCS057) form the basket; the scheme slot counts ONE of them (3-1-0, CT 20 + TA 10, TE 70, total 100, 4 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.19; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-5 (Dept. Elective-II slot) + p.3 (Departmental Elective-II list, member 4)",
+    "source_history": "btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_it_y4_syllabus-cbcs_2019-20.pdf#3275781ab6bad835 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2024-25 AIML doc): new elective subject row (no Image Processing subject exists in any earlier ingested doc).; course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, co4, T, credit...); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (unit5, co4, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit4, unit5, co4, textbooks, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit1, unit3, unit4, T, credit, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (co4, T, credit, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (unit1, unit3, unit5, co4, name_print, codes+BCS057H,BCS-057H); 2020-21: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2020-21.pdf (codes+KCS-062); 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (codes+RCS082); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (co4, textbooks, name_print); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-068); 2019-20: scheme-line corroboration from btech_it_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); NEN043  scheme print recorded as narrative; ownership stays with river-engineering",
+    "notes": "Detailed header prints 3-0-0 vs the 3-1-0/4 cr elective slot - slot adopted. 'JPEGstandard', 'NotchFiltering', 'models,Two-dimensional' glue typos kept as printed. Elective list prints 'BCS057 Image Processing' (no hyphen between code and name). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.21 Unit-V prints 'JPEGstandard' (missing space, kept verbatim). | p.21 textbook item 5 prints 'D,E. Dudgeon and RM. Mersereau' (typos, kept verbatim); item 7 ends abruptly at '2nd' (edition/year truncated in print). | Listed as Departmental Elective-II (pool list p.3; pool list prints 'BCS057 Image Processing' without dash). | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): CO table header prints 'At the end of course , the student will be able:' (missing 'to') - CO texts kept verbatim. | Book 5 prints 'D,E. Dudgeon and RM. Mersereau' - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Text book 5 prints 'D,E. Dudgeon and RM. Mersereau' (punctuation typos) — kept verbatim. | Semester-V scheme table (p.2) pools this code under 'Departmental Elective-II'. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Textbook numbering: '5.' spans two printed lines ('...Technical Reference, 1990.'); numbers '6.' and '7.' are stacked on one line before the last two titles; titles recorded in printed order | Unit-V prints 'JPEGstandard' (missing space); textbook item 5 prints 'D,E. Dudgeon and RM. Mersereau' (stray commas) kept verbatim | Textbooks spill from p.20 to p.21 with no heading repeated on p.21 | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): The elective pool list prints 'BCS057- Image Processing' with the hyphen attached to the code — kept verbatim in elective_pool_print. | Run-together tokens kept verbatim: 'models,Two-dimensional' (Unit-I), 'JPEGstandard' (Unit-V), 'NotchFiltering' (Unit-III), 'Filtering–' / 'Transform–' dashes without following space (Unit-II), 'processing- erosion' (Unit-IV). | Book titles print commas missing before titles ('Woods,Digital Image Processing', 'Jain,Fundamentals'); book 5 prints 'D,E. Dudgeon and RM. Mersereau'; book 7 prints 'Milan Sonka et al Image processing' (no comma after 'et al') — kept verbatim. | Detail page prints 'DETAILED SYLLABUS 3-0-0' while its scheme row prints 3-1-0 — L-T-P recorded from the scheme row. | Print quirks (btech_cse-ds_y3_syllabus_2024-25.pdf): CO4 prints 'regio- based' (for region-based); Unit-I prints 'models,Two-dimensional' (missing space); Unit-III prints 'NotchFiltering'; Unit-V prints 'JPEGstandard'. | Textbook 5 prints 'D,E. Dudgeon and RM. Mersereau' (printed punctuation typos); book titles run into publisher names without separators (e.g. 'Woods,Digital Image Processing Pearson'). | Print quirks (btech_cse_y3_syllabus-hindi_2024-25.pdf): Print typo kept verbatim: “D,E. Dudgeon and RM. Mersereau” (textbook 5). | Elective code printed dashed in elective list (BCS-057H, p.4) vs undashed in heading (BCS057H); both recorded. | Print quirks (btech_cse_y3_syllabus_2020-21.pdf): p.27 textbook 5 prints 'D,E. Dudgeon and RM. Mersereau' — kept verbatim | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Scheme slot row (CS Elective-5, VIII sem) prints L-T-P '3--1--0' and Credit 4; the detailed syllabus header for this subject prints '3-0-0'. Recorded ltp from the detailed header, credit/marks from the printed scheme slot row. | Elective list prints 'Image Processing' with MOOC mapping: https://onlinecourses.nptel.ac.in/noc18_ee40/preview https://nptel.ac.in/courses/106105032/ (unbalanced closing paren in print; recorded in non_subject_rows). | Textbooks print no space before titles ('Woods,Digital Image Processing Pearson') — verbatim; item 5 prints 'D,E. Dudgeon and RM. Mersereau' — verbatim; items 1 and 6 end without period — verbatim. | Print quirks (btech_csit-ce-it_y3_syllabus_2024-25.pdf): CO intro line prints 'At the end of course , the student will be able:' (missing 'to') | Typos kept verbatim: 'D,E. Dudgeon and RM. Mer",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

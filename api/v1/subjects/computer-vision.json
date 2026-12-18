@@ -1,0 +1,145 @@
+{
+  "data": {
+    "rr_id": "S0649",
+    "subject_id": "computer-vision",
+    "subject": "Computer Vision",
+    "subject_name_print": "COMPUTER VISION(BCIT053)",
+    "primary_code": "BCIT053",
+    "all_codes": [
+      "BCIT053",
+      "NCS-073"
+    ],
+    "code_history_all": "BCIT053 (2024-25, sem-5) -> NCS-073 (2016-17) - codes printed with detailed syllabus in btech_cse_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Implement fundamental image processing techniques required for computer vision."
+      },
+      {
+        "no": 2,
+        "text": "Perform shape analysis and implement boundary tracking techniques."
+      },
+      {
+        "no": 3,
+        "text": "Apply Hough Transformation for line, circle, ellipse detections."
+      },
+      {
+        "no": 4,
+        "text": "Apply 3D vision and motion related techniques."
+      },
+      {
+        "no": 5,
+        "text": "Develop applications using Computer vision techniques."
+      }
+    ],
+    "co_kls": "[\"K1/K2\", \"K1/K2\", \"K3/K4\", \"K3/K4\", \"K1/K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "1. Image Processing Fundamentals: Review of image processing techniques, Classical filtering operations, Thresholding Techniques, Edge detection techniques, Corner and interest point detection, Mathematical Morphology, Texture."
+      },
+      {
+        "no": 2,
+        "text": "1. Shapes and Regions: Binary shape analysis, connectedness, object labeling and counting, size filtering, distance functions, Skeletons and thinning, deformable shape analysis, Boundary tracking procedure, active contours, Shape model and shape recognition, centroidal profiles, handling occlusion, boundary length measure, boundary descriptors, chain codes, Fourier descriptors, region descriptors."
+      },
+      {
+        "no": 3,
+        "text": "1. Hough Transform: Line detection, Hough Transform (HT) for line detection, foot of normal method, line localization, line fitting, RANSAC for straight line detection, HT based circular object detection, accurate center location, speed problem, ellipse detection, Case Studies: Human Iris location, hole detection, generalized Hough Transformation (GHT), Spatial matched filtering, GHT for ellipse detection, object location, GHT for feature collation."
+      },
+      {
+        "no": 4,
+        "text": "Vision and Motion: Methods for 3D vision, projection schemes, shape from shading, Photometric stereo, shape from texture, shape from focus, active range finding, surface representation, point-based representation, Volumetric representation, 3D object recognition, 3D reconstruction. Introduction to motion, triangulation, bundle adjustment, translational alignment, parametric motion, Spline-based motion, optional flow, layered motion."
+      },
+      {
+        "no": 5,
+        "text": "Applications: Photo Album: Face detection, face recognition, Eigen faces, Active appearance and 3D shape models for face applications. Surveillance: Foreground and background separation, Particle filters, Chamfer matching, tacking and occlusion, combining view from multiple cameras, Human gait analysis. In vehicle vision system: locating roadways, road marking, identifying road signs, locating pedestrians."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. R. Davies, Computer and Machine Vision, Forth Edition, Academic Press, 2011"
+      },
+      {
+        "no": 2,
+        "book": "R. Szeliski, Computer Vision: Algorithms and Applications, Springer, 2011"
+      },
+      {
+        "no": 3,
+        "book": "Simon D. J. Prince, Computer Vision: Models, Learning, and Inference, Cambridge University Press, 2012."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "D. L. Baggio et.al. Mastering OpenCV with Practical computer vision projects, Packt publishing, 2012."
+      },
+      {
+        "no": 2,
+        "book": "Jan Erik Solem, Programming Computer Vision with Python: Tools and Algorithms for analysing images, O’Reilly Media, 2012"
+      },
+      {
+        "no": 3,
+        "book": "Mark Nixon and Alberto S Aquado, Feature extraction and image processing for computer vision, Third edition, Academic Press, 2012"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted",
+    "source_scheme_line": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (COMPUTER VISION(BCIT053))",
+    "source_history": "btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (first ingestion 2024-25); btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (detailed syllabus ingested 2016-17); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from btech_cse-iot_y3_syllabus_2024-25.pdf; 2016-17: detailed syllabus ingested/verified from btech_cse_syllabus_2016-17.pdf (codes+NCS-073); 2016-17: scheme-line corroboration from btech_it_syllabus_2016-17.pdf (no field changes; provenance/history extended); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_cse-iot_y3_syllabus_2024-25.pdf): Detail heading prints 'COMPUTER VISION(BCIT053)' with no space before the parenthesis | Units I, II and III print a stray '1. ' numbered prefix before the unit caption ('1. Image Processing Fundamentals:', '1. Shapes and Regions:', '1. Hough Transform:') — kept verbatim | Unit-IV prints 'optional flow'; Unit-V prints 'tacking and occlusion' — both verbatim | Text book 1 prints 'Forth Edition' (not Fourth) | Books heading prints 'TEXT BOOKS' and 'REFERENCE BOOKS' (all caps) | Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective III' (scheme row p.1, pool list p.3); credit 4 and marks taken from that printed scheme row. | footer_print: 'TOTAL LECTURE: 45'. | Unit headings printed with Arabic numerals ('UNIT 1'...'UNIT3' — the latter without a space); all-caps topic lines carry the printed hour number, kept verbatim in body. | Unit-II body is very short in print ('Image representations (continuous and discrete), Edge detection') — printed as-is. | Printed typo 'Computer Vision: : A Modern Approach' (double colon) in reference book 4. | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL LECTURE: 45'. | Headings print as 'UNIT 1'..'UNIT3' (Unit-3 without space); hour counts I=10, II=10, III=5, IV=10, V=10. | Unit topic titles print as ALL-CAPS lines with trailing hour count. | Marks/credit from Sem-VII scheme slot row 'Departmental Elective IV' (p.1).",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

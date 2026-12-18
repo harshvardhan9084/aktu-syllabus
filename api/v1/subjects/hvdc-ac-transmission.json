@@ -1,0 +1,160 @@
+{
+  "data": {
+    "rr_id": "S1521",
+    "subject_id": "hvdc-ac-transmission",
+    "subject": "HVDC & AC Transmission",
+    "subject_name_print": "HVDC & AC TRANSMISSION",
+    "primary_code": "BEE072",
+    "all_codes": [
+      "BEE072",
+      "EEE-041",
+      "REE085",
+      "KEE072",
+      "NEE-041"
+    ],
+    "code_history_all": "BEE072 (2025-26, sem-7) -> EEE-041 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> REE085 (2019-20) - codes printed with detailed syllabus in btech_ee_y4_syllabus-cbcs_2019-20.pdf -> KEE072 (2021-22) - codes printed with detailed syllabus in btech_ee_y4_syllabus_2021-22.pdf -> NEE-041 () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Power System-I & II",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the comparison of EHVAC and HVDC transmission while understanding various issues related to transmission."
+      },
+      {
+        "no": 2,
+        "text": "Calculate and study the corona loss and its impacts. Cite examples of the causes of switching overvoltage, Ferro-resonance."
+      },
+      {
+        "no": 3,
+        "text": "Explain the generation and measurement circuits for impulse, high DC & AC voltages. While considering the design parameters evaluate the effect on the performance of the EHV lines."
+      },
+      {
+        "no": 4,
+        "text": "Classify the DC links and choice of converter configuration to investigate the impact of inductance on operation of converters and identify different control schemes as well as starting and stopping methods of DC links."
+      },
+      {
+        "no": 5,
+        "text": "Describe the converter faults, protections, including MTDC types and applications."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K2\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "EHV transmission, standard transmission voltage, comparison of EHV AC & DC transmission systems and their applications & limitations, surface voltage gradients in conductor, distribution of voltage gradients on sub-conductors, mechanical considerations of transmission lines, modern trends in EHV AC and DC transmission, UHVAC transmission system."
+      },
+      {
+        "no": 2,
+        "text": "EHV AC Transmission: Corona loss formulas, corona current, audible noise – generation and characteristics corona pulses their generation and properties, radio interference (RI) effects, over voltage due to switching, ferro-resonance, reduction of switching surges on EHV system, principle of half wave transmission."
+      },
+      {
+        "no": 3,
+        "text": "Extra High Voltage Testing: Characteristics and generation of impulse voltage, generation of high AC and DC voltages, measurement of high voltage by sphere gaps and potential dividers. Consideration for Design of EHV Lines: Design factors under steady state limits, EHV line insulation design based upon transient over voltages. Effects of pollution on performance of EHV lines."
+      },
+      {
+        "no": 4,
+        "text": "EHV DC Transmission – I: Types of dc links, converter station, choice of converter configuration and pulse number, effect of source inductance on operation of converters, working principle and characteristics of a 6 pulse converter with two & three valve conduction mode, three valve conduction mode and three and four valve conduction mode, Principle of DC link control, converter controls characteristics, firing angle control, current and excitation angle control, power control, starting and stopping of DC link."
+      },
+      {
+        "no": 5,
+        "text": "EHV DC Transmission – II: Converter faults, protection against over currents and over voltages, smoothing reactors, generation of harmonics, AC and DC filters, Multi Terminal DC systems (MTDC): Types, control, protection and applications."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "R. D. Begamudre, “Extra High Voltage AC Transmission Engineering” Wiley Eastern."
+      },
+      {
+        "no": 2,
+        "book": "K. R. Padiyar, “HVDC Power Transmission Systems: Technology and System Reactions” New AgeInternational."
+      },
+      {
+        "no": 3,
+        "book": "J. Arrillaga, “High Voltage Direct Current Transmission” IFFE Power Engineering Series 6, Peter Peregrinus Ltd, London."
+      },
+      {
+        "no": 4,
+        "book": "M. S. Naidu & V. Kamaraju, “High Voltage Engineering” Tata Mc Graw Hill."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 5,
+        "book": "M. H. Rashid,“Power Electronics: Circuits, Devices and Applications” Prentice Hall of India."
+      },
+      {
+        "no": 6,
+        "book": "S. Rao, “EHV AC and HVDC Transmission Engineering and Practice” Khanna Publisher."
+      },
+      {
+        "no": 7,
+        "book": "“EPRI, Transmission Line Reference Book, 345 KV and above” Electric Power Research Institute. PaloAlto, California, 1982."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted; btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (HVDC & AC TRANSMISSION)",
+    "source_history": "btech_ee-en_y4_syllabus_2025-26.pdf#a9b82a5ad092f514 pp.as-drafted (first ingestion 2025-26); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y4_syllabus-cbcs_2019-20.pdf#20b42db5d7a9076a pp.as-drafted (detailed syllabus ingested 2019-20); btech_ee_y4_syllabus_2021-22.pdf#6576a3b45d078590 pp.as-drafted (detailed syllabus ingested 2021-22); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_en_y4_syllabus_2021-22.pdf#b4d8953b202270ec pp.as-drafted (detailed syllabus ingested 2021-22); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_ee-en_y4_syllabus_2025-26.pdf; 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-041); 2019-20: detailed syllabus ingested/verified from btech_ee_y4_syllabus-cbcs_2019-20.pdf (codes+REE085); 2021-22: detailed syllabus ingested/verified from btech_ee_y4_syllabus_2021-22.pdf (codes+KEE072); 2019-20: scheme-line corroboration from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2021-22: scheme-line corroboration from btech_en_y4_syllabus_2021-22.pdf (no field changes; provenance/history extended); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEE-041); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee-en_y4_syllabus_2025-26.pdf): Departmental Elective-IV list (p.2) prints 'BEE072: HVDC & AC Transmission'; syllabus page header (p.9) prints 'BEE072: HVDC & AC TRANSMISSION' (all caps). | Unit headings print 'UNIT-IV:EHV DC Transmission – I:' / 'UNIT-V:EHV DC Transmission – II:' without space after colon; kept verbatim. | Textbook 2 print 'New AgeInternational' kept verbatim; textbook 3 print 'IFFE Power Engineering Series 6' kept verbatim (p.10). | Reference book 7 print 'PaloAlto, California' kept verbatim (p.10). | Reference Books numbered 5-7, continuing the Text Books numbering; kept verbatim (p.10). | Scheme-row marks/mode taken from pool row 2 'BEE07* Departmental Elective-IV' of VII-semester scheme (p.2); syllabus page itself prints no marks. | Print quirks (btech_ee_syllabus_2009-10.pdf): Reference book 3 prints 'IFFE Power Engineering Series 6' (for IEEE) — kept verbatim; ref 7 begins with an opening quote before EPRI — kept verbatim. | Elective-IV pool (p8); Semester VII scheme slot 'Departmental Elective-IV' (EEE-041- EEE-044); printed under section header 'ELECTIVE-IV' (p49). | Print quirks (btech_ee_y4_syllabus-cbcs_2019-20.pdf): pool list p.3 prints name 'EHVAC &DC Transmission' vs detail header 'EHV AC & DC TRANSMISSION' | detail pp.23-24: 'Reference Books:' printed inline on the same line after text book 4; reference numbering continues 5-7; book 7 printed on next page p.24 | print typo verbatim: 'IFFE Power Engineering Series' (book 3); 'UNIT-V:EHV DC' no space after colon | marks not printed on detail page; no COs/objectives printed | Print quirks (btech_ee_y4_syllabus_2021-22.pdf): Subject code printed only in the 'Department Elective - IV' pool list (p.2); the detail page (pp.8-9) does not print its own code | p.8 prints a stray rotated/vertical text-layer fragment 'U N I T - I : N e e d  o' above UNIT-I (leftover heading fragment; visible UNIT-I heading is 'UNIT-I: EHV transmission...'); fragment kept out of unit text | CO table printed AFTER the units on p.8 (units first, then 'Course Outcome No. | Statement | Knowledge Level, KL' table) | 'Reference Books' items printed with numbers 5., 6., 7. continuing from the Text Books numbering (kept verbatim) | Printed typos kept verbatim: 'New AgeInternational', 'IFFE Power Engineering Series', 'PaloAlto', 'applications .' trailing space in CO5 | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.22 under printed header 'DEPARTMENTAL ELECTIVE-6'; elective pool COURSE-6 row 1 (p.3); scheme slot row 3: ESE 70, CT 20, TA 10, Total 100, Credit 3 | pool name prints 'EHVAC &DC Transmission' vs detail header 'EHV AC & DC TRANSMISSION' (both recorded verbatim) | 'Reference Books:' label printed inline at the end of textbook-4 line; reference numbering continues 5-7 | UNIT-I printed without a title; UNIT-V heading prints 'UNIT-V:EHV DC Transmission – II:' (no space after colon) | Print quirks (btech_en_y4_syllabus_2021-22.pdf): Code KEE072 printed only in the Department Elective - IV pool list (p.2), not on the subject page. | CO table headers printed as 'Course Outcome No. | Statement | Knowledge Level, KL'. | Page 10 contains a vertical/garbled text-layer fragment 'U N I T - I : N e e d o' + 'U' before UNIT-I — an off-page/rotated leftover fragment (apparent alternate Unit-I opening 'Need of...'), not reconstructable; recorded as print-quirk evidence, content not merged into units. | Unit headers printed 'UNIT-IV:EHV DC Transmission – I:' and 'UNIT-V:EHV DC Transmission – II:' (no space after colon) — verbatim. | Printed spellings kept verbatim: 'IFFE Power Engineering Series' (likely IEEE), 'PeterPeregrinus' (no space), reference book 3 opens without an opening quote mark. | Print quirks (btech_ee_y4_syllabus.pdf): Textbook 3 has 'IFFE' which appears to be a typo for 'IEEE'. | compound/en-dashed code print(s) 'NEE–041' split to atomic codes ['NEE-041'] draft-side for ladder matching; verbatim cell print kept in codes_print (v10 a",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010135",
+        "branch": "Electrical & Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

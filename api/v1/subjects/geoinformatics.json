@@ -1,0 +1,151 @@
+{
+  "data": {
+    "rr_id": "S1408",
+    "subject_id": "geoinformatics",
+    "subject": "Geoinformatics",
+    "subject_name_print": "ECE  402  Geoinformatics (syllabus header) / scheme row prints ' Geoinformatics  ' with leading/trailing spaces | detailed-doc print: Geoinformatics | detailed-doc print: NCE 402 GEOINFORMATICS | detailed-doc print: NCE 402 GEOINFORMATICS | detailed-",
+    "primary_code": "ECE402",
+    "all_codes": [
+      "ECE402",
+      "RCE402",
+      "NCE402",
+      "KNE401",
+      "BMN-062"
+    ],
+    "code_history_all": "ECE402 (2009-10, sem-4) -> RCE402 (2017-18) - codes printed with detailed syllabus in btech_ce_y2_scheme-syllabus_2017-18.pdf -> NCE402 (2014-15) - codes printed with detailed syllabus in btech_ce_y2_syllabus_2014-15.pdf -> KNE401 (2019-20) - codes printed with detailed syllabus in btech_env_y2_model-curriculum_2019-20.pdf -> BMN-062 (2025-26) - codes printed with detailed syllabus in btech_mining_y3_syllabus_2025-26.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "4",
+    "semesters": [
+      4
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 4,
+    "co": [
+      {
+        "no": 1,
+        "text": "Students will understand the fundamental concepts of Geo-informatics and its diverse applications in various aspects of mining engineering, including management information and expert systems."
+      },
+      {
+        "no": 2,
+        "text": "Students will be able to apply principles of Remote Sensing (RS) to acquire and interpret spatial data, and effectively utilize Geographic Information Systems (GIS) for spatial data management, analysis, and visualization in mining."
+      },
+      {
+        "no": 3,
+        "text": "Students will comprehend the concepts and applications of Global Positioning Systems (GPS) for precise location and navigation, and integrate this knowledge with other geo-informatics tools."
+      },
+      {
+        "no": 4,
+        "text": "Students will learn to analyze and present data related to geological discontinuities using geo-informatics tools and understand its role in advanced topics like micro-mechanics, fractal analysis, and damage mechanics within a mining context."
+      }
+    ],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT- 1: Introduction to Geo-informatics and Geographic Information Systems (GIS) Fundamentals: Introduction to Geo-informatics, Definition, scope, and applications of Geo-informatics, Components of Geo-informatics: GIS, Remote Sensing, GPS, Photogrammetry, Surveying, Fundamentals of Geographic Information Systems (GIS), Definition and historical development of GIS, Components of GIS, Functions of GIS, Geospatial Data Concepts, Spatial Data: Points, lines, polygons, Non-Spatial (Attribute) Data, GIS Data Models, Raster Data Model, Vector Data Model, Coordinate Systems and Projections."
+      },
+      {
+        "no": 2,
+        "text": "UNIT- 2: Remote Sensing Principles and Applications: Fundamentals of Remote Sensing, Definition and concept of remote sensing, Electromagnetic Radiation (EMR), Remote Sensing Platforms and Sensors, Platforms, Sensors, Image Acquisition and Characteristics, Analog vs. Digital images, Remote Sensing Image Pre-processing, Radiometric correction (atmospheric correction, sensor calibration), Geometric correction (rectification, georeferencing), Image mosaicking and subsetting. Image Enhancement Techniques, Contrast stretching, histogram equalization, Filtering (spatial filtering: smoothing, edge detection), Band ratios and principal component analysis (PCA)."
+      },
+      {
+        "no": 3,
+        "text": "UNIT- 3 Global Positioning System (GPS) and Data Acquisition: Global Positioning System (GPS) and GNSS: * Components of GPS, Working principle: Trilateration, pseudoranging, Sources of error in GPS measurements, Differential GPS (DGPS) and its applications, Overview of other Global Navigation Satellite Systems (GNSS): GLONASS, Galileo, BeiDou, NavIC, Geospatial Data Acquisition Methods, Field Data Collection: GPS receivers, total stations, Drones (UAVs), Digitization, Data Conversion, Data Sharing and Exchange Formats: Shapefile, GeoJSON, KML, GML, Basic Surveying and Photogrammetry (Brief Overview), Data Quality and Metadata, Accuracy, precision, resolution, completeness, consistency, Sources of error in geospatial data, Importance of metadata for data documentation and usability."
+      },
+      {
+        "no": 4,
+        "text": "UNIT- 4: Spatial Data Analysis and Modeling: Spatial Analysis in GIS, Query Operations, Overlay Operations, Proximity Analysis: Buffer, Nearest Neighbor, Network Analysis: Shortest path, service area, routing, Surface Analysis: Interpolation (IDW, Kriging), DEM generation, slope, aspect, hillshade. Remote Sensing Image Classification, Unsupervised Classification: K-means, ISODATA, Supervised Classification, Spatial Modeling, Data Visualization and Cartography, Principles of map design and cartographic representation, Thematic mapping, symbology, labelling, Map layouts and map production, 3D visualization of geospatial data."
+      },
+      {
+        "no": 5,
+        "text": "UNIT- 5: Advanced Applications and Emerging Trends in Geo-informatics: Advanced Applications of Geo-informatics, Urban Planning and Management: Smart cities, infrastructure management, urban sprawl analysis, Environmental Management: Disaster management, forest monitoring, pollution mapping, climate change impact assessment, Natural Resource Management, Transportation and Logistics, Public Health: Disease mapping, epidemiology. Integration of Geo-informatics with Other Technologies, Web GIS, Mobile GIS, Big Data and Cloud Computing in Geo-informatics, Artificial Intelligence (AI) and Machine Learning (ML) in Geospatial Analysis, Emerging Trends in Geo-informatics, Ethical, Legal, and Social Issues in Geo-informatics, Data privacy and security, Data ownership and intellectual property rights, Accessibility and digital divide, Misuse of geospatial data, Professional ethics in Geo-informatics."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "\"Principles of Geographic Information Systems\" Author: Peter A. Burrough, Rachael A. McDonnell, Chris D. Lloyd Publisher: Oxford University Press"
+      },
+      {
+        "no": 2,
+        "book": "\"Remote Sensing and Image Interpretation\" Author: Thomas M. Lillesand, Ralph W. Kiefer, Jonathan W. Chipman Publisher: John Wiley & Sons"
+      },
+      {
+        "no": 3,
+        "book": "\"Introduction to GPS: The Global Positioning System\" Author: Ahmed El-Rabbany Publisher: Artech House"
+      },
+      {
+        "no": 4,
+        "book": "\"Geoinformatics and Data Mining in Earth Sciences\" (Possibly an edited volume) Editors: A.G. Gvishiani, B.D. Dzeboev (and others depending on the specific edition/volume) Publisher: MDPI Books (often open access, which is a plus)"
+      },
+      {
+        "no": 5,
+        "book": "\"Sensing and Monitoring Technologies for Mines and Hazardous Areas\" Author/Editor: (Often edited volumes with various contributors; e.g., published by Elsevier or CRC Press)"
+      },
+      {
+        "no": 6,
+        "book": "\"GIS and Remote Sensing Applications in Geology\" Author: A.K. Saha Publisher: Universities Press (India) / Springer"
+      },
+      {
+        "no": 7,
+        "book": "\"Engineering Rock Mechanics\" Author: John A. Hudson, John P. Harrison Publisher: Elsevier Science / Pergamon"
+      },
+      {
+        "no": 8,
+        "book": "\"Geoinformatics\" Author: Saiful Islam Publisher: Vayu Education of India"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted; btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted; btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted; btech_env_syllabus_2014-15.pdf#bf7c400a47cff23f pp.as-drafted; btech_env_y2_model-curriculum_2019-20.pdf#c49f2650dbd0203b pp.as-drafted; btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted",
+    "source_scheme_line": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (ECE  402  Geoinformatics (syllabus header) / scheme row prints ' Geoinformatics  ' with leading/trailing spaces)",
+    "source_history": "btech_ce-env_y2_scheme-syllabus_2009-10.pdf#fdb242ca8196872a pp.as-drafted (first ingestion 2009-10); btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted (detailed syllabus ingested 2017-18); btech_ce_y2_syllabus_2014-15.pdf#36de9916de00e952 pp.as-drafted (detailed syllabus ingested 2014-15); btech_env_syllabus_2014-15.pdf#bf7c400a47cff23f pp.as-drafted (detailed syllabus ingested 2014-15); btech_env_y2_model-curriculum_2019-20.pdf#c49f2650dbd0203b pp.as-drafted (detailed syllabus ingested 2019-20); btech_mining_y3_syllabus_2025-26.pdf#d97d9fe331d271c1 pp.as-drafted (detailed syllabus ingested 2025-26)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_ce-env_y2_scheme-syllabus_2009-10.pdf; 2017-18: detailed syllabus ingested/verified from btech_ce_y2_scheme-syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, T, P, credit...); 2014-15: detailed syllabus ingested/verified from btech_ce_y2_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, sessional_ct...); 2014-15: detailed syllabus ingested/verified from btech_env_syllabus_2014-15.pdf (unit1, unit2, unit3, unit4, unit5, name_print); 2019-20: detailed syllabus ingested/verified from btech_env_y2_model-curriculum_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); 2025-26: detailed syllabus ingested/verified from btech_mining_y3_syllabus_2025-26.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...)",
+    "notes": "Print quirks (btech_ce-env_y2_scheme-syllabus_2009-10.pdf): Ref 4 edition printed as '5 th' (separated); ref 6 printed 'Vol  2' with double space; kept verbatim. | Print quirks (btech_ce_y2_scheme-syllabus_2017-18.pdf): Reference-list print preserved verbatim: 'Kang Tshung Chang', 'Ahmed EI Rabbany' (EI), items 5/7 'B C Punamia: Higher Surveying' and 'T M Lillesand et al: Remote Sensing & Image Interpretation' printed without publisher. | Print quirks (btech_ce_y2_syllabus_2014-15.pdf): Scheme table prints 'Geo-informatics'; subject page header prints 'NCE 402 GEOINFORMATICS'. | Unit labels print as 'Unit - I' ... 'Unit - V'. | Print quirks (btech_env_syllabus_2014-15.pdf): Unit V prints 'coordinate sytem' (typo) — kept verbatim; Unit II and III end without full stop as printed. | Ref 2 prints 'Punamia'; ref 5 'GIS , BS' spacing — kept verbatim. | Print quirks (btech_env_y2_model-curriculum_2019-20.pdf): Combined 'Books and References' list (11 items) recorded under reference_books; textbooks empty. | Course outcomes printed without K-levels; CO 4 has no trailing period; CO 1 prints 'in the field environmental engineering' (sic) — kept verbatim. | Unit-V prints 'coordinate sytem' (sic) and ends '[8 Hours' with the closing bracket missing in print — kept verbatim. | Unit labels print on their own lines ('Unit - I' … 'Unit - V'); label text not repeated in unit body. | Book 2 prints 'Kang Tshung Chang'; book 4 'B C Punamia'; book 1 'R Sathkumar'; book 10 'Fundamental of Remote Sensing'/'press' lowercase — kept verbatim. | Text layer ran this scheme row's tokens without blank-cell markers ('30 20 50 100 150 4'); the printed row has the same blank PS/PE cells as every other theory row — markers restored per the table's fixed column layout. | Print quirks (btech_mining_y3_syllabus_2025-26.pdf): Departmental Elective-3 pool subject (p.4 pool table prints 'BMN 062'); L-T-P, credit and marks from the 'Departmental Elective-3' structure row (p.3). | Single book list printed under heading 'Recommended books:' (8 entries with stacked Author/Editors/Publisher sub-lines; reflowed space-joined). | Unit-3 prints stray asterisk 'GNSS: * Components of GPS' - kept verbatim. | Unit-4 body spans pp.35-36 (p.35 ends 'Surface Analysis:', p.36 begins 'Interpolation (IDW, Kriging)...'). | CO preamble prints 'Course outcomes:'. | Heading prints 'BMN -062' (space before code digits); normalized to 'BMN-062' in codes. | W3: no K-levels in any cited doc's text layer — CO/K table not printed in text layer; K-levels likely not printed for this subject",
+    "quality_flags": "PUNCT_ARTIFACT;kls_not_printed",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "4",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

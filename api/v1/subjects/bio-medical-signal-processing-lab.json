@@ -1,0 +1,105 @@
+{
+  "data": {
+    "rr_id": "S0326",
+    "subject_id": "bio-medical-signal-processing-lab",
+    "subject": "BIO-MEDICAL SIGNAL PROCESSING LAB",
+    "subject_name_print": "BIO-MEDICAL  SIGNAL PROCESSING LAB | detailed-doc print: BIOMEDICAL  SIGNAL PROCESSING LAB (EBM-653)",
+    "primary_code": "EBM-653",
+    "all_codes": [
+      "EBM-653"
+    ],
+    "code_history_all": "EBM-653 (2010-11, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Realization of signal-continuous & discrete by using MATLAB."
+      },
+      {
+        "no": 2,
+        "exp": "Write a MATLAB program to perform convolution of two signals."
+      },
+      {
+        "no": 3,
+        "exp": "Write a short program to perform (a) DFT (b) Inverse DFT (c) FFT By using MATLAB."
+      },
+      {
+        "no": 4,
+        "exp": "By using toolbox(MATLAB) simulate (a) FIR  Filter (b) IIR Filter"
+      },
+      {
+        "no": 5,
+        "exp": "Data acquisition of EEG & ECG signals by using DSP kit."
+      },
+      {
+        "no": 6,
+        "exp": "Noise removal from EEG & ECG signals"
+      },
+      {
+        "no": 7,
+        "exp": "Power spectrum analysis of EEG signals."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (BIO-MEDICAL  SIGNAL PROCESSING LAB)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (L, T, experiments, name_print); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Items 3 and 4 print lettered sub-items (a)/(b)/(c) - transcribed inline verbatim; item 6 printed as '6.Noise removal...' spacing verbatim. | Printed note kept verbatim: 'Important: Five Experiments should be added in above as per the requirement of the relevant subject.' | Scheme prints name 'Bio- Medical Signal Processing Lab'; subject page prints 'BIO-MEDICAL  SIGNAL PROCESSING LAB' (double space verbatim). | Printed p.20. | Print quirks (btech_bme_syllabus_2011-12.pdf): Text layer merges experiments 5 and 6 ('...DSP kit. 6.Noise removal from EEG & ECG signals') - split at the printed number 6. | Printed note after the experiment list: 'Important: Five Experiments should be added in above as per the requirement of the relevant subject.'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "data": {
+    "rr_id": "S1077",
+    "subject_id": "engineering-maths-iii",
+    "subject": "Engineering Maths–III",
+    "subject_name_print": "RAS304/RAS404: ENGINEERING MATHS–III",
+    "primary_code": "RAS304",
+    "all_codes": [
+      "RAS304",
+      "RAS404"
+    ],
+    "code_history_all": "RAS304 (2017-18, sem-3) / RAS404 (2017-18, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Numerical Techniques – I: Zeroes of transcendental and polynomial equations, Bisection method, Regula-falsi method, Newton-Raphson method, Rate of convergence of above methods. Interpolation: Finite differences, Newton’s forward and backward interpolation. Lagrange’s and Newton’s divided difference formula for unequal intervals."
+      },
+      {
+        "no": 2,
+        "text": "Numerical Techniques –II: Solution of system of linear equations, Matrix Decomposition methods, Jacobi method, Gauss- Seidal method. Numerical differentiation & Integration: Trapezoidal rule, Simpson’s one third and three-eight rules, Solution of ordinary differential equations (first order, second order and simultaneous) by Euler’s, Picard’s and fourth-order Runge- Kutta methods."
+      },
+      {
+        "no": 3,
+        "text": "Statistical Techniques: Moments, Moment generating functions, Skewness, Kurtosis, Curve fitting, Method of least squares, Fitting of straight lines, Polynomials, Exponential curves, Correlation, Linear, non – linear and multiple regression analysis, Binomial, Poisson and Normal distributions. Tests of significations: Chi-square test, t-test."
+      },
+      {
+        "no": 4,
+        "text": "Function of Complex variable: Analytic function, C-R equations, Harmonic Functions, Cauchy’s integral theorem, Cauchy’s integral formula, Derivatives of analytic functions, Taylor’s and Laurent’s series, Singularities, Zeroes and Poles, Residue theorem."
+      },
+      {
+        "no": 5,
+        "text": "Integral Transforms: Fourier integral, Complex Fourier transform, Inverse Transforms, Convolution Theorems, Fourier sine and cosine transform, Applications of Fourier transform to simple one dimensional heat transfer equations, wave equations and Laplace equations, Z- Transform and its application to solve difference equation."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Peter V. O’Neil, Advance Engineering Mathematics Thomson (Cengage) Learning, 2007."
+      },
+      {
+        "no": 2,
+        "book": "Jain, Iyenger Jain, Numerical Methods for Scientific and Engineering Computation, New Age International, New Delhi"
+      },
+      {
+        "no": 3,
+        "book": "J.N. Kapur, Mathematical Statistics, S. Chand & company Ltd."
+      },
+      {
+        "no": 4,
+        "book": "B.S.Grewal, Higher Engineering Mathematics, Khanna Publishers"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "R.K. Jain & S.R.K. Iyenger, Advance Engineering Mathematics, Narosa Publication House."
+      },
+      {
+        "no": 2,
+        "book": "Chandrika Prasad, Advanced Mathematics for Engineers, Prasad Mudralaya, 1996."
+      },
+      {
+        "no": 3,
+        "book": "S.S. Sastry, Introductory Methods of Numerical Analysis, PHI Learning Private Limited, New Delhi."
+      },
+      {
+        "no": 4,
+        "book": "E. Balagurusamy, Numerical Methods, Tata McGraw-Hill Publishing Company Limited, New Delhi"
+      },
+      {
+        "no": 5,
+        "book": "T. Veerajan & T. Ramchandrandran, Theory & Problems in Numerical Methods, TMH, New Delhi"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted",
+    "source_scheme_line": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (RAS304/RAS404: ENGINEERING MATHS–III)",
+    "source_history": "btech_ag_y2_scheme-syllabus_2017-18.pdf#9a0417ba1d09dfef pp.as-drafted (first ingestion 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_ag_y2_scheme-syllabus_2017-18.pdf",
+    "notes": "flags: subject printed in both III-sem and IV-sem scheme rows (either/or pairing with Science Based Open Elective) | Print quirks (btech_ag_y2_scheme-syllabus_2017-18.pdf): Detail heading (p.4) prints 'RAS304/RAS404: ENGINEERING MATHS–III' (en dash, 'MATHS'); scheme rows print 'Engineering Mathematics-III' (p.2) and 'Mathematics-III' (p.3) — name variants kept verbatim. | Scheme rows pair this subject with the Science Based Open Elective pool (ROE030 to 039 / ROE040 to 049) as printed alternatives in the same slot (III-sem: pool/Maths-III; IV-sem: Maths-III/pool). | Only subject in the document whose book lists are printed as 'Text Books:' and 'Reference Books:'; all other theory subjects print a single 'Suggested Reading' list. | No course outcomes, K-levels, objectives or prerequisites printed for this subject.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

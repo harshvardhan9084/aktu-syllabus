@@ -1,0 +1,150 @@
+{
+  "data": {
+    "rr_id": "S1923",
+    "subject_id": "microcontroller-for-embedded-systems",
+    "subject": "MICROCONTROLLER FOR EMBEDDED SYSTEMS",
+    "subject_name_print": "REC602  MICROCONTROLLER FOR EMBEDDED SYSTEMS | detailed-doc print: MICROCONTROLLER FOR EMBEDDED SYSTEMS | detailed-doc print: MICROCONTROLLER FOR EMBEDDED SYSTEMS (BECZ061)",
+    "primary_code": "REC062",
+    "all_codes": [
+      "REC062",
+      "KECZ-061",
+      "BECZ061"
+    ],
+    "code_history_all": "REC062 (2018-19, sem-6) -> KECZ-061 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ061 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the advance concept of 8051 architectures and AVR family architecture and compare them for different applications."
+      },
+      {
+        "no": 2,
+        "text": "To demonstrate the basics of MSP430x5x Microcontroller"
+      },
+      {
+        "no": 3,
+        "text": "To execute the I/O interfacing and peripheral devices associated with Microcontroller SoC (system on chip)."
+      },
+      {
+        "no": 4,
+        "text": "Evaluate the data transfer information through serial & parallel ports and implement its interfacing with MSP430."
+      },
+      {
+        "no": 5,
+        "text": "Demonstrate the basics of IoT, WSN and its application sectors and design IoT based projects using MSP430 microcontroller."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Advanced concepts in 8051 architectures: Review of 8051 architecture, concept of synchronous serial communication, SPI and I2C communication protocols, study of SPI port on 89LP 51RD2, study of SAR ADC/DAC MCP3304 / MCP 33, interfacing concepts for SPI based ADC/DAC, study of watchdog timer, study of PCA timer in different modes like capture mode, PWM generation mode, High speed output toggle mode Embedded ‘C’ programming for the above peripherals Introduction, AVR Family architecture, Register File, The ALU. Memory access and Instruction execution. I/O memory. EEPROM. I/O ports. Timers. Interrupt Structure"
+      },
+      {
+        "no": 2,
+        "text": "MSP430x5x Microcontroller: series block diagram, address space, on-chip peripherals (analog and digital), and Register sets. Instruction set, instruction formats, and various addressing modes of 16-bit microcontroller; Sample embedded system on MSP430 microcontroller. Memory Mapped Peripherals, programming System registers, I/O pin multiplexing, pull up/down registers, GPIO control. Interrupts and interrupt programming."
+      },
+      {
+        "no": 3,
+        "text": "Peripheral Devices: Watch dog timer, system clocks, Timer & Real Time Clock (RTC), PWM control, timing generation and measurements. Analog interfacing and data acquisition ADC and Comparator in MSP430, data transfer using DMA."
+      },
+      {
+        "no": 4,
+        "text": "Serial communication basics, Synchronous/Asynchronous interfaces (like UART, USB, SPI, and I2C). UART protocol, I2C protocol, SPI protocol. Implementing and programming UART, I2C, SPI interface using MSP430, Interfacing external devices."
+      },
+      {
+        "no": 5,
+        "text": "Internet of Things (IoT): overview and architecture, Overview of wireless sensor networks and design examples. Various wireless connectivity: NFC, ZigBee, Bluetooth, Bluetooth Low Energy, Wi-Fi. Adding Wi-Fi capability to the Microcontroller, Embedded Wi-Fi, User APIs for Wireless and Networking applications, Building IoT applications using CC3100 user API for connecting sensors."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Mazidi Ali Muhammad, Mazidi Gillispie Janice, and Mc Kinlay Rolin D “The 8051 Microcontroller and Embedded Systems using Assembly and C”, Pearson Publication,2006"
+      },
+      {
+        "no": 2,
+        "book": "John H Davies, “MSP430 Microcontroller Basics” Newnes Publication,2008"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "TI MSP430x5xx and MSP430x6xx Family User's Guide, Revised 2018."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted",
+    "source_scheme_line": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (2. REC062 - Microcontroller for Embedded Systems)",
+    "source_history": "btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (first ingestion 2018-19); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_ece_y3_syllabus_2018-19.pdf; 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (unit1, unit2, unit3, unit5, co1, co2, co3, co4...); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (unit1, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, lpu, kls...); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ece_y3_syllabus_2018-19.pdf): Detail page header prints code 'REC602', duplicating the Digital Communication code; the scheme table and elective list (p.3) print 'REC062'. Both printed codes recorded; 'REC602' in this header is a misprint for the elective. | Unit II lecture count is not printed in the Lectures column (all other units print 6/10/10/6). | Elective pool: DEPTT ELECTIVE COURSE–2 (scheme row 'REC061-065 Deptt. Elective Course 2', 3--1--0). | Code REC602 prints on this subject in the 2018-19 scheme, but the code is owned by digital-communication from its 2025-26 establishing print — narrative mention only, ownership unchanged (B21 code-slot-collision remedy: equal-or-older print never takes a code from its published owner, RULES §3; collapsed-name similarity 0.19 < 0.84 = different subject, not a print variant) | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Subject header (p.25) prints 'MICROCONTROLLER FOR EMBEDDED SYSTEMS 3L:0T:0P' with the L-T-P run onto the title line; p.3 pool prints the title as 'Microcontroller for Embedded system Design' — both verbatim. | CO2 prints no full stop at the end — verbatim. | Unit I runs the AVR-architecture sentences together after 'for the above peripherals' (printed block break) — joined per single-space rule. | Print quirks (btech_electronics-computer_y3_syllabus_2024-25.pdf): Subject name prints 'MICROCONTROLLER FOR EMBEDDED SYSTEMS' in the syllabus header but 'Microcontroller for Embedded System Design' in the Department Elective-III list — both kept verbatim. | CO2/CO3 begin with 'To demonstrate...' / 'To execute...' (style kept verbatim). | Textbook prints 'Publication,2006' / 'Publication,2008' (missing spaces kept verbatim); reference book prints 'User's Guide , Revised 2018.' (space before comma kept verbatim). | Scheme code cell prints 'BCS063 /' with a trailing slash-space inside the Department Elective–III code group (kept verbatim in scheme print). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

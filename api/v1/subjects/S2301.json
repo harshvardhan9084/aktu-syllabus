@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S2301",
+    "subject_id": "physiology-control-system-and-simulation-modelling",
+    "subject": "PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING",
+    "subject_name_print": "PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING | detailed-doc print: EBM 601  PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING | detailed-doc print: PHYSIOLOGICAL CONTROL SYSTEM AND SIMULATION MODELLING",
+    "primary_code": "EBM-601",
+    "all_codes": [
+      "EBM-601",
+      "RBM064",
+      "RBM-064"
+    ],
+    "code_history_all": "EBM-601 (2010-11, sem-6) -> RBM064 + RBM-064 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to state variable analysis of control systems: -Introduction to state variable concept, definition of state variables, matrix representation of state equation, state transition equation, properties of transition matrix, relationship between state equations and higher order differential equations, state equation and transfer function, characteristics equation, Eigen values & Eigen vectors."
+      },
+      {
+        "no": 2,
+        "text": "Transformation to phase variables canonical forms of state variables, controllability canonical form, observability canonical form Jordan canonical form, controllability of linear system, observability of linear system relationship among controllability, observability and transfer function."
+      },
+      {
+        "no": 3,
+        "text": "Introduction to biological control system: Introduction, Dynamic systems and their control, modeling and block diagrams, the pupil control systems(Human Eye), general structure of control systems, the dynamic response characteristics of the pupil control system, open & close loop systems instability, automatic aperture control."
+      },
+      {
+        "no": 4,
+        "text": "Mathematical modeling of the system: Thermo regulation, Thermoregulation of cold bloodedness & warm bloodedness, the anatomy of thermo regulation, lumping & partial differential equations, heat transfer examples, mathematical model of the controlled process of the body."
+      },
+      {
+        "no": 5,
+        "text": "Modeling the body as compartments, behavior in simple compartmental system, pharmacokinetic model, multi compartmental system. distribution and accessibility of body water & tissue compartments, basis for zero order & first order chemical kinetic behavior in the biological system."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Automatic control systems: By Benjamin C Kuo."
+      },
+      {
+        "no": 2,
+        "book": "Control system Engineering: By I. J . Nagarath. & M. Gopal."
+      },
+      {
+        "no": 3,
+        "book": "Bio- Medical Engineering Principles By: David. Cooney, Michel Deckker INC"
+      },
+      {
+        "no": 4,
+        "book": "Biological control systems: John H Milsum Mc Graw Hill 1966."
+      },
+      {
+        "no": 5,
+        "book": "The Application Of Control Theory Of A Physiological System by Howard T ilhorn Sounders Publication"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted; btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (P, name_print, units_count=5); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_bme_y3_syllabus_2017-18.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks, name_print, codes+RBM064,RBM-064); W2 book-entry hygiene per RULES §6b (BOOK_NUMART, BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | Scheme prints name 'Physiological Control System & Simulation Modeling'; subject page prints 'PHYSIOLOGY CONTROL SYSTEM AND SIMULATION MODELLING'. | Six units printed (Unit 1..Unit 6); no per-unit lecture counts printed. | Text item 3 prints 'David. 0. Cooney' (zero in place of letter O) and 'Michel Deckker INC' - kept verbatim. | Text item 2 prints 'I. J . Nagarath.' spacing; item 5 'Sounders Publication' - kept verbatim. | Printed pp.15-16. | Print quirks (btech_bme_syllabus_2011-12.pdf): SIX units are printed (Unit 1..Unit 6) - exceeds the usual Unit-I..V pattern; kept verbatim. | Scheme row (p.5) prints name 'Physiological Control System & Simulation Modeling'; lab for this subject prints '(PCSM)'. | Printed typos kept verbatim: 'I. J . Nagarath.', 'David. 0. Cooney' (zero for O), 'Michel Deckker INC', 'Sounders Publication'. | Book list heading printed as 'TEXT'. | Print quirks (btech_bme_y3_syllabus_2017-18.pdf): Code prints 'RBM-064' (with dash) in the Sem VI scheme table and elective list, 'RBM064' on the syllabus page; both printed forms recorded. | Six units (Unit 1 - Unit 6) are printed for this subject. | Scheme table (p.3) and elective list print the name 'Physiological Control System & Simulation Modeling'; the syllabus page prints 'PHYSIOLOGICAL CONTROL SYSTEM AND SIMULATION MODELLING'. | Text book 3 prints 'David. 0. Cooney' (digit zero for O) as printed. | Text book 5 prints 'Howard T ilhorn Sounders Publication' as printed (apparent garble). | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

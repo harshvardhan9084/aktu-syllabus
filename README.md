@@ -1,12 +1,15 @@
 # AKTU Syllabus — Data API v1
 
-Static JSON API listing the institutes affiliated to **Dr. A.P.J. Abdul Kalam
-Technical University (AKTU), Lucknow** and the courses / branches each one
-offers. Every endpoint is a plain JSON file — no server, no database — so any
-HTTP client works.
+Static JSON API for **Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow**:
+the affiliated institutes, their courses and branches, and — the reason this repo
+exists — the **subject syllabus** of the 5-course charter (**B.Tech / B.Pharm /
+BCA / MCA / MBA**), organized by the real hierarchy **course → branch → subject**.
+Every endpoint is a plain JSON file — no server, no database — so any HTTP client
+works.
 
-Generated 19 Nov 2026, 21:37 IST · **784** institutes · **26** courses ·
-**2571** branch offerings · `api_version` **1.2.0** (canonical names + RR-IDs).
+Generated 18 Dec 2026, 13:34 IST · **784** institutes · **26** courses ·
+**2571** branch offerings · **3080** subjects ·
+`api_version` **1.3.0** (subjects + canonical names + RR-IDs).
 
 ## Bases
 
@@ -26,10 +29,13 @@ Generated 19 Nov 2026, 21:37 IST · **784** institutes · **26** courses ·
 | `/api/v1/institutes/{institute_code}.json` | one institute, nested courses → branches — e.g. [`002.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/institutes/002.json) |
 | `/api/v1/institutes/{rr_id}.json` | same payload by frozen RR-ID — e.g. [`I01001.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/institutes/I01001.json) |
 | `/api/v1/branches.json` | course-first hierarchy: university → courses → branch pairs (+ per-branch institute counts; offering rows in the detail files) |
-| `/api/v1/branches/{rr_id}.json` | one (course × branch) pair: every institute offering it — e.g. [`B010101.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/branches/B010101.json) |
+| `/api/v1/branches/{rr_id}.json` | one (course × branch) pair: the **subject list (syllabus)** + offering-institute count — e.g. [`B010101.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/branches/B010101.json) |
 | `/api/v1/courses.json` | course taxonomy with slugs + RR-IDs + counts |
-| `/api/v1/courses/{slug}.json` | one course, every institute offering it — e.g. [`bachelor-of-technology.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/courses/bachelor-of-technology.json) |
+| `/api/v1/courses/{slug}.json` | one course: its **branches** (+ common subjects); institute listings live in `institutes.json`/`tree.json` — e.g. [`bachelor-of-technology.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/courses/bachelor-of-technology.json) |
 | `/api/v1/courses/{rr_id}.json` | same payload by frozen RR-ID — e.g. [`C0101.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/courses/C0101.json) |
+| `/api/v1/subjects.json` | flat subject registry (5-course charter): codes, credits, semester, syllabus links |
+| `/api/v1/subjects/{subject_id}.json` | one subject: **full syllabus** — COs, units, textbooks, marks + provenance + course/branch edges |
+| `/api/v1/subjects/{rr_id}.json` | same payload by frozen `S` RR-ID |
 | `/api/v1/universities.json` | root university entities (currently one: AKTU) |
 | `/api/v1/universities/{rr_id}.json` | one university with its full course catalogue — [`U01.json`](https://harshvardhan9084.github.io/aktu-syllabus/api/v1/universities/U01.json) |
 | `/api/v1/registry/rr-ids.json` | append-only RR-ID registry: natural key → id, sequences, prefix grammar |
@@ -95,7 +101,7 @@ data-source addition, not a rewrite.
 Every endpoint except `index.json` returns:
 
 ```json
-{ "data": { ... }, "meta": { "api_version": "1.2.0", "generated_at": "...", "count": 123 } }
+{ "data": { ... }, "meta": { "api_version": "1.3.0", "generated_at": "...", "count": 123 } }
 ```
 
 ## Quick start
@@ -116,10 +122,22 @@ curl -s https://harshvardhan9084.github.io/aktu-syllabus/api/v1/tree.json | head
 
 **branches.csv** → `institute_code` (joins to institutes) · `course` · `branch`
 
+**syllabus_extreme_rich.csv** (trusted catalog, ca91ded67330) → `subject_id` (natural
+key, `S` RR-ID) · `subject_name` · `primary_code` / `all_codes` (code generations
+A/B/K/R/M cross-referenced) · `course_name` / `branch_names` (semicolon-separated;
+blank = not printed — never guessed) · `program_year` / `semester_slots` ·
+`L`/`T`/`P`/`credit` + marks split · `co1..co6_text` (course outcomes) ·
+`unit1..unit5_text` (the detailed syllabus) · `textbooks/reference/experiments_structured` ·
+`source_syllabus` (per-cell provenance) · `verification_status`
+
 ## Provenance & policy
 
 - Published **verbatim** from `data/raw/institutes.csv` and `data/raw/branches.csv`
   (byte-identical copies are kept in this repo).
+- **Subjects** come from the owner-designated trusted source:
+  [https://github.com/harshvardhan9084/asleep/tree/main/syllabus_catalog](https://github.com/harshvardhan9084/asleep/tree/main/syllabus_catalog), pinned commit `ca91ded67330`, published byte-identical
+  at `data/syllabus/syllabus_extreme_rich.csv`. The catalog is zero-guess
+  (blank = "not printed") and carries per-cell provenance — the API preserves both.
 - Since **v1.2.0** the API emits **canonical display names** (owner-directed
   formal normalization): degree names carry their official short form
   (`B.Tech`, `MBA`, `Pharm.D`, …), branch spellings are corrected and cased

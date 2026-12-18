@@ -1,0 +1,94 @@
+{
+  "data": {
+    "rr_id": "S1354",
+    "subject_id": "fundamentals-of-computer-programming",
+    "subject": "Fundamentals of Computer Programming",
+    "subject_name_print": "NAG-205 : Fundamentals of Computer Programming | detailed-doc print: Fundamentals of Computer and Programming",
+    "primary_code": "NAG-205",
+    "all_codes": [
+      "NAG-205",
+      "RAG204"
+    ],
+    "code_history_all": "NAG-205 (2013-14, sem-2) -> RAG204 (2016-17) - codes printed with detailed syllabus in btech_ag_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2013-14",
+    "first_introduced_session": "2013-14",
+    "L": 3,
+    "T": 0,
+    "P": 1,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Computer System: Hardware, Software-system software, & application software; Introduction to Computing Environment; Introduction to Problem solving and notion of algorithm: Flow charting, Pseudo code, Corresponding sample C-programme, testing the code; Number Systems and their conversion: Decimal, Binary, Octal and Hexadecimal representations, bit, byte; Character representation: ASCII, sorting order; System software re-visited: machine language, symbolic language, higher level languages, what is a compiler, what is an operating system, Introduction to programme development"
+      },
+      {
+        "no": 2,
+        "text": "Structure of a C-program, comments, identifiers; Fundamental Data Types: Character types, Integer, short, long, unsigned, single and double-precision floating point, complex, Boolean, constants; Basic Input/output: printf, formatting, scanf, eof errors; Operators and Expressions: Using numeric and relational operators, mixed operands and type conversion, Logical operators, Bit operations, Operator precedence and associatively,"
+      },
+      {
+        "no": 3,
+        "text": "Arrays: Array notation and represtation.  Functions in C:standard function, defining a function, inter-function communication- passing arguments by value, scope rules and global variables; Top-down program development."
+      },
+      {
+        "no": 4,
+        "text": "Sequential search, Sorting arrays; Strings and string handling functions, Recursion; Structures: Purpose and usage of structures, declaring structures, assigning of structures. Array of structures."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920 pp.as-drafted; btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted",
+    "source_scheme_line": "btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920 pp.as-drafted (NAG-205 : Fundamentals of Computer Programming)",
+    "source_history": "btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920 pp.as-drafted (first ingestion 2013-14); btech_ag_syllabus_2016-17.pdf#e1289ac95e742765 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2013-14): verbatim from btech_ag_syllabus_2013-14.pdf; 2016-17: detailed syllabus ingested/verified from btech_ag_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, L, T, P, sessional_ct...)",
+    "notes": "Print quirks (btech_ag_syllabus_2013-14.pdf): Only four units (UNIT I..IV) printed; no Unit-V | No textbooks/reference books printed for this subject | Unit-III ends with dangling comma ('Array notation and representation,') and a double comma ', ,' kept verbatim; Unit IV continues the sentence in print | Print quirks (btech_ag_syllabus_2016-17.pdf): Subject page prints (3--0--1) vs scheme table p.3 3---0---0 (credit 3). | Only UNIT I-IV printed (no Unit-V); no Lectures column, no book list on its own page. | 'Suggested Reading' printed p.19 after RAG-253 lab list (attached to RAG-253) serves the Computer Programming course pair. | Printed typos kept verbatim: 'represtation', 'C:standard', 'associatively,' (Unit-II ends with a comma in print). | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_ag_syllabus_2016-17.pdf#e1289ac95e742765, btech_ag_syllabus_2013-14.pdf#e7827e01a2bbd920) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

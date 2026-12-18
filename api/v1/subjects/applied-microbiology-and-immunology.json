@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S0220",
+    "subject_id": "applied-microbiology-and-immunology",
+    "subject": "Applied Microbiology and Immunology",
+    "subject_name_print": "APPLIED MICROBIOLOGY AND IMMUNOLOGY",
+    "primary_code": "BBI302",
+    "all_codes": [
+      "BBI302"
+    ],
+    "code_history_all": "BBI302 (2025-26, sem-3)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "PC",
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand fundamental basics of microbiology, growth kinetics of bacteria and bacterial genetics"
+      },
+      {
+        "no": 2,
+        "text": "Understand the microbial ecology, application of microbes in Domestic, industry set up and  and acquire knowledge of food microbiology and prevention of food spoilage"
+      },
+      {
+        "no": 3,
+        "text": "Distinguish the major cells and tissue parts of innate and adoptive immune response along with study of immunological reaction in response to different types of antigenic reactions."
+      },
+      {
+        "no": 4,
+        "text": "Acquire basic understanding of fundamental immunological processes, Antigen antibody interaction, and MHC along with the principle and applications of immune-techniques."
+      },
+      {
+        "no": 5,
+        "text": "Apply concepts of immunology and microbiology in disease diagnosis, and immunotherapy."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K2\", \"K3\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "MICROBIAL CHARACTERISTICS AND GROWTH: Introduction to microbiology and microbes, morphology, structure, growth and nutrition of bacteria. Bacterial growth curve, bacterial culture methods; bacterial genetics: mutation and recombination in bacteria, plasmids, transformation, transduction and conjugation. Gram positive and Gram negative organisms, biosynthesis of bacterial cell wall."
+      },
+      {
+        "no": 2,
+        "text": "MICROBIAL ECOLOGY AND INDUSTRIAL APPLICATIONS: Role of microorganisms in nitrogen, biological nitrogen fixation; carbon; sulfur; and phosphorus cycles, Microbes of industrial use, Domestic and industrial sewage treatment. Food microbiology: Microbial spoilage of food products (fresh and canned), food borne infection, food preservation methods"
+      },
+      {
+        "no": 3,
+        "text": "THE IMMUNE SYSTEM:  Introduction to immune system: Innate and Adaptive immunity, Humoral and Cell mediated immune response, Cells and Molecules of the immune system, Primary and Secondary lymphoid organs, T &B cell maturation and its activation, Characteristics and types of Antigens, Haptens, adjuvants and Epitopes, Antibodies: Structure, functions and characteristics of different classes of antibodies. Monoclonal antibodies."
+      },
+      {
+        "no": 4,
+        "text": "ANTIGEN ANTIBODY INTERACTIONS: Antigen and antibody interactions, precipitation reactions, Serological techniques: ELISA, RIA and western blotting, Structure and Function of MHC molecules, Exogenous and Endogenous pathways of antigen processing and presentation, Overview of Complement system and cytokines, immune tolerance."
+      },
+      {
+        "no": 5,
+        "text": "IMMUNITY AND INFECTIOUS DISEASES: Immunity against: Bacterial disease- tuberculosis, typhoid, Protozoan disease- Malaria, Amoebiasis and Viral diseases. AIDS, Dengue, Chikungunya, Vaccine's, Hypersensitivity and Immunotherapy related threats, firewalls"
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Microbiology by Pelczar (W C Brown publication)"
+      },
+      {
+        "no": 2,
+        "book": "Genral Microbiology by stainer (Mac Millan Publication)"
+      },
+      {
+        "no": 3,
+        "book": "Microbiology by Pawar and Dagniwala (Himalaya publishing House)."
+      },
+      {
+        "no": 4,
+        "book": ". Immunology and immunotechnology by Ashim K, Chakravarty (Oxford university Press)"
+      },
+      {
+        "no": 5,
+        "book": "Immunology by C. Fatima Immunology by Kuby (Free man publication)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (APPLIED MICROBIOLOGY AND IMMUNOLOGY)",
+    "source_history": "btech_bioinformatics_y2_syllabus_2025-26.pdf#3e82cd204b7939f2 pp.as-drafted (first ingestion 2025-26)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_bioinformatics_y2_syllabus_2025-26.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS FOR B. TECH. 2nd YEAR BIOINFORMATICS Based On AICTE Model Curriculum & NEP2020' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y2_syllabus_2025-26.pdf): L-T-P line prints '3‐1‐0' with U+2010 non-breaking hyphens (“3‐1‐0”) instead of ASCII hyphens — decode artifact recorded, values 3-1-0. | Unit V ends '...Hypersensitivity and Immunotherapy related threats, firewalls' — the fragment 'related threats, firewalls' appears copied from a cyber-security syllabus; kept verbatim. | CO2 prints 'ecology , application' (space before comma) and 'set up and  and acquire' (doubled 'and') — kept verbatim. | CO3 prints 'adoptive immune response' (likely 'adaptive') — kept verbatim. | Textbook 2 prints 'Genral Microbiology by stainer' — kept verbatim. | Textbook 4 prints a stray leading '. ' after the list number: '4. . Immunology and immunotechnology...' — kept verbatim. | Textbook 5 prints two titles in one line with an embedded '3.': 'Immunology by C. Fatima 3. Immunology by Kuby (Free man publication)' — kept verbatim. | Unit III prints 'T &B cell maturation' (no space after '&') — kept verbatim. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

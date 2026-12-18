@@ -1,0 +1,121 @@
+{
+  "data": {
+    "rr_id": "S2048",
+    "subject_id": "neural-networks",
+    "subject": "Neural Networks",
+    "subject_name_print": "NEURAL NETWORKS | detailed-doc print: NEURAL NETWORK | detailed-doc print: RCS-E22: NEURAL NETWORK | detailed-doc print: NEURAL NETWORKS",
+    "primary_code": "NCS-072",
+    "all_codes": [
+      "NCS-072",
+      "RCS-062",
+      "RCS-E22",
+      "ECS-085"
+    ],
+    "code_history_all": "NCS-072 (2016-17, sem-7) -> RCS-062 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> RCS-E22 (2018-19) - codes printed with detailed syllabus in btech_it_structure-syllabus_2018-19.pdf -> ECS-085 (2010-11) - codes printed with detailed syllabus in btech_y3-4_syllabus_2010-11.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Neuro Computing and Neuroscience 10 Historical notes, human Brain, neuron Mode l, Knowledge representation, Al and NN. Learning process: Supervised and unsupervised learning, Error correction learning,competitive learning, adaptation, statistical nature of the learning process."
+      },
+      {
+        "no": 2,
+        "text": "Data processing 10 Scaling, normalization, Transformation (FT/FFT), principal component analysis, regression, co-variance matrix, eigen values &eigen vectors. Basic Models of Artificial neurons, activation Functions, aggregation function, single neuron computation, multilayer perceptron, least mean square algorithm, gradient descent rule, nonlinearly separable problems and bench mark problems in NN."
+      },
+      {
+        "no": 3,
+        "text": "10 Multilayered network architecture, back propagation algorithm, heuristics for making BP-algorithm performs better. Accelerated learning BP (like recursive least square, quick prop, RPROP algorithm), approximation properties of RBF networks and comparison with multilayer perceptron."
+      },
+      {
+        "no": 4,
+        "text": "10 Recurrent network and temporal feed-forward network, implementation with BP, self organizing map and SOM algorithm, properties of feature map and computer simulation. Principal component and Independent component analysis, application to image and signal processing."
+      },
+      {
+        "no": 5,
+        "text": "5 Complex valued NN and complex valued BP, analyticity of activation function, application in 2D information processing. Complexity analysis of network models. Soft computing. Neuro-Fuzzy-genetic algorithm Integration."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "J.A. Anderson, An Introduction to Neural Networks, MIT"
+      },
+      {
+        "no": 2,
+        "book": "Hagen Demuth Beale, Neural Network Design, Cengage Learning"
+      },
+      {
+        "no": 3,
+        "book": "Laurene V. Fausett, \"Fundamentals of Neural Networks : Architectures, Algorithms and Applications\", Pearson India"
+      },
+      {
+        "no": 4,
+        "book": "Kosko, Neural Network and Fuzzy Sets, PHI"
+      },
+      {
+        "no": 5,
+        "book": "Hagan, Neural Network Design w/CD,Cengage Learning"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (NEURAL NETWORKS)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17); btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (detailed syllabus ingested 2010-11)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); 2018-19: detailed syllabus ingested/verified from btech_it_structure-syllabus_2018-19.pdf (unit1, unit2, unit4, unit5, sessional_total, refbooks, name_print, codes+RCS-E22); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (unit1, unit2, unit3, unit4, unit5, T, sessional_ct, sessional_ta...); 2010-11: detailed syllabus ingested/verified from btech_y3-4_syllabus_2010-11.pdf (codes+ECS-085)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): slot_print: 'Departmental Elective III' (scheme row p.1, pool list p.3); pool list (p.3) prints name variant 'Neural Network' vs syllabus page title 'NEURAL NETWORKS'. | footer_print: 'TOTAL LECTURE: 45'. | Unit hours printed trailing the first body line (units I-II) or on heading lines (III-V); recorded in lectures_per_unit; digits kept verbatim in body where printed there. | Printed typos kept: 'neuron Mode l', 'Al and NN', 'competitive' spacing ('Error correction learning,competitive learning'), 'perceptran' (Unit-III), '&eigen', 'w/CD,Cengage'. | L T P header split across lines in print ('L T' / 'P'). | Print quirks (btech_cse_y3_syllabus_2018-19.pdf): References heading prints 'REFRENCES:' (typo) — verbatim | Reference 1 prints doubled numbering '1. 1.J.A. Anderson, An Introduction to Neural Networks, MIT' — verbatim | Reference 5 prints two references on one line: 'Kosko, Neural Network and Fuzzy Sets, PHI' followed by '5. Hagan, Neural Network Design w/CD,Cengage Learning'; transcribed as one printed line, verbatim | Unit I prints 'neuron Mode l' (stray space) and 'Al and NN' (for 'AI and NN') — verbatim | Detailed syllabus heading (p.19) prints L-T-P '3-0-0', while the p.2 scheme table row for the CS-Elective-2 slot prints '3---1---0' — both recorded verbatim | Printed under pool heading 'CS-ELECTIVE -2:  Computer Science and Engineering Elective-2' | Print quirks (btech_it_structure-syllabus_2018-19.pdf): detailed syllabus header prints L-T-P 3-0-0 while the scheme elective slot 'IT-Elective-2 / DEPTT ELECTIVE COURSE-2' prints 3---1---0 credit 4 (p.2); L-T-P recorded from the subject's own header, credit from the scheme slot | text layer split word mid-line in Unit-I ('neuron Mode l'); joined per visible print to 'neuron Model' | printed typos kept verbatim: 'Al and NN' (Unit-I, print for 'AI and NN'), 'Eigen values &Eigen vectors' spacing (Unit-II) | references print two entries under the repeated number 5 ('5. Kosko, Neural Network and Fuzzy Sets, PHI 5. Hagan, Neural Network Design w/CD,Cengage Learning'); recorded as refs 5 and 6 | Print quirks (btech_it_syllabus_2016-17.pdf): Prints 'TOTAL LECTURE: 45'. | Hour counts: I=10, II=10, III=10, IV=10, V=5. | Typos verbatim: 'neuron Mode l', 'Al and NN' (AI printed Al), 'perceptran', 'competitive learning,adaptation' run-together. | Elective pool p.3 prints 'NCS-072 Neural Network'. | Marks/credit from Sem-VII scheme slot row 'Departmental Elective III' (p.1). | Print quirks (btech_y3-4_syllabus_2010-11.pdf): Typo 'neuron Mode l' (space before l) | Typo 'unsuperv ised' (space within word) | 'Al' printed instead of 'AI' | Line-break hyphen in 'co-variance' | Line-break hyphen in 'BP-algorithm' | Typo 'perceptran' (should be perceptron) | Typo 'Intoduction' (should be Introduction) | Double space in 'Soft  computing' | W12a (owner directive D2 2026-11-13): noted typo(s) perceptran FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

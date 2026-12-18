@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S2546",
+    "subject_id": "quantity-estimation-evaluation-lab",
+    "subject": "Quantity Estimation Evaluation lab",
+    "subject_name_print": "Quantity Estimation Evaluation lab",
+    "primary_code": "REV653",
+    "all_codes": [
+      "REV653"
+    ],
+    "code_history_all": "REV653 (2018-19, sem-6)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2018-19",
+    "first_introduced_session": "2018-19",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": null,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Dutta, B.N., “Estimation and Costingin Civil Engineering (Theory and Practice)”, UBS Publishers Distributers Private Ltd. New Delhi."
+      },
+      {
+        "no": 2,
+        "book": "Singh, Gurucharan, Singh Jagadish, “A Text book of Estimation Costing and Valuation” Standard Publishers Distributers, Delhi-110006."
+      },
+      {
+        "no": 3,
+        "book": "Peurifoy, Robert L., Oberlender, GaroldD. “Estimating Construction Costs” Tata Mc Graw Hill Education Pvt. Ltd.New Delhi."
+      }
+    ],
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Method of Estimation: General items of works for estimates, units and Measurement, method of accounting for the deduction of openings etc."
+      },
+      {
+        "no": 2,
+        "exp": "Detailed estimates of a single roomed and a two roomed residential building."
+      },
+      {
+        "no": 3,
+        "exp": "Analysis of rates: Definition of analysis of rates, Prime cost, and work charged establishment."
+      },
+      {
+        "no": 4,
+        "exp": "Quantity of materials per unit of works for major Civil Engineering items. Resource planning through analysis of rates, market rates."
+      },
+      {
+        "no": 5,
+        "exp": "PWD scheduled and cost indices for building material and labour."
+      },
+      {
+        "no": 6,
+        "exp": "Valuation: Purpose of Valuation, Market Value, Book Value, Rate able Value, Capital Cost, Capilized Value, Ideal investment, Sinking fund, Depreciation, Straight Line method, sinking fund method, quantity survey method, Valuation of building, rent fixation."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted",
+    "source_scheme_line": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted (Quantity Estimation Evaluation lab)",
+    "source_history": "btech_env_y3_scheme-syllabus_2018-19.pdf#332ce6312d25dcd7 pp.as-drafted (first ingestion 2018-19)",
+    "change_note_vs_previous": "First ingestion (2018-19): verbatim from btech_env_y3_scheme-syllabus_2018-19.pdf; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W10a punctuation-finish per RULES §6b (W6 rule v18) — before-forms in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Print quirks (btech_env_y3_scheme-syllabus_2018-19.pdf): experiment 6 prints 'Rate able Value' and 'Capilized Value' (kept verbatim) | reference 1 prints 'Costingin' (Estimation and Costingin Civil Engineering) | reference 3 prints 'GaroldD.' and 'Pvt. Ltd.,New Delhi' without space | scheme name 'QUANTITY ESTIMATION AND EVALUATION LAB' differs from detail heading 'Quantity Estimation Evaluation lab'",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

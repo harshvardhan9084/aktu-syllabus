@@ -1,0 +1,107 @@
+{
+  "data": {
+    "rr_id": "S2531",
+    "subject_id": "quality-control",
+    "subject": "QUALITY CONTROL",
+    "subject_name_print": "QUALITY CONTROL",
+    "primary_code": "NPI-801",
+    "all_codes": [
+      "NPI-801",
+      "EPI-801"
+    ],
+    "code_history_all": "NPI-801 (2016-17, sem-8) -> EPI-801 (2009-10) - codes printed with detailed syllabus in btech_me-pe_syllabus_2009-10.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "8",
+    "semesters": [
+      8
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction : Concept and evaluation of quality control. Measurement & Metrology, precision vs accuracy. Process capability, standrdisation & Interchangeability. Inspection and Gauges : Inspection methods. Types of Gauges. Limits Fits and Tolerances. Non-Destructive Testings & Evaluation."
+      },
+      {
+        "no": 2,
+        "text": "Control Charts for SQC : Statistical Quality Control (SQC). Control charts for variables such as X, R charts and control charts for attributes such as p-chart, c-chart. Construction & use of the control charts. Process capability."
+      },
+      {
+        "no": 3,
+        "text": "Acceptance Sampling for SQC : Principle of acceptance sampling. Producer’s and consumer’s risk. Sampling plans –single, double & sequential. Sampling by attributes and variables."
+      },
+      {
+        "no": 4,
+        "text": "Reliability : Introduction to reliability, bath-tub curve. Life expectancy. Reliability based design. Series & Parallel System. Defect Diagnosis and prevention : Basic causes of failure, curve/control of failure. MTBF. Maintainability, Condition monitoring and dignostic techniques. Value Engineering : Elements of value analysis, Techniques."
+      },
+      {
+        "no": 5,
+        "text": "TQM : Basic Concept, Quality control, Quality Assurance and Quality Management and Total Quality Management. Implementation of TQM . ISO 9000 and its series, Zero defect. . Taguchi method, Six Sigma concepts. Other Factors in Quality : Human Factors such as attitude and errors. Material-Quality, Quality circles, Quality in sales & service."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Statistical Quality Control by Grant and Leavarworth, McGraw Hill"
+      },
+      {
+        "no": 2,
+        "book": "Maintenance for Reliability by Rao."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted",
+    "source_scheme_line": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (QUALITY CONTROL)",
+    "source_history": "btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf#567c7444bd3db972 pp.as-drafted (first ingestion 2016-17); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (codes+EPI-801); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_me-ind-pe-ipe_y4_syllabus_2016-17.pdf): heading prints the code as 'NPI- 801 :' (space after dash); code recorded normalized NPI-801 | Unit-I prints 'standrdisation', Unit-IV prints 'dignostic' (as printed) | Unit-V prints 'Quality control ,', 'Implementation of TQM .' and 'Zero defect. .' (stray spaces/double period as printed) | books heading prints 'Books and Reference:' (as printed; single combined list recorded under textbooks) | subject is the Sem-VIII core theory ONLY on the p.2 scheme table scoped 'B. Tech. Production Engineering / Industrial & Production Engineering / Mechanical & Industrial Engineering' | no COs/K-levels printed for this subject | Print quirks (btech_me-pe_syllabus_2009-10.pdf): Printed only in the PE/IPE/MEI Semester-VIII scheme variant (p.9); the ME variant (p.10) prints EME-801 Power Plant Engineering in that slot instead. | Detail heading prints code 'EPI- 801' (space after EPI); scheme row prints 'EPI-801'. | Unit-II prints no lecture-hour count — recorded as printed-blank marker. Unit heading styles vary as printed: UNIT-I..UNIT-IV then 'Unit-V :'. | Printed typos kept verbatim: 'standrdisation', 'dignostic techniques', 'curve/control of failure', 'Zero defect. .' (double period), 'Grant and Leavarworth'.",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "8",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

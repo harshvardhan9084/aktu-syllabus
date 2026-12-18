@@ -1,0 +1,205 @@
+{
+  "data": {
+    "rr_id": "S2024",
+    "subject_id": "multivariable-calculus-and-numerical-methods",
+    "subject": "Multivariable Calculus and Numerical Methods",
+    "subject_name_print": "Multivariable Calculus and Numerical Methods",
+    "primary_code": "AAS203G",
+    "all_codes": [
+      "AAS203G",
+      "AAS203B"
+    ],
+    "code_history_all": "AAS203G (2026-27, sem-2) -> AAS203B (2026-27) - codes printed with detailed syllabus in btech_me_course-structure_2026-27.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": "scheme row cell: BSC (detail header prints no Course Category row)",
+    "program_year": "1",
+    "semester_slots": "2",
+    "semesters": [
+      2
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"1. Develop the ability to solve ordinary differential equations arising in engineering applications.\", \"2. Introduce Laplace Transform techniques for solving differential equations and analyzing engineering systems.\", \"3. Build an understanding of sequences and infinite series for convergence analysis in mathematical modelling.\", \"4. Develop concepts of complex variable functions, analyticity, and conformal properties for engineering analysis.\", \"5. Apply complex integration and residue theory to evaluate integrals and solve engineering problems.\"]",
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Solve higher-order linear differential equations using analytical methods and apply them to mechanical engineering systems."
+      },
+      {
+        "no": 2,
+        "text": "Apply Laplace Transform techniques to solve ordinary differential equations and analyze dynamic engineering systems."
+      },
+      {
+        "no": 3,
+        "text": "Analyze the convergence and divergence of sequences and infinite series using appropriate convergence tests."
+      },
+      {
+        "no": 4,
+        "text": "Solve analytic functions using Cauchy-Riemann equations and construct analytic functions for engineering applications."
+      },
+      {
+        "no": 5,
+        "text": "Solve complex integrals and apply residue theory to solve engineering problems involving complex functions."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K2\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Differential Equations: Linear differential equation of nth order with constant coefficients, Cauchy-Euler equation, solution of second order linear differential equations with variable coefficient by the method of variation of parameters, change of independent variable, normal form. Applications : Spring-mass-damper system modeling,  Heat conduction in machine components, Mechanical control system modeling."
+      },
+      {
+        "no": 2,
+        "text": "Laplace Transform: Definition of Laplace Transform, Existence Conditions, Linearity Property, Laplace Transform of some standard functions, I and II Shifting theorems (without proof), Change of Scale Property, Laplace transform of derivatives and integrals, Periodic Functions, Unit Step Function, Inverse Laplace Transform, Partial Fraction Method, Convolution theorem (without proof), Application of Laplace transform to solve ordinary differential equation. Applications: Transient response analysis of mechanical systems, Modelling of vibration and damping systems, Dynamic response of suspension systems."
+      },
+      {
+        "no": 3,
+        "text": "Sequence and Series: Definition of a Sequence, Monotonic Sequence, Convergence and Divergent Sequence, Cauchy Sequence, Necessary Condition for Convergence, Tests of Convergence: Comparison Test, Ratio Test, Raabe’s Test, Logarithmic Test Applications: Convergence analysis of iterative engineering algorithms, Computational fluid dynamics (CFD) simulations, Numerical solutions of engineering equations."
+      },
+      {
+        "no": 4,
+        "text": "Complex Variables: Differentiation Functions of Complex Variables, Limit Continuity and Differentiability, Analytic Function, Cauchy-Riemann Equations (Cartesian and Polar Form), Harmonic Function, Milne-Thomson Method for constructing the Analytic Function. Applications : Two-dimensional fluid flow analysis, Stress analysis in elasticity."
+      },
+      {
+        "no": 5,
+        "text": "Complex Variables: Integration Complex integrals, Cauchy-Integral theorem (without proof), Cauchy integral formula (without proof),Taylor’s series and Laurent’s series, Singularities, Residue of a function, Cauchy Residue Theorem, Evaluation of  the Real definite integrals.   Applications: Evaluation of contour integrals in fluid mechanics, Frequency response analysis in mechanical vibration and control systems."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "E. Kreyszig, Advance Engineering Mathematics, John Wiley & Sons, 2005."
+      },
+      {
+        "no": 2,
+        "book": "B.V. Ramana, Higher Engineering Mathematics, Tata McGraw-Hill Publishing Company Ltd., 2008."
+      },
+      {
+        "no": 3,
+        "book": "B.S. Grewal, Higher Engineering Mathematics, Khanna Publisher, 2005."
+      },
+      {
+        "no": 4,
+        "book": "R.K. Jain & S.R.K. Iyenger, Advance Engineering Mathematics, Narosa Publishing-House, 2002"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peter V.O’ Neil, Advance Engineering Mathematics, Thomson (Cengage) Learning,2007."
+      },
+      {
+        "no": 2,
+        "book": "Maurice D. Weir, Joel Hass, Frank R. Giordano, Thomas, Calculus, Eleventh Edition, Pearson."
+      },
+      {
+        "no": 3,
+        "book": "G.B Thomas, RL Finney, Calculus and Analytical Geometry, Ninth Edition Pearson, 2002."
+      },
+      {
+        "no": 4,
+        "book": "James Ward Brown and Ruel V Churchill, Fourier Series and Boundary Value Problems,8th Edition-McGraw-Hill"
+      },
+      {
+        "no": 5,
+        "book": "D. Poole, Linear Algebra: A Modern Introduction, 2nd Edition, Brooks/ Cole, 2005."
+      },
+      {
+        "no": 6,
+        "book": "Veerarajan T., Engineering Mathematics for first year, McGraw-Hill, New Delhi, 2008."
+      },
+      {
+        "no": 7,
+        "book": "Charles E Roberts Jr, Ordinary Diffrential Equations, Application, Model and Computing, CRC Press T&F Group."
+      },
+      {
+        "no": 8,
+        "book": "Ray Wylie C and Louis C Barret, Advanced Engineering Mathematics, 6th Edition, McGraw-Hill."
+      },
+      {
+        "no": 9,
+        "book": "James Ward Brown and Ruel V Churchill, Complex Variable and Applications, 8th Edition, McGraw-Hill."
+      },
+      {
+        "no": 10,
+        "book": "P. Sivaramakrishna Das and C. Vijaya kumari, Engineering Mathematics, 1st Edition, Pearson India Education Services Pvt. Ltd."
+      },
+      {
+        "no": 11,
+        "book": "Advanced Engineering Mathematics By Chandrika Prasad, Reena Garg Khanna Publishing House, Delhi."
+      },
+      {
+        "no": 12,
+        "book": "Laplace Transforms by Schaum’s series, 2005 Edition, Spiegel Publication."
+      },
+      {
+        "no": 13,
+        "book": "Dan Hamilton, Calculus 1 - Differentiation and Integration, Hamilton Education Guides 2018."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted; btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted",
+    "source_scheme_line": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (Multivariable Calculus and Numerical Methods)",
+    "source_history": "btech_che_course-structure_2026-27.pdf#f256be81a97e517b pp.as-drafted (first ingestion 2026-27); btech_me_course-structure_2026-27.pdf#4514084f982fc59e pp.as-drafted (detailed syllabus ingested 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_che_course-structure_2026-27.pdf; 2026-27: detailed syllabus ingested/verified from btech_me_course-structure_2026-27.pdf (unit1, unit2, unit3, unit4, unit5, co1, co2, co3...); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_che_course-structure_2026-27.pdf): CO-PO Articulation Matrix printed (p.21) — values not transcribed (no field in draft spec). | 13th Reference Book (Dan Hamilton, Calculus 1 ...) printed without a list number — kept as item 13. | Course Objectives list prints only 4 objectives (numbered 1-4). | Print quirks (btech_me_course-structure_2026-27.pdf): Title prints 'Numerical Methods' but printed units are Differential Equations / Laplace Transform / Sequence and Series / Complex Variables — title-content mismatch kept verbatim. | CO-PO Articulation Matrix printed (p.20) — not transcribed, standard 5x12 matrix.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010156",
+        "branch": "Plastic Engineering",
+        "semester_slots": "2",
+        "program_year": "1"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010145",
+        "branch": "Food Technology",
+        "semester_slots": "2",
+        "program_year": "1"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "data": {
+    "rr_id": "S2890",
+    "subject_id": "theory-of-computation-mca",
+    "subject": "Theory of Computation",
+    "subject_name_print": "Theory of Computation",
+    "primary_code": "BMI013",
+    "all_codes": [
+      "BMI013"
+    ],
+    "code_history_all": "BMI013 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Computer Applications (Integrated)",
+    "course_rr_id": "C0118",
+    "subject_type": "elective",
+    "subject_type_norm": "elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 2,
+    "T": null,
+    "P": null,
+    "credit": 2,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the fundamentals of automata theory and construct DFA,\nNFA, and regular expressions for regular languages"
+      },
+      {
+        "no": 2,
+        "text": "Analyze regular languages using pumping lemma and design \ncontext-free grammars for context-free languages."
+      },
+      {
+        "no": 3,
+        "text": "Design pushdown automata and relate them with context-free\ngrammars for solving language recognition problems."
+      },
+      {
+        "no": 4,
+        "text": "Explain Turing machines and evaluate computability and \ndecidability of problems."
+      },
+      {
+        "no": 5,
+        "text": "Analyze computational complexity of algorithms and distinguish \nbetween tractable and intractable problems."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Automata and Regular Language: Mathematical\npreliminaries, Alphabets, Strings, Languages, Deterministic finite \nAutomata (DFA)-Formal Definition, Simplified notation: State \ntransition \ngraph, \nTransition \ntable, \nLanguage \nof \nDFA, \nNondeterministic finite Automata (NFA), NFA with epsilon \ntransition, Language of NFA, Equivalence of NFA and DFA, \nMinimization of Finite Automata."
+      },
+      {
+        "no": 2,
+        "text": "Regular Expression Languages and Context-Free Grammars: \nRegular expression (RE), Definition, Operators of regular \nexpression and their precedence, Algebraic laws for Regular \nexpressions, Kleen’s Theorem, Regular expression to FA, DFA to \nRegular expression, Arden Theorem, Non Regular Languages, \nPumping Lemma for regular Languages, Closure properties of \nRegular Languages, Decision properties of Regular Languages, FA \nwith output: Moore and Mealy machine, Equivalence of Moore and \nMealy Machine, Applications and Limitation of FA."
+      },
+      {
+        "no": 3,
+        "text": "Context free grammar (CFG) and Context Free Languages \n(CFL): Definition, Examples, Derivation, Derivation trees, \nAmbiguity in Grammar,  Ambiguous to Unambiguous CFG, \nUseless symbols, Simplification of CFGs, Normal forms for CFGs: \nCNF and GNF, Closure proper ties of CFLs, Decision Properties of \nCFLs: Emptiness, Pumping lemma for CFLs."
+      },
+      {
+        "no": 4,
+        "text": "Pushdown Automata and Context-Free Languages: Push Down \nAutomata (PDA): Description and definition, Instantaneous \nDescription, Language of PDA, Acceptance by Final state, \nAcceptance by empty stack, Deterministic PDA, Equivalence of \nPDA and CFG, CFG to PDA and PDA to CFG, Two stack PDA."
+      },
+      {
+        "no": 5,
+        "text": "Turing Machines and Computability: Turing machines (TM): \nBasic model, definition and representation, Instantaneous \nDescription, Language acceptance by TM, Variants of Turing \nMachine, TM as Computer of Integer functions, Universal TM, \nChurch’s \nThesis, \nRecursive \nand \nrecursively \nenumerable \nlanguages, Halting problem, Introduction to Undecidability, \nUndecidable problems about TMs. Post correspondence problem \n(PCP), Modified PCP, Introduction to recursive function theory"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": " Hopcroft, Ullman, “Introduction to Automata Theory, Languages and \nComputation”, Pearson Education."
+      },
+      {
+        "no": 2,
+        "book": "KLP Mishra and N. Chandrasekaran, “Theory of Computer Science: \nAutomata, Languages and Computation”, PHI Learning Private Limited, \nDelhi India."
+      },
+      {
+        "no": 3,
+        "book": "Peter Linz, \"An Introduction to Formal Language and Automata\", Narosa \nPublishing house."
+      },
+      {
+        "no": 4,
+        "book": "YN Singh “Mathematical Foundation of Computer Science”, New Age \nInternational."
+      },
+      {
+        "no": 5,
+        "book": "Malviya, AK \"Theory of Computation and Application\", BPaperback \nPublications ."
+      },
+      {
+        "no": 6,
+        "book": "Papadimitrou, C. and Lewis, CL, “Elements of the Theory of Computation”, \nPearson Publication."
+      },
+      {
+        "no": 7,
+        "book": "K. Krithivasan and R. Rama; Introduction to Formal Languages, Automata \nTheory and Computation; Pearson Education."
+      },
+      {
+        "no": 8,
+        "book": "Harry R. Lewis and Christos H. Papadimitriou, Elements of the theory of \nComputation, Second Edition, Prentice-Hall of India Pvt. Ltd."
+      },
+      {
+        "no": 9,
+        "book": " Micheal Sipser, “Introduction of the Theory and Computation”, Thomson \nLearning."
+      },
+      {
+        "no": 10,
+        "book": "Katuri Viswanath, “Introduction to Mathematical Computer Science, An” \nUniversities Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted",
+    "source_scheme_line": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (Theory of Computation)",
+    "source_history": "mca-integrated_y3_syllabus_2026-27.pdf#047c7c8deed42470 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from mca-integrated_y3_syllabus_2026-27.pdf; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (mca-integrated_y3_syllabus_2026-27.pdf): Header 'Propose\nd \nLecture' is broken across lines. | Each unit is followed by a proposed lecture count '08' on a separate line. | Unit V text is split across pages 15 and 16. | In Suggested Readings, item 5 has 'BPaperback' (likely a typo for 'BPB'). | The subject name appears as 'BMI013 : Theory of Computation' in the detailed syllabus, while in the elective list it is 'BMI013 Theory of Computation'. | subject_id 'theory-of-computation' is owned by another course's row; id suffixed to 'theory-of-computation-mca' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BCA:theory-of-computation — kept separate; course boundaries are real.",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0118",
+        "course": "Master of Computer Applications (Integrated)",
+        "branch_rr_id": "B011801",
+        "branch": "Master of Computer Applications (Integrated)",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

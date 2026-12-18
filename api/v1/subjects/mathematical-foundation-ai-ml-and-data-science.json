@@ -1,0 +1,176 @@
+{
+  "data": {
+    "rr_id": "S1857",
+    "subject_id": "mathematical-foundation-ai-ml-and-data-science",
+    "subject": "Mathematical Foundation AI, ML and Data Science",
+    "subject_name_print": "MATHEMATICAL FOUNDATION AI, ML AND DATA SCIENCE | detailed-doc print: MATHEMATICAL FOUNDATION AI , ML AND DATA SCIENCE | detailed-doc print: MATHEMATICAL FOUNDATION AI, ML AND DATA SCIENCE",
+    "primary_code": "BCAI051",
+    "all_codes": [
+      "BCAI051",
+      "KAI051"
+    ],
+    "code_history_all": "KAI051 'Mathematical Foundation AI , ML and Data Science' (2022-23 CSE-AI, sem-5 Dept. Elective-I member, 3-0-0 slot, 3 cr) - first print in registry; BCAI051 (2024-25 AIML, sem-5 DE-I slot, 3-1-0, 4 cr) - latest print",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "theory",
+    "subject_type_norm": "theory",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML scheme (elective slot): sessional CT 20 + TA 10 (=30), ESE 70, total 100. Detailed-syllabus header prints 3-0-0 while the 2024-25 Dept. Elective slot prints 3-1-0 / 4 cr - slot adopted (4-credit arithmetic requires L+T=4).",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and apply the probability distributions, random number generation and density estimations to perform analysis of various kinds of data"
+      },
+      {
+        "no": 2,
+        "text": "Understand and manipulate data, design and perform simple Monte Carlo experiments, and be able to use resampling methods"
+      },
+      {
+        "no": 3,
+        "text": "Perform statistical analysis on variety of data"
+      },
+      {
+        "no": 4,
+        "text": "Perform appropriate statistical tests using R and visualize the outcome"
+      },
+      {
+        "no": 5,
+        "text": "Discuss the results obtained from their analyses after creating customized graphical and numerical summaries"
+      }
+    ],
+    "co_kls": "[\"K2/K4/K6\", \"K5/K6\", \"K2/K5\", \"K2/K4\", \"K2/K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Descriptive Statistics: Diagrammatic representation of data, measures of central tendency, measures of dispersion, measures of skewness and kurtosis, correlation, inference procedure for correlation coefficient, bivariate correlation, multiple correlations, linear regression and its inference procedure, multiple regression. Probability: Measures of probability, conditional probability, independent event, Bayes’ theorem, random variable, discrete and continuous probability distributions, expectation and variance, markov inequality, chebyshev’s inequality, central limit theorem."
+      },
+      {
+        "no": 2,
+        "text": "Inferential Statistics: Sampling & Confidence Interval, Inference & Significance. Estimation and Hypothesis Testing, Goodness of fit, Test of Independence, Permutations and Randomization Test, ttest/z-test (one sample, independent, paired), ANOVA, chi-square. Linear Methods for Regression Analysis: multiple regression analysis, orthogonalization by Householder transformations (QR); singular value decomposition (SVD); linear dimension reduction using principal component analysis (PCA)."
+      },
+      {
+        "no": 3,
+        "text": "Pseudo-Random Numbers: Random number generation, Inverse-transform, acceptance-rejection, transformations, multivariate probability calculations. Monte Carlo Integration: Simulation and Monte Carlo integration, variance reduction, Monte Carlo hypothesis testing, antithetic variables/control variates, importance sampling, stratified sampling Markov chain Monte Carlo (McMC): Markov chains; Metropolis-Hastings algorithm; Gibbs sampling; convergence"
+      },
+      {
+        "no": 4,
+        "text": "Vector Spaces- Vector Space, Subspace, Linear Combination, Linear Independence, Basis, Dimension, Finding a Basis of a Vector Space, Coordinates, Change of Basis Inner Product Spaces- Inner Product, Length, Orthogonal Vectors, Triangle Inequality, Cauchy-Schwarz Inequality, Orthonormal (Orthogonal) Basis, Gram-Schmidt Process"
+      },
+      {
+        "no": 5,
+        "text": "Linear Transformations- Linear Transformations and Matrices for Linear Transformation, Kernel and Range of a Linear Transformations, Change of Basis Eigenvalues and Eigenvectors- Definition of Eigenvalue and Eigenvector, Diagonalization, Symmetric Matrices and Orthogonal Diagonalization"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "S.C. Gupta & V.K. Kapoor, “Fundamentals of Mathematical Statistics”, Sultan Chand & Sons"
+      },
+      {
+        "no": 2,
+        "book": "Sheldon M. Ross, “Introduction to Probability and Statistics for Engineers and Scientists”, Academic Press."
+      },
+      {
+        "no": 3,
+        "book": "Dudewicz, E.J., Mishra, S.N., “Modern Mathematical Statistics”, Willy"
+      },
+      {
+        "no": 4,
+        "book": "Purohit S. G., Gore S. D., Deshmukh S. K., “Statistics using R, Narosa"
+      },
+      {
+        "no": 5,
+        "book": "Rizzo, M. L., “Statistical Computing with R”, Boca Raton, FL: Chapman & Hall/CRC Press"
+      },
+      {
+        "no": 6,
+        "book": "Norman Matloff, The Art of R programming, William"
+      },
+      {
+        "no": 7,
+        "book": "Dalgaard, Peter, “Introductory statistics with R”, Springer Science & Business Media"
+      },
+      {
+        "no": 8,
+        "book": "M. D. Ugarte, A. F. Militino, A. T. Arnholt, “Probability and Statistics with R”, CRC Press"
+      },
+      {
+        "no": 9,
+        "book": "Kundu, D. and Basu, A., “Statistical computing – existing methods and recent developments”, Narosa"
+      },
+      {
+        "no": 10,
+        "book": "Gentle, James E., Härdle, Wolfgang Karl, Mori, Yuich, “Handbook of Computational Statistics”, Springer"
+      },
+      {
+        "no": 11,
+        "book": "Givens and Hoeting, “Computational Statistics”, Wiley Series in Prob. and Statistics"
+      },
+      {
+        "no": 12,
+        "book": "Elementary Linear Algebra by Ron Larson, 8th edition, Cengage Learning, 2017"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": "CG-DE1-CSEAI-3Y;CG-DE1-AIML-3Y",
+    "choice_group_policy": "Departmental Elective-I (Sem-V): the five printed members (KAI051, KCS052, KDS051, KCS054, KDS052) form the basket; the scheme slot counts ONE of them (3-0-0, CT 30 + TA 20, TE 100, total 150, 3 cr). Full detailed syllabus is printed for every member in the same document. || [CG-DE1-AIML-3Y] Departmental Elective-I (Sem-V, AIML 2024-25): the four printed members (BCAI051, BCS058, BCS052, BCS054) form the basket; the scheme slot counts ONE of them (3-1-0, CT 20 + TA 10, TE 70, total 100, 4 cr). Full detailed syllabus is printed for every member in the same document.",
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 pp.7-8; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-4 (Dept. Elective-I slot, 3-1-0 / 100 / 4 cr) + p.3 (Departmental Elective-I list, member 1)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.7-8 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-4 (Dept. Elective-I slot, 3-0-0 / 150 / 3 cr) + p.3 (Departmental Elective-I list, member 1); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new elective subject row (Dept. Elective-I member) with full detailed syllabus (5 COs, 5 units).; v6 merge (2024-25 AIML doc): code KAI051 -> BCAI051; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; elective basket += CG-DE1-AIML-3Y; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, lpu...); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (unit3); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (unit4, unit5, T, credit, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (unit4, unit5, T, credit, name_print)",
+    "notes": "The book list is printed under the header 'References:' (no 'Text books:' section) - all 12 titles recorded as references. 'Willy'/'Normal Maltoff' are printed typos kept as-is.; SLOT DIRECTION FLIPPED vs 2022-23: the 2022-23 CSE-AI slot printed 3-0-0/3 cr (header 3-1-0); the 2024-25 AIML slot prints 3-1-0/4 cr (header 3-0-0). Slot adopted per session; both prints noted.; 2024-25 re-print textually identical (containment 100%). | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Listed as item 1 under the printed 'Departmental Elective-I' pool on p.3 (curriculum-table code cell prints 'Dept. Elective-I'). | This subject prints a 'References:' list (12 items) and no 'Text books:' list; recorded under reference_books. | Book 4 prints 'Statistics using R, Narosa' with unclosed quote; book 6 prints 'Normal Maltoff' and 'William' (kept verbatim). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): No 'Text books:' section printed; book list is headed 'References:' only (p.9). | Printed typos in References: 'Willy' (3), 'Normal Maltoff' (6), item 4 quote left unclosed after 'Statistics using R, Narosa'. | L-T-P 3-0-0 printed in subject's own DETAILED SYLLABUS (p.8) and matches Dept. Elective-I slot row (p.2: 3-0-0); credit/marks recorded from the printed DE-I slot scheme row (p.2). | Departmental Elective-I membership: list printed on p.3 under 'Departmental Elective-I' (1. KAI051). | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.9 printed heading is 'References:' (books recorded under reference_books). | p.9 reference typos kept verbatim: 'Willy' (Wiley), 'Normal Maltoff', 'Mori, Yuich', item 4 leaves quote unclosed ('“Statistics using R, Narosa'). | Listed as Departmental Elective-I (Sem-V scheme row 4, p.2; pool list p.3). | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Book section on p.9 is headed 'References:' (no separate 'Text books' section printed); all 12 items recorded under reference_books | Unit-I prints 'markov inequality, chebyshev’s inequality' (lowercase) kept verbatim; Unit-III runs 'stratified sampling Markov chain Monte Carlo (McMC):' with no separator (kept verbatim) | Reference item 4 leaves quote unclosed ('“Statistics using R, Narosa'); item 6 prints 'Normal Maltoff, The Art of R programming, William'; item 10 prints 'Mori, Yuich' - kept verbatim | DE-I list on p.3 prints 'Mathematical Foundation AI, ML and Data Science' (mixed case) vs heading 'MATHEMATICAL FOUNDATION AI, ML AND DATA SCIENCE' | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Page header prints name as 'MATHEMATICAL FOUNDATION AI , ML AND DATA SCIENCE' (spacing 'AI , ML' kept verbatim); Departmental Elective-I list (p.3) prints 'Mathematical Foundation AI , ML and Data Science' | Book list is printed under the label 'References:' (items 1-12); no 'Text books' section printed for this subject | Reference books print 'Willy' (for Wiley, item 3), 'Normal Maltoff' (for Norman Matloff, item 6), 'Yuich' (for Yuichi, item 10); item 4 prints '“Statistics using R, Narosa' with unclosed quote (kept verbatim); item 12 printed in a different format ('Elementary Linear Algebra by Ron Larson, 8th edition') | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Detail heading prints 'MATHEMATICAL FOUNDATION AI , ML AND DATA SCIENCE' (space before the comma); the elective pool list prints 'Mathematical Foundation AI, ML and Data Science' — name taken from the pool list, both kept. | Detail page prints 'DETAILED SYLLABUS 3-0-0' while its scheme row prints 3-1-0 — L-T-P recorded from the scheme row. | Unit-III runs the 'Markov chain Monte Carlo (McMC)' paragraph directly after 'stratified sampling' with no printed separator; Units IV/V run their second paragraph directly after 'Change of Basis' — kept verbatim. | Unit-V prints 'Diagonalization ,' with a space before the comma — kept verbatim. | Book-list heading prints 'References:' (12 items) — recorded as reference_books. | Reference typos kept verbatim: 'Will | W12a (owner directive D2 2026-11-13): noted typo(s) Normal Maltoff FIXED in primary fields per RULES §6b — note text above retained verbatim as the print record; printed spellings preserved in corrections_json 'before'.",
+    "quality_flags": "PUNCT_ARTIFACT;KLS_MISSING;corrected_KLS_FORMAT_NORMALIZE",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

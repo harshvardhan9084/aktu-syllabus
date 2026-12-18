@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S0675",
+    "subject_id": "control-system",
+    "subject": "Control System",
+    "subject_name_print": "CONTROL SYSTEM",
+    "primary_code": "BEC602",
+    "all_codes": [
+      "BEC602",
+      "BEC-602",
+      "NIC-501",
+      "KEC-602",
+      "EEE-502",
+      "KEE502",
+      "BEE502",
+      "REE503",
+      "KIC-602",
+      "KECZ-602",
+      "BECZ501",
+      "EIC-501",
+      "RBM501",
+      "RIC603"
+    ],
+    "code_history_all": "BEC602 (2025-26, sem-6) / BEC-602 (2025-26, sem-6) -> NIC-501 (2016-17) - codes printed with detailed syllabus in btech_applied-electronics-ece-ei_syllabus_2016-17.pdf -> KEC-602 (2020-21) - codes printed with detailed syllabus in btech_ece_syllabus_2020-21.pdf -> EEE-502 (2009-10) - codes printed with detailed syllabus in btech_ee_syllabus_2009-10.pdf -> KEE502 (2020-21) - codes printed with detailed syllabus in btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf -> BEE502 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> REE503 (2018-19) - codes printed with detailed syllabus in btech_eee-ece-ee_y3_syllabus_2018-19.pdf -> KIC-602 (2020-21) - codes printed with detailed syllabus in btech_ei_syllabus_2020-21.pdf -> KECZ-602 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ501 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf | T1-B82 merge from control-system-i (chain verbatim): EIC-501 (2010-11, sem-5) -> RBM501 (2017-18) - codes printed with detailed syllabus in btech_bme_y3_syllabus_2017-18.pdf -> RIC603 (2018-19) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2018-19.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the basics of control systems along with different types of feedback and its effect. Additionally, they will also be able to explain the techniques such as block diagrams reduction, signal flow graph and modelling of various physical systems along with modelling of DC servomotor."
+      },
+      {
+        "no": 2,
+        "text": "Explain the concept of state variables for the representation of LTI system."
+      },
+      {
+        "no": 3,
+        "text": "Interpret the time domain response analysis for various types of inputs along with the time domain specifications."
+      },
+      {
+        "no": 4,
+        "text": "Distinguish the concepts of absolute and relative stability for continuous data systems along with different methods."
+      },
+      {
+        "no": 5,
+        "text": "Interpret the concept of frequency domain response analysis and their specifications."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Control Systems:  Basic Components of a control system, Feedback and its effect, types of feedback control systems. Block diagrams Reduction and signal flow graphs, Modeling of Physical systems: electrical networks, mechanical systems elements, free body diagram, analogous Systems, sensors and encoders in control systems, modeling of armature controlled and field controlled DC servomotor."
+      },
+      {
+        "no": 2,
+        "text": "State-Variable Analysis: Introduction, vector matrix representation of state equation, state transition matrix, state-transition equation, relationship between state equations and high- order differential equations, relationship between state equations and transfer functions, Decomposition of transfer functions, Controllability and observability, Eigen Value and Eigen Vector, Diagonalization."
+      },
+      {
+        "no": 3,
+        "text": "Time domain Analysis of Control Systems: Time response of continuous data systems, typical test signals for the time response of control systems, unit step response and time- domain specifications, time response of a first order system, transient response of a prototype second order system, Steady-State error, Static and dynamic error coefficients, error analysis for different types of systems."
+      },
+      {
+        "no": 4,
+        "text": "Stability of Linear Control Systems: Bounded-input bounded-output stability continuous data systems, zero-input and asymptotic stability of continuous data systems, Routh Hurwitz criterion, Root-Locus Technique: Introduction, Properties of the Root Loci, Design aspects of the Root Loci."
+      },
+      {
+        "no": 5,
+        "text": "Frequency Domain Analysis: Resonant peak and Resonant frequency, Bandwidth of the prototype Second order system, effects of adding a zero to the forward path, effects of adding a pole to the forward path, polar plot, Nyquist stability criterion, stability analysis with the Bode plot, relative stability: gain margin and phase margin."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "I. J. Nagrath & M. Gopal, “Control System Engineering”, 6th Ed. New Age International Publishers, 2018"
+      },
+      {
+        "no": 2,
+        "book": "B.C. Kuo & Farid Golnaraghi, “Automatic Control Systems”, 9th Edition, John Wiley India, 2008"
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "(Schaums Outlines Series) Joseph J. Distefano III, Allen R. Stubberud, Ivan J. Williams, “Control Systems”, 3rd Edition, TMH, Special Indian Edition, 2010."
+      },
+      {
+        "no": 2,
+        "book": "A. Anand Kumar, “Control Systems”, Second Edition, PHI Learning private limited, 2014."
+      },
+      {
+        "no": 3,
+        "book": "William A. Wolovich, “Automatic Control Systems”, Oxford University Press, 2011."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted; btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted; btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted; btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted; btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted; btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (CONTROL SYSTEM) | merged-row scheme line: btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (EIC 501 CONTROL SYSTEM I)",
+    "source_history": "btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 pp.as-drafted (first ingestion 2025-26); btech_applied-electronics-ece-ei_syllabus_2016-17.pdf#3fb28b3b8722cb6d pp.as-drafted (detailed syllabus ingested 2016-17); btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf#5237159af8a1340a pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17.pdf#1a96cda0c39e4902 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2016-17_2.pdf#539a5b5954ed22b7 pp.as-drafted (detailed syllabus ingested 2016-17); btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_ee_syllabus_2009-10.pdf#8f2892a46c32012b pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (detailed syllabus ingested 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece-ee_y3_syllabus_2018-19.pdf#a0cf580ebf4be896 pp.as-drafted (detailed syllabus ingested 2018-19); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_electrical-computer_y3_syllabus_2024-25.pdf#ed6c9a21ce3d9c93 pp.as-drafted (detailed syllabus ingested 2024-25); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25); btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12); btech_bme_y3_syllabus_2017-18.pdf#9b9305a2b763d1e5 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_ece_y3_syllabus_2018-19.pdf#c631ec6e28ce78f9 pp.as-drafted (detailed syllabus ingested 2018-19); btech_ei_y3_scheme-syllabus_2018-19.pdf#0a0c4a294e3e51f1 pp.as-drafted (detailed syllabus ingested 2018-19); #6d5edf4f56798d9b pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_act_y3_syllabus-rev_2025-26.pdf; 2016-17: detailed syllabus ingested/verified from btech_applied-electronics-ece-ei_syllabus_2016-17.pdf (codes+NIC-501); 2016-17: scheme-line corroboration from btech_applied-electronics-ece-ei_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17.pdf (no field changes; provenance/history extended); 2016-17: scheme-line corroboration from btech_ece_syllabus_2016-17_2.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ece_syllabus_2020-21.pdf (codes+KEC-602); 2024-25: scheme-line corroboration from btech_ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); NIC501 ownership recorded per the 2016-17 print (code-reassigned NIC501: owned by control-system; name identity -> control-system-i | TIER2 override RETARGET: ); NIC501 ownership recorded per the 2016-17 print (code-reassigned NIC501: owned by control-system; name identity -> control-system-i | TIER2 override RETARGET: ); 2009-10: detailed syllabus ingested/verified from btech_ee_syllabus_2009-10.pdf (codes+EEE-502); 2020-21: detailed syllabus ingested/verified from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf (codes+KEE502); 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (codes+BEE502); 2018-19: detailed syllabus ingested/verified from btech_eee-ece-ee_y3_syllabus_2018-19.pdf (codes+REE503); 2020-21: scheme-line corroboration from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_eee-ece_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (codes+KIC-602); 2024-25: scheme-line corroboration from btech_electrical-computer_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-602); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (codes+BECZ501); 2009-10: scheme-line corroboration from btech_en_syllabus_2009-10.pdf (no field changes; provenance/history extended); 2024-25: scheme-line corroboration from btech_y3_syllabus_2024-25.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed) | T1 B82 TIER2-ALLOW consolidation: absorbed control-system-i (CONTROL SYSTEM I) — duplicate_likely_code_gap resolved ALLOW per §6b page evidence (class: TIER2-ALLOW era/branch accumulator (B28 ITC precedent)); row deleted.",
+    "notes": "Print quirks (btech_applied-electronics-ece-ei_syllabus_2016-17.pdf): Detailed-page heading prints 'NIC-501 CONTROLSYSTEM-I' (no space in CONTROLSYSTEM-I); scheme table prints 'NIC-501 Control Systems -I'. | Stray '.' line printed between reference books 2 and 3 (p.5). | Unit 5 heading prints 'Mrωr' (omega glyph in print). | Print quirks (btech_ece_syllabus_2016-17.pdf): Unit III label extracted by the text layer as 'in ' at the unit-label x-position (sequence I, II, IV, V confirms it is the third unit); transcribed under unit key 3 without inventing a label. | Scheme table prints name as 'Control System -I' (space before -I). | Print quirks (btech_ece_syllabus_2016-17_2.pdf): p.7 unit label column prints 'in' (lowercase) for the third unit — print typo for 'III'; transcribed as unit 3. | Scheme table (p.2) and heading both print 'Control System -I' (space before hyphen). | Unit 4 ends without a period in print ('Design aspects of the Root Loci'). | Print quirks (btech_ece_syllabus_2020-21.pdf): Subject page header prints title in title-case 'Control System' (matches scheme table). | Text Book 1 prints 'I.  J. Nagrath' with a wide gap after the initial in the print; transcribed with a single space. | CO1 is printed as a long two-sentence paragraph (kept verbatim). | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.21) prints code as 'BEC- 602' (hyphen split across lines). | CO1 prints 'modellingof' (sic); CO3 prints 'timedomain' (sic); CO4 prints 'alongwith' (sic) — missing spaces kept verbatim. | Print quirks (btech_ee_syllabus_2009-10.pdf): Reference book 5 prints 'Norman S. Mise' (for Nise) — kept verbatim; Unit-I prints 'Mason’s gain formula Reduction of parameter variation' (missing punctuation) — kept verbatim. | Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Printed typos kept verbatim: 'M. Gopla' (textbook 2), 'Norman S. Mise' (ref 2); textbook 1 prints both '6th Ed.' and '4th Edition 2018' together. | Textbooks section label printed 'Text Book:' (singular). | Subject code not printed in the detail section; code KEE502 taken from the p.2 scheme table. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Text Book 1 prints both '6th Ed. New Age International Publishers' and '4th Edition 2018' — kept verbatim. | Unit-V header printed 'Unit-V' without colon (other units 'Unit-I:' etc.) — kept verbatim. | Print quirks (btech_eee-ece-ee_y3_syllabus_2018-19.pdf): Reference Books list numbering prints 5,6,7,8 continuing after Text Books 1-5 (duplicate serial '5' printed). | Printed typos kept verbatim: 'models,Block', 'formula,Open', 'systems,Proportional', 'Domain:Nyquist', 'Bode &Nyquist', 'Nichol Charts', 'Norman S. Mise' (REE553 prints the same author as 'Norman S.Nise'), 'Engineering , Wiley'. | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Text Book list numbering printed as 1-5, then '1. Salivahanan, ...', then '6. Ambikapathy, ...'; recorded sequentially as nos 1-7 with the printed '1.' for Salivahanan noted here. | Unit-V header printed 'Unit-V' without colon; Unit-I..IV print 'Unit-I:'..'Unit-IV:'. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table row (Sl. No. 2). | Subject code not printed in the detail section; code KEE502 taken from the p.2 scheme table. | Printed typos kept verbatim: 'M. Gopla', 'Norman S. Mise', 'B.Shahian', 'C.J.Savant'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Printed heading 'Text Book:' (singular) for the textbooks list. | Unit-V heading printed as 'Unit-V' (no colon) followed by 'Introduction to Design:' on next line - joined with single space. | Print quirks (btech_ei_syllabus_2020-21.pdf): Scheme table (p.3) prints title 'Control Systems' vs syllabus header 'CONTROL SYSTEM' (singular) — both verbatim. | Header line prints the code cell as '   KIC-602' with leading spaces (text-layer artifact). | Print quirks (btech_electrical-computer_y3_syllabus_2024-25.pdf): No pre-requisites line T1 B82 consolidation: merged control-system-i (CONTROL SYSTEM I) into this define-once row — same subject per §6b page evidence, both prints cited in corrections_json; codes EIC-501,RBM501,RIC603 unioned; code-history chain and source provenance carried verbatim; no content fields transferred.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010140",
+        "branch": "Electronics and Communication (Advanced Communication Technology)",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

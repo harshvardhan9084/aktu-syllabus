@@ -1,0 +1,188 @@
+{
+  "data": {
+    "rr_id": "S2426",
+    "subject_id": "problem-solving-using-c",
+    "subject": "Problem Solving Using C",
+    "subject_name_print": "BBC103: PROBLEM SOLVING USING C | detailed-doc print: Problem Solving Using C | detailed-doc print: Problem Solving Using C | detailed-doc print: BBC103: PROBLEM SOLVING USING C | detailed-doc print: BBC103: PROBLEM SOLVING USING C",
+    "primary_code": "BBC103",
+    "all_codes": [
+      "BBC103"
+    ],
+    "code_history_all": "BBC103 (2024-25, sem-1)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Computer Applications",
+    "course_rr_id": "C0107",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "1",
+    "semesters": [
+      1
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2024-25",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 6,
+    "co": [
+      {
+        "no": 1,
+        "text": "Describe the functional components and fundamental concepts of a digital computer system including number systems."
+      },
+      {
+        "no": 2,
+        "text": "Construct flowchart and write algorithms for solving basic problems."
+      },
+      {
+        "no": 3,
+        "text": "Write ‘C’ programs that incorporate use of variables, operators and expressions along with data types."
+      },
+      {
+        "no": 4,
+        "text": "Write simple programs using the basic elements like control statements, functions, arrays and strings."
+      },
+      {
+        "no": 5,
+        "text": "Write advanced programs using the concepts of pointers, structures, unions and enumerated data types."
+      },
+      {
+        "no": 6,
+        "text": "Apply pre-processor directives and basic file handling and graphics operations in advanced programming."
+      }
+    ],
+    "co_kls": "[\"K1\", \"K2\", \"K3\", \"K2\", \"K1\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Basics of programming: Approaches to problem solving, Use of high level programming language for systematic development of programs, Concept of algorithm and flowchart, Concept and role of structured programming. Basics of C: History of C, Salient features of C, Structure of C Program, Compiling C Program, Link and Run C Program, Character set, Tokens, Keywords, Identifiers, Constants, Variables, Instructions, Data types, Standard Input/Output, Operators and expressions."
+      },
+      {
+        "no": 2,
+        "text": "Conditional Program Execution: if, if-else, and nested if-else statements, Switch statements, Restrictions on switch values, Use of break and default with switch, Comparison of switch and if-else. Loops and Iteration: for, while and do-while loops, Multiple loop variables, Nested loops, Assignment operators, break and continue statement. Functions: Introduction, Types, Declaration of a Function, Function calls, Defining functions, Function Prototypes, Passing arguments to a function Return values and their types, Writing multifunction program, Calling function by value, Recursive functions."
+      },
+      {
+        "no": 3,
+        "text": "Arrays: Array notation and representation, Declaring one-dimensional array, Initializing arrays, Accessing array elements, Manipulating array elements, Arrays of unknown or varying size, Two-dimensional arrays, Multidimensional arrays. Pointers: Introduction, Characteristics, * and & operators, Pointer type declaration and assignment, Pointer arithmetic, Call by reference, Passing pointers to functions, arrayof pointers, Pointers to functions, Pointer to pointer, Array of pointers. Strings: Introduction, Initializing strings, Accessing string elements, Array of strings, Passing strings to functions, String functions."
+      },
+      {
+        "no": 4,
+        "text": "Structure: Introduction, Initializing, defining and declaring structure, Accessing members, Operations on individual members, Operations on structures, Structure within structure, Array of structure, Pointers to structure. Union: Introduction, Declaring union, Usage of unions, Operations on union. Enumerated data types Storage classes: Introduction, Types- automatic, register, static and external."
+      },
+      {
+        "no": 5,
+        "text": "Searching and Sorting: Introduction to searching and sorting, Linear search, Binary search, Selection sort, Bubble sort. Dynamic Memory Allocation: Introduction, Library functions – malloc, calloc, realloc and free. File Handling: Basics, File types, File operations, File pointer, File opening modes, File handling functions, File handling through command line argument, Record I/O in files."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Kanetkar Y., “Let us C”, BPB Publications."
+      },
+      {
+        "no": 2,
+        "book": "Balagurusamy E., “Programming with ANSI-C”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Hanly J.R. and Koffman E.B., “Problem Solving and Program Design in C”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Gottfried B.S., “Programming with C Language, Schaum Series, Tata McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Goyal K. K. and Pandey H.M., Trouble Free C”, University Science Press."
+      },
+      {
+        "no": 6,
+        "book": "Kernighan and Richie, “C Programming”, Prentice Hall of India."
+      },
+      {
+        "no": 7,
+        "book": "Forouzan B.A. and Gilberg R.F., “A Structured Programming Approach Using C, Cengage Learning."
+      },
+      {
+        "no": 8,
+        "book": "Goyal K. K., Sharma M. K. and Thapliyal M. P. “Concept of Computer and C Programming”, University Science Press."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Kanetkar Y., “Let us C”, BPB Publications."
+      },
+      {
+        "no": 2,
+        "book": "Balagurusamy E., “Programming with ANSI-C”, Tata McGraw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Hanly J.R. and Koffman E.B., “Problem Solving and Program Design in C”, Pearson Education."
+      },
+      {
+        "no": 4,
+        "book": "Gottfried B.S., “Programming with C Language, Schaum Series, Tata McGraw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Goyal K. K. and Pandey H.M., Trouble Free C”, University Science Press."
+      },
+      {
+        "no": 6,
+        "book": "Kernighan and Richie, “C Programming”, Prentice Hall of India."
+      },
+      {
+        "no": 7,
+        "book": "Forouzan B.A. and Gilberg R.F., “A Structured Programming Approach Using C, Cengage Learning."
+      },
+      {
+        "no": 8,
+        "book": "Goyal K. K., Sharma M. K. and Thapliyal M. P. “Concept of Computer and C Programming”, University Science Press."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted; bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted",
+    "source_scheme_line": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (3. | BBC103 | Problem Solving Using C | 3 | 1 | 0 | 20 | 10 | 30 | 70 | 100 | 4)",
+    "source_history": "bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (first ingestion 2024-25); bca_y1_syllabus_2025-26.pdf#e7ea34a11ef5b730 pp.as-drafted (detailed syllabus ingested 2025-26); bca_y1_syllabus_2024-25.pdf#2204b086b198e649 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2024-25): verbatim from bca_y1_syllabus_2024-25.pdf; 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (P, type); 2024-25: detailed syllabus ingested/verified from bca_y1_syllabus_2024-25.pdf (refbooks, name_print); 2025-26: detailed syllabus ingested/verified from bca_y1_syllabus_2025-26.pdf (name_print); 2024-25: detailed syllabus ingested/verified from bca_y1_syllabus_2024-25.pdf (name_print); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "flags: six_cos_printed | Print quirks (bca_y1_syllabus_2024-25.pdf): CO table prints six COs (CO 1 - CO 6), unlike the five-CO pattern of sibling subjects (as printed). | Unit-III prints typo 'arrayof pointers' and repeats 'Array of pointers' twice in the Pointers list (as printed). | Unit-IV prints 'Enumerated data types Storage classes:' with no separator (line-break join, as printed). | Book 4 prints with missing closing quote: '“Programming with C Language, Schaum Series, Tata McGraw Hill.' (as printed). | Book 5 prints with missing opening quote: 'Trouble Free C”' (as printed). | Book 7 prints with missing closing quote (as printed). | Book 8 prints missing comma before opening quote: 'Thapliyal M. P. “Concept...' (as printed). | Book 6 prints 'Kernighan and Richie' (spelling as printed). | Print quirks (bca_y1_syllabus_2025-26.pdf): Unit III prints 'arrayof pointers' (missing space) verbatim. | Book list has unbalanced quotation marks as printed: item 4 '“Programming with C Language, Schaum Series...' (no closing quote), item 5 'Goyal K. K. and Pandey H.M., Trouble Free C”' (no opening quote), item 7 '“A Structured Programming Approach Using C, Cengage Learning.' (no closing quote). | Unit IV prints 'Enumerated data types Storage classes:' run-on (no separator) verbatim. | Print quirks (bca_y1_syllabus_2024-25.pdf): Unit-III prints ‘arrayof pointers’ (missing space) — verbatim. | Book 4 prints unbalanced quotes: Gottfried B.S., “Programming with C Language, Schaum Series, Tata McGraw Hill. — verbatim. | Book 5 prints missing opening quote: Goyal K. K. and Pandey H.M., Trouble Free C”, University Science Press. — verbatim. | Book 6 prints ‘Kernighan and Richie’ as printed. | Book 7 prints unbalanced quotes: “A Structured Programming Approach Using C, Cengage Learning. — verbatim. | Print quirks (bca_y1_syllabus_2025-26.pdf): Books are printed under a single 'Suggested Readings:' heading; no separate textbooks/reference-books split is printed. | Unit-III prints 'arrayof pointers' (missing space, word-coordinate confirmed) followed later by 'Array of pointers'; kept verbatim. | Reading-item quotation marks kept as printed: item 4 has an opening quote with no close ('“Programming with C Language, Schaum Series, Tata McGraw Hill.'), item 5 has a close with no open ('Trouble Free C”'), item 7 ('“A Structured Programming Approach Using C, Cengage Learning.'); item 6 prints 'Kernighan and Richie' (as printed).",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0107",
+        "course": "Bachelor of Computer Applications",
+        "branch_rr_id": "B010701",
+        "branch": "Bachelor of Computer Applications",
+        "semester_slots": "1",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

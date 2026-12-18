@@ -1,0 +1,147 @@
+{
+  "data": {
+    "rr_id": "S1662",
+    "subject_id": "internet-programming",
+    "subject": "Internet Programming",
+    "subject_name_print": "Internet Programming",
+    "primary_code": "BBI056",
+    "all_codes": [
+      "BBI056"
+    ],
+    "code_history_all": "BBI056 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain the basics of the internet and HTML."
+      },
+      {
+        "no": 2,
+        "text": "Apply scripting languages for web-based tasks."
+      },
+      {
+        "no": 3,
+        "text": "Use markup languages XML and XHTML for structuring web data."
+      },
+      {
+        "no": 4,
+        "text": "Apply server-side programming concepts using servlets and JDBC."
+      },
+      {
+        "no": 5,
+        "text": "Apply the fundamentals of ASP.NET to develop web-based applications."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "INTERNET BASICS, HTML: Basic internet concepts - web server, client – Apache server – Internet Information Services (IIS)- Markup Language- Introduction to HTML and Cascading Style Sheets (CSS)- Internet applications- Email – chat – search engines – news groups."
+      },
+      {
+        "no": 2,
+        "text": "SCRIPTING LANGUAGES: Java Scripting - VB scripting- Object model and event model- Document Object Model (DOM) – Common Gateway Interface (CGI) & data base connectivity- Introduction to PHP and Perl scripting."
+      },
+      {
+        "no": 3,
+        "text": "XML AND XHTML: Introduction to XML – Document Type Definitions - XML schemas – XML Database creation. Introduction to XHTML and XHTML elements."
+      },
+      {
+        "no": 4,
+        "text": "SERVER SIDE PROGRAMMING: Multitier application- Introduction to Java servlets- HTTP GET & POST request- JDBC principles- cookies session tracking Principal Components Regression- Partial Least Squares- Molecular Field Analysis."
+      },
+      {
+        "no": 5,
+        "text": "ASP.NET: Introduction to ASP.NET- using objects- data types- data access objects- connection object- command object. CASE STUDY- Developing a web based tool for sequence analysis."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Steven M. Schafer, “HTML, XHTML, and CSS Bible”, Fifth Edition, Wiley Publishing, Inc., 2010."
+      },
+      {
+        "no": 2,
+        "book": "Deitel and Deitel, Goldberg, “Internet & World Wide Web, How To Program”, third edition, Pearson Education, 2004."
+      },
+      {
+        "no": 3,
+        "book": "Paul Wilton and Jeremy McPeak, “Beginning JavaScript”, Wrox, 4th edition, 2009."
+      },
+      {
+        "no": 4,
+        "book": "Cerami Ethan, “XML for Bioinformatics”, Springer, 2005."
+      },
+      {
+        "no": 5,
+        "book": "Adrian Kingsley-Hughes, Kathie Kingsley-Hughes, Daniel Read, “VBScript Programmer's Reference”, 3rd Edition, Wrox, 2007."
+      },
+      {
+        "no": 6,
+        "book": "Vivek Chopra, Jon Eaves, Rupert Jones, Sing Li, John T. Bell, “Beginning JavaServer Pages”, Wrox, 2005."
+      },
+      {
+        "no": 7,
+        "book": "Macdonald Mathew, “ASP.NET - The Complete Reference”, McGraw-Hill/Osborne, 2002."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI055-BBI058 Departmental Elective-II' (p.2); L-T-P 3-0-0 from detailed syllabus. | Unit-IV topic prints 'cookies session tracking Principal Components Regression- Partial Least Squares- Molecular Field Analysis' — chemometrics phrases inside the server-side programming unit; printed verbatim (content anomaly). | Detailed-syllabus locator: pp.21-22.",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "data": {
+    "rr_id": "S2443",
+    "subject_id": "process-engineering-costing-and-plant-design",
+    "subject": "Process Engineering Costing and Plant Design",
+    "subject_name_print": "EEV-041- Process Engineering Costing and Plant Design | detailed-doc print: PROCESS ENGINEERING COSTING AND PLANT DESIGN",
+    "primary_code": "EEV-041",
+    "all_codes": [
+      "EEV-041",
+      "REV075"
+    ],
+    "code_history_all": "EEV-041 (2009-10, sem-7) -> REV075 (2019-20) - codes printed with detailed syllabus in btech_env_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2009-10",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Unit-I Introduction: Basic concepts: General design considerations, Process design development, Layout of plant items, Flow sheets and PI diagrams, Economic aspects and Optimum design,"
+      },
+      {
+        "no": 2,
+        "text": "Unit-II Practical considerations in design and engineering ethics, Degrees of freedom analysis in interconnected systems, Network analysis, PERT/CPM, Direct and Indirect costs, Optimum scheduling and crashing of activities."
+      },
+      {
+        "no": 3,
+        "text": "Unit-III Flow-sheeting: Synthesis of flow sheet: Propositional logic and semantic equations, Deduction theorem, Algorithmic flow sheet generation using P-graph theory, Sequencing of operating units, Feasibility and optimization of flow sheet using various algorithms viz, Solution Structure Generation (SSG), Maximal Structure Generation (MSG), Simplex, Branch-and-bound etc."
+      },
+      {
+        "no": 4,
+        "text": "Unit-IV Analysis of Cost estimation: Factors affecting Investment and production costs, Estimation of capital investment and total product costs, Interest, Time value of money, Taxes and Fixed charges, Salvage value, Methods of calculating depreciation, Profitability, Alternative investments and replacements."
+      },
+      {
+        "no": 5,
+        "text": "Unit-V Optimum Design and Design Strategy: Break-even analysis, Optimum production rates in plant operation, Optimum batch cycle time applied to evaporator and filter press, Economic pipe diameter, Optimum insulation thickness, Optimum cooling water flow rate and optimum distillation reflux ratio."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Peters, M.A. and Timmerhaus, K.D., Plant Design and Economics for Chemical Engineers, McGraw Hill (2003)."
+      },
+      {
+        "no": 2,
+        "book": "Anil Kumar, Chemical Process Synthesis and Engineering Design, Tata McGraw Hill (1982)."
+      },
+      {
+        "no": 3,
+        "book": "Ulrich, G.D., A Guide to Chemical Engineering Process Design and Economics, John Wiley & Sons (1984)."
+      },
+      {
+        "no": 4,
+        "book": "Perry, R.H. and Green, D., Chemical Engineer's Handbook, McGraw-Hill (1997)."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted; btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (EEV-041- Process Engineering Costing and Plant Design)",
+    "source_history": "btech_env_syllabus_2009-10.pdf#9ca59c30578733b0 pp.as-drafted (first ingestion 2009-10); btech_env_y4_syllabus-cbcs_2019-20.pdf#c0bbcb3dacaaf505 pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_env_syllabus_2009-10.pdf; 2019-20: detailed syllabus ingested/verified from btech_env_y4_syllabus-cbcs_2019-20.pdf (unit1, unit2, unit3, unit4, unit5, P, sessional_ct, sessional_ta...)",
+    "notes": "Print quirks (btech_env_syllabus_2009-10.pdf): 'References' header printed on PDF p.28 with NO books listed under it (verified against page image) — printed-blank references. | Unit V text spans pages 27-28 ('Preparation of techno-economic feasibility report.' continues after page break). | Unit V printed WITHOUT a lecture-count marker (Units I-IV print '[8]'); earlier draft's trailing '[8]' on Unit V removed as non-printed. | Print quirks (btech_env_y4_syllabus-cbcs_2019-20.pdf): Printed code 'REV-075' on syllabus page (p.8); scheme table (p.2) prints 'REV075' under 'Elective -4' (Core Deptt., 3---1---0, 70/20/10/100, credit 4). | Subject name mismatch between scheme table ('Process Engineering and Plant Design') and detailed page ('PROCESS ENGINEERING COSTING AND PLANT DESIGN') — both printed, kept verbatim. | Unit-I printed with trailing comma 'Optimum design,' — kept verbatim. | No COs/K-levels printed in this document.",
+    "quality_flags": "PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010144",
+        "branch": "Environmental Engineering",
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

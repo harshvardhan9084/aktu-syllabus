@@ -1,0 +1,120 @@
+{
+  "data": {
+    "rr_id": "S1425",
+    "subject_id": "graph-theory",
+    "subject": "Graph Theory",
+    "subject_name_print": "Graph Theory",
+    "primary_code": "ECS-505",
+    "all_codes": [
+      "ECS-505"
+    ],
+    "code_history_all": "ECS-505 (2010-11)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 4,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Graphs, Sub graphs, some basic properties, various example of graphs & their sub graphs, walks, \npath & circuits, connected graphs, disconnected graphs and component, euler graphs, various \noperation on graphs, Hamiltonian paths and circuits, the traveling sales man problem."
+      },
+      {
+        "no": 2,
+        "text": "Trees and fundamental circuits, distance diameters, radius and pendent vertices, rooted and \nbinary trees, on counting trees, spanning trees, fundamental circuits, finding all spanning trees of \na graph  and a weighted graph, algorithms of primes, Kruskal and Dijkstra Algorithms."
+      },
+      {
+        "no": 3,
+        "text": "Cuts sets and cut vertices, some properties, all cut sets in a graph, fundamental circuits and cut \nsets, connectivity and separability, network flows \n\nPlaner graphs, combinatorial and geometric dual: Kuratowski graphs, detection of planarity, \ngeometric dual, Discussion on criterion of planarity, thickness and crossings."
+      },
+      {
+        "no": 4,
+        "text": "Vector space of a graph and vectors, basis vector, cut set vector, circuit vector, circuit and cut set \nsubspaces, Matrix representation of graph – Basic concepts; Incidence matrix, Circuit matrix, \nPath matrix, Cut-set matrix and Adjacency matrix. \n\nColoring, covering and partitioning of a graph, chromatic number, chromatic partitioning, \nchromatic polynomials, matching, covering, four  color problem \n\nDiscussion of Graph theoretic algorithm wherever required."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Deo, N, Graph theory with applications to Engineering and Computer Science, PHI"
+      },
+      {
+        "no": 2,
+        "book": "Gary Chartrand and Ping Zhang, Introduction to Graph Theory, TMH"
+      },
+      {
+        "no": 3,
+        "book": "Robin J. Wilson, Introduction to Graph Theory, Pearson Education"
+      },
+      {
+        "no": 4,
+        "book": "Harary, F, Graph Theory, Narosa"
+      },
+      {
+        "no": 5,
+        "book": "Bondy and Murthy: Graph theory and application. Addison Wesley."
+      },
+      {
+        "no": 6,
+        "book": "V. Balakrishnan, Schaum's Outline of Graph Theory, TMH"
+      },
+      {
+        "no": 7,
+        "book": "Geir Agnarsson, Graph Theory: Modeling, Applications and Algorithms, Pearson Education"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted",
+    "source_scheme_line": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (Graph Theory)",
+    "source_history": "btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 pp.as-drafted (first ingestion 2010-11)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_y3-4_syllabus_2010-11.pdf; W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_y3-4_syllabus_2010-11.pdf): Unit headings have inconsistent spacing: 'Unit -I', 'Unit- II', 'Unit -III', 'Unit -IV' | Misspelling 'Planer' for 'Planar' in Unit-III | Double space in 'four  color problem' | Inconsistent spacing in references list | Possibly 'primes' should be 'Prim's' in Unit-II | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W10c probe: no_header_above at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.2 | W10c2 probe: no_header_above at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.None | W10f probe: code_found_no_header at btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.2; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.8; btech_y3-4_syllabus_2010-11.pdf#b2009ce82c644c34 p.16",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_PUNCT_ARTIFACT;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

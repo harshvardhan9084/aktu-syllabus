@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S1483",
+    "subject_id": "hospital-operation-management",
+    "subject": "HOSPITAL OPERATION MANAGEMENT",
+    "subject_name_print": "HOSPITAL OPERATION MANAGEMENT",
+    "primary_code": "KMHC204",
+    "all_codes": [
+      "KMHC204"
+    ],
+    "code_history_all": "KMHC204 (2022-23)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Master of Business Administration",
+    "course_rr_id": "C0103",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": "2022-23",
+    "first_introduced_session": "2022-23",
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": "[\"To identify the important functions and its management inHospitals\", \"Tofamiliarisewiththesupportingservicesandprocurementmanagementof Hospitals\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Front Office - Admission – Billing – Medical Records – Ambulatory Care- Death in Hospital – Brought-in Dead - Maintenance and Repairs Bio Medical Equipment"
+      },
+      {
+        "no": 2,
+        "text": "Clinical Services - Clinical Departments – Out patient department (OPD) – Introduction – Location – Types of patients in OPD – Facilities – Flow pattern of patients – Training and Co-ordination; Radiology – Location – Layout – X-Ray rooms – Types of X-Ray machines – Staff - USG – CT – MRI –ECG."
+      },
+      {
+        "no": 3,
+        "text": "Supporting Services – House Keeping –Linen and Laundry, - Food Services - Central Sterile Supply Department (CSSD)"
+      },
+      {
+        "no": 4,
+        "text": "Facility Location and Layout importance of location, factors, general steps in location selection - Types of lay outs – product, process, service facility layout-Work standards, techniques of work measurement-Work sampling, calibration of hospital equipments. Productivity measures, value addition, capacity utilization, productivity – capital operations, HR incentives calculation, applications in hospital."
+      },
+      {
+        "no": 5,
+        "text": "Purchasing strategy process – organizing the purchasing function – financial aspects  of purchasing – tactical and operational applications in purchasing, Inventory Management:  valuation and accounting for inventory – physical location and control of inventory – planning  and replenishment concepts – protecting inventory; Value Management, Value  engineering,  valueanalysis."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Madhuri Sharma, Essentials For Hospital Support Services And Physical Infrastructure,"
+      },
+      {
+        "no": 2,
+        "book": "Sakharkar Bm, Principles Of Hospitals Administration And Planning, Jaypee"
+      },
+      {
+        "no": 3,
+        "book": "Francis Cm, Mario C De Souza, Hospital Administration, New Delhi, 2000"
+      },
+      {
+        "no": 4,
+        "book": "Prabhu Km, Sood Sk, Hospital Laboratory Services Organization and Management, Journal Of Academy Of Hospital Administration, 2(@) 1990"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a pp.as-drafted",
+    "source_scheme_line": "mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a pp.as-drafted (HOSPITAL OPERATION MANAGEMENT)",
+    "source_history": "mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a pp.as-drafted (first ingestion 2022-23)",
+    "change_note_vs_previous": "First ingestion (2022-23): verbatim from mba_healthcare-hospital_s2_syllabus_2022-23.pdf",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (mba_healthcare-hospital_s2_syllabus_2022-23.pdf): 'inHospitals' missing space in objective 1 | 'Tofamiliarisewiththesupportingservicesandprocurementmanagementof' run together in objective 2 | 'House Keeping –Linen' missing space after dash in Unit III | '2(@) 1990' odd @ character in reference 4 | Double spaces in Unit V text | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: no_header_above at mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a p.3 | W10c2 probe: no_header_above at mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a p.None | W10f probe: code_found_no_header at mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a p.3; mba_healthcare-hospital_s2_syllabus_2022-23.pdf#cd19c14e26a1c66a p.10",
+    "quality_flags": "reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0103",
+        "course": "Master of Business Administration",
+        "branch_rr_id": "B010302",
+        "branch": "MBA",
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

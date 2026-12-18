@@ -1,0 +1,106 @@
+{
+  "data": {
+    "rr_id": "S0906",
+    "subject_id": "distributed-system-lab",
+    "subject": "Distributed System Lab",
+    "subject_name_print": "DISTRIBUTED SYSTEM LAB",
+    "primary_code": "NCS-751",
+    "all_codes": [
+      "NCS-751",
+      "RCS751"
+    ],
+    "code_history_all": "NCS-751 (2016-17, sem-7) -> RCS751 (2019-20) - codes printed with detailed syllabus in btech_cse_y4_syllabus-cbcs_2019-20.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 50,
+      "sessional_total": 20,
+      "ese_te_pe": 50,
+      "total_marks": 70
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": "8",
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Simulate the functioning of Lamport’s Logical Clock in ‘C’."
+      },
+      {
+        "no": 2,
+        "exp": "Simulate the Distributed Mutual Exclusion in ‘C’."
+      },
+      {
+        "no": 3,
+        "exp": "Implement a Distributed Chat Server using TCP Sockets in ‘C’."
+      },
+      {
+        "no": 4,
+        "exp": "Implement RPC mechanism for a file transfer across a network in ‘C’"
+      },
+      {
+        "no": 5,
+        "exp": "Implement ‘Java RMI’ mechanism for accessing methods of remote systems."
+      },
+      {
+        "no": 6,
+        "exp": "Simulate Balanced Sliding Window Protocol in ‘C’."
+      },
+      {
+        "no": 7,
+        "exp": "Implement CORBA mechanism by using ‘C++’ program at one end and ‘Java program on the other."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted; btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted",
+    "source_scheme_line": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (DISTRIBUTED SYSTEM LAB)",
+    "source_history": "btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0 pp.as-drafted (first ingestion 2016-17); btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d pp.as-drafted (detailed syllabus ingested 2019-20)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_cse_syllabus_2016-17.pdf; 2019-20: detailed syllabus ingested/verified from btech_cse_y4_syllabus-cbcs_2019-20.pdf (L, T, sessional_ta, ese_te_pe, total_marks, lpu, codes+RCS751); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_cse_syllabus_2016-17.pdf): Scheme row (p.1) prints 'NCS-751 Distributed System *' with sessional CT '-', TA 20, Total 20, Exam 30, Total 50, Credit 1; CT cell printed '-' so sessional_ct omitted. | lab_intro_print: \"The following programs may be developed preferably on ‘UNIX’ platform:-A part from the above other problems may be  given as per Course Instructor.\" (typo '-A part' for 'Apart'; experiment 4 and 7 have no closing period/quote in print). | Scheme footnote (p.1) for this lab: '* At least 10 problems are to be considered based on corresponding theory course.' — the lab page itself prints only 7 problems. | No units/textbooks printed for this lab subject. | Print quirks (btech_cse_y4_syllabus-cbcs_2019-20.pdf): Scheme-only lab: no unit table/COs printed; experiments list only. | Experiment 7 has an unbalanced opening quote: '‘Java program on the other.' | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: no_print_found @ cited scheme docs scanned (btech_cse_y4_syllabus-cbcs_2019-20.pdf#e27c3cd6e59d042d, btech_cse_syllabus_2016-17.pdf#206f3f97648e72e0) — no printed scheme row recoverable",
+    "quality_flags": "w5_scheme_mismatch;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "7",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

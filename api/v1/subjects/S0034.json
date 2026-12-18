@@ -1,0 +1,114 @@
+{
+  "data": {
+    "rr_id": "S0034",
+    "subject_id": "advance-yarn-manufacture",
+    "subject": "ADVANCE YARN MANUFACTURE",
+    "subject_name_print": "ADVANCE YARN MANUFACTURE",
+    "primary_code": "RCT701",
+    "all_codes": [
+      "RCT701"
+    ],
+    "code_history_all": "RCT701 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Rotor Spinning: Principle of Operation; brief description of various components, formation of yarn; yarn withdrawal & winding; Limitation of rotor spinning process, Numerical calculation in Rotor spinning process"
+      },
+      {
+        "no": 2,
+        "text": "Friction Spinning: Principle of operation, brief description & process calculation of DREF  2& DREF – 3."
+      },
+      {
+        "no": 3,
+        "text": "Air Jet Spinning:Principle of formation of yarn in MurataAir jet spinning, Properties of Air jet spun yarn & the factor influencing  air jet spun yarn."
+      },
+      {
+        "no": 4,
+        "text": "Brief discussion on Plyfil spinning system. Study of Principle ofoperation • Self Twist Spinning • Twist less Spinning. • Wrap Spinning Properties of yarn and limitation of these spinning systems."
+      },
+      {
+        "no": 5,
+        "text": "Textured yarn technology, various methods used for Texturing  like Airjet and False twist process."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Eric Oxtoby, Spun Yarn Technology, Butterworths, London"
+      },
+      {
+        "no": 2,
+        "book": "R. V. MahendraGowda, New Spinning Systems, NCUTE Publications"
+      },
+      {
+        "no": 3,
+        "book": "W. Klein, New Spinning systems"
+      },
+      {
+        "no": 4,
+        "book": "Textured Yarn Technology, by J.W.S. Hearle"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (4 RCT701 ADVANCE YARN MANUFACTURE Core Deptt. 3—1---0 70 20 10 100 4)",
+    "source_history": "btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf#fe2cf38bfff60b34 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'B. TECH 4th YEAR Carpet & Textile Technology' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); B13 program-year repair (2026-10-31T02:41:07+00:00): merge-time default '2' contradicted the establishing doc's printed year; set '4' from the same cover evidence (repair_b13_branch_scope.py)",
+    "notes": "Print quirks (btech_carpet-textile_y4_syllabus-cbcs_2019-20.pdf): Detailed page heading (p.9) prints title-case 'Advance Yarn Manufacture' with 'L:T:P::3:1:0 CREDIT 4'; scheme row prints 'ADVANCE YARN MANUFACTURE' | Unit-IV prints bullet lines (Self Twist Spinning / Twist less Spinning. / Wrap Spinning) inline — kept verbatim with bullet chars | Unit lecture prints [8]x5 total 40 while 'Grand total lectures required=42' is printed | References header prints 'References-' (hyphen) | Typos kept verbatim: 'Principle ofoperation', 'MahendraGowda'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "data": {
+    "rr_id": "S2471",
+    "subject_id": "production-technology-and-agricultural-machineries",
+    "subject": "Production Technology and Agricultural Machineries",
+    "subject_name_print": "Production Technology and Agricultural Machineries",
+    "primary_code": null,
+    "all_codes": [
+      "EAG-028"
+    ],
+    "code_history_all": "NAG-023 (2015-16, sem-6); NAG-023 (2015-16, sem-6 print) — token REPRINTED by the 2016-17 y4 document on its detail pages for a different subject (document-level code reuse across sessions); ownership moved to the newer print per CODE-REASSIGNED-ACROSS-SESSIONS semantics; the newer subject row is appended by B08 (CRON-20261030-B08). -> EAG-028 () - codes printed with detailed syllabus in btech_ag_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 2,
+    "T": 1,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Critical appraisal in production of Agricultural Machinery; Modelling and stress analysis of Machinery parts by using standard software;"
+      },
+      {
+        "no": 2,
+        "text": "Advances in material used for tractor & Agril. Machinery. Cutting tools including CNC tools and finishing tools. Advanced manufacturing techniques like powder metallurgy, EDM (Electro-Discharge Machining),"
+      },
+      {
+        "no": 3,
+        "text": "Heat Treatment of steels including pack carburizing, shot pining process, chemical vapour deposition (CVD) etc. Limits, Fits & Tolerances, Jigs & Fixtures, Microstructure Analysis."
+      },
+      {
+        "no": 4,
+        "text": "Industrial lay-out planning, Quality management,. Economics of process selection. Techno-Economic feasibility of Project Report. Selection of Standard/ critical components. Case studies of manufacturing of agril. machinery. CNC controllers for machine tools. CNC programming."
+      },
+      {
+        "no": 5,
+        "text": "Servo motors, drives & controllers, CNC controllers for machine tools. CNC programming. \nAssembly and plant automation. Storage and transportation."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted; btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted",
+    "source_scheme_line": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (Production Technology and Agricultural Machineries)",
+    "source_history": "btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf#69b6c3c47a3fbcb0 pp.as-drafted (first ingestion 2015-16); btech_ag_syllabus.pdf#d653fca183edc5fb pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf; PATCH-B08-COLLISION: NAG-023 ownership moved to the 2016-17 reprint row (evidence: 02_btech_ag_y4_syllabus_2016-17 detail pages; backup pre_baseline_patch_2026-10-30T142103p0000.csv); : detailed syllabus ingested/verified from btech_ag_syllabus.pdf (backfill-unit5, codes+EAG-028, units_count=5)",
+    "notes": "Print quirks (btech_ag_y3s5-6_scheme-syllabus_2015-16.pdf): Elective-II paper (AG-II group [2-1-0]); syllabus page prints credit notation '3(2+1)'. | Only four units printed (UNIT- I..IV); no Unit-V printed for this subject. | Typos kept verbatim: 'shot pining process' (Unit-III); 'Quality management,.' (Unit-IV). | PATCH-B08-COLLISION: ownership token NAG-023 moved to the newer-session reprint row; this row keeps its name/history identity; NOW CODELESS (printed token reused by the newer document) — needs_review | Print quirks (btech_ag_syllabus.pdf): Unit II begins with a leading space before 'Advances' | Unit IV contains 'Quality management,.' with a stray comma before the period | No semester heading is printed for this subject; it appears between ELECTIVE II and ELECTIVE III sections | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010102",
+        "branch": "Agricultural Engineering",
+        "semester_slots": "6",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

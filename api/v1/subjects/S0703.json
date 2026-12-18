@@ -1,0 +1,140 @@
+{
+  "data": {
+    "rr_id": "S0703",
+    "subject_id": "cryptography-and-network-security-lab",
+    "subject": "CRYPTOGRAPHY AND NETWORK SECURITY LAB",
+    "subject_name_print": "CRYPTOGRAPHY AND NETWORK SECURITY LAB | detailed-doc print: BCIT751         CRYPTOGRAPHY and NETWORK SECURITY\nLAB | detailed-doc print: CRYPTOGRAPHY and NETWORK SECURITY LAB",
+    "primary_code": "BCIT751",
+    "all_codes": [
+      "BCIT751",
+      "BCCS651",
+      "NIT-751"
+    ],
+    "code_history_all": "BCIT751 (2025-26, sem-7) -> BCCS651 (2024-25) - codes printed with detailed syllabus in btech_cse-cyber-security_y3_syllabus_2024-25.pdf -> NIT-751 (2016-17) - codes printed with detailed syllabus in btech_it_syllabus_2016-17.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2025-26",
+    "first_introduced_session": "2025-26",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain security concepts, Ethics in Network Security. Identify and classify various attacks and explain the same."
+      },
+      {
+        "no": 2,
+        "text": "Compare and contrast symmetric and asymmetric encryption systems and their vulnerability to various attacks."
+      },
+      {
+        "no": 3,
+        "text": "Comprehend and apply authentication, email security, web security services and mechanisms."
+      },
+      {
+        "no": 4,
+        "text": "Distinguish and explain different protocol like SSL, TLS Vis-à-vis their applications"
+      },
+      {
+        "no": 5,
+        "text": "Explain the role of third-party agents in the provision of authentication services."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K2\", \"K1\", \"K3\", \"K2\"]",
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Write a C program that contains a string(char pointer) with a value \\Hello World’.The programs should XOR each character in this string with 0 and display the result."
+      },
+      {
+        "no": 2,
+        "exp": "Write a C program that contains a string (char pointer) with a value \\Hello World’. The program should AND or and XOR each character in this string with 127 and display the result."
+      },
+      {
+        "no": 3,
+        "exp": "Write a Java program to perform encryption and decryption using the following algorithms: a. Ceaser Cipher b. Substitution Cipher c. Hill Cipher."
+      },
+      {
+        "no": 4,
+        "exp": "Write a Java program to implement the DES algorithm logic."
+      },
+      {
+        "no": 5,
+        "exp": "Write a C/JAVA program to implement the Blowfish algorithm logic."
+      },
+      {
+        "no": 6,
+        "exp": "Write a C/JAVA program to implement the Rijndael algorithm logic."
+      },
+      {
+        "no": 7,
+        "exp": "1) Write the RC4 logic in Java Using Java Cryptography, encrypt the text “Hello world” using Blowfish. Create your own key using Java key tool. 2)Write a Java program to implement RSA Algorithm."
+      },
+      {
+        "no": 8,
+        "exp": "Implement the Diffie-Hellman Key Exchange mechanism using HTML and JavaScript. Calculate the message digest of a text using the SHA-1 algorithm in JAVA."
+      },
+      {
+        "no": 9,
+        "exp": "Calculate the message digest of a text using the MD5 algorithm in JAVA."
+      },
+      {
+        "no": 10,
+        "exp": "Write a java program for Knapsack using Dynamic Programming based solution."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted; btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted; btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted",
+    "source_scheme_line": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (CRYPTOGRAPHY AND NETWORK SECURITY LAB)",
+    "source_history": "btech_csbs_y4_syllabus_2025-26.pdf#1f7976d962297c2e pp.as-drafted (first ingestion 2025-26); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y4_syllabus_2025-26.pdf#565a958b9308f85c pp.as-drafted (detailed syllabus ingested 2025-26); btech_electronics-computer_y4_syllabus_2025-26.pdf#c13812a949129a3d pp.as-drafted (detailed syllabus ingested 2025-26); btech_it_syllabus_2016-17.pdf#3f83735be23e91f4 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2025-26): verbatim from btech_csbs_y4_syllabus_2025-26.pdf; 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (codes+BCCS651); 2025-26: detailed syllabus ingested/verified from btech_cse-iot_y4_syllabus_2025-26.pdf (L, T, kls, name_print); 2025-26: detailed syllabus ingested/verified from btech_electronics-computer_y4_syllabus_2025-26.pdf (name_print); 2016-17: detailed syllabus ingested/verified from btech_it_syllabus_2016-17.pdf (codes+NIT-751); W2 book-entry hygiene per RULES §6b (BOOK_NUMART) — before-forms in corrections_json; W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_csbs_y4_syllabus_2025-26.pdf): Detailed section is a numbered experiment list under 'DETAILED SYLLABUS' (no unit/lecture table); no L-T-P string printed in the detailed section — L0 T0 P2 taken from printed scheme row p.2 | Experiments 1-2 print '\\Hello World’' with a stray backslash and unmatched quote; exp 1 prints '.The' without space; kept verbatim | Print typos kept verbatim: 'Ceaser Cipher' (exp 3), 'AND or and XOR' (exp 2), '2)Write' (exp 7) | Printed lab note: 'Note: The Instructor may add/delete/modify/tune experiments' | Scheme table (p.2) prints name as 'Cryptography and Network Security LAB'; p.8 heading prints all-caps 'CRYPTOGRAPHY AND NETWORK SECURITY LAB' | Print quirks (btech_cse-cyber-security_y3_syllabus_2024-25.pdf): Experiments 1-2 print '\\Hello World’' — a backslash opening-quote artifact with a closing right-quote (as printed). | Experiment 2 prints 'should AND or and XOR each character' (as printed). | Experiments 3 and 4: the printed list splits '3 using the following algorithms:' / 'Ceaser Cipher b) Substitution Cipher c) Hill Cipher.' across a stray page-number '3' and without an 'a)' marker for 'Ceaser Cipher' — transcribed verbatim; 'Ceaser' (for Caesar) kept verbatim. | Experiment 10 prints a stray '9' mid-sentence: 'Key Exchange mechanism 9 using HTML and JavaScript' and 'other party (bob)' (lowercase bob) — kept verbatim. | Experiment 9 prints 'RSA Algoithm' (for Algorithm) — kept verbatim. | Experiment 11 prints 'SHA-1algorithm' run together (as printed). | CO4 prints 'Students will use...' and CO5 begins lowercase 'students will learn...' — as printed. | The open-source-tools suggestion line is printed TRUNCATED: '...should be preferred to conduct the lab' with no tool list (as printed). | Print quirks (btech_cse-iot_y4_syllabus_2025-26.pdf): p.8 heading printed on two lines: 'BCIT751         CRYPTOGRAPHY and NETWORK SECURITY' / 'LAB' (title casing inconsistent: 'and' lowercase) — verbatim | p.8 detailed syllabus is a printed experiments list (no Units); no L-T-P line printed on the detailed page — L-T-P 0-0-2, credit and marks taken from the p.2 scheme row (L 0 T 0 P 2, PS 50, PE 50, Total 100, Credit 1) | p.8 experiments 1-2 print '\\Hello World’' (backslash instead of an opening quote) and experiment 1 runs 'World’.The' (no space after the period) — verbatim; experiment 7 uses proper curly quotes ('“Hello world”') | p.8 experiment 3 prints 'Ceaser Cipher' (for Caesar) — verbatim | p.8 experiments 7 and 8 carry nested sub-numbering inside the experiment ('1)'/'2)Write' and '1.'/'2.') — verbatim | p.8 experiment 7 prints '2)Write' (no space); experiment 10 prints lowercase 'java' — verbatim | p.8 prints 'Note: The Instructor may add/delete/modify/tune experiments' after the list — recorded in notes_print | Print quirks (btech_electronics-computer_y4_syllabus_2025-26.pdf): Heading (p.8) prints 'BCIT751         CRYPTOGRAPHY and NETWORK SECURITY' on one line and 'LAB' on the next, in mixed case 'CRYPTOGRAPHY and NETWORK SECURITY' — kept verbatim; scheme table (p.2) prints 'Cryptography and Network Security LAB'. | No L-T-P line is printed under DETAILED SYLLABUS for the lab; periods 0-0-2, Credit 1 and marks (PS 50, PE 50, Total 100, CT/TA/Total blank) are from the scheme table row 4 (p.2). | Experiments 1-2 print '\\Hello World'' with a stray backslash; exp 1 prints 'World’.The' (missing space); exp 2 prints 'AND or and XOR' — kept verbatim. | Experiment 3 prints 'Ceaser Cipher' (for Caesar) — kept verbatim. | Printed note after experiments: 'Note: The Instructor may add/delete/modify/tune experiments'. | Scheme row prints Subject Learning Mode 'Offline'. | Print quirks (btech_it_syllabus_2016-17.pdf): Preamble printed: 'The following programs should be implemented preferably on ‘UNIX’ platform using ‘C’ language (for 1-5) and other standard utilities available with ‘UNIX’ systems (for 6-8) :-'. | Printed list runs to 9 numbered lines, but preamble scopes C programs to 1-5 and | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_NUMART;corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010120",
+        "branch": "Computer Science and Business System",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

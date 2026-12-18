@@ -1,0 +1,186 @@
+{
+  "data": {
+    "rr_id": "S0800",
+    "subject_id": "design-and-analysis-of-algorithm-lab",
+    "subject": "Design and Analysis of Algorithm Lab",
+    "subject_name_print": "DESIGN AND ANALYSIS OF ALGORITHM LAB | detailed-doc print: Design and Analysis of Algorithm Lab (BCS553) | detailed-doc print: BCS553 Design and Analysis of Algorithm Lab | detailed-doc print: DESIGN AND ANALYSIS OF ALGORITHM LAB | detailed-doc print",
+    "primary_code": "BCS553",
+    "all_codes": [
+      "BCS553",
+      "KCS553",
+      "BCS553H",
+      "RCS-552",
+      "KECZ-653"
+    ],
+    "code_history_all": "KCS553 'Design and Analysis of Algorithm Lab' (2022-23 CSE-AI, sem-5, 0-0-2, 1 cr) - first print in registry (distinct from KCS353 Discrete Structure & Logic Lab); BCS553 (2024-25 AIML, sem-5 lab slot, 0-0-2, 1 cr) - latest print -> BCS553H (2024-25) - codes printed with detailed syllabus in btech_cse_y3_syllabus-hindi_2024-25.pdf -> RCS-552 (2018-19) - codes printed with detailed syllabus in btech_cse_y3_syllabus_2018-19.pdf -> KECZ-653 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "lab",
+    "subject_type_norm": "lab",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2024-25",
+    "first_introduced_session": "2022-23",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": 50,
+      "ese_te_pe": 50,
+      "total_marks": 100
+    },
+    "evaluation_note": "2024-25 AIML lab pattern: End Semester PS 50 + TE 50, total 100, no sessional cells printed, 1 cr.",
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand and implement algorithm to solve problems by iterative approach."
+      },
+      {
+        "no": 2,
+        "text": "Understand and implement algorithm to solve problems by divide and conquer approach."
+      },
+      {
+        "no": 3,
+        "text": "Understand and implement algorithm to solve problems by Greedy algorithm approach."
+      },
+      {
+        "no": 4,
+        "text": "Understand and analyze algorithm to solve problems by Dynamic programming, backtracking."
+      },
+      {
+        "no": 5,
+        "text": "Understand and analyze the algorithm to solve problems by branch and bound approach."
+      }
+    ],
+    "co_kls": "[\"K2/K3\", \"K2/K5\", \"K2/K5\", \"K2/K4\", \"K3/K4\"]",
+    "units_count": 0,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Program for Recursive Binary & Linear Search."
+      },
+      {
+        "no": 2,
+        "exp": "Program for Heap Sort."
+      },
+      {
+        "no": 3,
+        "exp": "Program for Merge Sort."
+      },
+      {
+        "no": 4,
+        "exp": "Program for Selection Sort."
+      },
+      {
+        "no": 5,
+        "exp": "Program for Insertion Sort."
+      },
+      {
+        "no": 6,
+        "exp": "Program for Quick Sort."
+      },
+      {
+        "no": 7,
+        "exp": "Knapsack Problem using Greedy Solution"
+      },
+      {
+        "no": 8,
+        "exp": "Perform Travelling Salesman Problem"
+      },
+      {
+        "no": 9,
+        "exp": "Find Minimum Spanning Tree using Kruskal’s Algorithm"
+      },
+      {
+        "no": 10,
+        "exp": "Implement N Queen Problem using Backtracking"
+      },
+      {
+        "no": 11,
+        "exp": "Sort a given set of n integer elements using Quick Sort method and compute its time complexity. Run the program for varied values of n> 5000 and record the time taken to sort. Plot a graph of the time taken versus non graph sheet. The elements can be read from a file or can be generated using the random number generator. Demonstrate using Java how the divide and- conquer method works along with its time complexity analysis: worst case, average case and best case."
+      },
+      {
+        "no": 12,
+        "exp": "Sort a given set of n integer elements using Merge Sort method and compute its time complexity. Run the program for varied values of n> 5000, and record the time taken to sort. Plot a graph of the time taken versus non graph sheet. The elements can be read from a file or can be generated using the random number generator. Demonstrate how the divide and- conquer method works along with its time complexity analysis: worst case, average case and best case."
+      },
+      {
+        "no": 13,
+        "exp": "13.6. Implement, the 0/1 Knapsack problem using (a) Dynamic Programming method (b) Greedy method."
+      },
+      {
+        "no": 14,
+        "exp": "From a given vertex in a weighted connected graph, find shortest paths to other vertices using Dijkstra's algorithm."
+      },
+      {
+        "no": 15,
+        "exp": "Find Minimum Cost Spanning Tree of a given connected undirected graph using Kruskal's algorithm. Use Union-Find algorithms in your program."
+      },
+      {
+        "no": 16,
+        "exp": "Find Minimum Cost Spanning Tree of a given undirected graph using Prim’s algorithm."
+      },
+      {
+        "no": 17,
+        "exp": "Write programs to (a) Implement All-Pairs Shortest Paths problem using Floyd's algorithm. (b) Implement Travelling Sales Person problem using Dynamic programming."
+      },
+      {
+        "no": 18,
+        "exp": "Design and implement to find a subset of a given set S = {Sl, S2, ....Sn} of n positive integers whose SUM is equal to a given positive integer d. For example, if S ={1, 2, 5, 6, 8} and d= 9, there are two solutions {1,2,6}and {1,8}. Display a suitable message, if the given problem instance doesn't have a solution."
+      },
+      {
+        "no": 19,
+        "exp": "Design and implement to find all Hamiltonian Cycles in a connected undirected Graph G of n vertices using backtracking principle."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.23; B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted; B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted; btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted; btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted; btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted; btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted; btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted; btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted; btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted; btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted; btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted; btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted; btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted; btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted; btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted; btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted; btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted",
+    "source_scheme_line": "B.Tech. Arttificial Intelligence & Machine Learning Syllabus 3rd year 2024-25.pdf#65731720e3822273 p.2 SN-8 (0-0-2 / PS 50 + TE 50 / 100 / 1 cr)",
+    "source_history": "2022-23 print: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e pp.20-21 (text re-printed identically in 2024-25); 2022-23 scheme line: B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#09291fd4fad1262e p.2 SN-8 (0-0-2 / PS 25 + TE 25 / 50 / 1 cr); B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf#7d6a8a1f4b44410b pp.as-drafted (detailed syllabus ingested 2022-23); B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf#4c68b6c7156c50d2 pp.as-drafted (detailed syllabus ingested 2022-23); btech_ai-ds_y3_syllabus_2024-25.pdf#a7d5f5ba6ae045e2 pp.as-drafted (detailed syllabus ingested 2024-25); btech_ce-cst-cse_y3_syllabus_2024-25.pdf#3a7ea7b8a35eecac pp.as-drafted (detailed syllabus ingested 2024-25); btech_csd_y3_syllabus_2024-25.pdf#829a3843b2605d88 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ai_y3_syllabus_2024-25.pdf#be44ca7c47b1a97b pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-aiml_y3_syllabus-rev_2022-23.pdf#96ef8fe20245aef4 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-aiml_y3_syllabus_2024-25.pdf#0305426022b7cdee pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-cyber-security_y3_syllabus_2024-25.pdf#fc3ef7939b690319 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-ds_y3_syllabus_2024-25.pdf#f0fbf6e11427831c pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse-iot_y3_syllabus-rev_2022-23.pdf#8b30bb16dfd71134 pp.as-drafted (detailed syllabus ingested 2022-23); btech_cse-iot_y3_syllabus_2024-25.pdf#93269292c5071ade pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus-hindi_2024-25.pdf#f5bf783e8828b858 pp.as-drafted (detailed syllabus ingested 2024-25); btech_cse_y3_syllabus_2018-19.pdf#2844f6c7e7054c18 pp.as-drafted (detailed syllabus ingested 2018-19); btech_cse_y3_syllabus_2020-21.pdf#83d30b67c88b7036 pp.as-drafted (detailed syllabus ingested 2020-21); btech_csit-ce-it_y3_syllabus_2024-25.pdf#e412618171c1ae34 pp.as-drafted (detailed syllabus ingested 2024-25); btech_csit-it_y3_syllabus_2020-21.pdf#4484f0f7cf9835b1 pp.as-drafted (detailed syllabus ingested 2020-21); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_it_structure-syllabus_2018-19.pdf#a9045b7f3020dadd pp.as-drafted (detailed syllabus ingested 2018-19)",
+    "change_note_vs_previous": "First ingestion (2022-23 CSE-AI doc): new lab row (19 printed experiments).; v6 merge (2024-25 AIML doc): code KCS553 -> BCS553; scheme re-weighted to CT 20 + TA 10 / TE 70 / 100; branch += Artificial Intelligence & Machine Learning; 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf (no field changes; provenance/history extended); 2022-23: scheme-line corroboration from B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf (no field changes; provenance/history extended); course_name canonized to BTech (RULES §1b canon; verbatim variant recorded here); 2024-25: detailed syllabus ingested/verified from btech_ai-ds_y3_syllabus_2024-25.pdf (experiments, kls); 2024-25: detailed syllabus ingested/verified from btech_ce-cst-cse_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_csd_y3_syllabus_2024-25.pdf (co1, co2, co3, co4, co5, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ai_y3_syllabus_2024-25.pdf (experiments, name_print); 2022-23: scheme-line corroboration from btech_cse-aiml_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-aiml_y3_syllabus_2024-25.pdf (ese_te_pe, experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-cyber-security_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse-ds_y3_syllabus_2024-25.pdf (experiments, name_print); 2022-23: scheme-line corroboration from btech_cse-iot_y3_syllabus-rev_2022-23.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_cse-iot_y3_syllabus_2024-25.pdf (experiments, name_print); 2024-25: detailed syllabus ingested/verified from btech_cse_y3_syllabus-hindi_2024-25.pdf (co1, co2, co3, co4, co5, experiments, name_print, codes+BCS553H); 2018-19: detailed syllabus ingested/verified from btech_cse_y3_syllabus_2018-19.pdf (codes+RCS-552); 2020-21: scheme-line corroboration from btech_cse_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2024-25: detailed syllabus ingested/verified from btech_csit-ce-it_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, experiments, name_print); 2020-21: scheme-line corroboration from btech_csit-it_y3_syllabus_2020-21.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (codes+KECZ-653); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (experiments, kls, name_print); 2018-19: scheme-line corroboration from btech_it_structure-syllabus_2018-19.pdf (no field changes; provenance/history extended); W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json; W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json; W9b(W9b/SCHEME_LATEST_PRINT): primary-field correction per RULES §6b — before-form preserved in corrections_json; W10a2 book-field write-back repair per RULES §6b — non-persisted W6/W10a JF edits actually applied; before-forms in corrections_json",
+    "notes": "Item 13 is printed with a stray '13.6.' enumeration (verified on the page image) - recorded as experiment no.13; the stray '6.' is a print artifact. Printed note: 'The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + tools line '( C, C++ etc)'.; 2024-25 print DROPS the 2022-23 stray '13.6.' token (item 13 now clean) - experiment number 14 is absent from BOTH prints (13 jumps to 15); 19 items as printed, kept un-renumbered. | Print quirks (B.Tech._3rd_Yr_CSE(AI)_2022_23_revised_.pdf): Lab subject: curriculum-table row prints L-T-P 0-0-2, PS 25, PE 25, Total 50, Credit 1; no L-T-P printed on the subject's own pages. | The subject's own header prints the code with a dash: 'KCS-553' (normalized to KCS553 in codes). | Experiment 13 prints '13.6. Implement , the 0/1 Knapsack problem using' (stray '6.' after the list number); kept verbatim in the experiment text. | Experiments 11-12 print 'divide and- conquer' (stray hyphen spacing); kept verbatim. | A printed 'Note: The Instructor may add/delete/modify/tune experiments...' + '( C, C++ etc)' open-source-tools line follows the list (recorded verbatim in draft non_subject_rows, kind lab_note). | Print quirks (B.Tech._3rd_Yr_CSE(DS)_2022_23_revised_.pdf): Experiment 13 is printed with doubled numbering '13.6.' ('13.6. Implement , the 0/1 Knapsack problem using') - verbatim (p.24). | Lab has no L-T-P print of its own in the detailed syllabus; 0-0-2, PS/PE 25/25, Total 50, Credit 1 recorded from its own printed scheme row (p.2). | Printed note (p.24): 'Note: The Instructor may add/delete/modify/tune experiments, wherever he/she feels in a justified manner' + open-source-tools line '( C, C++ etc)' - recorded in non_subject_rows. | Print quirks (btech_ai-ds_y3_syllabus_2024-25.pdf): p.25 experiment 17 prints 'Write programs t:' (typo, kept verbatim). | p.25 experiments 11/12 print 'divide and- conquer' and 'Plot a graph of the time taken versus non graph sheet' (typos, kept verbatim). | p.25 experiment 18 prints 'S = {Sl, S2,. ... ,Sn}' and '{1,2,6}and {1,8}' (spacing typos, kept verbatim). | No instructor note printed on p.25. | Print quirks (btech_ce-cst-cse_y3_syllabus_2024-25.pdf): Experiment 13 prints a stray '6.' inside the item ('13. 6. Implement , the 0/1 Knapsack problem using') - kept verbatim. | Experiments 11-12 print 'divide and- conquer' (hyphen displaced) and 'versus non graph sheet' - kept verbatim. | Print quirks (btech_csd_y3_syllabus_2024-25.pdf): Experiment 13 prints stray prefix '6.' ('13. 6. Implement , the 0/1 Knapsack problem using') — kept verbatim. | Experiments 11-12 print 'divide and- conquer' (hyphen artifact) — kept verbatim. | Scheme row (p.2) prints L0 T0 P2, marks '50 50 100', Credit 1. | Print quirks (btech_cse-ai_y3_syllabus_2024-25.pdf): Experiment 13 prints list number as '13.6.' (stray '6.'); recorded as item 13 with the printed text kept verbatim | Experiments 11/12 print 'versus non graph sheet' and 'divide and- conquer' kept verbatim; experiment 15 'Union- Find' hyphen line-break kept | Experiment list runs across pp.25-26 (items 1-9 on p.25, 10-19 on p.26); printed note on p.26 recorded in non_subject_rows | Print quirks (btech_cse-aiml_y3_syllabus-rev_2022-23.pdf): Experiment 13 prints a doubled serial '13.6. Implement , the 0/1 Knapsack problem using' (kept verbatim; stray '6.' and space before comma) | Experiments 11 and 12 print 'divide and- conquer' (kept verbatim); experiment 18 prints 'S = {Sl, S2,.....,Sn}' (Sl/S2 for S1/S2) and '{1,2,6}and {1,8}' without space (kept verbatim) | Print quirks (btech_cse-aiml_y3_syllabus_2024-25.pdf): Experiments 11/12 print 'divide and- conquer' with a misplaced space after the hyphen — kept verbatim. | Experiment 13 prints 'Implement, the 0/1 Knapsack problem using;' (comma after 'Implement', semicolon after 'using') — kept verbatim. | Experiment 18 prints 'S2,. .... ,Sn' and '{1,2,6}and {1,8}' with irregular spacing/punctuation — kept verbatim. | No lab note  | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json) | W9b scheme adjudication (latest print wins / print-proved extraction error)",
+    "quality_flags": "KLS_MISSING;corrected_BOOK_SPACECOMMA;corrected_PUNCT_ARTIFACT;corrected_KLS_FORMAT_NORMALIZE;w5_scheme_mismatch;corrected_W9b/SCHEME_LATEST_PRINT;corrected_PUNCT_ARTIFACT;corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010128",
+        "branch": "Computer Science and Engineering (Artificial Intelligence)",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010105",
+        "branch": "Artificial Intelligence and Machine Learning",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "data": {
+    "rr_id": "S2123",
+    "subject_id": "optical-communication",
+    "subject": "Optical Communication",
+    "subject_name_print": "OPTICAL COMMUNICATION | detailed-doc print: OPTICAL COMMUNICATION SYSTEM | detailed-doc print: OPTICAL COMMUNICATION SYSTEM (BECZ051) | detailed-doc print: OPTICAL COMMUNICATION",
+    "primary_code": "KEC-058",
+    "all_codes": [
+      "KEC-058",
+      "BEC-057",
+      "REC075",
+      "EEC 701",
+      "NEC 701",
+      "REN080",
+      "KECZ-053",
+      "BECZ051"
+    ],
+    "code_history_all": "KEC-058 (2020-21, sem-5) -> BEC-057 (2024-25) - codes printed with detailed syllabus in btech_ece_y3_syllabus_2024-25.pdf -> REC075 (2019-20) - codes printed with detailed syllabus in btech_ece_y4_syllabus-rev_2019-20.pdf -> EEC 701 (2011-12) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2011-12.pdf -> NEC 701 (2016-17) - codes printed with detailed syllabus in btech_ece_y4_syllabus_2016-17.pdf -> REN080 (2019-20) - codes printed with detailed syllabus in btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf -> KECZ-053 (2021-22) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2021-22.pdf -> BECZ051 (2024-25) - codes printed with detailed syllabus in btech_electronics-computer_y3_syllabus_2024-25.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Define and explain the basic concepts and theory of optical communication."
+      },
+      {
+        "no": 2,
+        "text": "Describe the signal losses with their computation and dispersion mechanism occurring inside the optical fiber cable."
+      },
+      {
+        "no": 3,
+        "text": "Differentiate the optical sources used in optical communication with their comparative study."
+      },
+      {
+        "no": 4,
+        "text": "Identify different optical components on receiver side; assemble them to solve real world problems related to optical communication systems."
+      },
+      {
+        "no": 5,
+        "text": "Evaluate the performance of an optical receiver to get idea about power budget and ultimately be an engineer with adequate knowledge in optical domain."
+      }
+    ],
+    "co_kls": "[\"K3\", \"K3\", \"K2\", \"K2\", \"K3\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction to Optical Communication: Optical Spectral Band with Operating \nWindows, General Communication System, Optical Communication System with its \nadvantages. \nOptical Fiber Waveguides: Ray Theory of Transmission with TIR, Acceptance Angle, \nNumerical Aperture and Skew Rays, Electromagnetic Mode Theory for Optical Propagation, \nModes in a Planar Guide, Phase and Group Velocity, Phase Shift with Total Internal \nReflection, Evanescent Field, Goos-Haenchen Shift, Cylindrical Fiber Modes, \nMode Coupling, Step Index fibers Vs Graded Index fibers, Single Mode Fibers- Cut off \nwavelength, MFD & Spot Size."
+      },
+      {
+        "no": 2,
+        "text": "Signal Loss in Optical Fibers: Attenuation, Material Absorption Losses (Intrinsic and \nExtrinsic absorption), types of Linear and Non-Linear Scattering Losses, Fiber Bending \nLosses, Kerr Effect. \nDispersion: Introduction with its types: Chromatic / Intramodal Dispersion (Material and \nWaveguide Dispersion), Intermodal dispersion (for MSI and MGI fibers), Overall (Total) \nFiber Dispersion in Multimode and Singe Mode Fiber, Dispersion Modified Single Mode \nFibers, Polarization & Fiber Birefringence."
+      },
+      {
+        "no": 3,
+        "text": "Optical Sources: LEDs-Introduction to LEDs & Materials used for fabrication, LED \nPower and Efficiency, LED Structures, LED Characteristics, Modulation Bandwidth. \nLaser Diodes-Introduction, Optical Feedback & Laser Oscillations, \nResonant \nFrequencies, Laser Modes, and Threshold Condition for Laser Oscillation, Laser Diode \nRate Equations, Semiconductor injection Laser- Efficiency, Laser Single Mode operation, \nReliability of LED & ILD."
+      },
+      {
+        "no": 4,
+        "text": "Power Launching in Fiber: Source to Fiber Power Launching and Coupling Techniques, \nPower Launching Vs Wavelength, Equilibrium Numerical Aperture. \nPhoto Detectors: Introduction, Physical Principles of Photodiodes: The PIN Photo \nDetector, Avalanche Photodiodes, Temperature Effect on Avalanche Gain, Detector \nResponse Time, Photo Detector Noise: Noise Sources, Signal to Noise Ratio, Comparison \nof Photo Detectors, Fundamental Receiver Operation with Digital Signal Transmission."
+      },
+      {
+        "no": 5,
+        "text": "Digital Receiver Performance: Probability of Error / BER, Receiver Sensitivity & The \nQuantum Limit, Error Control Techniques, Eye Diagram Pattern Features, Coherent \nDetection: Homodyne Detection and Heterodyne Detection, Digital links: Point to Point \nLinks, Power Penalties, Multichannel & Multiplexing Transmission Techniques, basic \nconcept of Free Space Optics (FSO) based Communication System."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "John M. Senior, “Optical Fiber Communications”, Pearson, 3rd Edition, 2010."
+      },
+      {
+        "no": 2,
+        "book": "Gerd Keiser, “Optical Fiber Communications”, McGraw Hill, 5th Edition, 2013."
+      },
+      {
+        "no": 3,
+        "book": "Govind P. Agrawal, “Fiber Optic Communication Systems”, John Wiley, 3rd Edition, 2004."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted; btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted; btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted; btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted; btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted; btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted; btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34; btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted; btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32; btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted; btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted",
+    "source_scheme_line": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (OPTICAL COMMUNICATION)",
+    "source_history": "btech_ece_syllabus_2020-21.pdf#6f590e0fe178d517 pp.as-drafted (first ingestion 2020-21); btech_ece_y3_syllabus_2024-25.pdf#3559fa634ed9fdab pp.as-drafted (detailed syllabus ingested 2024-25); btech_act_y3_syllabus-rev_2025-26.pdf#328fc29743da6525 (recovered from the technical-communication wrong-merge, B21 repair); btech_ece_y4_syllabus-rev_2019-20.pdf#b875786af75ea86d pp.as-drafted (detailed syllabus ingested 2019-20); btech_ece_y4_syllabus_2011-12.pdf#cd8250b44c898bd0 pp.as-drafted (detailed syllabus ingested 2011-12); btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (detailed syllabus ingested 2016-17); btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf#18fce1778aaeb500 pp.as-drafted (detailed syllabus ingested 2019-20); btech_ei_syllabus_2020-21.pdf#93698bea1ff086d6 pp.1-34 (detailed syllabus ingested 2020-21); btech_ei_y4_syllabus-cbcs_2019-20.pdf#6048802d2ff4cbdb pp.as-drafted (detailed syllabus ingested 2019-20); btech_electronics-computer_y3_syllabus_2021-22.pdf#18c682b3a0cd5e3e pp.1-32 (detailed syllabus ingested 2021-22); btech_electronics-computer_y3_syllabus_2024-25.pdf#91e17985765e8c9d pp.as-drafted (detailed syllabus ingested 2024-25); btech_y3_syllabus_2024-25.pdf#a0443eca3e118887 pp.as-drafted (detailed syllabus ingested 2024-25)",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ece_syllabus_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ece_y3_syllabus_2024-25.pdf (T, P, sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, lpu...); BEC057 ownership recorded per the 2024-25 print (code-reassigned BEC057: owned by technical-communication; name identity -> optical-communication); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); 2019-20: detailed syllabus ingested/verified from btech_ece_y4_syllabus-rev_2019-20.pdf (codes+REC075); 2011-12: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2011-12.pdf (codes+EEC 701); 2016-17: detailed syllabus ingested/verified from btech_ece_y4_syllabus_2016-17.pdf (codes+NEC 701); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); 2019-20: detailed syllabus ingested/verified from btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf (codes+REN080); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); 2020-21: detailed syllabus ingested/verified from btech_ei_syllabus_2020-21.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, lpu); 2019-20: scheme-line corroboration from btech_ei_y4_syllabus-cbcs_2019-20.pdf (no field changes; provenance/history extended); 2021-22: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2021-22.pdf (name_print, codes+KECZ-053); 2024-25: detailed syllabus ingested/verified from btech_electronics-computer_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, kls, name_print, codes+BECZ051); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); 2024-25: detailed syllabus ingested/verified from btech_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, name_print); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); B21 repair: the 2025-26 ACT print (328fc29743da6525) had merged this subject's content into technical-communication; stripped there and re-homed on this row (printed evidence recorded); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed); W8c §6b normalization (W4/TYPE_NORM_RECORDED: subject_type -> controlled vocab; before preserved in corrections_json; print kept verbatim in subject_category_print)",
+    "notes": "Print quirks (btech_ece_syllabus_2020-21.pdf): All five unit lecture counts print as '08' (leading zero); value is 8. | No Reference Books section is printed for this subject (reference_books is an empty list, not an omission). | Verbatim typos kept: 'Singe Mode Fiber' (Unit II), 'MSI and MGI fibers' (Unit II), 'Goos-Haenchen Shift' (Unit I). | Print quirks (btech_ece_y3_syllabus_2024-25.pdf): Detail page (p.14) prints code as 'BEC -057' (hyphen split across lines). | Unit II prints 'Singe Mode Fiber' (sic, Single). | No Reference Books section printed for this subject (Text Book only). | Print quirks (btech_ece_y4_syllabus-rev_2019-20.pdf): printed lecture counts vary by unit (10, 10, 6, 6, 8) — non-uniform, recorded in lectures_per_unit_map | reference book 3 prints 'Oseph C. Plais' (sic) | CO3 prints 'analyse  and maintains' (sic); unit IV prints 'signal to noise ration' (sic) | unit table on p.15 has unit-I topic text extracted before the Unit column markers (reading-order quirk); unit boundaries verified against word coordinates | unit III continues across page break pp.15-16 ('External' / 'quantum efficiency, ...') | Print quirks (btech_ece_y4_syllabus_2011-12.pdf): 2011-12 era print: no COs/K-levels, no objectives, no eligibility/prerequisites printed anywhere in the document | semester/credit/marks not printed on the syllabus page (printed scheme table on p.2 covers SEMESTER-VIII rows only) | subject_type not printed; recorded 'core' (no elective label printed) | per-unit LECTURES column prints 8 for every unit | printed typos kept verbatim: 'Power Penalities', 'Error control,Multichannel' (no space after comma), author print 'Joseph C. Plais' | Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Printed typos kept verbatim: 'goos hanchen shift', 'signal to noise ration', 'dispersion flatted fibers', 'in GaAs APDs', 'Joseph C. Plais' (likely Palais), 'fibers ,Dispersion–shifted' (space before comma). | Text Book: label printed at bottom of p.4, book entries at top of p.5 (normal page flow). | Marks/credit from its own scheme row p.1: 3-1-0; CT30 TA20 Tot50 ESE100 SubjectTotal150 Credit4. | Print quirks (btech_eee-ece_y4_syllabus-cbcs_2019-20.pdf): detail p.21; elective pool COURSE-5 row 4 (p.3); scheme slot row 2: ESE 70, CT 20, TA 10, Total 100, Credit 4 | book list printed as 'Text Book:' (1) and 'Reference Books:' (2-4) continuing numbering; no renumber | printed spacing kept verbatim: 'H e t e r o junction', 'over all fiber dispersion'; Unit-I text begins after printed blank-line gap | no COs/objectives printed | Print quirks (btech_ei_syllabus_2020-21.pdf): Lectures column prints '08' (leading zero) for all five units (verified from glyph coordinates) — recorded as 8 each. | Unit II prints 'Singe Mode Fiber' (sic). | Print quirks (btech_ei_y4_syllabus-cbcs_2019-20.pdf): Unit-table text layer on p.25 is scrambled (Unit 'I'/'II' labels detached from topic blocks, lecture numbers offset); unit-topic attribution and lecture counts (10/10/6/6/8) verified against rendered p.25-26 page images. | Unit-III topic starts at bottom of p.25 and its label 'III' + lecture count '6' appear at top of p.26 before Unit IV block. | Printed typos kept verbatim: 'goos hanchen shift', 'signal to noise ration', reference book 3 author 'Oseph C. Plais', 'Ray light scattering', 'dispersion flatted fibers', ',Dispersion–shifted fiber'. | Books header printed 'Text Book:' (singular) with 2 entries. | Objectives header printed as only 'COURSE OBJECTIVE:'. | Departmental Elective-IV pool subject (p.2 list). | Print quirks (btech_electronics-computer_y3_syllabus_2021-22.pdf): Code conflict: the subject's own page (p.11) prints 'KECZ-054' while the p.2 elective pool prints 'KECZ-053 Optical Communication System' (the p.2 pool and p.10 page assign KECZ-054 to Advance Digital Design using Verilog). Both prints recorded in codes (subject-page print first); flagged needs_review — no code invented. | Unit II prints 'Singe Mode Fiber' (sic) — verbatim. ",
+    "quality_flags": "corrected_KLS_BACKFILL;corrected_TYPE_NORM_RECORDED",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 2
+  }
+}

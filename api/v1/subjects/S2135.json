@@ -1,0 +1,112 @@
+{
+  "data": {
+    "rr_id": "S2135",
+    "subject_id": "optimization-techniques-in-chemical-engineering",
+    "subject": "OPTIMIZATION TECHNIQUES IN CHEMICAL ENGINEERING",
+    "subject_name_print": "OPTIMIZATION TECHNIQUES IN CHEMICAL ENGINEERING | detailed-doc print: EME-023 :  OPTIMISATION TECHNIQUES IN ENGINEERING (detail heading p.51) | scheme p.6 & p.7 Department Elective-II pool: '3. EME-023 | Optimization Techniques in Engineering' | deta",
+    "primary_code": "ECH021",
+    "all_codes": [
+      "ECH021",
+      "EME-023",
+      "NCH-032"
+    ],
+    "code_history_all": "ECH021 (2009-10, sem-6) -> EME-023 (2009-10) - codes printed with detailed syllabus in btech_me-pe_syllabus_2009-10.pdf -> NCH-032 (2016-17) - codes printed with detailed syllabus in btech_che_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2-4",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2009-10",
+    "L": 3,
+    "T": 1,
+    "P": 0,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 15,
+      "sessional_ta": 10,
+      "sessional_total": 25,
+      "ese_te_pe": 50,
+      "total_marks": 75
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Analytical Method Necessary and sufficient conditions for optimum in single and multi-variable unconstrained and constrained problems."
+      },
+      {
+        "no": 2,
+        "text": "Unconstrained One Dimensional Search Newton, Quasi-Newton and Secant method for unidimensional search, Region elimination methods (Golden Section, Fibonacci, Dichotomous. etc.)"
+      },
+      {
+        "no": 3,
+        "text": "Linear Programming, Graphical simplex method, revised simplex method, duality and transportation problems. Unconstrained Multi Variable Search, Direct methods, Indirect method."
+      },
+      {
+        "no": 4,
+        "text": "Finite difference approximation, Dynamic Programming."
+      },
+      {
+        "no": 5,
+        "text": "Principle of optimality, Discrete and continuous dynamic programming."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Books: (heading printed as 'Books:')"
+      },
+      {
+        "no": 1,
+        "book": "T. F. Edgar and D. M. Himmelblau Optimization of Chemical Processes – McGraw Hill (1989)"
+      },
+      {
+        "no": 2,
+        "book": "K. Urbanier and C. McDermott - Optimal Design of Process Equipment – John Wiley (1986)"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted; btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted; btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted",
+    "source_scheme_line": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (OPTIMIZATION TECHNIQUES IN CHEMICAL ENGINEERING)",
+    "source_history": "btech_che_y2-4_syllabus_2009-10.pdf#c0a99d3733f78578 pp.as-drafted (first ingestion 2009-10); btech_me-pe_syllabus_2009-10.pdf#c46b141f3ee05115 pp.as-drafted (detailed syllabus ingested 2009-10); btech_che_y4_syllabus.pdf#9ef4e84f74fad8d3 pp.as-drafted (detailed syllabus ingested 2016-17)",
+    "change_note_vs_previous": "First ingestion (2009-10): verbatim from btech_che_y2-4_syllabus_2009-10.pdf; 2009-10: detailed syllabus ingested/verified from btech_me-pe_syllabus_2009-10.pdf (unit1, unit2, unit3, unit4, unit5, L, P, textbooks...); 2016-17: detailed syllabus ingested/verified from btech_che_y4_syllabus.pdf (unit1, unit2, unit3, unit4, unit5, textbooks, session=2016-17, name_print...)",
+    "notes": "Print quirks (btech_che_y2-4_syllabus_2009-10.pdf): Only four units (I-IV) printed for this subject; no Unit V in print | Scheme elective list (p.5) prints 'Optimization Technique in Chemical Engineering' (singular 'Technique') vs heading 'OPTIMIZATION TECHNIQUES IN CHEMICAL ENGINEERING' | Unit I opens 'Analytical Method Necessary and sufficient conditions...' (run-on title/body in print); printed garble 'Urbanier' kept verbatim | Print quirks (btech_me-pe_syllabus_2009-10.pdf): L-T-P conflict: the subject's own section prints 'L T P 3 1 0' while the DE-II scheme slot row prints 2-1-0 — ltp recorded from the detailed section; credit/marks recorded from the scheme slot row (3 credits); both prints quoted. Flagged ltp_conflict_detail_vs_scheme. | Pool list prints 'Optimization' (z) while the detail heading prints 'OPTIMISATION' (s) — both kept verbatim. | Books heading printed as 'Books.' (trailing period) — kept verbatim. | Printed typos kept verbatim: 'Levenberg- Marquartd', 'Non-Liner Programming', 'Gaussian Quardative Tranzoidal Rule', 'Intger and Combinational', 'Rardin:Discrete'. | Print quirks (btech_che_y4_syllabus.pdf): p.2 footnote item 2 prints 'NCH-032 Optimization Techniques in Chemical Engineering' | LTP/credit/marks taken from the p.1 Sem VIII row 4 pool cell; no individual detail sheet on pages 1-4 | header printed as 'NCH-032: OPTIMIZATION TECHNIQUES IN CHEMICAL ENGINEERING (3:1:0)' with LTP inline | printed '(Golden Section, Fibonacci, Dichotomous. etc.)' and author name 'K. Urbanier' kept verbatim | semester not printed; elective pool NCH-031/032/033 per doc identity | subject content transcribed from page-image render p.10 (CamScanner scan; text layer empty; RULES §6 visible print authoritative; 3-subagent page-image transcription with per-page evidence) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010113",
+        "branch": "Chemical Engineering",
+        "semester_slots": "6",
+        "program_year": "2-4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

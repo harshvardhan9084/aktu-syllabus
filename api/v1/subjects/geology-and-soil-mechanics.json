@@ -1,0 +1,138 @@
+{
+  "data": {
+    "rr_id": "S1410",
+    "subject_id": "geology-and-soil-mechanics",
+    "subject": "Geology and Soil Mechanics",
+    "subject_name_print": "Geology and Soil Mechanics",
+    "primary_code": "RCE071",
+    "all_codes": [
+      "RCE071"
+    ],
+    "code_history_all": "RCE071 (2019-20, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2019-20",
+    "first_introduced_session": "2019-20",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "Minerals : Their physical and detailed study of certain rock forming minerals. Rocks structure of earth and formation of rocks. Texture and classification of rocks. Engineering properties, weathering and suitability of rocks as Engg. materials. [8]"
+      },
+      {
+        "no": 2,
+        "text": "Stratification and Lamination bedding of rocks. Dip and strike of bed. Rock deformation : Folds, Faults, joints unconformity and their classification, causes and relation to engg. behaviour of rock masses. [8]"
+      },
+      {
+        "no": 3,
+        "text": "Earthquake, its causes, classification, seismic zones of India and geological consideration for construction of building, projects in seismic areas. Landslides: Causes, classification and preventive measures. [8]"
+      },
+      {
+        "no": 4,
+        "text": "Geological investigations for site selection of dams, reservoirs tunnels, bridges and highways. Principles of geophysical explorations methods for subsurface structures. [8]"
+      },
+      {
+        "no": 5,
+        "text": "Clay Mineralogy, index properties of soil, IS classification of soil, shear strength of soil, Effective stresses in soil, stress in soil (Boussiensq, Westergaard theories) & Earth pressure theories and their application. [8]"
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "V.N.S. Murthy – Soil Mechanics and Foundation Engineering (Fifth Edition)"
+      },
+      {
+        "no": 2,
+        "book": "K.R. Arora – Soil Mechanics and Foundation Engineering"
+      },
+      {
+        "no": 3,
+        "book": "Narasinga Rao, B.N.D, “Soil Mechanics & Foundation Engineering”, John Wiley & Sons, Wiley India Pvt. Ltd., Daryaganj, New Delhi – 110 002."
+      },
+      {
+        "no": 4,
+        "book": "Varghese, P.C., Engineering Geology for Civil Engineering Prentice Hall of India Learning Private Limited, New Delhi, 2012."
+      },
+      {
+        "no": 5,
+        "book": "Venkat Reddy. D. Engineering Geology, Vikas Publishing House Pvt. Lt, 2010."
+      },
+      {
+        "no": 6,
+        "book": "Gopal Ranjan and A.S.R. Rao – Basic and Applied Soil Mechanics."
+      },
+      {
+        "no": 7,
+        "book": "J.M. Treteth : Geology of Engineers, Princeton, Von. Nostrand."
+      },
+      {
+        "no": 8,
+        "book": "Prabin Singh : Engg. and General Geology, Katson Publishing House"
+      },
+      {
+        "no": 9,
+        "book": "F G Bell : Funamentals of Engineering Geology, B S Publication"
+      },
+      {
+        "no": 10,
+        "book": "P.K. Mukerjee : A text Book of Geology, Calcutta Word Publishers."
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted",
+    "source_scheme_line": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (Geology and Soil Mechanics)",
+    "source_history": "btech_ce_y4_syllabus-cbcs_2019-20.pdf#d5349714f37cc8a4 pp.as-drafted (first ingestion 2019-20)",
+    "change_note_vs_previous": "First ingestion (2019-20): verbatim from btech_ce_y4_syllabus-cbcs_2019-20.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ce_y4_syllabus-cbcs_2019-20.pdf): scheme p.2 row: Elective -3 pool member | RCE071 | Geology and Soil Mechanics | Core Deptt. | 3---0---0 | 70 | 20 | 10 | 100 | 3 | only a single book list printed under heading 'REFERENCES:' (no separate Text Books section); recorded under reference_books | print typos kept verbatim: 'Boussiensq' (Boussinesq), 'Treteth', 'Funamentals', 'Vikas Publishing House Pvt. Lt', 'Prabin Singh', 'Calcutta Word Publishers' | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "PUNCT_ARTIFACT;corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010114",
+        "branch": "Civil Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

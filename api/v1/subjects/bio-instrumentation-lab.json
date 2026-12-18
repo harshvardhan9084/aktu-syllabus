@@ -1,0 +1,117 @@
+{
+  "data": {
+    "rr_id": "S0318",
+    "subject_id": "bio-instrumentation-lab",
+    "subject": "BIO-INSTRUMENTATION LAB",
+    "subject_name_print": "BIO-INSTRUMENTATION LAB | detailed-doc print: BIOINSTRUMENTATION LAB (EBM-551)",
+    "primary_code": "EBM-551",
+    "all_codes": [
+      "EBM-551"
+    ],
+    "code_history_all": "EBM-551 (2010-11, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2010-11",
+    "first_introduced_session": "2010-11",
+    "L": 0,
+    "T": 0,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 10,
+      "sessional_ta": 10,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": 1,
+        "exp": "Study of pulmonary function analyzer using spirogram."
+      },
+      {
+        "no": 2,
+        "exp": "To study finger tip oximeter."
+      },
+      {
+        "no": 3,
+        "exp": "Designing of instrumentation amplifier."
+      },
+      {
+        "no": 4,
+        "exp": "Designing of notch filter."
+      },
+      {
+        "no": 5,
+        "exp": "To study voltage regulator IC 7805, 7809, 7812 series."
+      },
+      {
+        "no": 6,
+        "exp": "To determine Bradycardia and Tachycardia using ECG Training Kit."
+      },
+      {
+        "no": 7,
+        "exp": "To determine heart rate using ECG simulator Kit."
+      },
+      {
+        "no": 8,
+        "exp": "Circuitry explanation for patient leakage current."
+      },
+      {
+        "no": 9,
+        "exp": "To determine balancing condition for thermistor using wheat stone bridge."
+      },
+      {
+        "no": 10,
+        "exp": "Study of pressure changes using strain gauge."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted; btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted",
+    "source_scheme_line": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (BIO-INSTRUMENTATION LAB)",
+    "source_history": "btech_bme_syllabus_2009-10.pdf#5cc5a89a9c439987 pp.as-drafted (first ingestion 2010-11); btech_bme_syllabus_2011-12.pdf#d71e761d73879ea5 pp.as-drafted (detailed syllabus ingested 2011-12)",
+    "change_note_vs_previous": "First ingestion (2010-11): verbatim from btech_bme_syllabus_2009-10.pdf; 2011-12: detailed syllabus ingested/verified from btech_bme_syllabus_2011-12.pdf (L, T, name_print); B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'Syllabus 3rd Year (V & VI Semester) B.TECH. BIOMEDICAL ENGINEERING' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation)",
+    "notes": "Print quirks (btech_bme_syllabus_2009-10.pdf): filename/stem session 2009-10; printed Year III Sem V/VI scheme (pp.4-5) effective from the session 2010-11; draft header session=2010-11 per printed scheme. | List header printed 'LIST OF EXPERIEMENTS' (typo) - kept verbatim. | Printed note kept verbatim: 'Important: Four Experiments should be added in above as per the requirement of the relevant   subject.' | Scheme prints name 'Bio- Instrumentation Lab'. | Printed p.12. | Print quirks (btech_bme_syllabus_2011-12.pdf): Page header prints title 'BIOINSTRUMENTATION LAB' above code 'EBM-551' and 'L T P: 0 0 2'. | Printed note after the experiment list: 'Important: Four Experiments should be added in above as per the requirement of the relevant subject.'",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010108",
+        "branch": "Biomedical Engineering",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

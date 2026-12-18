@@ -1,0 +1,148 @@
+{
+  "data": {
+    "rr_id": "S0750",
+    "subject_id": "data-structures",
+    "subject": "Data Structures",
+    "subject_name_print": "Data Structures | detailed-doc print: RCS305/ RCS405: DATA STRUCTURES | detailed-doc print: Data Structures | detailed-doc print: Data Structures",
+    "primary_code": "RCS305A",
+    "all_codes": [
+      "RCS305A",
+      "RCS405",
+      "RCS305"
+    ],
+    "code_history_all": "RCS305A (2017-18, sem-3) -> RCS405 (2017-18) - codes printed with detailed syllabus in btech_ce_y2_scheme-syllabus_2017-18.pdf -> RCS305 (2017-18) - codes printed with detailed syllabus in btech_cse_y2_syllabus_2017-18.pdf -> EEC 012 (2009-10) - codes printed with detailed syllabus in btech_ece_syllabus_2009-10.pdf; EEC012 re-assigned by AKTU to Data Structure per the 2011-12 scheme/syllabus print — narrative mention retained (code-reassigned across sessions; owner directive 2026-10-28 §1b era model)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "3",
+    "semesters": [
+      3
+    ],
+    "effective_session_latest": "2017-18",
+    "first_introduced_session": "2017-18",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Introduction: Basic Terminology, Elementary Data Organization, Algorithm, Efficiency of an Algorithm, Time and Space Complexity, Asymptotic notations: Big-Oh, Time-Space trade-off. Abstract Data Types (ADT), Arrays: Definition, Single and Multidimensional Arrays, Representation of Arrays: Row Major Order, and Column Major Order, Application of arrays, Sparse Matrices and their representations. Linked lists: Array Implementation and Dynamic Implementation of Singly Linked Lists, Doubly Linked List, Circularly Linked List, Operations on a Linked List. Insertion, Deletion, Traversal, Polynomial Representation and Addition, Generalized Linked List."
+      },
+      {
+        "no": 2,
+        "text": "Stacks: Abstract Data Type, Primitive Stack operations: Push & Pop, Array and Linked Implementation of Stack in C, Application of stack: Prefix and Postfix Expressions, Evaluation of postfix expression, Recursion, Tower of Hanoi Problem, Simulating Recursion, Principles of recursion, Tail recursion, Removal of recursion Queues, Operations on Queue: Create, Add, Delete, Full and Empty, Circular queues, Array and linked implementation of queues in C,  Dequeue and Priority Queue."
+      },
+      {
+        "no": 3,
+        "text": "Trees: Basic terminology, Binary Trees,  Binary Tree Representation: Array Representation and Dynamic Representation, Complete Binary Tree, Algebraic Expressions, Extended Binary Trees, Array and Linked Representation of Binary trees, Tree Traversal algorithms: Inorder, Preorder and Postorder, Threaded Binary trees, Traversing Threaded Binary trees, Huffman algorithm."
+      },
+      {
+        "no": 4,
+        "text": "Graphs: Terminology, Sequential and linked Representations of Graphs: Adjacency Matrices, Adjacency List, Adjacency Multi list, Graph Traversal : Depth First Search and Breadth First Search, Connected Component, Spanning Trees, Minimum Cost Spanning Trees: Prims and Kruskal algorithm. Transitive Closure and Shortest Path algorithm: Warshall Algorithm and Dijkstra Algorithm, Introduction to Activity Networks."
+      },
+      {
+        "no": 5,
+        "text": "Searching: Sequential search, Binary Search, Comparison and Analysis Internal Sorting: Insertion Sort, Selection, Bubble Sort, Quick Sort, Two Way Merge Sort, Heap Sort, Radix Sort, Practical consideration for Internal Sorting. Search Trees: Binary Search Trees (BST), Insertion and Deletion in BST, Complexity of Search Algorithm, AVL trees, Introduction to m-way Search Trees, B Trees & B+ Trees . Hashing: Hash Function, Collision Resolution Strategies. Storage Management: Garbage Collection and Compaction."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Aaron M. Tenenbaum, Yedidyah Langsam and Moshe J. Augenstein, “Data Structures Using C and C++”, PHI Learning Private Limited, Delhi India"
+      },
+      {
+        "no": 2,
+        "book": "Horowitz and Sahani, “Fundamentals of Data Structures”, Galgotia Publications Pvt Ltd Delhi India."
+      },
+      {
+        "no": 3,
+        "book": "Lipschutz, “Data Structures” Schaum’s Outline Series, Tata McGraw-hill Education (India) Pvt. Ltd."
+      },
+      {
+        "no": 4,
+        "book": "Thareja, “Data Structure Using C” Oxford Higher Education."
+      },
+      {
+        "no": 5,
+        "book": "AK Sharma, “Data Structure Using C”, Pearson Education India."
+      },
+      {
+        "no": 6,
+        "book": "Rajesh K. Shukla, “Data Structure Using C and C++” Wiley Dreamtech Publication."
+      },
+      {
+        "no": 7,
+        "book": "Michael T. Goodrich, Roberto Tamassia, David M. Mount “Data Structures and Algorithms in C++”, Wiley India."
+      },
+      {
+        "no": 8,
+        "book": "P. S. Deshpande, “C and Data structure”, Wiley Dreamtech Publication."
+      },
+      {
+        "no": 9,
+        "book": "R. Kruse etal, “Data Structures and Program Design in C”, Pearson Education"
+      },
+      {
+        "no": 10,
+        "book": "Berztiss, AT: Data structures, Theory and Practice, Academic Press."
+      },
+      {
+        "no": 11,
+        "book": "Jean Paul Tremblay and Paul G. Sorenson, “An Introduction to Data Structures with applications”, McGraw Hill."
+      },
+      {
+        "no": 12,
+        "book": "Adam Drozdek “Data Structures and Algorithm in Java”, Cengage Learning"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted; btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted; btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted; btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted; btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted; btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf#a1eadc45e6ecbb98 pp.as-drafted",
+    "source_scheme_line": "btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted (Data Structures)",
+    "source_history": "btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf#5e07ff5fe10cd6c3 pp.as-drafted (first ingestion 2017-18); btech_ce_y2_scheme-syllabus_2017-18.pdf#7757cf07f29ab03b pp.as-drafted (detailed syllabus ingested 2017-18); btech_cse_y2_syllabus_2017-18.pdf#3ac84daf0df2d776 pp.as-drafted (detailed syllabus ingested 2017-18); btech_ece_syllabus_2009-10.pdf#2f22738f6f091a8e pp.as-drafted (detailed syllabus ingested 2009-10); btech_it_y2_scheme-syllabus_2017-18.pdf#3b33f0320c9b61d1 pp.as-drafted (detailed syllabus ingested 2017-18); btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf#a1eadc45e6ecbb98 pp.as-drafted (detailed syllabus ingested 2017-18)",
+    "change_note_vs_previous": "First ingestion (2017-18): verbatim from btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf; B13 branch-scope repair (2026-10-31T02:41:07+00:00): from the establishing document's own cover — cover prints 'Study & Evaluation Scheme with Syllabus for B.Tech. Second Year Carpet And Textile Technology On Choice Based Credit System' (repair_b13_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); 2017-18: detailed syllabus ingested/verified from btech_ce_y2_scheme-syllabus_2017-18.pdf (T, P, type, codes+RCS405); 2017-18: detailed syllabus ingested/verified from btech_cse_y2_syllabus_2017-18.pdf (unit1, unit2, unit3, unit4, unit5, T, credit, refbooks...); 2009-10: detailed syllabus ingested/verified from btech_ece_syllabus_2009-10.pdf (codes+EEC 012); EEC012 ownership transferred to data-structure per newest printed scheme/syllabus evidence (recorded B3 remedy); 2017-18: detailed syllabus ingested/verified from btech_it_y2_scheme-syllabus_2017-18.pdf (name_print); 2017-18: detailed syllabus ingested/verified from btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf (T, credit, name_print); W1(AUTH_TYPO_dijikstra): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_warshal): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_deshpandey): primary-field correction per RULES §6b — before-form preserved in corrections_json; W1(AUTH_TYPO_trembley): primary-field correction per RULES §6b — before-form preserved in corrections_json",
+    "notes": "flags: scheme_row_only_no_detailed_syllabus | Print quirks (btech_carpet-textile_y2_scheme-syllabus_2017-18.pdf): Code printed 'RCS305A' (with A suffix); no detailed syllabus printed in this PDF. | Print quirks (btech_cse_y2_syllabus_2017-18.pdf): Syllabus head prints dual code 'RCS305/ RCS405' — same syllabus covers the III-semester (RCS305) and IV-semester (RCS405) offerings; the printed scheme tables list only RCS305 (III sem); RCS405 does not appear in the IV-sem scheme table. | Printed typos kept verbatim: UNIT II 'Removal of recursion Queues' (run-on); UNIT IV 'Warshal Algorithm and Dijikstra Algorithm'; UNIT V 'Insertion Sort, Selection, Bubble Sort' and 'B Trees & B+ Trees .'; ref 9 'R. Kruse etal'. | subject_type 'core' derived: compulsory row in the printed branch scheme table; no explicit type label printed. | Print quirks (btech_ece_syllabus_2009-10.pdf): Detail header (p.28) prints 'EEC 012 DATA STRUCTURE' (singular); elective list (p.5) prints 'Data Structures' — both recorded. | Chapter/Section column printed blank for all five units (no chapter refs printed). | Printed typos kept verbatim: 'Kurskal algorithm', 'Warshal Algorithm', 'Dijikstra Algorithm', 'Dequeue' (usually Deque). | Marks/credit taken from the Semester-VI scheme row 'Departmental Elective-I**' (p.5): 3-1-0, 15/10/25, 50, 75, credit 3. | Print quirks (btech_it_y2_scheme-syllabus_2017-18.pdf): Scheme row only (p.2): detailed unit-wise syllabus for this subject is not printed in this document. | Print quirks (btech_textile-chemistry_y2_scheme-syllabus_2017-18.pdf): scheme table row only (p.2); detailed syllabus not printed in this document | §6b W1: printed typos corrected in primary fields per owner D1 (before-forms preserved in corrections_json; *_print/scheme-line verbatim unchanged)",
+    "quality_flags": "corrected_AUTH_TYPO_dijikstra;corrected_AUTH_TYPO_warshal;corrected_AUTH_TYPO_deshpandey;corrected_AUTH_TYPO_trembley",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010112",
+        "branch": "Carpet & Textile Technology",
+        "semester_slots": "3",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

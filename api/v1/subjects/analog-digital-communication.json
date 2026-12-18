@@ -1,0 +1,156 @@
+{
+  "data": {
+    "rr_id": "S0147",
+    "subject_id": "analog-digital-communication",
+    "subject": "Analog & Digital Communication",
+    "subject_name_print": "ANALOG & DIGITAL COMMUNICATION | detailed-doc print: BEE058: ANALOG & DIGITAL COMMUNICATION | detailed-doc print: ANALOG & DIGITAL COMMUNICATION | detailed-doc print: BEE058: ANALOG & DIGITAL COMMUNICATION",
+    "primary_code": "KEE058",
+    "all_codes": [
+      "KEE058",
+      "BEE058",
+      "EEC-609",
+      "NEC-702A",
+      "NEC702A"
+    ],
+    "code_history_all": "KEE058 (2020-21, sem-5) -> BEE058 (2024-25) - codes printed with detailed syllabus in btech_ee_y3_syllabus_2024-25.pdf -> EEC-609 (2009-10) - codes printed with detailed syllabus in btech_en_syllabus_2009-10.pdf -> NEC-702A + NEC702A () - codes printed with detailed syllabus in btech_ee_y4_syllabus.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "3",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2020-21",
+    "first_introduced_session": "2020-21",
+    "L": 3,
+    "T": 0,
+    "P": 0,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": "Basic Signals & Systems.",
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Understand the Amplitude Modulation in communication system."
+      },
+      {
+        "no": 2,
+        "text": "Comprehend the Frequency & Phase modulation."
+      },
+      {
+        "no": 3,
+        "text": "Realize the Pulse Modulation Techniques."
+      },
+      {
+        "no": 4,
+        "text": "Get the Digital Modulation Techniques and their use in communication system."
+      },
+      {
+        "no": 5,
+        "text": "Apply the concept of Information Theory in Communication Engineering."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K4\", \"K4\", \"K4\", \"K4\"]",
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "UNIT I Elements of communication system and its limitations, Amplitude modulation and detection, Generation and detection of DSB-SC, SSB and vestigial side band modulation, carrier acquisition AM transmitters and receivers, Superhetrodyne Receiver, IF amplifiers, AGC circuits, Frequency Division multiplexing."
+      },
+      {
+        "no": 2,
+        "text": "Unit II Angle Modulation: Basic definition, Narrow-Band and wideband frequency modulation, transmission bandwidth of FM signals, Generation and detection of frequency modulation, Generation and detection of Phase Modulation. Noise: External noise, internal noise, noise calculations, signal to noise ratio."
+      },
+      {
+        "no": 3,
+        "text": "Unit III Pulse Modulation: Introduction, sampling process, Analog Pulse Modulation Systems, Pulse Amplitude Modulation (PAM), Pulse width modulation (PWM) and Pulse Position Modulation (PPM). Waveform coding Techniques: Discretization in time and amplitude, Quantization process, quantization noise, Pulse code Modulation, Differential Pulse code Modulation, Delta Modulation and Adaptive Delta Modulation."
+      },
+      {
+        "no": 4,
+        "text": "Unit IV Digital Modulation Techniques: Types of digital modulation, waveforms for amplitude, frequency and phase shift keying, coherent and non-coherent methods for the generation of ASK, FSK and PSK. Comparisons of above digital modulation techniques."
+      },
+      {
+        "no": 5,
+        "text": "Unit V Time Division Multiplexing: Fundamentals, Electronic Commutator, Bit/byte interleaving, TI carrier system, synchronization and signaling of TI, TDM and PCM hierarchy, synchronization techniques. Introduction to Information Theory: Measure of information, Entropy & Information rate, channel capacity, Hartley Shannan law, Huffman coding, shannan Fano coding."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "B.P. Lathi, “Modern Digital and Analog Communication Systems”, 4th Edition, Oxford University Press."
+      },
+      {
+        "no": 2,
+        "book": "G.Kennedy and B. Davis,” Electronic Communication Systems” 4th Edition, McGraw Hill"
+      },
+      {
+        "no": 3,
+        "book": "R.P. Singh & S.D. Sapre, “Communication Systems Analog and Digital”, 3th Edition, McGraw Hill."
+      },
+      {
+        "no": 4,
+        "book": "John G. Proakis, \"Communication Systems Engineering 2nd Edition, Pearson Education, 2015"
+      },
+      {
+        "no": 5,
+        "book": "H. Taub, D L Schilling, Gautam Saha, “Principles of Communication”, 4th Edition, McGraw Hill."
+      }
+    ],
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "(Schaum's Outline Series) H P HSU & D Mitra, “Analog and Digital Communications”, McGraw Hill 3rd Edition."
+      },
+      {
+        "no": 2,
+        "book": "Simon Haykin, “Communication Systems”, 5th Edition, Wiley India."
+      },
+      {
+        "no": 3,
+        "book": "T.L. Singal, “Analog & Digital Communication”, McGraw Hill"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted; btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted; btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted; btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted; btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted; btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted; btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted",
+    "source_scheme_line": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (ANALOG & DIGITAL COMMUNICATION)",
+    "source_history": "btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf#8bba5a23e7feb769 pp.as-drafted (first ingestion 2020-21); btech_ee_y3_syllabus_2024-25.pdf#d5fe2023680b3af8 pp.as-drafted (detailed syllabus ingested 2024-25); btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf#e7c6f352c36de776 pp.as-drafted (detailed syllabus ingested 2020-21); btech_eee-ece_y3_syllabus_2024-25.pdf#036329f4428dd944 pp.as-drafted (detailed syllabus ingested 2024-25); btech_en_syllabus_2009-10.pdf#3b9e1f6b2ca6efca pp.as-drafted (detailed syllabus ingested 2009-10); btech_ee_y4_syllabus.pdf#10e3bacc85ce9d53 pp.as-drafted (detailed syllabus ingested ); btech_en_y4_syllabus.pdf#6c79d3014995e423 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (2020-21): verbatim from btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf; 2024-25: detailed syllabus ingested/verified from btech_ee_y3_syllabus_2024-25.pdf (unit1, unit2, unit3, unit4, unit5, T, P, sessional_ct...); 2020-21: detailed syllabus ingested/verified from btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf (unit1, unit2, unit3, unit4, unit5, sessional_ct, sessional_ta, sessional_total...); 2024-25: detailed syllabus ingested/verified from btech_eee-ece_y3_syllabus_2024-25.pdf (sessional_ct, sessional_ta, sessional_total, ese_te_pe, total_marks, textbooks, name_print); 2009-10: detailed syllabus ingested/verified from btech_en_syllabus_2009-10.pdf (codes+EEC-609); : detailed syllabus ingested/verified from btech_ee_y4_syllabus.pdf (codes+NEC-702A,NEC702A); : scheme-line corroboration from btech_en_y4_syllabus.pdf (no field changes; provenance/history extended); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_ee_y3_model-curriculum-rev-aicte_2020-21.pdf): Printed typos kept verbatim: 'Superhetrodyne Receiver' (Unit-I), 'TI carrier system, synchronization and signaling of TI' (Unit-V; T1 printed as TI), 'Hartley Shannan law'/'shannan Fano coding' (Unit-V), '3th Edition' (textbook 3), textbook 4 unclosed quote 'Engineering 2nd Edition, Pearson Education, 2015', textbook 2 quote form 'Davis,” Electronic'. | Unit headings print inconsistently ('UNIT I' vs 'Unit II'..'Unit V') as printed. | Subject code printed only in the p.2 pool list; not repeated on the detail page. | Print quirks (btech_ee_y3_syllabus_2024-25.pdf): Unit headers printed 'UNIT I' (caps, no hyphen) then 'Unit II'...'Unit V' — kept verbatim. | Printed typos kept verbatim: 'Superhetrodyne Receiver' (Unit-I), 'Hartley Shannan law' and 'shannan Fano coding' (Unit-V), '3th Edition' (TB3), unbalanced quotes in TB2/TB4. | Member subject of elective pool row 'BEE055- BEE058 Departmental Elective-II' (p.2). | Print quirks (btech_eee-ece_y3_model-curriculum-rev-aicte_2020-21.pdf): Unit headers printed inconsistently ('UNIT I' vs 'Unit II'..'Unit V') as printed. | Detail pages print no L-T-P/credit/marks; these taken from the p.2 scheme table slot row (Sl. No. 5). | Subject code not printed in the detail section; code KEE058 taken from the p.2 DEPARTMENT ELECTIVE - II pool list. | Printed typos kept verbatim: 'Superhetrodyne Receiver', 'TI carrier system', 'Hartley Shannan law', 'shannan Fano coding', '3th Edition', textbook 4 unclosed quote 'Communication Systems Engineering 2nd Edition, Pearson Education, 2015', 'G.Kennedy and B. Davis,\" Electronic'. | Print quirks (btech_eee-ece_y3_syllabus_2024-25.pdf): Unit-V prints 'TI carrier system' and 'signaling of TI' (T1 printed as TI, sic) - kept verbatim. | Unit-V prints 'Hartley Shannan law' and 'shannan Fano coding' (sic) - kept verbatim. | Textbook 2 prints inverted quote '” Electronic Communication Systems”' - kept verbatim. | Textbook 3 prints '3th Edition' (sic); textbook 4 leaves opening quote unclosed - kept verbatim. | Print quirks (btech_en_syllabus_2009-10.pdf): Table-format syllabus (printed columns: Unit No. | Topic Name | Text Book Nos | Chapter Nos | Page Nos | No. of Lectures); topic text kept verbatim and the mapping numbers printed on the corresponding table lines are reproduced in printed order inside square brackets as [TB x | Ch y | Pages z | Lectures n] (a bare [Pages z] where the print shows only the page column). The printed table has no internal row rules; mapping rows interleave with topic lines as printed (transcribed from the laid-out page, RULES §6). | The ‘Waveform coding Techniques’ topic spans the printed page break (pp.31-32); its continuation line carries only the page mapping [Pages 218-233]. | Print typos kept: ‘hetrodyne’, ‘Shannan law’, ‘shannan Fano’, ‘B.P. Lthi’ (for Lathi), ‘Pages 193-208,’ trailing comma as printed. | detailed syllabus prints as a ruled lecture-plan table (Unit|Topic|TB|Ch|Pages|Lectures); unit texts transcribed from the Topic-Name column (line wraps joined); the TB/Ch/Pages/Lectures mapping kept verbatim in lecture_plan (print quirks: 'super hetrodyne', 'Shannan' x2, 'hierarchy, synchronization techniques') | Print quirks (btech_ee_y4_syllabus.pdf): Title line has double space: 'NEC702A  Analog & Digital Communication' | No L T P line printed on detail page (only in scheme table) | Unit text runs sentences together without punctuation (e.g., 'limitations Amplitude Modulation:', 'receivers, super hetrodyne receiver') | Printed typos preserved: 'super hetrodyne', 'Hartley Shannan law', 'shannan Fano coding' | Print quirks (btech_en_y4_syllabus.pdf): Double spaces in name: 'Analog & Digital  Communication' | Typo 'super hetrodyne' instead of 'heterodyne' | Typo 'Hartley Shannan law' instead of 'Shannon' | Typo 'shannan Fano coding' instead of 'Shannon' | Unit headings have extra spaces after colon",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010136",
+        "branch": "Electrical Engineering",
+        "semester_slots": "5",
+        "program_year": "3"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

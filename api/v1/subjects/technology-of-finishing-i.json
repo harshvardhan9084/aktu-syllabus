@@ -1,0 +1,110 @@
+{
+  "data": {
+    "rr_id": "S2832",
+    "subject_id": "technology-of-finishing-i",
+    "subject": "Technology of Finishing-I",
+    "subject_name_print": "Technology of Finishing-I",
+    "primary_code": "EC604",
+    "all_codes": [
+      "EC604",
+      "EF012",
+      "RTC603"
+    ],
+    "code_history_all": "EC604 () / EF012 () -> RTC603 () - codes printed with detailed syllabus in ",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Principle of finishing of cotton, wool, silk (2), linen & jute (2). Classification of various finishing – (a) Mechanical (3) (b) Chemical (3), Temporary and durable/permanent finishes. Semi permanent."
+      },
+      {
+        "no": 2,
+        "text": "Finishing machines – Mangle &their function (3), drying machines-(2), Stentering (2), Calandering (2), Samprising-(2), Decalising"
+      },
+      {
+        "no": 3,
+        "text": "Beetling of linen (1), Crimping of Silk &rayan, Finishing of wool1), Softening, Stiffining (3)."
+      },
+      {
+        "no": 4,
+        "text": "Easy care finish (3), minimum application technique including foam technology (5)"
+      },
+      {
+        "no": 5,
+        "text": "Finishing of woolen fabrics Dry Wet decatising, Felting, Milling, Permanent Setting, Shrink Proofing."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Introduction to textile finishing by J.T. marsh"
+      },
+      {
+        "no": 2,
+        "book": "Chemical Processing of Synthetic Fibres & Blends by Datye & Vaidhya"
+      },
+      {
+        "no": 3,
+        "book": "Textile Finishing by V.A. Shenai"
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted; #0fad0dfc23287c88 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Technology of Finishing-I)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion ); #0fad0dfc23287c88 pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; : detailed syllabus ingested/verified from  (codes+RTC603); W6 artifact cleanup per RULES §6b (PUNCT_ARTIFACT) — before-forms in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk | Print quirks (): Mangle &their (missing space between & and their) | Samprising (likely typo for Sanforizing) | Decalising (likely typo for Decatising) | Crimping of Silk &rayan (should be & Rayon) | Finishing of wool1) (missing opening parenthesis) | Stiffining (likely typo for Stiffening) | Inconsistent lecture count labels: 'Total lectures-10' vs 'Total lecture required - 11' etc. | Unit 4 has a space before comma: 'finish (3) , minimum' | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | Print quirks (): scheme-row extraction empty",
+    "quality_flags": "corrected_PUNCT_ARTIFACT",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

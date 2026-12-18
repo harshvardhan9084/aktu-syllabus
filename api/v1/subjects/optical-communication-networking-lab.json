@@ -1,0 +1,153 @@
+{
+  "data": {
+    "rr_id": "S2125",
+    "subject_id": "optical-communication-networking-lab",
+    "subject": "Optical Communication & Networking Lab",
+    "subject_name_print": "NEC 751 Optical Communication & Networking Lab",
+    "primary_code": "NEC 751",
+    "all_codes": [
+      "NEC 751"
+    ],
+    "code_history_all": "NEC 751 (2016-17, sem-7)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "4",
+    "semester_slots": "7",
+    "semesters": [
+      7
+    ],
+    "effective_session_latest": "2016-17",
+    "first_introduced_session": "2016-17",
+    "L": null,
+    "T": null,
+    "P": 2,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": 20,
+      "sessional_total": 20,
+      "ese_te_pe": 30,
+      "total_marks": 50
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": [
+      {
+        "no": "A1",
+        "exp": "Familiarisation of different types of cables and different commands.\na) Identify Cat5 cable, RJ 45 Connector, Crimping Tool, Wire Stripper\nb) Use Wire Stripper for Cutting wire shield and Understanding of Internal Structure of Cat 5 Cable\nc) Finding Pin No-1 on RJ 45 Connector and Inserting Wires in connector\nd) Crimping  of RJ45 connector using Crimping tool\ne) Preparation of Straight cable (used for Dissimilar devices such as PC to Switch, PC to router  ) and Cross cables (used for similar devices such as PC to PC, Router to Router, Switch to Switch)\nf) Understand different commands like ping, treacert, ifconfig, dig etc.."
+      },
+      {
+        "no": "A2",
+        "exp": "Making a subnet and configuring router\na) Understand the working of a router & method to access the router via console or using telnet, different types of cables used for connectivity.\nb) Different types of show commands & their purpose.\nc) Assignment of IP address and enabling layer 3 connectivity.\nd) Implement sub netting"
+      },
+      {
+        "no": "A3",
+        "exp": "Configuring web and DHCP servers\na) Understand Internet Information Services tool and its installation.\nb) To configure web services using IIS tool.\nc) Configure DHCP"
+      },
+      {
+        "no": "A4",
+        "exp": "Configuring VLAN\na) Understand the configuration of Vlan  in a switch\nb) How to make the port of a switch as an access port & a trunk port, purpose of the Vlan in a network\nc) Different types of show commands & their purpose."
+      },
+      {
+        "no": "A5",
+        "exp": "To implement a simple file transfer protocol (FTP) using connection oriented and connectionless sockets."
+      },
+      {
+        "no": "A6",
+        "exp": "To develop a concurrent file server that spawns several threads, one for each client requesting a specific file."
+      },
+      {
+        "no": "A7",
+        "exp": "To develop a simple chatting application using (i) Connection oriented and (ii) Connectionless sockets"
+      },
+      {
+        "no": "B1",
+        "exp": "To setting up fiber optic analog link."
+      },
+      {
+        "no": "B2",
+        "exp": "Study and measurement of losses in optical fiber."
+      },
+      {
+        "no": "B3",
+        "exp": "Study and measurement of numerical aperture of optical fiber."
+      },
+      {
+        "no": "B4",
+        "exp": "Study and perform time division multiplexing (digital)."
+      },
+      {
+        "no": "B5",
+        "exp": "Study of framing in time division multiplexing."
+      },
+      {
+        "no": "B6",
+        "exp": "Study of Manchester coding and decoding."
+      },
+      {
+        "no": "B7",
+        "exp": "Study of voice coding and codec chip."
+      },
+      {
+        "no": "B8",
+        "exp": "Study and measure characteristics of fiber optic LED’s and photo detector."
+      }
+    ],
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted",
+    "source_scheme_line": "btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (NEC 751 Optical Communication & Networking Lab)",
+    "source_history": "btech_ece_y4_syllabus_2016-17.pdf#3298dc1f8195fb2f pp.as-drafted (first ingestion 2016-17)",
+    "change_note_vs_previous": "First ingestion (2016-17): verbatim from btech_ece_y4_syllabus_2016-17.pdf; W2 book-entry hygiene per RULES §6b (BOOK_SPACECOMMA) — before-forms in corrections_json",
+    "notes": "Print quirks (btech_ece_y4_syllabus_2016-17.pdf): Printed structure: 'Part - A' (items 1-7 with sub-steps) and 'Part – B (Any 4 Experiments):' (items 1-8); recorded as A1-A7/B1-B8. | Printed typo kept verbatim: 'treacert' (likely traceroute/tracert). | Scheme row prints CT as '-' (omitted from marks); TA20 Tot20 ESE30 SubjectTotal50 Credit1. | §6b W2: book entries normalized/split per owner D1 (print forms preserved in *_print/scheme-line and corrections_json)",
+    "quality_flags": "corrected_BOOK_SPACECOMMA",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010138",
+        "branch": "Electronics Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010141",
+        "branch": "Electronics and Communication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      },
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010142",
+        "branch": "Electronics and Telecommunication Engineering",
+        "semester_slots": "7",
+        "program_year": "4"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 3
+  }
+}

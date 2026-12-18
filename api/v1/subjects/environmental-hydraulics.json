@@ -1,0 +1,122 @@
+{
+  "data": {
+    "rr_id": "S1121",
+    "subject_id": "environmental-hydraulics",
+    "subject": "Environmental Hydraulics",
+    "subject_name_print": "Environmental Hydraulics",
+    "primary_code": "NEN504",
+    "all_codes": [
+      "NEN504"
+    ],
+    "code_history_all": "NEN504 (2015-16, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "core",
+    "subject_type_norm": "core",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2015-16",
+    "first_introduced_session": "2015-16",
+    "L": 3,
+    "T": 1,
+    "P": null,
+    "credit": 4,
+    "marks": {
+      "sessional_ct": 30,
+      "sessional_ta": 20,
+      "sessional_total": 50,
+      "ese_te_pe": 100,
+      "total_marks": 150
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Difference between open channel flow and pipe flow, Geometrical parameters of a channel, Continuity equation for steady and unsteady flow, Critical depth, Specific energy.\nChezy’s and manning’s equations for uniform flow in open channel, Velocity distribution, Most efficient channel section, Compound channels.\nApplication of specific energy principle for interpretation of open channel phenomena, Flow through vertical and horizontal contractions."
+      },
+      {
+        "no": 2,
+        "text": "Equation of gradually varied flow and its limitations, Flow classification, Surface profiles, integration of varied flow equation – analytical - graphical - numerical methods, Flow in channels of non-linear alignment."
+      },
+      {
+        "no": 3,
+        "text": "Equation of rapid varied Flow in channel, Classification and profiles Hydraulic jump, Evaluation of the jump elements in rectangular and non- rectangular channels on horizontal and sloping beds."
+      },
+      {
+        "no": 4,
+        "text": "Open channel surge, Celerity of the gravity wave, Deep and shallow water waves, Rectangular free overfall.\nRiver engineering - Stages of river, Meandering, River training."
+      },
+      {
+        "no": 5,
+        "text": "Rotodynamic pumps, Classification, Velocity triangles, Manometric head, Efficiencies, Cavitation in pumps, Characteristics curves, Rotodynamic machines, Specific speed, Characteristic curves."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Chow, V.T. “Open Channel Hydraulics”, Mc-Graw Hill."
+      },
+      {
+        "no": 2,
+        "book": "Subramanya, K. “Flow Through Open Channels”, Tata Mc-Graw Hill."
+      },
+      {
+        "no": 3,
+        "book": "Ranga Raju, K.G. “Flow Through Open Channels”, Tata Mc-Graw Hill."
+      },
+      {
+        "no": 4,
+        "book": "Sturm, T. “Open Channel Hydraulics’’, Mc-Graw Hill."
+      },
+      {
+        "no": 5,
+        "book": "Srivastava, R. “Flow Through Open Channels”, Oxford University Press."
+      },
+      {
+        "no": 6,
+        "book": "Streeter, V.L. & Wylie, E.B. “Fluid Mechanics”, Mc-Graw Hill."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted",
+    "source_scheme_line": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted (Environmental Hydraulics)",
+    "source_history": "btech_env_syllabus_2015-16.pdf#f18b9892a800b47a pp.as-drafted (first ingestion 2015-16)",
+    "change_note_vs_previous": "First ingestion (2015-16): verbatim from btech_env_syllabus_2015-16.pdf",
+    "notes": "Print quirks (btech_env_syllabus_2015-16.pdf): Unit 3 prints ‘Equation of rapid varied Flow’ (sic) and ‘non- rectangular’ (space after hyphen, sic) — kept verbatim.",
+    "quality_flags": null,
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}

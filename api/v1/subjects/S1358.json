@@ -1,0 +1,139 @@
+{
+  "data": {
+    "rr_id": "S1358",
+    "subject_id": "fundamentals-of-data-structures",
+    "subject": "Fundamentals of Data Structures",
+    "subject_name_print": "Fundamentals of Data Structures",
+    "primary_code": "BBI054",
+    "all_codes": [
+      "BBI054"
+    ],
+    "code_history_all": "BBI054 (2026-27, sem-5)",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": "departmental-elective",
+    "subject_type_norm": "departmental-elective",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "5",
+    "semesters": [
+      5
+    ],
+    "effective_session_latest": "2026-27",
+    "first_introduced_session": "2026-27",
+    "L": 3,
+    "T": null,
+    "P": null,
+    "credit": 3,
+    "marks": {
+      "sessional_ct": 20,
+      "sessional_ta": 10,
+      "sessional_total": 30,
+      "ese_te_pe": 70,
+      "total_marks": 100
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": 5,
+    "co": [
+      {
+        "no": 1,
+        "text": "Explain linear data structures (Lists, Stacks, Queues) and their array and linked implementations with asymptotic runtime complexity."
+      },
+      {
+        "no": 2,
+        "text": "Apply and implement balanced non-linear data structures (AVL, Splay, B-Trees) and priority queues to solve hierarchical data problems."
+      },
+      {
+        "no": 3,
+        "text": "Construct and apply efficient sorting algorithms (such as Quick Sort, Merge Sort, and Heap Sort) based on time and space metrics."
+      },
+      {
+        "no": 4,
+        "text": "Apply graph-based solutions using topological sorting, shortest-path algorithms, and minimum spanning trees for networks."
+      },
+      {
+        "no": 5,
+        "text": "Apply advanced tree searching techniques and hashing strategies for efficient data retrieval."
+      }
+    ],
+    "co_kls": "[\"K2\", \"K3\", \"K3\", \"K3\", \"K2\"]",
+    "units_count": 5,
+    "lectures_per_unit": "8",
+    "units": [
+      {
+        "no": 1,
+        "text": "LINEAR DATA STRUCTURES: Algorithm Analysis - Mathematical background, Model - Running Time Calculations - Linear Data Structure - List ADT Array and Cursor Implementations - Stack ADT - Queue ADT Array and List Implementation and Application."
+      },
+      {
+        "no": 2,
+        "text": "NON-LINEAR DATA STRUCTURES: Trees- Binary trees - Binary Tree Representations, Tree Traversals, AVL Trees- Single and Double Rotation, Splay trees- B-Trees- Priority Queue- Binary Heap, Applications and variations of Priority Queue."
+      },
+      {
+        "no": 3,
+        "text": "SORTING METHODS: Sorting- Exchange sorts- Selection and Tree sorting- Insertion Sort- Heap Sort- Merge Sort- Quick Sort- Bucket Sort."
+      },
+      {
+        "no": 4,
+        "text": "GRAPH ALGORITHMS: Definition and Representation of graphs- Topological sort- Shortest-Path Algorithms- Network flow problems- Minimum Spanning Tree- Application of Depth-First Search."
+      },
+      {
+        "no": 5,
+        "text": "SEARCHING: Basic Search Techniques- Tree Searching- General Search Trees- Hashing."
+      }
+    ],
+    "textbooks": [
+      {
+        "no": 1,
+        "book": "Jeffrey Esakov, Tom Weiss, “Data Structures An Advanced Approach using C”, PHI, 1989."
+      },
+      {
+        "no": 2,
+        "book": "Mark Allen Weiss, “Data Structures and Algorithm Analysis in C”, Addison Wesley Publications, 2007."
+      },
+      {
+        "no": 3,
+        "book": "Aaron M. Tanenbaum, Yedidyah Langsam, Moshe J. Augensten, “Data Structures Using C”, PHI, 1990."
+      },
+      {
+        "no": 4,
+        "book": "Alfred V. Aho, John E. Hopcroft, Jeffrey D. Ullman, “Data Structures and Algorithms”, Pearson Education, 10th Reprint, 2004."
+      },
+      {
+        "no": 5,
+        "book": "Jean-Paul Tremblay, Paul G. Sorenson, “An Introduction to Data Structures with Applications”, 2nd Edition, Tata McGraw-Hill Edition, 1976."
+      }
+    ],
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_scheme_line": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted",
+    "source_history": "btech_bioinformatics_y3_syllabus_2026-27.pdf#339f5932bb1f1bd8 pp.as-drafted (first ingestion 2026-27)",
+    "change_note_vs_previous": "First ingestion (2026-27): verbatim from btech_bioinformatics_y3_syllabus_2026-27.pdf; B10 branch-scope repair (2026-10-30T19:43:21+00:00): branch_names backfilled from the establishing document's own cover — cover prints 'EVALUATION SCHEME & SYLLABUS B. TECH. THIRD YEAR BIOINFORMATICS (As per AICTE Model Curriculum & NEP 2020)' (repair_b10_branch_scope.py; SCOPE-FROM-DOC rule, zero extrapolation); W3 co_kls backfill per RULES §6b (printed K-levels; nulls = not printed)",
+    "notes": "Print quirks (btech_bioinformatics_y3_syllabus_2026-27.pdf): Credit 3 and marks taken from pooled Sem-V scheme row 'BBI051-BBI054 Departmental Elective-I' (p.2); L-T-P 3-0-0 from detailed syllabus. | Detailed-syllabus locator: pp.17-18.",
+    "quality_flags": "corrected_KLS_BACKFILL",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": "B010109",
+        "branch": "Bioinformatics",
+        "semester_slots": "5",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

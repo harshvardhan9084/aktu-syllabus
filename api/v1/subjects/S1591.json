@@ -1,0 +1,77 @@
+{
+  "data": {
+    "rr_id": "S1591",
+    "subject_id": "industrial-training-bpharm",
+    "subject": "Industrial Training",
+    "subject_name_print": "INDUSTRIAL TRAINING",
+    "primary_code": "BOP-366P",
+    "all_codes": [
+      "BOP-366P",
+      "RPH-632P"
+    ],
+    "code_history_all": "BOP-366P (, sem-6) -> RPH-632P () - codes printed with detailed syllabus in bpharm_y3_scheme-syllabus-cbcs-rev.pdf",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Pharmacy",
+    "course_rr_id": "C0102",
+    "subject_type": "practical",
+    "subject_type_norm": "practical",
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": "6",
+    "semesters": [
+      6
+    ],
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": 1,
+    "marks": {
+      "sessional_ct": 5,
+      "sessional_ta": 5,
+      "sessional_total": 10,
+      "ese_te_pe": 50,
+      "total_marks": 60
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": false,
+    "prerequisites": null,
+    "objectives_print": "[\"The training shall include training at an approved pharmaceutical unit for a minimum of 30 days.\", \"The industrial training shall compose of observation of various manufacturing sections,\", \"packaging section and testing section. It shall also include the study of GMP requirements, SOPs,\", \"batch production records (BPRs), analysis records etc.\", \"May be performed at the end of the 5th semester.\"]",
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": null,
+    "lectures_per_unit": null,
+    "units": [],
+    "textbooks": null,
+    "reference_books": null,
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "bpharm_syllabus.pdf#e427b15176573f9d pp.as-drafted; bpharm_y3_scheme-syllabus-cbcs-rev.pdf#b2d1ea61547479fd pp.as-drafted",
+    "source_scheme_line": "bpharm_syllabus.pdf#e427b15176573f9d pp.as-drafted (INDUSTRIAL TRAINING)",
+    "source_history": "bpharm_syllabus.pdf#e427b15176573f9d pp.as-drafted (first ingestion ); bpharm_y3_scheme-syllabus-cbcs-rev.pdf#b2d1ea61547479fd pp.as-drafted (detailed syllabus ingested )",
+    "change_note_vs_previous": "First ingestion (): verbatim from bpharm_syllabus.pdf; : detailed syllabus ingested/verified from bpharm_y3_scheme-syllabus-cbcs-rev.pdf (credit, sessional_total, ese_te_pe, codes+RPH-632P)",
+    "notes": "flags: b48_repair_rex_still_blank,notes_only_no_units_printed,b48_repair2_notes | Print quirks (bpharm_syllabus.pdf): Scheme table prints subject name as 'Industrial Training' while detail page prints 'INDUSTRIAL TRAINING' | Periods column shows '30 Days' instead of numeric L/P values | detail-page slice p.28 re-extraction returned no unit/CO/experiment/book content; print may be a header-only or training row (page image authoritative; RULES §6 evidence class) | guideline/training print transcribed byte-verbatim into notes from p.28 (section follows the preceding books list); no unit-wise syllabus printed in-doc (B47 notes-only class) | subject_id 'industrial-training' is owned by another course's row; id suffixed to 'industrial-training-bpharm' for global uniqueness (course boundaries are real, RULES §1b) | Course-boundary crossref (RULES §1b, owner directive 2026-10-28): same name/code in other course(s): BTech:industrial-training — kept separate; course boundaries are real. | Print quirks (bpharm_y3_scheme-syllabus-cbcs-rev.pdf): Detailed syllabus consists of a single paragraph describing training requirements; no units, COs, or books printed. | detail-page slice p.30 re-extraction returned no unit/CO/experiment/book content; print may be a header-only or training row (page image authoritative; RULES §6 evidence class) | guideline/training print transcribed byte-verbatim into notes from p.30; no unit-wise syllabus printed for this subject in-doc (B47 notes-only class) | W9b2 probe: no_print_found — no printed scheme row recoverable (cited scheme docs missing or code-anchored row not found) | W10g probe: keep @  printed row mapped but does not verify the flagged fields — stays flagged",
+    "quality_flags": "w5_scheme_mismatch",
+    "verification_status": "corrected",
+    "edges": [
+      {
+        "course_rr_id": "C0102",
+        "course": "Bachelor of Pharmacy",
+        "branch_rr_id": "B010201",
+        "branch": "Bachelor of Pharmacy",
+        "semester_slots": "6",
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 1
+  }
+}

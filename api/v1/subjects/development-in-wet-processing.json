@@ -1,0 +1,108 @@
+{
+  "data": {
+    "rr_id": "S0840",
+    "subject_id": "development-in-wet-processing",
+    "subject": "Development in Wet Processing",
+    "subject_name_print": "Development in Wet Processing",
+    "primary_code": "EC802",
+    "all_codes": [
+      "EC802"
+    ],
+    "code_history_all": "EC802 ()",
+    "status": "latest",
+    "university_name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "course": "Bachelor of Technology",
+    "course_rr_id": "C0101",
+    "subject_type": null,
+    "subject_type_norm": null,
+    "subject_category_print": null,
+    "program_year": "2",
+    "semester_slots": null,
+    "semesters": null,
+    "effective_session_latest": null,
+    "first_introduced_session": null,
+    "L": null,
+    "T": null,
+    "P": null,
+    "credit": null,
+    "marks": {
+      "sessional_ct": null,
+      "sessional_ta": null,
+      "sessional_total": null,
+      "ese_te_pe": null,
+      "total_marks": null
+    },
+    "evaluation_note": null,
+    "has_detailed_syllabus": true,
+    "prerequisites": null,
+    "objectives_print": null,
+    "co_count": null,
+    "co": [],
+    "co_kls": null,
+    "units_count": 5,
+    "lectures_per_unit": null,
+    "units": [
+      {
+        "no": 1,
+        "text": "Water proofing and water repelling, testing of water repellancy, mechanism of \nwater repelling, area of use"
+      },
+      {
+        "no": 2,
+        "text": "Principle & mechanism of flame retardency, Flame retardency of cotton, \npolyester and P/C blends. Testing methods for evaluation of flame retardency."
+      },
+      {
+        "no": 3,
+        "text": "Finishing of woolen fabrics- Moth proofing, permanent set& testing."
+      },
+      {
+        "no": 4,
+        "text": "Finishing of Synthetic fibres/fabric – Heat setting (2), Delusturising (2), \nantistatic (2), soil resistance finishes (2)."
+      },
+      {
+        "no": 5,
+        "text": "Finishing of synthetics and Lenin fabrics eg. 100% Polyester, Nylons, acrylics \nand their blends with cotton, viscose, wool."
+      }
+    ],
+    "textbooks": null,
+    "reference_books": [
+      {
+        "no": 1,
+        "book": "Technology of Printing by V.A. Shenai"
+      },
+      {
+        "no": 2,
+        "book": "Chemical Processing of Synthetic Fibres & Blends by Datye & Vaidhya"
+      },
+      {
+        "no": 3,
+        "book": "Introduction to textile finishing by J.T. marsh"
+      }
+    ],
+    "experiments": null,
+    "choice_group_id": null,
+    "choice_group_policy": null,
+    "eligibility_print": null,
+    "source_syllabus": "#7a468bc7f1bd6ba0 pp.as-drafted",
+    "source_scheme_line": "#7a468bc7f1bd6ba0 pp.as-drafted (Development in Wet Processing)",
+    "source_history": "#7a468bc7f1bd6ba0 pp.as-drafted (first ingestion )",
+    "change_note_vs_previous": "First ingestion (): verbatim from ; W10c(TYPE_EMPTY): subject_type set from printed scheme section header per RULES §6b — print evidence page-cited in corrections_json; W10c2 reaudit(TYPE_EMPTY): B74 subject_type write reverted — governing-header claim fails the B76 discriminators (elective bullet-list header above an unrelated scheme table); page-cited reason in corrections_json",
+    "notes": "flags: unit_containment_low_print_quirk,unit_containment_low_print_quirk,unit_containment_low_print_quirk | Print quirks (): Text before '4. Development in Wet Processing (EC802)' belongs to another subject's syllabus (possibly 'Technology of Printing') | 'Lenin fabrics' appears to be a printed typo for 'linen fabrics' | Reference books include 'Technology of Printing' which seems unrelated to wet processing | Unit 3 has 'permanent set& testing' without space before & | Lecture counts vary per unit: 8, 8, 6, 8, 8; total = 38 | No scheme table row found for EC802 in the visible evaluation scheme tables | unit 1 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 2 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | unit 3 containment below threshold after one corrective re-extraction; text-layer fragment likely garbled or off-page (RULES §6 — page image is authoritative); kept as extracted, flagged for verify evidence | W10c probe: print_category -> elective at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38 | W10c2 reaudit: REVERT (was elective) wrap-continuation (prev line ends 'departmental') at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38 | W10f probe: code_found_no_header at btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.38; btech_textile-chem-texteng-mmft_y2_syllabus_2009-10.pdf#7a468bc7f1bd6ba0 p.63",
+    "quality_flags": "reverted_W10C_B76;reviewed_TYPE_EMPTY_owner_directive",
+    "verification_status": "needs_review",
+    "edges": [
+      {
+        "course_rr_id": "C0101",
+        "course": "Bachelor of Technology",
+        "branch_rr_id": null,
+        "branch": null,
+        "semester_slots": null,
+        "program_year": "2"
+      }
+    ]
+  },
+  "meta": {
+    "api_version": "1.3.0",
+    "generated_at": "2026-12-18T13:34:40+05:30",
+    "count": 0
+  }
+}
